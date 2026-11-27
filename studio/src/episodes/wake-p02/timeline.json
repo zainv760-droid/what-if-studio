@@ -1,0 +1,405 @@
+{
+ "slug": "wake-p02",
+ "title": "",
+ "fps": 30,
+ "total": 888,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 43,
+   "t0": 0,
+   "t1": 43,
+   "line": "Two: the mirror."
+  },
+  {
+   "shot": "S2",
+   "a": 43,
+   "b": 67,
+   "t0": 0,
+   "t1": 24,
+   "line": "Softer brow."
+  },
+  {
+   "shot": "S3",
+   "a": 67,
+   "b": 100,
+   "t0": 0,
+   "t1": 33,
+   "line": "Smoother jaw."
+  },
+  {
+   "shot": "S4",
+   "a": 100,
+   "b": 138,
+   "t0": 0,
+   "t1": 38,
+   "line": "The beard, the"
+  },
+  {
+   "shot": "S5",
+   "a": 138,
+   "b": 197,
+   "t0": 0,
+   "t1": 59,
+   "line": "one thing you were proud of,"
+  },
+  {
+   "shot": "S6",
+   "a": 197,
+   "b": 221,
+   "t0": 0,
+   "t1": 24,
+   "line": "is gone."
+  },
+  {
+   "shot": "S7",
+   "a": 221,
+   "b": 255,
+   "t0": 0,
+   "t1": 34,
+   "line": "And your belly fat?"
+  },
+  {
+   "shot": "S8",
+   "a": 255,
+   "b": 289,
+   "t0": 0,
+   "t1": 34,
+   "line": "It didn't vanish. It"
+  },
+  {
+   "shot": "S9",
+   "a": 289,
+   "b": 315,
+   "t0": 0,
+   "t1": 26,
+   "line": "relocated,"
+  },
+  {
+   "shot": "S10",
+   "a": 315,
+   "b": 361,
+   "t0": 0,
+   "t1": 46,
+   "line": "to your hips and thighs."
+  },
+  {
+   "shot": "S11",
+   "a": 361,
+   "b": 420,
+   "t0": 0,
+   "t1": 59,
+   "line": "Your body just filed a transfer request, and"
+  },
+  {
+   "shot": "S12",
+   "a": 420,
+   "b": 459,
+   "t0": 0,
+   "t1": 39,
+   "line": "nobody approved it."
+  },
+  {
+   "shot": "S13",
+   "a": 459,
+   "b": 510,
+   "t0": 0,
+   "t1": 51,
+   "line": "Three: the bathroom."
+  },
+  {
+   "shot": "S14",
+   "a": 510,
+   "b": 553,
+   "t0": 0,
+   "t1": 43,
+   "line": "You stand up out of habit,"
+  },
+  {
+   "shot": "S15",
+   "a": 553,
+   "b": 592,
+   "t0": 0,
+   "t1": 39,
+   "line": "and... let's just say the"
+  },
+  {
+   "shot": "S16",
+   "a": 592,
+   "b": 628,
+   "t0": 0,
+   "t1": 36,
+   "line": "routine has completely"
+  },
+  {
+   "shot": "S17",
+   "a": 628,
+   "b": 648,
+   "t0": 0,
+   "t1": 20,
+   "line": "changed."
+  },
+  {
+   "shot": "S18",
+   "a": 648,
+   "b": 691,
+   "t0": 0,
+   "t1": 43,
+   "line": "Nobody sent you the manual."
+  },
+  {
+   "shot": "S19",
+   "a": 691,
+   "b": 748,
+   "t0": 0,
+   "t1": 57,
+   "line": "And in about four weeks, your new body"
+  },
+  {
+   "shot": "S20",
+   "a": 748,
+   "b": 787,
+   "t0": 0,
+   "t1": 39,
+   "line": "sends you a monthly bill you"
+  },
+  {
+   "shot": "S21",
+   "a": 787,
+   "b": 820,
+   "t0": 0,
+   "t1": 33,
+   "line": "never agreed to."
+  },
+  {
+   "shot": "S22",
+   "a": 820,
+   "b": 862,
+   "t0": 0,
+   "t1": 42,
+   "line": "No terms and conditions."
+  },
+  {
+   "shot": "S23",
+   "a": 862,
+   "b": 888,
+   "t0": 0,
+   "t1": 26,
+   "line": "No refunds."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "key": 21,
+   "len": 43,
+   "first": 0,
+   "line": "Two: the mirror.",
+   "note": "2 / THE MIRROR"
+  },
+  {
+   "id": "S2",
+   "size": "over the shoulder",
+   "key": 12,
+   "len": 24,
+   "first": 43,
+   "line": "Softer brow.",
+   "note": "she studies the mirror: softer brow; SOFTER tag"
+  },
+  {
+   "id": "S3",
+   "size": "close-up",
+   "key": 16,
+   "len": 33,
+   "first": 67,
+   "line": "Smoother jaw.",
+   "note": "reflection: smoother jaw, a jaw line draws on"
+  },
+  {
+   "id": "S4",
+   "size": "close-up",
+   "key": 19,
+   "len": 38,
+   "first": 100,
+   "line": "The beard, the",
+   "note": "the beard: Jake's beard ghost fades off her chin; BEARD with a cross"
+  },
+  {
+   "id": "S5",
+   "size": "macro insert",
+   "key": 29,
+   "len": 59,
+   "first": 138,
+   "line": "one thing you were proud of,",
+   "note": "Jake's proud beard, an old photo, a sparkle"
+  },
+  {
+   "id": "S6",
+   "size": "extreme close-up",
+   "key": 12,
+   "len": 24,
+   "first": 197,
+   "line": "is gone.",
+   "note": "bare chin, shock: gone"
+  },
+  {
+   "id": "S7",
+   "size": "schematic",
+   "key": 17,
+   "len": 34,
+   "first": 221,
+   "line": "And your belly fat?",
+   "note": "body outline, the belly lit: BELLY FAT"
+  },
+  {
+   "id": "S8",
+   "size": "schematic",
+   "key": 17,
+   "len": 34,
+   "first": 255,
+   "line": "It didn't vanish. It",
+   "note": "the belly stays: NOT GONE"
+  },
+  {
+   "id": "S9",
+   "size": "schematic",
+   "key": 13,
+   "len": 26,
+   "first": 289,
+   "line": "relocated,",
+   "note": "the belly blob slides down and splits"
+  },
+  {
+   "id": "S10",
+   "size": "schematic",
+   "key": 23,
+   "len": 46,
+   "first": 315,
+   "line": "to your hips and thighs.",
+   "note": "HIPS and THIGHS light up"
+  },
+  {
+   "id": "S11",
+   "size": "macro insert",
+   "key": 29,
+   "len": 59,
+   "first": 361,
+   "line": "Your body just filed a transfer request, and",
+   "note": "a TRANSFER REQUEST form: belly to hips"
+  },
+  {
+   "id": "S12",
+   "size": "macro insert",
+   "key": 19,
+   "len": 39,
+   "first": 420,
+   "line": "nobody approved it.",
+   "note": "a red stamp slams: NOT APPROVED"
+  },
+  {
+   "id": "S13",
+   "size": "chapter card",
+   "key": 25,
+   "len": 51,
+   "first": 459,
+   "line": "Three: the bathroom.",
+   "note": "3 / THE BATHROOM"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 21,
+   "len": 43,
+   "first": 510,
+   "line": "You stand up out of habit,",
+   "note": "she swings up out of bed, standing on habit"
+  },
+  {
+   "id": "S15",
+   "size": "low angle insert",
+   "key": 19,
+   "len": 39,
+   "first": 553,
+   "line": "and... let's just say the",
+   "note": "the bathroom door, light under it, a slow push-in"
+  },
+  {
+   "id": "S16",
+   "size": "medium",
+   "key": 18,
+   "len": 36,
+   "first": 592,
+   "line": "routine has completely",
+   "note": "she stops at the door, a ? pops: the routine"
+  },
+  {
+   "id": "S17",
+   "size": "extreme close-up",
+   "key": 10,
+   "len": 20,
+   "first": 628,
+   "line": "changed.",
+   "note": "shock, focus rings: it changed"
+  },
+  {
+   "id": "S18",
+   "size": "macro insert",
+   "key": 21,
+   "len": 43,
+   "first": 648,
+   "line": "Nobody sent you the manual.",
+   "note": "the USER MANUAL: pages all blank"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 28,
+   "len": 57,
+   "first": 691,
+   "line": "And in about four weeks, your new body",
+   "note": "calendar: four weeks cross off fast"
+  },
+  {
+   "id": "S20",
+   "size": "macro insert",
+   "key": 19,
+   "len": 39,
+   "first": 748,
+   "line": "sends you a monthly bill you",
+   "note": "a MONTHLY BILL pops in"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 16,
+   "len": 33,
+   "first": 787,
+   "line": "never agreed to.",
+   "note": "arms crossed: never agreed"
+  },
+  {
+   "id": "S22",
+   "size": "macro insert",
+   "key": 21,
+   "len": 42,
+   "first": 820,
+   "line": "No terms and conditions.",
+   "note": "TERMS & CONDITIONS: empty"
+  },
+  {
+   "id": "S23",
+   "size": "macro insert",
+   "key": 13,
+   "len": 26,
+   "first": 862,
+   "line": "No refunds.",
+   "note": "REFUNDS: NO, stamped"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "wake-p02/voice.wav"
+ }
+}

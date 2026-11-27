@@ -13,5 +13,243 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "set": "bedroom, blurred",
+   "note": "2 / THE MIRROR"
+  },
+  {
+   "id": "S2",
+   "size": "over the shoulder",
+   "set": "bedroom",
+   "note": "she studies the mirror: softer brow; SOFTER tag"
+  },
+  {
+   "id": "S3",
+   "size": "close-up",
+   "set": "mirror",
+   "note": "reflection: smoother jaw, a jaw line draws on"
+  },
+  {
+   "id": "S4",
+   "size": "close-up",
+   "set": "mirror",
+   "note": "the beard: Jake's beard ghost fades off her chin; BEARD with a cross"
+  },
+  {
+   "id": "S5",
+   "size": "macro insert",
+   "set": "polaroid",
+   "note": "Jake's proud beard, an old photo, a sparkle"
+  },
+  {
+   "id": "S6",
+   "size": "extreme close-up",
+   "set": "mirror",
+   "note": "bare chin, shock: gone"
+  },
+  {
+   "id": "S7",
+   "size": "schematic",
+   "set": "schematic",
+   "note": "body outline, the belly lit: BELLY FAT"
+  },
+  {
+   "id": "S8",
+   "size": "schematic",
+   "set": "schematic",
+   "note": "the belly stays: NOT GONE"
+  },
+  {
+   "id": "S9",
+   "size": "schematic",
+   "set": "schematic",
+   "note": "the belly blob slides down and splits"
+  },
+  {
+   "id": "S10",
+   "size": "schematic",
+   "set": "schematic",
+   "note": "HIPS and THIGHS light up"
+  },
+  {
+   "id": "S11",
+   "size": "macro insert",
+   "set": "tabletop",
+   "note": "a TRANSFER REQUEST form: belly to hips"
+  },
+  {
+   "id": "S12",
+   "size": "macro insert",
+   "set": "tabletop",
+   "note": "a red stamp slams: NOT APPROVED"
+  },
+  {
+   "id": "S13",
+   "size": "chapter card",
+   "set": "bedroom, blurred",
+   "note": "3 / THE BATHROOM"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "bedroom",
+   "note": "she swings up out of bed, standing on habit"
+  },
+  {
+   "id": "S15",
+   "size": "low angle insert",
+   "set": "hallway door",
+   "note": "the bathroom door, light under it, a slow push-in"
+  },
+  {
+   "id": "S16",
+   "size": "medium",
+   "set": "bedroom",
+   "note": "she stops at the door, a ? pops: the routine"
+  },
+  {
+   "id": "S17",
+   "size": "extreme close-up",
+   "set": "bedroom",
+   "note": "shock, focus rings: it changed"
+  },
+  {
+   "id": "S18",
+   "size": "macro insert",
+   "set": "tabletop",
+   "note": "the USER MANUAL: pages all blank"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "set": "bedroom wall",
+   "note": "calendar: four weeks cross off fast"
+  },
+  {
+   "id": "S20",
+   "size": "macro insert",
+   "set": "tabletop",
+   "note": "a MONTHLY BILL pops in"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "set": "bedroom",
+   "note": "arms crossed: never agreed"
+  },
+  {
+   "id": "S22",
+   "size": "macro insert",
+   "set": "tabletop",
+   "note": "TERMS & CONDITIONS: empty"
+  },
+  {
+   "id": "S23",
+   "size": "macro insert",
+   "set": "tabletop",
+   "note": "REFUNDS: NO, stamped"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "Two"
+  },
+  {
+   "shot": "S2",
+   "at": "Softer"
+  },
+  {
+   "shot": "S3",
+   "at": "Smoother"
+  },
+  {
+   "shot": "S4",
+   "at": "The"
+  },
+  {
+   "shot": "S5",
+   "at": "one"
+  },
+  {
+   "shot": "S6",
+   "at": "is"
+  },
+  {
+   "shot": "S7",
+   "at": "And"
+  },
+  {
+   "shot": "S8",
+   "at": "It"
+  },
+  {
+   "shot": "S9",
+   "at": "relocated"
+  },
+  {
+   "shot": "S10",
+   "at": "to"
+  },
+  {
+   "shot": "S11",
+   "at": "s:12.04"
+  },
+  {
+   "shot": "S12",
+   "at": "nobody"
+  },
+  {
+   "shot": "S13",
+   "at": "Three"
+  },
+  {
+   "shot": "S14",
+   "at": "You"
+  },
+  {
+   "shot": "S15",
+   "at": "and"
+  },
+  {
+   "shot": "S16",
+   "at": "routine"
+  },
+  {
+   "shot": "S17",
+   "at": "changed"
+  },
+  {
+   "shot": "S18",
+   "at": "Nobody"
+  },
+  {
+   "shot": "S19",
+   "at": "And"
+  },
+  {
+   "shot": "S20",
+   "at": "sends"
+  },
+  {
+   "shot": "S21",
+   "at": "never"
+  },
+  {
+   "shot": "S22",
+   "at": "No"
+  },
+  {
+   "shot": "S23",
+   "at": "No"
+  }
+ ],
+ "cast": [
+  "jakeLong",
+  "jake"
+ ]
 }
