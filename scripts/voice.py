@@ -29,7 +29,10 @@ raw_mp3 = pub_dir(slug) / 'voice_raw.mp3'
 raw_words = out_dir(slug) / 'words_raw.json'
 meta = load_json(out_dir(slug) / 'voice_meta.json', {})
 
-if force or meta.get('sig') != sig or not raw_mp3.exists() or not raw_words.exists():
+offline = meta.get('offline') and raw_mp3.exists() and raw_words.exists()
+if offline and meta.get('sig') != sig:
+    print('note: script text changed since this user-supplied take was aligned; re-run split_long/align_offline if words moved')
+if not offline and (force or meta.get('sig') != sig or not raw_mp3.exists() or not raw_words.exists()):
     print(f'{len(text)} characters to ElevenLabs (voice {V["id"]})')
     t0 = time.time()
     res = json.loads(api(f'/v1/text-to-speech/{V["id"]}/with-timestamps?output_format=mp3_44100_128', {'text': text, 'model_id': V['model'], 'voice_settings': V['settings']}))

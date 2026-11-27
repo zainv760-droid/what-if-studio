@@ -68,7 +68,7 @@ for n in range(len(bounds) - 1):
     full_text = ' '.join(b['text'].strip() for b in ep['script'])
     VV = dict(V); VV.update(ep.get('voice', {}))
     sig = hashlib.sha1(json.dumps([full_text, VV], sort_keys=True).encode()).hexdigest()[:12]
-    (out / 'voice_meta.json').write_text(json.dumps({'sig': sig, 'chars': len(full_text)}))
+    (out / 'voice_meta.json').write_text(json.dumps({'sig': sig, 'chars': len(full_text), 'offline': True}))
     rows.append(f'| {ps} | {t1 - t0:5.1f}s | {len(pw)} words | split |')
 
 print(f'{len(rows)} parts from {total:.1f}s of voice')
