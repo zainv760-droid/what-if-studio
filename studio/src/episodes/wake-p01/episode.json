@@ -13,8 +13,187 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [
-  "TITLE LINE 1",
-  "TITLE LINE 2"
+  "WHAT IF YOU WOKE UP",
+  "AS A WOMAN?"
  ],
- "tail": 0.0
+ "tail": 0.0,
+ "accent": "WOMAN?",
+ "cast": [
+  "jake",
+  "jakeLong"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "set": "bedroom (night)",
+   "note": "Jake sits in bed, the lamp on, 23:47; he yawns"
+  },
+  {
+   "id": "S2",
+   "size": "medium",
+   "set": "bedroom",
+   "note": "Jake, happy; tag JAKE, 25"
+  },
+  {
+   "id": "S3",
+   "size": "close-up",
+   "set": "bedroom",
+   "note": "the beard, smug; a sparkle on it"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "set": "bedroom",
+   "note": "Jake flops back, the lamp clicks off: zero regrets"
+  },
+  {
+   "id": "S5",
+   "size": "macro insert",
+   "set": "nightstand",
+   "note": "the clock: 07:03"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "set": "bedroom (morning)",
+   "note": "someone sits up in Jake's bed: long hair, eyes shut, clears the throat"
+  },
+  {
+   "id": "S7",
+   "size": "close-up",
+   "set": "bedroom",
+   "note": "her face; pink sound waves come out of the mouth"
+  },
+  {
+   "id": "S8",
+   "size": "extreme close-up",
+   "set": "bedroom",
+   "note": "shock: focus rings"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "set": "bedroom",
+   "note": "she looks left, right, behind: who said that? (it was her)"
+  },
+  {
+   "id": "S10",
+   "size": "title, wide",
+   "set": "rooftop",
+   "note": "WHAT IF YOU WOKE UP / AS A WOMAN? + a 03:00 timer"
+  },
+  {
+   "id": "S11",
+   "size": "schematic",
+   "set": "schematic",
+   "note": "six numbered circles pop in, one by one"
+  },
+  {
+   "id": "S12",
+   "size": "schematic",
+   "set": "schematic",
+   "note": "circle 6 glows, the others dim; a question mark"
+  },
+  {
+   "id": "S13",
+   "size": "chapter card",
+   "set": "bedroom, blurred",
+   "note": "1 / THE VOICE"
+  },
+  {
+   "id": "S14",
+   "size": "schematic",
+   "set": "schematic",
+   "note": "vocal cords: the long pair shrinks; the wave gets faster"
+  },
+  {
+   "id": "S15",
+   "size": "schematic",
+   "set": "schematic",
+   "note": "the neck in profile: the Adam's apple shrinks flat; an I QUIT tag"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "bedroom",
+   "note": "she waves hello to the empty room"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "set": "bedroom",
+   "note": "the answer: she spins round, shock: it's her own voice again"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "You"
+  },
+  {
+   "shot": "S2",
+   "at": "25"
+  },
+  {
+   "shot": "S3",
+   "at": "Beard"
+  },
+  {
+   "shot": "S4",
+   "at": "Zero"
+  },
+  {
+   "shot": "S5",
+   "at": "You"
+  },
+  {
+   "shot": "S6",
+   "at": "clear"
+  },
+  {
+   "shot": "S7",
+   "at": "and"
+  },
+  {
+   "shot": "S8",
+   "at": "Oh"
+  },
+  {
+   "shot": "S9",
+   "at": "It's"
+  },
+  {
+   "shot": "S10",
+   "at": "In"
+  },
+  {
+   "shot": "S11",
+   "at": "your"
+  },
+  {
+   "shot": "S12",
+   "at": "And"
+  },
+  {
+   "shot": "S13",
+   "at": "One#2"
+  },
+  {
+   "shot": "S14",
+   "at": "Your"
+  },
+  {
+   "shot": "S15",
+   "at": "Your"
+  },
+  {
+   "shot": "S16",
+   "at": "You"
+  },
+  {
+   "shot": "S17",
+   "at": "and"
+  }
+ ]
 }

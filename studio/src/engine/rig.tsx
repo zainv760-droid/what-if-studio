@@ -29,9 +29,9 @@ export type Look = {
   shoe: string;
   face: string;
   hair: string;
-  extra?: 'hood' | 'curls' | 'bunches' | 'bob' | 'suit' | 'long';
+  extra?: 'hood' | 'curls' | 'bunches' | 'bob' | 'suit' | 'long' | 'beard';
 };
-export type CastName = 'pip' | 'pipHood' | 'pipInk' | 'mo' | 'sis' | 'mom' | 'suit' | 'pipLong';
+export type CastName = 'pip' | 'pipHood' | 'pipInk' | 'mo' | 'sis' | 'mom' | 'suit' | 'pipLong' | 'jake' | 'jakeLong';
 export const LOOKS: Record<CastName, Look> = {
   // A: Pip as built
   pip: { skin: C.skin, skinShade: C.skinShade, hand: C.skin, jacket: C.jacket, jacketShade: C.jacketShade, accent: C.jacketShade, limb: C.limb, line: C.ink, shoe: C.shoe, face: C.ink, hair: C.ink },
@@ -47,6 +47,10 @@ export const LOOKS: Record<CastName, Look> = {
   mom: { skin: C.skin, skinShade: C.skinShade, hand: C.skin, jacket: '#8A5A6A', jacketShade: '#704858', accent: '#E9C46A', limb: '#3A3446', line: '#14121C', shoe: '#5A4A6A', face: C.ink, hair: '#5A3226', extra: 'bob' },
   // Pip the morning after the switch (girl-for-a-day): the same dark hoodie and teal shoes, the hood down, long chestnut hair
   pipLong: { skin: C.skin, skinShade: C.skinShade, hand: C.skin, jacket: '#2E2B3D', jacketShade: '#24212F', accent: C.jacket, limb: '#2E2B3D', line: '#121019', shoe: C.shoe, face: C.ink, hair: '#7A4632', extra: 'long' },
+  // Jake (the "wake" long video): 25, short dark hair, a full beard, a slate-blue tee and grey joggers, white socks
+  jake: { skin: '#E8C9A6', skinShade: '#D2AF8A', hand: '#E8C9A6', jacket: '#4A6A9A', jacketShade: '#3B5680', accent: '#F2B33D', limb: '#565C6B', line: '#141620', shoe: '#E9E6DF', face: C.ink, hair: '#3A2A22', extra: 'beard' },
+  // Jake the morning after: the same tee, joggers and socks; long hair, no beard
+  jakeLong: { skin: '#E8C9A6', skinShade: '#D2AF8A', hand: '#E8C9A6', jacket: '#4A6A9A', jacketShade: '#3B5680', accent: '#F2B33D', limb: '#565C6B', line: '#141620', shoe: '#E9E6DF', face: C.ink, hair: '#5A3A2A', extra: 'long' },
   suit: { skin: '#D9C6AE', skinShade: '#C2AE96', hand: '#D9C6AE', jacket: '#2B2F3A', jacketShade: '#20232C', accent: '#A8323E', limb: '#2B2F3A', line: '#0E0F14', shoe: '#14151A', face: C.ink, hair: '#17141A', extra: 'suit' },
 };
 
@@ -381,7 +385,7 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
       ) : null}
       <circle cx={HEAD.x} cy={HEAD.y} r={HEAD.r} fill={L.skin} stroke={L.line} strokeWidth={4} />
       <path d={`M ${HEAD.x + 14} ${HEAD.y + 58} A ${HEAD.r} ${HEAD.r} 0 0 0 ${HEAD.x + 60} ${HEAD.y + 14} A 70 70 0 0 1 ${HEAD.x + 14} ${HEAD.y + 58} Z`} fill={L.skinShade} />
-      {L.extra === 'bunches' || L.extra === 'bob' || L.extra === 'suit' || L.extra === 'long' ? null : (
+      {L.extra === 'bunches' || L.extra === 'bob' || L.extra === 'suit' || L.extra === 'long' || L.extra === 'beard' ? null : (
         <path transform={`translate(${-pose.yaw * 16} 0)`} d={`M -6 ${HEAD.y - 60} q 10 -26 30 -18 q -16 2 -14 16 q -8 -10 -16 2 Z`} fill={L.hair} />
       )}
       {L.extra === 'bunches' ? (
@@ -419,6 +423,14 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
       {L.extra === 'suit' ? (
         // short combed-back hair with a hard side parting
         <path transform={`translate(${-pose.yaw * 14} 0)`} d={`M -60 ${HEAD.y - 18} Q -64 ${HEAD.y - 70} 4 ${HEAD.y - 68} Q 64 ${HEAD.y - 64} 60 ${HEAD.y - 18} Q 52 ${HEAD.y - 44} 18 ${HEAD.y - 46} L 12 ${HEAD.y - 54} L 6 ${HEAD.y - 46} Q -44 ${HEAD.y - 46} -60 ${HEAD.y - 18} Z`} fill={L.hair} />
+      ) : null}
+      {L.extra === 'beard' ? (
+        // Jake: short messy hair on top, and a full beard round the jaw that leaves the mouth clear
+        <g transform={`translate(${-pose.yaw * 14} 0)`}>
+          <path d={`M -62 ${HEAD.y - 14} Q -70 ${HEAD.y - 74} 2 ${HEAD.y - 72} Q 70 ${HEAD.y - 70} 62 ${HEAD.y - 14} Q 56 ${HEAD.y - 40} 34 ${HEAD.y - 44} L 22 ${HEAD.y - 54} L 12 ${HEAD.y - 44} L -4 ${HEAD.y - 56} L -16 ${HEAD.y - 44} Q -50 ${HEAD.y - 42} -62 ${HEAD.y - 14} Z`} fill={L.hair} stroke={L.line} strokeWidth={3.5} strokeLinejoin="round" />
+          <path d={`M -61 ${HEAD.y + 2} Q -62 ${HEAD.y + 74} 0 ${HEAD.y + 84} Q 62 ${HEAD.y + 74} 61 ${HEAD.y + 2} L 50 ${HEAD.y + 6} Q 46 ${HEAD.y + 50} 0 ${HEAD.y + 50} Q -46 ${HEAD.y + 50} -50 ${HEAD.y + 6} Z`} fill={L.hair} stroke={L.line} strokeWidth={3.5} strokeLinejoin="round" />
+          <path d={`M -24 ${HEAD.y + 18} Q 0 ${HEAD.y + 8} 24 ${HEAD.y + 18} Q 0 ${HEAD.y + 16} -24 ${HEAD.y + 18} Z`} fill={L.hair} stroke={L.line} strokeWidth={3} strokeLinejoin="round" />
+        </g>
       ) : null}
       <Face expr={pose.expr} blink={pose.blink} look={pose.look} glasses={pose.glasses} yaw={pose.yaw} ink={L.face} glint={pose.glint} glintColor={pose.glintColor} />
       {L.extra === 'curls'
