@@ -1,0 +1,35 @@
+# What If Studio — instructions for any Claude working in this repo
+
+This repo makes "What If" stick-figure animation videos (Remotion + SVG, no image AI). Several Claude sessions, on
+different accounts, take turns on the same video. **The repo is the only shared memory.** Read this file, then
+`HANDOFF.md`, before doing anything.
+
+## Start of every session
+1. Read `HANDOFF.md` — it says which video, which part, which step, and the exact next action.
+2. Read `SKILL.md` and the `references/` it points to before writing shots (look.md, kit.md, traps.md, formula.md).
+3. Set up once: `bash setup.sh` (installs studio deps; works offline-from-Google-Fonts).
+   - If Chromium is pre-installed (cloud sandbox), export `REMOTION_BROWSER=<path to chrome>`; setup.sh tries to find it.
+4. Continue from the exact next action. Do not redo finished parts.
+
+## Save often — the session can end at any moment
+- After **every finished step** (shots of a part written, storyboard checked, sound done, part mastered):
+  update `HANDOFF.md` (status table + "Next action") and `git add -A && git commit -m "..." && git push`.
+- Never leave more than ~15 minutes of work unpushed.
+- Write the "Next action" so a stranger could continue: file, shot id, what is left, what you were about to change.
+
+## Long videos (10–12 min)
+- The voiceover is split into ~1-minute parts with `scripts/split_long.py`; each part is its own episode
+  `<slug>-pNN` with its own `shots.tsx`, rendered and mastered on its own, then joined by `scripts/concat_parts.py`.
+- Only part 01 has the title card. All parts share the same cast/look; keep characters and sets consistent with
+  earlier parts (open the previous part's `shots.tsx` for the placements you reuse).
+- Aim ~25–35 shots per minute of voice (about one cut every 2 s).
+- Rendering: long renders are slow in cloud sandboxes. Prefer: write + check stills here, and let the owner render
+  final parts on his PC (`README.md` has the commands). If you do render here, render one part at a time.
+
+## No ElevenLabs API from the sandbox
+- The owner supplies the voiceover MP3. Word timings come from `scripts/align_offline.py` (offline). Never call
+  voice.py with `--force` (that would hit the API). sfx.py works offline only for clips already in
+  `studio/library/sfx` — reuse those clips' exact prompts (see existing episode.json files).
+
+## Commit messages
+Short, Roman Urdu or English, saying the part and step, e.g. `p03: shots S1-S18 likhe, S19+ baqi`.

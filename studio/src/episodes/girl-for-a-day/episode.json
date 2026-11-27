@@ -1,0 +1,470 @@
+{
+ "id": "GirlForADay",
+ "slug": "girl-for-a-day",
+ "topic": "What if you woke up as a girl for one day?",
+ "title": [
+  "WHAT IF YOU WOKE UP",
+  "AS A GIRL FOR 1 DAY?"
+ ],
+ "script": [
+  {
+   "beat": "1 cold open, demo 1 (small)",
+   "text": "You wake up. Long hair."
+  },
+  {
+   "beat": "1 cold open, demo 2 (social)",
+   "text": "You call your best friend. He hangs up. Wrong voice."
+  },
+  {
+   "beat": "1 cold open, demo 3 (a little uncanny)",
+   "text": "Mum walks straight past you. She doesn't know you."
+  },
+  {
+   "beat": "2 the premise (title card)",
+   "text": "What if you woke up as a girl, for one day?"
+  },
+  {
+   "beat": "4 the turn: one real fact",
+   "text": "Then the smell hits. A woman's smell centre has almost fifty percent more neurons. That's real. Your gym bag is a weapon now."
+  },
+  {
+   "beat": "5-7 folded into a threat",
+   "text": "And at midnight... nothing changes back."
+  }
+ ],
+ "science": [
+  {
+   "claim": "A woman's smell centre has almost fifty percent more neurons.",
+   "working": "Isotropic fractionator counts of human olfactory bulbs: females about 6.9 million neurons vs about 3.5 million in males, 49.3% more (total cells 16.2M vs 9.2M, 43.2% more). 'Almost fifty percent' = 49.3%. Small sample: 18 bulbs from 7 men and 11 women.",
+   "source": "Oliveira-Pinto et al., 'Sexual Dimorphism in the Human Olfactory Bulb: Females Have More Neurons and Glial Cells than Males', PLOS ONE 2014, PMC4221136"
+  }
+ ],
+ "accent": "1",
+ "power": {
+  "word": "(none: the switch is the premise)",
+  "rule": "one day, wake up as a girl",
+  "look": "a soft pink morning tint; green smell waves for the turn"
+ },
+ "cast": [
+  "pipLong",
+  "mo",
+  "mom"
+ ],
+ "voice": {
+  "note": "user-supplied ElevenLabs take, Adam (Engaging, Friendly and Bright), aligned offline"
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "set": "bedroom",
+   "key": 18,
+   "note": "Pip sits up in bed, stretching; long hair on the pillow"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "set": "bedroom",
+   "key": 14,
+   "note": "Pip's face: shock, focus rings, the long hair"
+  },
+  {
+   "id": "S3",
+   "size": "insert, high angle",
+   "set": "bedroom (duvet)",
+   "key": 20,
+   "note": "the phone in Pip's mitten, calling MO"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "set": "study",
+   "key": 24,
+   "note": "Mo at his desk looks at his phone, confused; CALL ENDED"
+  },
+  {
+   "id": "S5",
+   "size": "close-up, low angle",
+   "set": "bedroom",
+   "key": 12,
+   "note": "Pip in bed, phone light on the face, oops"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "set": "kitchen",
+   "key": 14,
+   "note": "Pip waves behind the island; Mum walks straight past in front"
+  },
+  {
+   "id": "S7",
+   "size": "close-up",
+   "set": "kitchen",
+   "key": 16,
+   "note": "Pip, worried; Mum soft, walking out of frame behind"
+  },
+  {
+   "id": "S8",
+   "size": "title, wide",
+   "set": "rooftop",
+   "key": 50,
+   "note": "the premise over the dusk city; Pip on the roof"
+  },
+  {
+   "id": "S9",
+   "size": "medium",
+   "set": "bedroom",
+   "key": 22,
+   "note": "Pip unzips the gym bag on the floor: green waves hit, Pip recoils"
+  },
+  {
+   "id": "S10",
+   "size": "schematic",
+   "set": "schematic",
+   "key": 40,
+   "note": "a head in profile: nose to the smell centre (olfactory bulb), it lights"
+  },
+  {
+   "id": "S11",
+   "size": "schematic",
+   "set": "schematic",
+   "key": 40,
+   "note": "two bars: 3.5M vs 6.9M neurons, +49%"
+  },
+  {
+   "id": "S12",
+   "size": "extreme close-up",
+   "set": "bedroom",
+   "key": 20,
+   "note": "Pip's face, green light, disgusted; REAL tag"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "bedroom",
+   "key": 36,
+   "note": "green fumes flood out of the bag; Pip tumbles back onto the rug, dizzy"
+  },
+  {
+   "id": "S14",
+   "size": "macro insert",
+   "set": "bedroom (nightstand)",
+   "key": 40,
+   "note": "the bedside clock flips 23:59 to 00:00"
+  },
+  {
+   "id": "S15",
+   "size": "medium",
+   "set": "bedroom",
+   "key": 30,
+   "note": "Pip looks down at herself: nothing changed; the light turns red, blackout"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "You"
+  },
+  {
+   "shot": "S2",
+   "at": "Long"
+  },
+  {
+   "shot": "S3",
+   "at": "You"
+  },
+  {
+   "shot": "S4",
+   "at": "He"
+  },
+  {
+   "shot": "S5",
+   "at": "Wrong"
+  },
+  {
+   "shot": "S6",
+   "at": "Mum"
+  },
+  {
+   "shot": "S7",
+   "at": "She"
+  },
+  {
+   "shot": "S8",
+   "at": "What"
+  },
+  {
+   "shot": "S9",
+   "at": "Then"
+  },
+  {
+   "shot": "S10",
+   "at": "A"
+  },
+  {
+   "shot": "S11",
+   "at": "fifty"
+  },
+  {
+   "shot": "S12",
+   "at": "That's"
+  },
+  {
+   "shot": "S13",
+   "at": "Your"
+  },
+  {
+   "shot": "S14",
+   "at": "And"
+  },
+  {
+   "shot": "S15",
+   "at": "nothing"
+  }
+ ],
+ "tail": 1.0,
+ "fx": [],
+ "sound": {
+  "clips": {
+   "room_tone": [
+    "quiet indoor room tone in the evening, faint distant city hum, no voices",
+    12.5
+   ],
+   "sleep_breath": [
+    "a child breathing slowly and softly in deep sleep, one quiet breath in and out, close, no voice",
+    1.4
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "blip": [
+    "a small handheld game console bleeping one short electronic note, cartoon, soft, short",
+    0.6
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "chord_bad": [
+    "a clumsy out of tune electric guitar chord, fingers buzzing on the strings, then one string snapping with a ping",
+    0.8
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "fall_whoosh": [
+    "a small object falling fast through the air, short soft whoosh",
+    0.6
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "dizzy": [
+    "cartoon dizzy birds tweeting in a circle after a bonk",
+    1.4
+   ],
+   "dread_drone": [
+    "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+    2.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "switch_off": [
+    "a heavy electrical breaker switching off with a dull clunk",
+    0.5
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "room_tone",
+    0.08,
+    "onset",
+    "S8"
+   ],
+   [
+    "s:1.25",
+    "heartbeat",
+    0.35
+   ],
+   [
+    "S2+4",
+    "sparkle",
+    0.1
+   ],
+   [
+    "S3+12",
+    "blip",
+    0.1
+   ],
+   [
+    "S3+44",
+    "blip",
+    0.1
+   ],
+   [
+    "S4+19",
+    "buzzer",
+    0.12,
+    "onset",
+    "S5"
+   ],
+   [
+    "S5+32",
+    "gulp",
+    0.2
+   ],
+   [
+    "S8",
+    "title_boom",
+    0.35,
+    "peak"
+   ],
+   [
+    "S8",
+    "roof_wind",
+    0.12,
+    "onset",
+    "S9"
+   ],
+   [
+    "S9+42",
+    "chord_bad",
+    0.2
+   ],
+   [
+    "S10+2",
+    "scan_beep",
+    0.08
+   ],
+   [
+    "S10+22",
+    "point_chime",
+    0.1
+   ],
+   [
+    "S11+2",
+    "counter_tick",
+    0.07,
+    "onset",
+    "S11+20"
+   ],
+   [
+    "s:18.2",
+    "pop",
+    0.14
+   ],
+   [
+    "S12+34",
+    "ding",
+    0.2
+   ],
+   [
+    "S13+28",
+    "fall_whoosh",
+    0.15
+   ],
+   [
+    "S13+40",
+    "land",
+    0.15
+   ],
+   [
+    "S13+44",
+    "dizzy",
+    0.1
+   ],
+   [
+    "S14+36",
+    "heartbeat",
+    0.3
+   ],
+   [
+    "S15",
+    "dread_drone",
+    0.06,
+    "onset"
+   ],
+   [
+    "S15+50",
+    "drone_hit",
+    0.28
+   ],
+   [
+    "S15+71",
+    "switch_off",
+    0.3
+   ]
+  ],
+  "repeats": [
+   {
+    "at": "S6+3",
+    "clip": "step",
+    "n": 8,
+    "every": 6,
+    "gain": [
+     0.06,
+     0.1
+    ],
+    "pitch": [
+     0.9,
+     1.1
+    ],
+    "note": "Mum's footsteps"
+   }
+  ],
+  "music": {
+   "clip": "music",
+   "until": "S9"
+  },
+  "levels": {
+   "sfx_lu": -4,
+   "music_lu": -13
+  }
+ }
+}

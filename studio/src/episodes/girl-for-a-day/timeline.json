@@ -1,0 +1,274 @@
+{
+ "slug": "girl-for-a-day",
+ "title": "WHAT IF YOU WOKE UP AS A GIRL FOR 1 DAY?",
+ "fps": 30,
+ "total": 777,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 44,
+   "t0": 0,
+   "t1": 44,
+   "line": "You wake up."
+  },
+  {
+   "shot": "S2",
+   "a": 44,
+   "b": 78,
+   "t0": 0,
+   "t1": 34,
+   "line": "Long hair."
+  },
+  {
+   "shot": "S3",
+   "a": 78,
+   "b": 149,
+   "t0": 0,
+   "t1": 71,
+   "line": "You call your best friend."
+  },
+  {
+   "shot": "S4",
+   "a": 149,
+   "b": 180,
+   "t0": 0,
+   "t1": 31,
+   "line": "He hangs up."
+  },
+  {
+   "shot": "S5",
+   "a": 180,
+   "b": 218,
+   "t0": 0,
+   "t1": 38,
+   "line": "Wrong voice."
+  },
+  {
+   "shot": "S6",
+   "a": 218,
+   "b": 272,
+   "t0": 0,
+   "t1": 54,
+   "line": "Mum walks straight past you."
+  },
+  {
+   "shot": "S7",
+   "a": 272,
+   "b": 306,
+   "t0": 0,
+   "t1": 34,
+   "line": "She doesn't know you."
+  },
+  {
+   "shot": "S8",
+   "a": 306,
+   "b": 395,
+   "t0": 0,
+   "t1": 89,
+   "line": "What if you woke up as a girl, for one day?"
+  },
+  {
+   "shot": "S9",
+   "a": 395,
+   "b": 445,
+   "t0": 0,
+   "t1": 50,
+   "line": "Then the smell hits."
+  },
+  {
+   "shot": "S10",
+   "a": 445,
+   "b": 498,
+   "t0": 0,
+   "t1": 53,
+   "line": "A woman's smell centre has almost"
+  },
+  {
+   "shot": "S11",
+   "a": 498,
+   "b": 547,
+   "t0": 0,
+   "t1": 49,
+   "line": "fifty percent more neurons."
+  },
+  {
+   "shot": "S12",
+   "a": 547,
+   "b": 586,
+   "t0": 0,
+   "t1": 39,
+   "line": "That's real."
+  },
+  {
+   "shot": "S13",
+   "a": 586,
+   "b": 650,
+   "t0": 0,
+   "t1": 64,
+   "line": "Your gym bag is a weapon now."
+  },
+  {
+   "shot": "S14",
+   "a": 650,
+   "b": 692,
+   "t0": 0,
+   "t1": 42,
+   "line": "And at midnight..."
+  },
+  {
+   "shot": "S15",
+   "a": 692,
+   "b": 777,
+   "t0": 0,
+   "t1": 85,
+   "line": "nothing changes back."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 18,
+   "len": 44,
+   "first": 0,
+   "line": "You wake up.",
+   "note": "Pip sits up in bed, stretching; long hair on the pillow"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "key": 14,
+   "len": 34,
+   "first": 44,
+   "line": "Long hair.",
+   "note": "Pip's face: shock, focus rings, the long hair"
+  },
+  {
+   "id": "S3",
+   "size": "insert, high angle",
+   "key": 20,
+   "len": 71,
+   "first": 78,
+   "line": "You call your best friend.",
+   "note": "the phone in Pip's mitten, calling MO"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 24,
+   "len": 31,
+   "first": 149,
+   "line": "He hangs up.",
+   "note": "Mo at his desk looks at his phone, confused; CALL ENDED"
+  },
+  {
+   "id": "S5",
+   "size": "close-up, low angle",
+   "key": 12,
+   "len": 38,
+   "first": 180,
+   "line": "Wrong voice.",
+   "note": "Pip in bed, phone light on the face, oops"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "key": 14,
+   "len": 54,
+   "first": 218,
+   "line": "Mum walks straight past you.",
+   "note": "Pip waves behind the island; Mum walks straight past in front"
+  },
+  {
+   "id": "S7",
+   "size": "close-up",
+   "key": 16,
+   "len": 34,
+   "first": 272,
+   "line": "She doesn't know you.",
+   "note": "Pip, worried; Mum soft, walking out of frame behind"
+  },
+  {
+   "id": "S8",
+   "size": "title, wide",
+   "key": 50,
+   "len": 89,
+   "first": 306,
+   "line": "What if you woke up as a girl, for one day?",
+   "note": "the premise over the dusk city; Pip on the roof"
+  },
+  {
+   "id": "S9",
+   "size": "medium",
+   "key": 22,
+   "len": 50,
+   "first": 395,
+   "line": "Then the smell hits.",
+   "note": "Pip unzips the gym bag on the floor: green waves hit, Pip recoils"
+  },
+  {
+   "id": "S10",
+   "size": "schematic",
+   "key": 40,
+   "len": 53,
+   "first": 445,
+   "line": "A woman's smell centre has almost",
+   "note": "a head in profile: nose to the smell centre (olfactory bulb), it lights"
+  },
+  {
+   "id": "S11",
+   "size": "schematic",
+   "key": 40,
+   "len": 49,
+   "first": 498,
+   "line": "fifty percent more neurons.",
+   "note": "two bars: 3.5M vs 6.9M neurons, +49%"
+  },
+  {
+   "id": "S12",
+   "size": "extreme close-up",
+   "key": 20,
+   "len": 39,
+   "first": 547,
+   "line": "That's real.",
+   "note": "Pip's face, green light, disgusted; REAL tag"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 36,
+   "len": 64,
+   "first": 586,
+   "line": "Your gym bag is a weapon now.",
+   "note": "green fumes flood out of the bag; Pip tumbles back onto the rug, dizzy"
+  },
+  {
+   "id": "S14",
+   "size": "macro insert",
+   "key": 40,
+   "len": 42,
+   "first": 650,
+   "line": "And at midnight...",
+   "note": "the bedside clock flips 23:59 to 00:00"
+  },
+  {
+   "id": "S15",
+   "size": "medium",
+   "key": 30,
+   "len": 85,
+   "first": 692,
+   "line": "nothing changes back.",
+   "note": "Pip looks down at herself: nothing changed; the light turns red, blackout"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.4876,
+  "musicVol": 0.0996,
+  "voice": "girl-for-a-day/voice.wav",
+  "sfx": "girl-for-a-day/sfx.wav",
+  "music": "girl-for-a-day/music.wav"
+ }
+}

@@ -1,0 +1,9 @@
+node_modules/
+.remotion/
+*.mp4
+studio/out/**
+!studio/out/*/
+!studio/out/*/words_raw.json
+!studio/out/*/voice_meta.json
+__pycache__/
+.env
