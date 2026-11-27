@@ -307,7 +307,7 @@ export const S11: React.FC<ShotProps> = ({ t, len }) => (
   </g>
 );
 export const S12: React.FC<ShotProps> = ({ t, len }) => {
-  const ST = 10;
+  const ST = 32;
   return (
     <g transform={`${shk(t, ST, 7, 9)} ${camT(960, 540, kf(t, [[0, 1.1], [len, 1.16]]))}`}>
       <Tabletop edge={900} />

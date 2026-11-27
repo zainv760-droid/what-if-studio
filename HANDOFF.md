@@ -21,19 +21,19 @@
 | part | voice | covers | shots written | storyboard ok | sound | mastered | who |
 |---|---|---|---|---|---|---|---|
 | wake-p01 | 30.7 s | intro, "One: the voice" | done | done | done | done | claude-zain |
-| wake-p02 | 29.6 s | "Two: the mirror", "Three: the bathroom", monthly bill | done | done | todo | todo | claude-zain |
+| wake-p02 | 29.6 s | "Two: the mirror", "Three: the bathroom", monthly bill | done | done | done | doing | claude-zain |
 | wake-p03 | 31.7 s | "Four: the pickle jar", "Five: the phone calls" | todo | todo | todo | todo | |
 | wake-p04 | 39.8 s | "Six: the twist", dream ending, CTA | todo | todo | todo | todo | |
 
 Status words: `todo` · `doing` · `done`
 
 ## Next action
-Part 02: shots.tsx (23 shots S1-S23), index.tsx, plan.py, registry — all done; storyboard checked by Claude
-(`node ../scripts/stills.mjs wake-p02` + `board.py`, run from `studio/` with `REMOTION_BROWSER` set; stills are not in git).
-Left for p02: sound (add `sound` to `wake-p02/episode.json`: reuse library clips with their exact prompts, copy the
-`sound` block of `wake-p01/episode.json` as a base; stamp hits at S12+10 "NOT APPROVED" and S23+6 "NO REFUNDS" -> `land`/`drone_hit`;
-pop for S20 bill), `sfx.py wake-p02`, `mixcheck.py wake-p02`, then `master.py wake-p02` (~9 min render).
-Part 03 can start in parallel: write shot list + edit in `wake-p03/episode.json`, plan.py, shots.tsx, index.tsx, register.
+Part 02: sound done (20 library clips, hits retimed into pauses with `s:` cues, sfx_lu -9; mixcheck: 2 deliberate
+overlaps left). S12 stamp moved to frame 32 so it lands in the pause after "approved". Now: `master.py wake-p02`
+(~10 min render here; or render on PC). Then part 03: shot list + edit in `wake-p03/episode.json`, plan.py,
+shots.tsx, index.tsx, register in `src/episodes/index.ts`.
+Sound tip (learned on p02): the voice is dense, pauses are ~0.3 s. Put hits on `s:` cues inside pauses (read
+`words.json`), keep few events, and keep `sfx_lu` around -9 (sfx.py levels the whole stem, so a sparse stem gets loud).
 Reusable from `wake-p02/shots.tsx` (export them if needed): `Mirror`, `Sheet`, `Stamp`, `Mono`, `Lines`, `Body` (schematic outline), `TableLight`.
 From `wake-p01/shots.tsx` (exported): `SIT`, `sitBase`, `STAND`, `Morning`, `Waves`, `Sparkle`, `ChapterCard`, `headOf`, `shk`, `PINK`.
 Trap: a `Hero` pose needs a full pose — wrap partial poses with `poseAt(t, [{ f: 0, p }])` (see `full()` in p02).
@@ -59,3 +59,4 @@ Kitchen set (pickle jar, top shelf) for p03: `Kitchen`, `KITCHEN`, `stand(KITCHE
 - 2026-11-27 — p01: sound done (17 library clips, mixcheck ok). Next: master p01, then p02 shots.
 - 2026-11-27 — p01 mastered (30.6 s, -14.0 LUFS, 0 credits). Next: p02 shots.
 - 2026-11-27 — p02: 23 shots written + storyboard checked (tags/framing fixed). Next: p02 sound, then p03.
+- 2026-11-27 — p02: sound done (mixcheck ok). Next: master p02, then p03 shots.

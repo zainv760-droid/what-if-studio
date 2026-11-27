@@ -251,5 +251,194 @@
  "cast": [
   "jakeLong",
   "jake"
- ]
+ ],
+ "sound": {
+  "clips": {
+   "room_tone": [
+    "quiet indoor room tone in the evening, faint distant city hum, no voices",
+    12.5
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "glitch": [
+    "a short digital glitch, an electric buzz and crackle flickering like an unstable hologram",
+    1.5
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "fall_whoosh": [
+    "a small object falling fast through the air, short soft whoosh",
+    0.6
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "paper_land": [
+    "a thick stack of paper sheets dropped flat on a wooden desk, a soft slap and rustle",
+    0.7
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "paste_pop": [
+    "a bright magical pop as an object appears out of thin air, a soft shimmering whoosh into a pop",
+    0.7
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "s:0.0",
+    "pop",
+    0.1
+   ],
+   [
+    "s:2.02",
+    "sparkle",
+    0.05
+   ],
+   [
+    "s:3.38",
+    "select_draw",
+    0.05
+   ],
+   [
+    "s:4.21",
+    "sparkle",
+    0.05
+   ],
+   [
+    "s:7.15",
+    "gulp",
+    0.1
+   ],
+   [
+    "s:8.14",
+    "scan_beep",
+    0.04
+   ],
+   [
+    "s:10.38",
+    "fall_whoosh",
+    0.08
+   ],
+   [
+    "s:11.82",
+    "point_chime",
+    0.08
+   ],
+   [
+    "S12+32",
+    "land",
+    0.22
+   ],
+   [
+    "S13+1",
+    "pop",
+    0.1
+   ],
+   [
+    "S14",
+    "room_tone",
+    0.03,
+    "onset"
+   ],
+   [
+    "s:16.76",
+    "step",
+    0.08
+   ],
+   [
+    "s:18.73",
+    "step",
+    0.08
+   ],
+   [
+    "s:21.36",
+    "heartbeat",
+    0.22
+   ],
+   [
+    "s:22.8",
+    "paper_land",
+    0.07
+   ],
+   [
+    "s:24.18",
+    "counter_tick",
+    0.04,
+    "onset",
+    "s:24.3"
+   ],
+   [
+    "S20+2",
+    "paste_pop",
+    0.06
+   ],
+   [
+    "s:27.14",
+    "buzzer",
+    0.05
+   ],
+   [
+    "s:28.64",
+    "pop",
+    0.06
+   ],
+   [
+    "S23+6",
+    "land",
+    0.1
+   ]
+  ],
+  "music": {
+   "clip": "music",
+   "until": "S13"
+  },
+  "levels": {
+   "sfx_lu": -9,
+   "music_lu": -13
+  }
+ }
 }
