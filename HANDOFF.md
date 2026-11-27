@@ -20,7 +20,7 @@
 ## Parts status
 | part | voice | covers | shots written | storyboard ok | sound | mastered | who |
 |---|---|---|---|---|---|---|---|
-| wake-p01 | 30.7 s | intro, "One: the voice" | done | done | todo | todo | claude-zain |
+| wake-p01 | 30.7 s | intro, "One: the voice" | done | done | done | todo | claude-zain |
 | wake-p02 | 29.8 s | "Two: the mirror", "Three: the bathroom" | todo | todo | todo | todo | |
 | wake-p03 | 31.7 s | "Four: the pickle jar", "Five: the phone calls" | todo | todo | todo | todo | |
 | wake-p04 | 39.8 s | "Six: the twist", dream ending, CTA | todo | todo | todo | todo | |
@@ -28,8 +28,8 @@
 Status words: `todo` · `doing` · `done`
 
 ## Next action
-Part 01: sound (episode.json `sound`: reuse library sfx prompts from girl-for-a-day/episode.json), `sfx.py wake-p01`,
-`mixcheck.py`, then `master.py wake-p01`.
+Part 01: sound done (episode.json `sound`, sfx.py + mixcheck run; library clips only, 0 credits). Left: `master.py wake-p01`
+(render; slow in sandbox — if it times out, owner renders on his PC, see README.md). Mark `mastered` after.
 Part 02 (can start in parallel): write shot list + edit in `wake-p02/episode.json`, plan.py, shots.tsx, index.tsx, register.
 Reuse from `wake-p01/shots.tsx`: `SIT`, `sitBase`, `STAND`, `Morning`, `Waves`, `ChapterCard` (export/import them),
 `<Bedroom ... day />` for morning (the `day` prop shows a sunny window). Look `jakeLong` for the whole day.
@@ -51,3 +51,4 @@ Reuse from `wake-p01/shots.tsx`: `SIT`, `sitBase`, `STAND`, `Morning`, `Waves`, 
 - 2026-11-27 — repo created from the working studio (offline fonts, pipLong look, merged sound library, offline aligner, split/concat tools).
 - 2026-11-27 — `wake` voice split into 4 parts (beat cuts), voice.py run offline for each. Next: part 01 shots.
 - 2026-11-27 — p01: jake/jakeLong looks, 17 shots written, storyboard checked; Bedroom got a `day` prop.
+- 2026-11-27 — p01: sound done (17 library clips, mixcheck ok). Next: master p01, then p02 shots.

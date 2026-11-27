@@ -195,5 +195,189 @@
    "shot": "S17",
    "at": "and"
   }
- ]
+ ],
+ "sound": {
+  "clips": {
+   "room_tone": [
+    "quiet indoor room tone in the evening, faint distant city hum, no voices",
+    12.5
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "switch_off": [
+    "a heavy electrical breaker switching off with a dull clunk",
+    0.5
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "gasp": [
+    "two young people gasping in surprise at the same moment, cartoon, short",
+    0.8
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "dread_drone": [
+    "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+    2.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "blip": [
+    "a small handheld game console bleeping one short electronic note, cartoon, soft, short",
+    0.6
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "room_tone",
+    0.08,
+    "onset",
+    "S5"
+   ],
+   [
+    "S3+8",
+    "sparkle",
+    0.07
+   ],
+   [
+    "S4+19",
+    "switch_off",
+    0.25
+   ],
+   [
+    "S5+4",
+    "counter_tick",
+    0.07
+   ],
+   [
+    "S7+6",
+    "pop",
+    0.14
+   ],
+   [
+    "S8+18",
+    "gasp",
+    0.22
+   ],
+   [
+    "S10+3",
+    "title_boom",
+    0.35,
+    "peak"
+   ],
+   [
+    "S10",
+    "roof_wind",
+    0.1,
+    "onset",
+    "S11"
+   ],
+   [
+    "S12+92",
+    "drone_hit",
+    0.15
+   ],
+   [
+    "S13+3",
+    "point_chime",
+    0.1
+   ],
+   [
+    "S14+6",
+    "scan_beep",
+    0.05
+   ],
+   [
+    "S14+60",
+    "heartbeat",
+    0.25
+   ],
+   [
+    "S15+46",
+    "pop",
+    0.14
+   ],
+   [
+    "S15+54",
+    "buzzer",
+    0.07
+   ],
+   [
+    "S16+22",
+    "blip",
+    0.1
+   ],
+   [
+    "S17+32",
+    "gulp",
+    0.12
+   ]
+  ],
+  "repeats": [
+   {
+    "at": "S11+8",
+    "clip": "pop",
+    "n": 6,
+    "every": 12,
+    "gain": [
+     0.08,
+     0.12
+    ],
+    "pitch": [
+     0.95,
+     1.15
+    ],
+    "note": "six circles pop in"
+   }
+  ],
+  "music": {
+   "clip": "music",
+   "until": "S10"
+  },
+  "levels": {
+   "sfx_lu": -4,
+   "music_lu": -13
+  }
+ }
 }
