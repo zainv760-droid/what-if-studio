@@ -23,14 +23,14 @@
 | wake-p01 | 30.7 s | intro, "One: the voice" | done | done | done | done | claude-zain |
 | wake-p02 | 29.6 s | "Two: the mirror", "Three: the bathroom", monthly bill | done | done | done | done | claude-zain |
 | wake-p03 | 31.7 s | "Four: the pickle jar", "Five: the phone calls" | done | done | done | doing | claude-zain |
-| wake-p04 | 39.8 s | "Six: the twist", dream ending, CTA | done | done | todo | todo | claude-zain |
+| wake-p04 | 39.8 s | "Six: the twist", dream ending, CTA | done | done | done | todo | claude-zain |
 
 Status words: `todo` · `doing` · `done`
 
 ## Next action
 p01, p02 mastered. p03 sound done, master NOT rendered yet (a background render here was killed when the turn
 ended: run `master.py wake-p03` in the foreground or on PC). p04: 26 shots written + storyboard checked.
-Now: p04 sound (copy clips+prompts from `wake-p03/episode.json` / `wake-p02/episode.json`, hits on `s:` cues in
+Now: p04 sound DONE (mixcheck ok). Remaining: master p03 + p04 (foreground), then `concat_parts.py wake`.
 pauses of `wake-p04/words.json`), sfx.py, mixcheck, master p03 + p04, then `concat_parts.py wake`.
 Sound tip (learned on p02): the voice is dense, pauses are ~0.3 s. Put hits on `s:` cues inside pauses (read
 `words.json`), keep few events, and keep `sfx_lu` around -9 (sfx.py levels the whole stem, so a sparse stem gets loud).

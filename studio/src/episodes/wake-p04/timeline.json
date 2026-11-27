@@ -451,6 +451,11 @@
  ],
  "fx": [],
  "audio": {
-  "voice": "wake-p04/voice.wav"
+  "voice": "wake-p04/voice.wav",
+  "sfx": "wake-p04/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.3785,
+  "music": "wake-p04/music.wav",
+  "musicVol": 0.1092
  }
 }

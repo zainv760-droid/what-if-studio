@@ -308,5 +308,216 @@
     "jakeLong",
     "jake"
   ],
-  "fx": []
+  "fx": [],
+  "sound": {
+    "clips": {
+      "select_draw": [
+        "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+        0.6
+      ],
+      "point_chime": [
+        "a short bright soft arcade point-gain chime, two rising notes",
+        0.5
+      ],
+      "blip": [
+        "a small handheld game console bleeping one short electronic note, cartoon, soft, short",
+        0.6
+      ],
+      "scan_beep": [
+        "a short electronic scanner sweep, thin rising beeps, science lab",
+        0.7
+      ],
+      "copy_click": [
+        "a crisp satisfying computer copy click with a tiny soft digital chime, short",
+        0.5
+      ],
+      "paper_land": [
+        "a thick stack of paper sheets dropped flat on a wooden desk, a soft slap and rustle",
+        0.7
+      ],
+      "ding": [
+        "a correct answer ding, bright bell chime",
+        0.8
+      ],
+      "pop": [
+        "a cartoon speech bubble pop, short and bright",
+        0.5
+      ],
+      "buzzer": [
+        "a game show wrong answer buzzer, short",
+        0.8
+      ],
+      "paste_pop": [
+        "a bright magical pop as an object appears out of thin air, a soft shimmering whoosh into a pop",
+        0.7
+      ],
+      "glitch": [
+        "a short digital glitch, an electric buzz and crackle flickering like an unstable hologram",
+        1.5
+      ],
+      "land": [
+        "a heavy body landing flat on a wooden floor, cartoon thud",
+        0.6
+      ],
+      "rewind_start": [
+        "a quick reverse swoosh, like a sound being sucked backwards",
+        0.7
+      ],
+      "sparkle": [
+        "a short bright magical sparkle twinkle, cartoon",
+        0.8
+      ],
+      "music": [
+        "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+        17.0
+      ],
+      "step": [
+        "a single sneaker footstep on a wooden stair, close",
+        0.5
+      ],
+      "drone_hit": [
+        "a dark ominous low drone hit, deep cinematic horror sting",
+        2.6
+      ],
+      "heartbeat": [
+        "one single deep slow human heartbeat thump, close and low",
+        0.7
+      ]
+    },
+    "events": [
+      [
+        "s:0.2",
+        "pop",
+        0.1
+      ],
+      [
+        "s:1.66",
+        "drone_hit",
+        0.06
+      ],
+      [
+        "s:2.9",
+        "paste_pop",
+        0.05
+      ],
+      [
+        "s:6.32",
+        "sparkle",
+        0.05
+      ],
+      [
+        "s:8.4",
+        "scan_beep",
+        0.04
+      ],
+      [
+        "s:10.94",
+        "scan_beep",
+        0.04
+      ],
+      [
+        "s:12.2",
+        "buzzer",
+        0.03
+      ],
+      [
+        "s:13.52",
+        "buzzer",
+        0.03
+      ],
+      [
+        "s:14.47",
+        "heartbeat",
+        0.15
+      ],
+      [
+        "s:15.0",
+        "glitch",
+        0.04
+      ],
+      [
+        "s:17.34",
+        "pop",
+        0.06
+      ],
+      [
+        "s:19.19",
+        "rewind_start",
+        0.06
+      ],
+      [
+        "s:21.19",
+        "land",
+        0.1
+      ],
+      [
+        "s:22.18",
+        "step",
+        0.08
+      ],
+      [
+        "s:23.44",
+        "sparkle",
+        0.06
+      ],
+      [
+        "s:25.39",
+        "blip",
+        0.05
+      ],
+      [
+        "s:26.9",
+        "blip",
+        0.05
+      ],
+      [
+        "s:28.03",
+        "buzzer",
+        0.03
+      ],
+      [
+        "s:30.67",
+        "sparkle",
+        0.05
+      ],
+      [
+        "s:31.48",
+        "select_draw",
+        0.04
+      ],
+      [
+        "s:33.72",
+        "pop",
+        0.06
+      ],
+      [
+        "s:35.33",
+        "copy_click",
+        0.04
+      ],
+      [
+        "s:35.72",
+        "ding",
+        0.05
+      ],
+      [
+        "s:37.62",
+        "paper_land",
+        0.05
+      ],
+      [
+        "s:39.85",
+        "point_chime",
+        0.06
+      ]
+    ],
+    "music": {
+      "clip": "music",
+      "from": "S13"
+    },
+    "levels": {
+      "sfx_lu": -9,
+      "music_lu": -13
+    }
+  }
 }
