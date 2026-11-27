@@ -9,7 +9,7 @@ Stick-figure "What If" videos: Remotion + SVG. Claude sessions take turns; the r
 3. Agar Claude ki limit khatam ho jaye, to doosre Claude (bhai ka account) ko ye prompt do:
 
 ```
-Ye GitHub repo clone karo: <tumhara-username>/what-if-studio
+Ye GitHub repo clone karo: zainv760-droid/what-if-studio
 Pehle CLAUDE.md aur HANDOFF.md parho. HANDOFF.md mein "Next action" se kaam continue karo.
 Har step ke baad HANDOFF.md update karo aur git push karo.
 ```
@@ -23,7 +23,7 @@ Ek dafa install karna hai:
 
 Phir Git Bash mein:
 ```
-git clone https://github.com/<tumhara-username>/what-if-studio.git
+git clone https://github.com/zainv760-droid/what-if-studio.git
 cd what-if-studio
 bash setup.sh
 cd studio
