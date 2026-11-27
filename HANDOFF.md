@@ -20,7 +20,7 @@
 ## Parts status
 | part | voice | covers | shots written | storyboard ok | sound | mastered | who |
 |---|---|---|---|---|---|---|---|
-| wake-p01 | 30.7 s | intro, "One: the voice" | done | done | done | todo | claude-zain |
+| wake-p01 | 30.7 s | intro, "One: the voice" | done | done | done | done | claude-zain |
 | wake-p02 | 29.8 s | "Two: the mirror", "Three: the bathroom" | todo | todo | todo | todo | |
 | wake-p03 | 31.7 s | "Four: the pickle jar", "Five: the phone calls" | todo | todo | todo | todo | |
 | wake-p04 | 39.8 s | "Six: the twist", dream ending, CTA | todo | todo | todo | todo | |
@@ -28,9 +28,9 @@
 Status words: `todo` · `doing` · `done`
 
 ## Next action
-Part 01: sound done (episode.json `sound`, sfx.py + mixcheck run; library clips only, 0 credits). Left: `master.py wake-p01`
-(render; slow in sandbox — if it times out, owner renders on his PC, see README.md). Mark `mastered` after.
-Part 02 (can start in parallel): write shot list + edit in `wake-p02/episode.json`, plan.py, shots.tsx, index.tsx, register.
+Part 01 is fully mastered (30.6 s, -14.0 LUFS; file `studio/out/wake-p01/wake-p01-final.mp4`, local to the sandbox that rendered
+it — not in git; the owner re-renders on his PC with `master.py wake-p01` if he needs the file). Rendering one part here took ~9 min.
+Part 02: write shot list + edit in `wake-p02/episode.json`, then plan.py, shots.tsx, index.tsx, register in `episodes/index.ts`.
 Reuse from `wake-p01/shots.tsx`: `SIT`, `sitBase`, `STAND`, `Morning`, `Waves`, `ChapterCard` (export/import them),
 `<Bedroom ... day />` for morning (the `day` prop shows a sunny window). Look `jakeLong` for the whole day.
 
@@ -52,3 +52,4 @@ Reuse from `wake-p01/shots.tsx`: `SIT`, `sitBase`, `STAND`, `Morning`, `Waves`, 
 - 2026-11-27 — `wake` voice split into 4 parts (beat cuts), voice.py run offline for each. Next: part 01 shots.
 - 2026-11-27 — p01: jake/jakeLong looks, 17 shots written, storyboard checked; Bedroom got a `day` prop.
 - 2026-11-27 — p01: sound done (17 library clips, mixcheck ok). Next: master p01, then p02 shots.
+- 2026-11-27 — p01 mastered (30.6 s, -14.0 LUFS, 0 credits). Next: p02 shots.
