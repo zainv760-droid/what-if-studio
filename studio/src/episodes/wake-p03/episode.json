@@ -1,281 +1,463 @@
 {
- "id": "WakeP03",
- "slug": "wake-p03",
- "part": 3,
- "parts": 4,
- "script": [
-  {
-   "beat": "part 3",
-   "text": "Four: the pickle jar. On average, women have roughly half the upper- body strength of men. You, a grown man who has opened a thousand jars, lose to a pickle jar. You're also about four inches shorter. Your sneakers slide off. The top shelf is now a mountain. Five: the phone calls. You call your best friend, Mike. Mike, it's me, Jake.\" Click. Blocked. You call your mom. Ma'am, if this is a scam, I'm calling the police.\" Even your bank says the bearded man in your ID photo is not you. Legally, you are now an impostor of yourself."
+  "id": "WakeP03",
+  "slug": "wake-p03",
+  "part": 3,
+  "parts": 4,
+  "script": [
+    {
+      "beat": "part 3",
+      "text": "Four: the pickle jar. On average, women have roughly half the upper- body strength of men. You, a grown man who has opened a thousand jars, lose to a pickle jar. You're also about four inches shorter. Your sneakers slide off. The top shelf is now a mountain. Five: the phone calls. You call your best friend, Mike. Mike, it's me, Jake.\" Click. Blocked. You call your mom. Ma'am, if this is a scam, I'm calling the police.\" Even your bank says the bearded man in your ID photo is not you. Legally, you are now an impostor of yourself."
+    }
+  ],
+  "voice": {
+    "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+  },
+  "title": [],
+  "tail": 0.0,
+  "shots": [
+    {
+      "id": "S1",
+      "size": "chapter card",
+      "set": "kitchen",
+      "note": "4 / THE PICKLE JAR",
+      "key": 30
+    },
+    {
+      "id": "S2",
+      "size": "schematic",
+      "set": "schematic",
+      "note": "two arms: UPPER-BODY STRENGTH, bars",
+      "key": 30
+    },
+    {
+      "id": "S3",
+      "size": "schematic",
+      "set": "schematic",
+      "note": "her bar shrinks to about half: ~1/2",
+      "key": 24
+    },
+    {
+      "id": "S4",
+      "size": "medium",
+      "set": "kitchen",
+      "note": "her at the island twisting a pickle jar, straining",
+      "key": 24
+    },
+    {
+      "id": "S5",
+      "size": "schematic",
+      "set": "schematic",
+      "note": "JARS OPENED counter rolls to 1,000",
+      "key": 34
+    },
+    {
+      "id": "S6",
+      "size": "macro insert",
+      "set": "kitchen (worktop)",
+      "note": "her hands on the lid: it won't turn, the hand slips",
+      "key": 20
+    },
+    {
+      "id": "S7",
+      "size": "extreme close-up",
+      "set": "kitchen",
+      "note": "her face: defeated; the jar beside, a WINNER tag on it",
+      "key": 24
+    },
+    {
+      "id": "S8",
+      "size": "wide",
+      "set": "kitchen",
+      "note": "height check: Jake's ghost outline beside her, -4 IN",
+      "key": 30
+    },
+    {
+      "id": "S9",
+      "size": "insert, low",
+      "set": "kitchen (floor)",
+      "note": "her feet in his big sneakers: they slide off",
+      "key": 18
+    },
+    {
+      "id": "S10",
+      "size": "low angle",
+      "set": "kitchen",
+      "note": "the top shelf towers; she reaches on tiptoe",
+      "key": 24
+    },
+    {
+      "id": "S11",
+      "size": "insert",
+      "set": "kitchen (shelf)",
+      "note": "the cereal box on the top shelf with a summit flag, clouds",
+      "key": 20
+    },
+    {
+      "id": "S12",
+      "size": "chapter card",
+      "set": "bedroom",
+      "note": "5 / THE PHONE CALLS",
+      "key": 30
+    },
+    {
+      "id": "S13",
+      "size": "macro insert",
+      "set": "bedroom",
+      "note": "phone: CALLING MIKE",
+      "key": 20
+    },
+    {
+      "id": "S14",
+      "size": "medium",
+      "set": "bedroom",
+      "note": "her on the phone, pink waves: IT'S ME, JAKE",
+      "key": 22
+    },
+    {
+      "id": "S15",
+      "size": "medium",
+      "set": "study",
+      "note": "Mike hears a stranger, hangs up: CALL ENDED",
+      "key": 14
+    },
+    {
+      "id": "S16",
+      "size": "macro insert",
+      "set": "bedroom",
+      "note": "phone: BLOCKED in red",
+      "key": 10
+    },
+    {
+      "id": "S17",
+      "size": "macro insert",
+      "set": "bedroom",
+      "note": "phone: CALLING MOM",
+      "key": 16
+    },
+    {
+      "id": "S18",
+      "size": "medium",
+      "set": "kitchen",
+      "note": "Mom on the phone, suspicious: SCAM? tag",
+      "key": 22
+    },
+    {
+      "id": "S19",
+      "size": "close-up",
+      "set": "kitchen",
+      "note": "Mom dials, red and blue light: CALLING POLICE",
+      "key": 16
+    },
+    {
+      "id": "S20",
+      "size": "macro insert",
+      "set": "bedroom",
+      "note": "bank app face check: NO MATCH",
+      "key": 22
+    },
+    {
+      "id": "S21",
+      "size": "macro insert",
+      "set": "bedroom",
+      "note": "the ID card: bearded Jake photo",
+      "key": 20
+    },
+    {
+      "id": "S22",
+      "size": "macro insert",
+      "set": "bedroom",
+      "note": "ID beside her face: a red cross, NOT YOU",
+      "key": 12
+    },
+    {
+      "id": "S23",
+      "size": "close-up",
+      "set": "bedroom",
+      "note": "her, shock; stamp: IMPOSTOR",
+      "key": 34
+    }
+  ],
+  "edit": [
+    {
+      "shot": "S1",
+      "at": "s:0.141"
+    },
+    {
+      "shot": "S2",
+      "at": "s:1.469"
+    },
+    {
+      "shot": "S3",
+      "at": "s:3.398"
+    },
+    {
+      "shot": "S4",
+      "at": "s:5.341"
+    },
+    {
+      "shot": "S5",
+      "at": "s:6.304"
+    },
+    {
+      "shot": "S6",
+      "at": "s:7.833"
+    },
+    {
+      "shot": "S7",
+      "at": "s:9.742"
+    },
+    {
+      "shot": "S8",
+      "at": "s:10.41"
+    },
+    {
+      "shot": "S9",
+      "at": "s:12.19"
+    },
+    {
+      "shot": "S10",
+      "at": "s:13.27"
+    },
+    {
+      "shot": "S11",
+      "at": "s:14.852"
+    },
+    {
+      "shot": "S12",
+      "at": "s:15.554"
+    },
+    {
+      "shot": "S13",
+      "at": "s:17.457"
+    },
+    {
+      "shot": "S14",
+      "at": "s:19.103"
+    },
+    {
+      "shot": "S15",
+      "at": "s:20.506"
+    },
+    {
+      "shot": "S16",
+      "at": "s:21.107"
+    },
+    {
+      "shot": "S17",
+      "at": "s:21.774"
+    },
+    {
+      "shot": "S18",
+      "at": "s:22.694"
+    },
+    {
+      "shot": "S19",
+      "at": "s:24.106"
+    },
+    {
+      "shot": "S20",
+      "at": "s:25.244"
+    },
+    {
+      "shot": "S21",
+      "at": "s:26.452"
+    },
+    {
+      "shot": "S22",
+      "at": "s:28.224"
+    },
+    {
+      "shot": "S23",
+      "at": "s:28.941"
+    }
+  ],
+  "cast": [
+    "jakeLong",
+    "jake",
+    "mo",
+    "mom"
+  ],
+  "fx": [],
+  "sound": {
+    "clips": {
+      "counter_tick": [
+        "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+        1.6
+      ],
+      "big_step": [
+        "a cartoon exaggerated careful tiptoe step, light airy whoosh",
+        0.7
+      ],
+      "scan_beep": [
+        "a short electronic scanner sweep, thin rising beeps, science lab",
+        0.7
+      ],
+      "switch_off": [
+        "a heavy electrical breaker switching off with a dull clunk",
+        0.5
+      ],
+      "buzzer": [
+        "a game show wrong answer buzzer, short",
+        0.8
+      ],
+      "room_tone": [
+        "quiet indoor room tone in the evening, faint distant city hum, no voices",
+        12.5
+      ],
+      "land": [
+        "a heavy body landing flat on a wooden floor, cartoon thud",
+        0.6
+      ],
+      "pop": [
+        "a cartoon speech bubble pop, short and bright",
+        0.5
+      ],
+      "select_draw": [
+        "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+        0.6
+      ],
+      "gulp": [
+        "a nervous cartoon gulp, short",
+        0.5
+      ],
+      "fall_whoosh": [
+        "a small object falling fast through the air, short soft whoosh",
+        0.6
+      ],
+      "glitch": [
+        "a short digital glitch, an electric buzz and crackle flickering like an unstable hologram",
+        1.5
+      ],
+      "blip": [
+        "a small handheld game console bleeping one short electronic note, cartoon, soft, short",
+        0.6
+      ],
+      "sparkle": [
+        "a short bright magical sparkle twinkle, cartoon",
+        0.8
+      ],
+      "music": [
+        "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+        17.0
+      ]
+    },
+    "events": [
+      [
+        "s:0.0",
+        "pop",
+        0.1
+      ],
+      [
+        "s:1.26",
+        "select_draw",
+        0.05
+      ],
+      [
+        "s:3.42",
+        "fall_whoosh",
+        0.04
+      ],
+      [
+        "s:5.57",
+        "gulp",
+        0.1
+      ],
+      [
+        "s:6.3",
+        "counter_tick",
+        0.04,
+        "onset",
+        "s:7.5"
+      ],
+      [
+        "s:9.8",
+        "fall_whoosh",
+        0.05
+      ],
+      [
+        "s:10.12",
+        "buzzer",
+        0.05
+      ],
+      [
+        "s:11.9",
+        "scan_beep",
+        0.05
+      ],
+      [
+        "s:12.78",
+        "big_step",
+        0.06
+      ],
+      [
+        "s:15.26",
+        "sparkle",
+        0.05
+      ],
+      [
+        "s:15.55",
+        "pop",
+        0.1
+      ],
+      [
+        "s:16.1",
+        "blip",
+        0.05
+      ],
+      [
+        "S13",
+        "room_tone",
+        0.03,
+        "onset"
+      ],
+      [
+        "s:17.2",
+        "blip",
+        0.05
+      ],
+      [
+        "s:20.25",
+        "switch_off",
+        0.12
+      ],
+      [
+        "s:21.12",
+        "buzzer",
+        0.05
+      ],
+      [
+        "s:21.5",
+        "blip",
+        0.05
+      ],
+      [
+        "s:24.95",
+        "glitch",
+        0.04
+      ],
+      [
+        "s:25.25",
+        "scan_beep",
+        0.04
+      ],
+      [
+        "s:28.65",
+        "buzzer",
+        0.05
+      ],
+      [
+        "S23+44",
+        "land",
+        0.05
+      ]
+    ],
+    "music": {
+      "clip": "music",
+      "until": "S12"
+    },
+    "levels": {
+      "sfx_lu": -9,
+      "music_lu": -13
+    }
   }
- ],
- "voice": {
-  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
- },
- "title": [],
- "tail": 0.0,
- "shots": [
-  {
-   "id": "S1",
-   "size": "chapter card",
-   "set": "kitchen",
-   "note": "4 / THE PICKLE JAR",
-   "key": 30
-  },
-  {
-   "id": "S2",
-   "size": "schematic",
-   "set": "schematic",
-   "note": "two arms: UPPER-BODY STRENGTH, bars",
-   "key": 30
-  },
-  {
-   "id": "S3",
-   "size": "schematic",
-   "set": "schematic",
-   "note": "her bar shrinks to about half: ~1/2",
-   "key": 24
-  },
-  {
-   "id": "S4",
-   "size": "medium",
-   "set": "kitchen",
-   "note": "her at the island twisting a pickle jar, straining",
-   "key": 24
-  },
-  {
-   "id": "S5",
-   "size": "schematic",
-   "set": "schematic",
-   "note": "JARS OPENED counter rolls to 1,000",
-   "key": 34
-  },
-  {
-   "id": "S6",
-   "size": "macro insert",
-   "set": "kitchen (worktop)",
-   "note": "her hands on the lid: it won't turn, the hand slips",
-   "key": 20
-  },
-  {
-   "id": "S7",
-   "size": "extreme close-up",
-   "set": "kitchen",
-   "note": "her face: defeated; the jar beside, a WINNER tag on it",
-   "key": 24
-  },
-  {
-   "id": "S8",
-   "size": "wide",
-   "set": "kitchen",
-   "note": "height check: Jake's ghost outline beside her, -4 IN",
-   "key": 30
-  },
-  {
-   "id": "S9",
-   "size": "insert, low",
-   "set": "kitchen (floor)",
-   "note": "her feet in his big sneakers: they slide off",
-   "key": 18
-  },
-  {
-   "id": "S10",
-   "size": "low angle",
-   "set": "kitchen",
-   "note": "the top shelf towers; she reaches on tiptoe",
-   "key": 24
-  },
-  {
-   "id": "S11",
-   "size": "insert",
-   "set": "kitchen (shelf)",
-   "note": "the cereal box on the top shelf with a summit flag, clouds",
-   "key": 20
-  },
-  {
-   "id": "S12",
-   "size": "chapter card",
-   "set": "bedroom",
-   "note": "5 / THE PHONE CALLS",
-   "key": 30
-  },
-  {
-   "id": "S13",
-   "size": "macro insert",
-   "set": "bedroom",
-   "note": "phone: CALLING MIKE",
-   "key": 20
-  },
-  {
-   "id": "S14",
-   "size": "medium",
-   "set": "bedroom",
-   "note": "her on the phone, pink waves: IT'S ME, JAKE",
-   "key": 22
-  },
-  {
-   "id": "S15",
-   "size": "medium",
-   "set": "study",
-   "note": "Mike hears a stranger, hangs up: CALL ENDED",
-   "key": 14
-  },
-  {
-   "id": "S16",
-   "size": "macro insert",
-   "set": "bedroom",
-   "note": "phone: BLOCKED in red",
-   "key": 10
-  },
-  {
-   "id": "S17",
-   "size": "macro insert",
-   "set": "bedroom",
-   "note": "phone: CALLING MOM",
-   "key": 16
-  },
-  {
-   "id": "S18",
-   "size": "medium",
-   "set": "kitchen",
-   "note": "Mom on the phone, suspicious: SCAM? tag",
-   "key": 22
-  },
-  {
-   "id": "S19",
-   "size": "close-up",
-   "set": "kitchen",
-   "note": "Mom dials, red and blue light: CALLING POLICE",
-   "key": 16
-  },
-  {
-   "id": "S20",
-   "size": "macro insert",
-   "set": "bedroom",
-   "note": "bank app face check: NO MATCH",
-   "key": 22
-  },
-  {
-   "id": "S21",
-   "size": "macro insert",
-   "set": "bedroom",
-   "note": "the ID card: bearded Jake photo",
-   "key": 20
-  },
-  {
-   "id": "S22",
-   "size": "macro insert",
-   "set": "bedroom",
-   "note": "ID beside her face: a red cross, NOT YOU",
-   "key": 12
-  },
-  {
-   "id": "S23",
-   "size": "close-up",
-   "set": "bedroom",
-   "note": "her, shock; stamp: IMPOSTOR",
-   "key": 34
-  }
- ],
- "edit": [
-  {
-   "shot": "S1",
-   "at": "s:0.141"
-  },
-  {
-   "shot": "S2",
-   "at": "s:1.469"
-  },
-  {
-   "shot": "S3",
-   "at": "s:3.398"
-  },
-  {
-   "shot": "S4",
-   "at": "s:5.341"
-  },
-  {
-   "shot": "S5",
-   "at": "s:6.304"
-  },
-  {
-   "shot": "S6",
-   "at": "s:7.833"
-  },
-  {
-   "shot": "S7",
-   "at": "s:9.742"
-  },
-  {
-   "shot": "S8",
-   "at": "s:10.41"
-  },
-  {
-   "shot": "S9",
-   "at": "s:12.19"
-  },
-  {
-   "shot": "S10",
-   "at": "s:13.27"
-  },
-  {
-   "shot": "S11",
-   "at": "s:14.852"
-  },
-  {
-   "shot": "S12",
-   "at": "s:15.554"
-  },
-  {
-   "shot": "S13",
-   "at": "s:17.457"
-  },
-  {
-   "shot": "S14",
-   "at": "s:19.103"
-  },
-  {
-   "shot": "S15",
-   "at": "s:20.506"
-  },
-  {
-   "shot": "S16",
-   "at": "s:21.107"
-  },
-  {
-   "shot": "S17",
-   "at": "s:21.774"
-  },
-  {
-   "shot": "S18",
-   "at": "s:22.694"
-  },
-  {
-   "shot": "S19",
-   "at": "s:24.106"
-  },
-  {
-   "shot": "S20",
-   "at": "s:25.244"
-  },
-  {
-   "shot": "S21",
-   "at": "s:26.452"
-  },
-  {
-   "shot": "S22",
-   "at": "s:28.224"
-  },
-  {
-   "shot": "S23",
-   "at": "s:28.941"
-  }
- ],
- "cast": [
-  "jakeLong",
-  "jake",
-  "mo",
-  "mom"
- ],
- "fx": []
 }
