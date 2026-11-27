@@ -1,2 +1,4 @@
 node_modules/
-out/
+out/*/*
+!out/*/words_raw.json
+!out/*/voice_meta.json
