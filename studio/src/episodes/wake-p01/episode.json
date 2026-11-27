@@ -1,0 +1,20 @@
+{
+ "id": "WakeP01",
+ "slug": "wake-p01",
+ "part": 1,
+ "parts": 4,
+ "script": [
+  {
+   "beat": "part 1",
+   "text": "You go to sleep as Jake. 25 years old. Beard. Zero regrets. You wake up at 7: 03 a. m., clear your throat, and a stranger's voice says, Oh no.\" It's coming from your mouth. In the next three minutes, your day gets worse in six very specific ways. And the last one explains why this could never actually happen. One: the voice. Your vocal cords are shorter now, so everything comes out higher and lighter. Your Adam's apple has quietly resigned. You say hello\" to an empty room, and a stranger answers."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [
+  "TITLE LINE 1",
+  "TITLE LINE 2"
+ ],
+ "tail": 0.0
+}

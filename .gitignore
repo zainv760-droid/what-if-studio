@@ -1,4 +1,4 @@
-node_modules/
+node_modules
 .remotion/
 *.mp4
 studio/out/*/*

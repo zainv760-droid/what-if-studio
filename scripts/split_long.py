@@ -1,7 +1,9 @@
 """Split a LONG voiceover (e.g. 10-12 min) into ~1-minute parts, each one its own episode, ready for the normal
 per-episode pipeline (voice.py -> plan.py -> shots -> sfx.py -> master.py). Run from studio/.
 
-python ../scripts/split_long.py <slug> <voice.mp3> <script.txt> [part_seconds=60]
+python ../scripts/split_long.py <slug> <voice.mp3> <script.txt> [part_seconds=60] [--at "Two: the mirror" --at "Five: the phone"]
+
+--at cuts right before each given phrase (story beats) instead of the nearest sentence end to each part boundary.
 
 Creates, for each part NN:
   src/episodes/<slug>-pNN/episode.json   (id, slug, the part's script text, title only on part 01)
@@ -15,8 +17,12 @@ import hashlib, json, pathlib, re, subprocess, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from align_offline import load, speech_segments, align  # noqa: E402
 
-slug, mp3, txt = sys.argv[1], sys.argv[2], sys.argv[3]
-part_s = float(sys.argv[4]) if len(sys.argv) > 4 else 60.0
+args = sys.argv[1:]
+at_phrases = []
+while '--at' in args:
+    k = args.index('--at'); at_phrases.append(args[k + 1]); del args[k:k + 2]
+slug, mp3, txt = args[0], args[1], args[2]
+part_s = float(args[3]) if len(args) > 3 else 60.0
 studio = pathlib.Path('.')
 assert (studio / 'src/episodes').exists(), 'run from studio/'
 
@@ -32,7 +38,16 @@ for i in range(len(words) - 1):
     if re.search(r'[.!?]', words[i]['p']):
         cands.append((i, (words[i]['e'] + words[i + 1]['s']) / 2))
 cuts, k = [], 1
-while k * part_s < total - part_s * 0.4:
+def norm(w):
+    return re.sub(r"[^a-z0-9']", '', w.lower())
+for ph in at_phrases:
+    target = [norm(w) for w in re.findall(r"[\w'’]+", ph)]
+    hits = [i for i in range(1, len(words)) if [norm(w['w']) for w in words[i:i + len(target)]] == target]
+    assert hits, f'phrase not found: {ph}'
+    i = hits[0]
+    cuts.append((i - 1, (words[i - 1]['e'] + words[i]['s']) / 2))
+cuts.sort(key=lambda c: c[1])
+while not at_phrases and k * part_s < total - part_s * 0.4:
     target = k * part_s
     best = min((c for c in cands if not cuts or c[1] > cuts[-1][1] + part_s * 0.5), key=lambda c: abs(c[1] - target), default=None)
     if best is None:

@@ -1,0 +1,17 @@
+{
+ "id": "WakeP03",
+ "slug": "wake-p03",
+ "part": 3,
+ "parts": 4,
+ "script": [
+  {
+   "beat": "part 3",
+   "text": "Four: the pickle jar. On average, women have roughly half the upper- body strength of men. You, a grown man who has opened a thousand jars, lose to a pickle jar. You're also about four inches shorter. Your sneakers slide off. The top shelf is now a mountain. Five: the phone calls. You call your best friend, Mike. Mike, it's me, Jake.\" Click. Blocked. You call your mom. Ma'am, if this is a scam, I'm calling the police.\" Even your bank says the bearded man in your ID photo is not you. Legally, you are now an impostor of yourself."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

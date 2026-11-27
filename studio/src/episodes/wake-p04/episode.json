@@ -1,0 +1,17 @@
+{
+ "id": "WakeP04",
+ "slug": "wake-p04",
+ "part": 4,
+ "parts": 4,
+ "script": [
+  {
+   "beat": "part 4",
+   "text": "Six: the twist. Here's the darkest part. Every one of your trillions of cells carries a Y chromosome. To truly wake up as a woman, every single one would have to be rewritten overnight. Hormones can't do that. Surgery can't do that. Nothing can. So no, Jake didn't become a woman. Jake ate pizza at midnight. Wake up, Jake. Jake wakes up. He checks the mirror. Beard intact. He cries with relief. Then his phone buzzes: You're late for work.\" Worst day ever, but at least it's his. Be honest: could you survive one day in the other body? Tell me in the comments. And subscribe. I open a new case every week. I'd rather you watch them than star in one."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 1.0
+}

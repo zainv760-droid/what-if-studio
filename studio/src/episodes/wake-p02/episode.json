@@ -1,0 +1,17 @@
+{
+ "id": "WakeP02",
+ "slug": "wake-p02",
+ "part": 2,
+ "parts": 4,
+ "script": [
+  {
+   "beat": "part 2",
+   "text": "Two: the mirror. Softer brow. Smoother jaw. The beard, the one thing you were proud of, is gone. And your belly fat? It didn't vanish. It relocated, to your hips and thighs. Your body just filed a transfer request, and nobody approved it. Three: the bathroom. You stand up out of habit, and... let's just say the routine has completely changed. Nobody sent you the manual. And in about four weeks, your new body sends you a monthly bill you never agreed to. No terms and conditions. No refunds."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}
