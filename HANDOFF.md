@@ -21,18 +21,23 @@
 | part | voice | covers | shots written | storyboard ok | sound | mastered | who |
 |---|---|---|---|---|---|---|---|
 | wake-p01 | 30.7 s | intro, "One: the voice" | done | done | done | done | claude-zain |
-| wake-p02 | 29.8 s | "Two: the mirror", "Three: the bathroom" | todo | todo | todo | todo | |
+| wake-p02 | 29.6 s | "Two: the mirror", "Three: the bathroom", monthly bill | done | done | todo | todo | claude-zain |
 | wake-p03 | 31.7 s | "Four: the pickle jar", "Five: the phone calls" | todo | todo | todo | todo | |
 | wake-p04 | 39.8 s | "Six: the twist", dream ending, CTA | todo | todo | todo | todo | |
 
 Status words: `todo` · `doing` · `done`
 
 ## Next action
-Part 01 is fully mastered (30.6 s, -14.0 LUFS; file `studio/out/wake-p01/wake-p01-final.mp4`, local to the sandbox that rendered
-it — not in git; the owner re-renders on his PC with `master.py wake-p01` if he needs the file). Rendering one part here took ~9 min.
-Part 02: write shot list + edit in `wake-p02/episode.json`, then plan.py, shots.tsx, index.tsx, register in `episodes/index.ts`.
-Reuse from `wake-p01/shots.tsx`: `SIT`, `sitBase`, `STAND`, `Morning`, `Waves`, `ChapterCard` (export/import them),
-`<Bedroom ... day />` for morning (the `day` prop shows a sunny window). Look `jakeLong` for the whole day.
+Part 02: shots.tsx (23 shots S1-S23), index.tsx, plan.py, registry — all done; storyboard checked by Claude
+(`node ../scripts/stills.mjs wake-p02` + `board.py`, run from `studio/` with `REMOTION_BROWSER` set; stills are not in git).
+Left for p02: sound (add `sound` to `wake-p02/episode.json`: reuse library clips with their exact prompts, copy the
+`sound` block of `wake-p01/episode.json` as a base; stamp hits at S12+10 "NOT APPROVED" and S23+6 "NO REFUNDS" -> `land`/`drone_hit`;
+pop for S20 bill), `sfx.py wake-p02`, `mixcheck.py wake-p02`, then `master.py wake-p02` (~9 min render).
+Part 03 can start in parallel: write shot list + edit in `wake-p03/episode.json`, plan.py, shots.tsx, index.tsx, register.
+Reusable from `wake-p02/shots.tsx` (export them if needed): `Mirror`, `Sheet`, `Stamp`, `Mono`, `Lines`, `Body` (schematic outline), `TableLight`.
+From `wake-p01/shots.tsx` (exported): `SIT`, `sitBase`, `STAND`, `Morning`, `Waves`, `Sparkle`, `ChapterCard`, `headOf`, `shk`, `PINK`.
+Trap: a `Hero` pose needs a full pose — wrap partial poses with `poseAt(t, [{ f: 0, p }])` (see `full()` in p02).
+Kitchen set (pickle jar, top shelf) for p03: `Kitchen`, `KITCHEN`, `stand(KITCHEN, u, 0.4)`, `KitchenIsland`.
 
 ## Fact notes (script is the owner's, voice already recorded — don't change words)
 - Shorter, thinner vocal folds in women → higher pitch: correct.
@@ -53,3 +58,4 @@ Reuse from `wake-p01/shots.tsx`: `SIT`, `sitBase`, `STAND`, `Morning`, `Waves`, 
 - 2026-11-27 — p01: jake/jakeLong looks, 17 shots written, storyboard checked; Bedroom got a `day` prop.
 - 2026-11-27 — p01: sound done (17 library clips, mixcheck ok). Next: master p01, then p02 shots.
 - 2026-11-27 — p01 mastered (30.6 s, -14.0 LUFS, 0 credits). Next: p02 shots.
+- 2026-11-27 — p02: 23 shots written + storyboard checked (tags/framing fixed). Next: p02 sound, then p03.

@@ -11,20 +11,20 @@ import {
 
 const JAKE = LOOKS.jake;
 const HER = LOOKS.jakeLong;
-const PINK = '#FF8FB8';
+export const PINK = '#FF8FB8';
 
 export const SIT = bedSit(0.24);
 export const sitBase: Partial<Pose> = { x: SIT.x, y: SIT.y, scale: SIT.scale, yaw: 0.35, look: 0.4, legL: { a: 80, b: -80 }, legR: { a: 84, b: -84 }, armL: { a: 18, b: -8 }, armR: { a: 18, b: -8 } };
 export const STAND = stand(BEDROOM, 0.56, 0.52);
 
-const shk = (t: number, from: number, len?: number, amp?: number) => {
+export const shk = (t: number, from: number, len?: number, amp?: number) => {
   const o = shake(t, from, len, amp);
   return `translate(${o.x} ${o.y})`;
 };
-const headOf = (p: { x: number; y: number; scale: number; yaw?: number }) => ({ x: p.x + (p.yaw ?? 0) * 6 * p.scale, y: p.y - 176 * p.scale });
+export const headOf = (p: { x: number; y: number; scale: number; yaw?: number }) => ({ x: p.x + (p.yaw ?? 0) * 6 * p.scale, y: p.y - 176 * p.scale });
 
 /** Pink sound arcs leaving a mouth at (x, y), heading right (dir 1) or left (-1). */
-const Waves: React.FC<{ x: number; y: number; t: number; s?: number; dir?: number; o?: number }> = ({ x, y, t, s = 1, dir = 1, o = 1 }) => (
+export const Waves: React.FC<{ x: number; y: number; t: number; s?: number; dir?: number; o?: number }> = ({ x, y, t, s = 1, dir = 1, o = 1 }) => (
   <g opacity={o} style={{ filter: `drop-shadow(0 0 ${8 * s}px ${PINK})` }}>
     {[0, 1, 2].map((i) => {
       const ph = (t * 0.06 + i / 3) % 1;
@@ -45,7 +45,7 @@ const Waves: React.FC<{ x: number; y: number; t: number; s?: number; dir?: numbe
 );
 
 /** A four-point sparkle. */
-const Sparkle: React.FC<{ x: number; y: number; r: number; o: number }> = ({ x, y, r, o }) => (
+export const Sparkle: React.FC<{ x: number; y: number; r: number; o: number }> = ({ x, y, r, o }) => (
   <path
     d={`M ${x} ${y - r} Q ${x + r * 0.15} ${y - r * 0.15} ${x + r} ${y} Q ${x + r * 0.15} ${y + r * 0.15} ${x} ${y + r} Q ${x - r * 0.15} ${y + r * 0.15} ${x - r} ${y} Q ${x - r * 0.15} ${y - r * 0.15} ${x} ${y - r} Z`}
     fill="#FFF3C4"
@@ -55,7 +55,7 @@ const Sparkle: React.FC<{ x: number; y: number; r: number; o: number }> = ({ x, 
 );
 
 /** Morning: a warm wash from the window side (the bedroom set itself is a night room). */
-const Morning: React.FC<{ o?: number }> = ({ o = 1 }) => (
+export const Morning: React.FC<{ o?: number }> = ({ o = 1 }) => (
   <g style={{ mixBlendMode: 'screen' }} opacity={o}>
     <rect x={-400} y={-400} width={2720} height={1880} fill="#FFB36B" opacity={0.08} />
     <Glow x={1500} y={300} r={900} o={0.35} />
