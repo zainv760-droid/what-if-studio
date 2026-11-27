@@ -45,7 +45,7 @@ const MW = 760;
 const MH = 940;
 /** Her reflection: scale 1.25, hips at (960, 770), so the head is near (960, 540). */
 const REFL: Pose = { x: 960, y: 770, scale: 1.25, yaw: 0, look: 0 } as Pose;
-const full = (t: number, p: Partial<Pose>): Pose => poseAt(t, [{ f: 0, p }]);
+export const full = (t: number, p: Partial<Pose>): Pose => poseAt(t, [{ f: 0, p }]);
 const reflHead = { x: 960, y: 770 - 176 * 1.25 };
 
 /** The room behind a mirror shot: the morning bedroom, soft, with the morning wash. */
@@ -75,7 +75,7 @@ const MirrorShot: React.FC<{ id: string; t: number; zoom: number; cy?: number; c
 );
 
 /** A cream sheet seen from above, drawn in screen coordinates on a Tabletop. */
-const Sheet: React.FC<{ x: number; y: number; w: number; h: number; rot?: number; children?: React.ReactNode }> = ({ x, y, w, h, rot = 0, children }) => (
+export const Sheet: React.FC<{ x: number; y: number; w: number; h: number; rot?: number; children?: React.ReactNode }> = ({ x, y, w, h, rot = 0, children }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot})`}>
     <rect x={-w / 2 + 14} y={-h / 2 + 22} width={w} height={h} rx={8} fill="#000" opacity={0.35} />
     <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={8} fill={PAPER} />
@@ -83,7 +83,7 @@ const Sheet: React.FC<{ x: number; y: number; w: number; h: number; rot?: number
     {children}
   </g>
 );
-const Mono: React.FC<{ x: number; y: number; size?: number; fill?: string; anchor?: 'start' | 'middle' | 'end'; children: React.ReactNode; weight?: number; o?: number }> = ({ x, y, size = 40, fill = INK, anchor = 'start', children, weight = 400, o = 1 }) => (
+export const Mono: React.FC<{ x: number; y: number; size?: number; fill?: string; anchor?: 'start' | 'middle' | 'end'; children: React.ReactNode; weight?: number; o?: number }> = ({ x, y, size = 40, fill = INK, anchor = 'start', children, weight = 400, o = 1 }) => (
   <text x={x} y={y} fontFamily={FONT.ui} fontSize={size} fill={fill} textAnchor={anchor} fontWeight={weight} opacity={o}>{children}</text>
 );
 const Lines: React.FC<{ x: number; y: number; w: number; n: number; gap?: number; o?: number }> = ({ x, y, w, n, gap = 46, o = 0.5 }) => (
@@ -93,7 +93,7 @@ const Lines: React.FC<{ x: number; y: number; w: number; n: number; gap?: number
 );
 
 /** The red stamp: lands with a shake. `t` counts from the frame it lands. */
-const Stamp: React.FC<{ x: number; y: number; t: number; text: string; rot?: number; size?: number }> = ({ x, y, t, text, rot = -10, size = 92 }) => {
+export const Stamp: React.FC<{ x: number; y: number; t: number; text: string; rot?: number; size?: number }> = ({ x, y, t, text, rot = -10, size = 92 }) => {
   if (t < 0) return null;
   const k = t < 4 ? lerp(2.2, 1, easeIn(t / 4)) : 1 + 0.04 * Math.max(0, 1 - (t - 4) / 5);
   const w = text.length * size * 0.62 + 70;
@@ -106,7 +106,7 @@ const Stamp: React.FC<{ x: number; y: number; t: number; text: string; rot?: num
   );
 };
 
-const TableLight: React.FC<{ id: string }> = ({ id }) => (
+export const TableLight: React.FC<{ id: string }> = ({ id }) => (
   <g>
     <LightVeil id={id} lights={[[1500, 300, 760]]} o={0.5} />
     <Glow x={1560} y={240} r={780} o={0.45} />

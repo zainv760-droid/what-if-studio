@@ -1,0 +1,405 @@
+{
+ "slug": "wake-p03",
+ "title": "",
+ "fps": 30,
+ "total": 944,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 44,
+   "t0": 0,
+   "t1": 44,
+   "line": "Four: the pickle jar."
+  },
+  {
+   "shot": "S2",
+   "a": 44,
+   "b": 102,
+   "t0": 0,
+   "t1": 58,
+   "line": "On average, women have roughly"
+  },
+  {
+   "shot": "S3",
+   "a": 102,
+   "b": 160,
+   "t0": 0,
+   "t1": 58,
+   "line": "half the upper- body strength of men."
+  },
+  {
+   "shot": "S4",
+   "a": 160,
+   "b": 189,
+   "t0": 0,
+   "t1": 29,
+   "line": "You, a grown man"
+  },
+  {
+   "shot": "S5",
+   "a": 189,
+   "b": 235,
+   "t0": 0,
+   "t1": 46,
+   "line": "who has opened a thousand jars,"
+  },
+  {
+   "shot": "S6",
+   "a": 235,
+   "b": 292,
+   "t0": 0,
+   "t1": 57,
+   "line": "lose to a pickle"
+  },
+  {
+   "shot": "S7",
+   "a": 292,
+   "b": 312,
+   "t0": 0,
+   "t1": 20,
+   "line": "jar."
+  },
+  {
+   "shot": "S8",
+   "a": 312,
+   "b": 366,
+   "t0": 0,
+   "t1": 54,
+   "line": "You're also about four inches shorter."
+  },
+  {
+   "shot": "S9",
+   "a": 366,
+   "b": 398,
+   "t0": 0,
+   "t1": 32,
+   "line": "Your sneakers slide off."
+  },
+  {
+   "shot": "S10",
+   "a": 398,
+   "b": 446,
+   "t0": 0,
+   "t1": 48,
+   "line": "The top shelf is now a"
+  },
+  {
+   "shot": "S11",
+   "a": 446,
+   "b": 467,
+   "t0": 0,
+   "t1": 21,
+   "line": "mountain."
+  },
+  {
+   "shot": "S12",
+   "a": 467,
+   "b": 524,
+   "t0": 0,
+   "t1": 57,
+   "line": "Five: the phone calls."
+  },
+  {
+   "shot": "S13",
+   "a": 524,
+   "b": 573,
+   "t0": 0,
+   "t1": 49,
+   "line": "You call your best friend, Mike."
+  },
+  {
+   "shot": "S14",
+   "a": 573,
+   "b": 615,
+   "t0": 0,
+   "t1": 42,
+   "line": "Mike, it's me, Jake.\""
+  },
+  {
+   "shot": "S15",
+   "a": 615,
+   "b": 633,
+   "t0": 0,
+   "t1": 18,
+   "line": "Click."
+  },
+  {
+   "shot": "S16",
+   "a": 633,
+   "b": 653,
+   "t0": 0,
+   "t1": 20,
+   "line": "Blocked."
+  },
+  {
+   "shot": "S17",
+   "a": 653,
+   "b": 681,
+   "t0": 0,
+   "t1": 28,
+   "line": "You call your mom."
+  },
+  {
+   "shot": "S18",
+   "a": 681,
+   "b": 723,
+   "t0": 0,
+   "t1": 42,
+   "line": "Ma'am, if this is a scam, I'm"
+  },
+  {
+   "shot": "S19",
+   "a": 723,
+   "b": 757,
+   "t0": 0,
+   "t1": 34,
+   "line": "calling the police.\""
+  },
+  {
+   "shot": "S20",
+   "a": 757,
+   "b": 794,
+   "t0": 0,
+   "t1": 37,
+   "line": "Even your bank says the"
+  },
+  {
+   "shot": "S21",
+   "a": 794,
+   "b": 847,
+   "t0": 0,
+   "t1": 53,
+   "line": "bearded man in your ID photo is"
+  },
+  {
+   "shot": "S22",
+   "a": 847,
+   "b": 868,
+   "t0": 0,
+   "t1": 21,
+   "line": "not you."
+  },
+  {
+   "shot": "S23",
+   "a": 868,
+   "b": 944,
+   "t0": 0,
+   "t1": 76,
+   "line": "Legally, you are now an impostor of yourself."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "key": 30,
+   "len": 44,
+   "first": 0,
+   "line": "Four: the pickle jar.",
+   "note": "4 / THE PICKLE JAR"
+  },
+  {
+   "id": "S2",
+   "size": "schematic",
+   "key": 30,
+   "len": 58,
+   "first": 44,
+   "line": "On average, women have roughly",
+   "note": "two arms: UPPER-BODY STRENGTH, bars"
+  },
+  {
+   "id": "S3",
+   "size": "schematic",
+   "key": 24,
+   "len": 58,
+   "first": 102,
+   "line": "half the upper- body strength of men.",
+   "note": "her bar shrinks to about half: ~1/2"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 24,
+   "len": 29,
+   "first": 160,
+   "line": "You, a grown man",
+   "note": "her at the island twisting a pickle jar, straining"
+  },
+  {
+   "id": "S5",
+   "size": "schematic",
+   "key": 34,
+   "len": 46,
+   "first": 189,
+   "line": "who has opened a thousand jars,",
+   "note": "JARS OPENED counter rolls to 1,000"
+  },
+  {
+   "id": "S6",
+   "size": "macro insert",
+   "key": 20,
+   "len": 57,
+   "first": 235,
+   "line": "lose to a pickle",
+   "note": "her hands on the lid: it won't turn, the hand slips"
+  },
+  {
+   "id": "S7",
+   "size": "extreme close-up",
+   "key": 24,
+   "len": 20,
+   "first": 292,
+   "line": "jar.",
+   "note": "her face: defeated; the jar beside, a WINNER tag on it"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 30,
+   "len": 54,
+   "first": 312,
+   "line": "You're also about four inches shorter.",
+   "note": "height check: Jake's ghost outline beside her, -4 IN"
+  },
+  {
+   "id": "S9",
+   "size": "insert, low",
+   "key": 18,
+   "len": 32,
+   "first": 366,
+   "line": "Your sneakers slide off.",
+   "note": "her feet in his big sneakers: they slide off"
+  },
+  {
+   "id": "S10",
+   "size": "low angle",
+   "key": 24,
+   "len": 48,
+   "first": 398,
+   "line": "The top shelf is now a",
+   "note": "the top shelf towers; she reaches on tiptoe"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 20,
+   "len": 21,
+   "first": 446,
+   "line": "mountain.",
+   "note": "the cereal box on the top shelf with a summit flag, clouds"
+  },
+  {
+   "id": "S12",
+   "size": "chapter card",
+   "key": 30,
+   "len": 57,
+   "first": 467,
+   "line": "Five: the phone calls.",
+   "note": "5 / THE PHONE CALLS"
+  },
+  {
+   "id": "S13",
+   "size": "macro insert",
+   "key": 20,
+   "len": 49,
+   "first": 524,
+   "line": "You call your best friend, Mike.",
+   "note": "phone: CALLING MIKE"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 22,
+   "len": 42,
+   "first": 573,
+   "line": "Mike, it's me, Jake.\"",
+   "note": "her on the phone, pink waves: IT'S ME, JAKE"
+  },
+  {
+   "id": "S15",
+   "size": "medium",
+   "key": 14,
+   "len": 18,
+   "first": 615,
+   "line": "Click.",
+   "note": "Mike hears a stranger, hangs up: CALL ENDED"
+  },
+  {
+   "id": "S16",
+   "size": "macro insert",
+   "key": 10,
+   "len": 20,
+   "first": 633,
+   "line": "Blocked.",
+   "note": "phone: BLOCKED in red"
+  },
+  {
+   "id": "S17",
+   "size": "macro insert",
+   "key": 16,
+   "len": 28,
+   "first": 653,
+   "line": "You call your mom.",
+   "note": "phone: CALLING MOM"
+  },
+  {
+   "id": "S18",
+   "size": "medium",
+   "key": 22,
+   "len": 42,
+   "first": 681,
+   "line": "Ma'am, if this is a scam, I'm",
+   "note": "Mom on the phone, suspicious: SCAM? tag"
+  },
+  {
+   "id": "S19",
+   "size": "close-up",
+   "key": 16,
+   "len": 34,
+   "first": 723,
+   "line": "calling the police.\"",
+   "note": "Mom dials, red and blue light: CALLING POLICE"
+  },
+  {
+   "id": "S20",
+   "size": "macro insert",
+   "key": 22,
+   "len": 37,
+   "first": 757,
+   "line": "Even your bank says the",
+   "note": "bank app face check: NO MATCH"
+  },
+  {
+   "id": "S21",
+   "size": "macro insert",
+   "key": 20,
+   "len": 53,
+   "first": 794,
+   "line": "bearded man in your ID photo is",
+   "note": "the ID card: bearded Jake photo"
+  },
+  {
+   "id": "S22",
+   "size": "macro insert",
+   "key": 12,
+   "len": 21,
+   "first": 847,
+   "line": "not you.",
+   "note": "ID beside her face: a red cross, NOT YOU"
+  },
+  {
+   "id": "S23",
+   "size": "close-up",
+   "key": 34,
+   "len": 76,
+   "first": 868,
+   "line": "Legally, you are now an impostor of yourself.",
+   "note": "her, shock; stamp: IMPOSTOR"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "wake-p03/voice.wav"
+ }
+}

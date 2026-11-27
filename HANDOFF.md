@@ -22,16 +22,18 @@
 |---|---|---|---|---|---|---|---|
 | wake-p01 | 30.7 s | intro, "One: the voice" | done | done | done | done | claude-zain |
 | wake-p02 | 29.6 s | "Two: the mirror", "Three: the bathroom", monthly bill | done | done | done | doing | claude-zain |
-| wake-p03 | 31.7 s | "Four: the pickle jar", "Five: the phone calls" | todo | todo | todo | todo | |
+| wake-p03 | 31.7 s | "Four: the pickle jar", "Five: the phone calls" | done | done | todo | todo | claude-zain |
 | wake-p04 | 39.8 s | "Six: the twist", dream ending, CTA | todo | todo | todo | todo | |
 
 Status words: `todo` · `doing` · `done`
 
 ## Next action
-Part 02: sound done (20 library clips, hits retimed into pauses with `s:` cues, sfx_lu -9; mixcheck: 2 deliberate
-overlaps left). S12 stamp moved to frame 32 so it lands in the pause after "approved". Now: `master.py wake-p02`
-(~10 min render here; or render on PC). Then part 03: shot list + edit in `wake-p03/episode.json`, plan.py,
-shots.tsx, index.tsx, register in `src/episodes/index.ts`.
+Part 02: `master.py wake-p02` was started here (background render); if `out/wake-p02/wake-p02-final.mp4` is missing,
+run it again (or on PC) and mark p02 mastered.
+Part 03: 23 shots written + storyboard checked (S4 jar bigger, S8 tighter, S10 both arms up, shelf out of reach).
+Now: p03 sound — add a `sound` block to `wake-p03/episode.json` (copy clips+exact prompts from `wake-p02/episode.json`,
+hits on `s:` cues inside pauses from `wake-p03/words.json`), sfx.py, mixcheck.py, master.py. Then part 04 shots.
+p03 reuses p02 exports `Sheet, Mono, Stamp, TableLight, full` (now exported from `wake-p02/shots.tsx`).
 Sound tip (learned on p02): the voice is dense, pauses are ~0.3 s. Put hits on `s:` cues inside pauses (read
 `words.json`), keep few events, and keep `sfx_lu` around -9 (sfx.py levels the whole stem, so a sparse stem gets loud).
 Reusable from `wake-p02/shots.tsx` (export them if needed): `Mirror`, `Sheet`, `Stamp`, `Mono`, `Lines`, `Body` (schematic outline), `TableLight`.
@@ -60,3 +62,4 @@ Kitchen set (pickle jar, top shelf) for p03: `Kitchen`, `KITCHEN`, `stand(KITCHE
 - 2026-11-27 — p01 mastered (30.6 s, -14.0 LUFS, 0 credits). Next: p02 shots.
 - 2026-11-27 — p02: 23 shots written + storyboard checked (tags/framing fixed). Next: p02 sound, then p03.
 - 2026-11-27 — p02: sound done (mixcheck ok). Next: master p02, then p03 shots.
+- 2026-11-27 — p03: 23 shots written + storyboard checked. Next: p03 sound (p02 master rendering).
