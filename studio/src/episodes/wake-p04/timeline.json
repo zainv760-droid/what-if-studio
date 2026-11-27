@@ -1,0 +1,456 @@
+{
+ "slug": "wake-p04",
+ "title": "",
+ "fps": 30,
+ "total": 1220,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 58,
+   "t0": 0,
+   "t1": 58,
+   "line": "Six: the twist."
+  },
+  {
+   "shot": "S2",
+   "a": 58,
+   "b": 95,
+   "t0": 0,
+   "t1": 37,
+   "line": "Here's the darkest part."
+  },
+  {
+   "shot": "S3",
+   "a": 95,
+   "b": 152,
+   "t0": 0,
+   "t1": 57,
+   "line": "Every one of your trillions of cells"
+  },
+  {
+   "shot": "S4",
+   "a": 152,
+   "b": 198,
+   "t0": 0,
+   "t1": 46,
+   "line": "carries a Y chromosome."
+  },
+  {
+   "shot": "S5",
+   "a": 198,
+   "b": 249,
+   "t0": 0,
+   "t1": 51,
+   "line": "To truly wake up as a woman,"
+  },
+  {
+   "shot": "S6",
+   "a": 249,
+   "b": 337,
+   "t0": 0,
+   "t1": 88,
+   "line": "every single one would have to be rewritten overnight."
+  },
+  {
+   "shot": "S7",
+   "a": 337,
+   "b": 372,
+   "t0": 0,
+   "t1": 35,
+   "line": "Hormones can't do that."
+  },
+  {
+   "shot": "S8",
+   "a": 372,
+   "b": 414,
+   "t0": 0,
+   "t1": 42,
+   "line": "Surgery can't do that."
+  },
+  {
+   "shot": "S9",
+   "a": 414,
+   "b": 443,
+   "t0": 0,
+   "t1": 29,
+   "line": "Nothing can."
+  },
+  {
+   "shot": "S10",
+   "a": 443,
+   "b": 529,
+   "t0": 0,
+   "t1": 86,
+   "line": "So no, Jake didn't become a woman."
+  },
+  {
+   "shot": "S11",
+   "a": 529,
+   "b": 584,
+   "t0": 0,
+   "t1": 55,
+   "line": "Jake ate pizza at midnight."
+  },
+  {
+   "shot": "S12",
+   "a": 584,
+   "b": 642,
+   "t0": 0,
+   "t1": 58,
+   "line": "Wake up, Jake."
+  },
+  {
+   "shot": "S13",
+   "a": 642,
+   "b": 674,
+   "t0": 0,
+   "t1": 32,
+   "line": "Jake wakes up."
+  },
+  {
+   "shot": "S14",
+   "a": 674,
+   "b": 710,
+   "t0": 0,
+   "t1": 36,
+   "line": "He checks the mirror."
+  },
+  {
+   "shot": "S15",
+   "a": 710,
+   "b": 725,
+   "t0": 0,
+   "t1": 15,
+   "line": "Beard intact."
+  },
+  {
+   "shot": "S16",
+   "a": 725,
+   "b": 770,
+   "t0": 0,
+   "t1": 45,
+   "line": "He cries with relief."
+  },
+  {
+   "shot": "S17",
+   "a": 770,
+   "b": 815,
+   "t0": 0,
+   "t1": 45,
+   "line": "Then his phone buzzes:"
+  },
+  {
+   "shot": "S18",
+   "a": 815,
+   "b": 849,
+   "t0": 0,
+   "t1": 34,
+   "line": "You're late for work.\""
+  },
+  {
+   "shot": "S19",
+   "a": 849,
+   "b": 890,
+   "t0": 0,
+   "t1": 41,
+   "line": "Worst day ever,"
+  },
+  {
+   "shot": "S20",
+   "a": 890,
+   "b": 929,
+   "t0": 0,
+   "t1": 39,
+   "line": "but at least it's his."
+  },
+  {
+   "shot": "S21",
+   "a": 929,
+   "b": 951,
+   "t0": 0,
+   "t1": 22,
+   "line": "Be honest:"
+  },
+  {
+   "shot": "S22",
+   "a": 951,
+   "b": 1021,
+   "t0": 0,
+   "t1": 70,
+   "line": "could you survive one day in the other body?"
+  },
+  {
+   "shot": "S23",
+   "a": 1021,
+   "b": 1054,
+   "t0": 0,
+   "t1": 33,
+   "line": "Tell me in the comments."
+  },
+  {
+   "shot": "S24",
+   "a": 1054,
+   "b": 1080,
+   "t0": 0,
+   "t1": 26,
+   "line": "And subscribe."
+  },
+  {
+   "shot": "S25",
+   "a": 1080,
+   "b": 1136,
+   "t0": 0,
+   "t1": 56,
+   "line": "I open a new case every week."
+  },
+  {
+   "shot": "S26",
+   "a": 1136,
+   "b": 1220,
+   "t0": 0,
+   "t1": 84,
+   "line": "I'd rather you watch them than star in one."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "key": 30,
+   "len": 58,
+   "first": 0,
+   "line": "Six: the twist.",
+   "note": "6 / THE TWIST"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "key": 20,
+   "len": 37,
+   "first": 58,
+   "line": "Here's the darkest part.",
+   "note": "her face in the dark, the light drops: the darkest part"
+  },
+  {
+   "id": "S3",
+   "size": "schematic",
+   "key": 30,
+   "len": 57,
+   "first": 95,
+   "line": "Every one of your trillions of cells",
+   "note": "cells multiply into a grid: TRILLIONS OF CELLS"
+  },
+  {
+   "id": "S4",
+   "size": "schematic",
+   "key": 20,
+   "len": 46,
+   "first": 152,
+   "line": "carries a Y chromosome.",
+   "note": "zoom into one cell: X and Y chromosomes, the Y lit"
+  },
+  {
+   "id": "S5",
+   "size": "medium",
+   "key": 20,
+   "len": 51,
+   "first": 198,
+   "line": "To truly wake up as a woman,",
+   "note": "her in the bedroom, staring at her hands"
+  },
+  {
+   "id": "S6",
+   "size": "schematic",
+   "key": 40,
+   "len": 88,
+   "first": 249,
+   "line": "every single one would have to be rewritten overnight.",
+   "note": "a scan sweeps the cell grid: REWRITE EVERY ONE, OVERNIGHT"
+  },
+  {
+   "id": "S7",
+   "size": "schematic",
+   "key": 16,
+   "len": 35,
+   "first": 337,
+   "line": "Hormones can't do that.",
+   "note": "hormone vial: HORMONES, crossed"
+  },
+  {
+   "id": "S8",
+   "size": "schematic",
+   "key": 16,
+   "len": 42,
+   "first": 372,
+   "line": "Surgery can't do that.",
+   "note": "scalpel: SURGERY, crossed"
+  },
+  {
+   "id": "S9",
+   "size": "schematic",
+   "key": 14,
+   "len": 29,
+   "first": 414,
+   "line": "Nothing can.",
+   "note": "the Y glows, untouched: NOTHING CAN"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 30,
+   "len": 86,
+   "first": 443,
+   "line": "So no, Jake didn't become a woman.",
+   "note": "her flickers with Jake's ghost: glitch"
+  },
+  {
+   "id": "S11",
+   "size": "macro insert",
+   "key": 24,
+   "len": 55,
+   "first": 529,
+   "line": "Jake ate pizza at midnight.",
+   "note": "pizza box and slice, the clock at 00:00"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "key": 30,
+   "len": 58,
+   "first": 584,
+   "line": "Wake up, Jake.",
+   "note": "her in bed, the dream ripples and whites out: WAKE UP"
+  },
+  {
+   "id": "S13",
+   "size": "medium",
+   "key": 14,
+   "len": 32,
+   "first": 642,
+   "line": "Jake wakes up.",
+   "note": "Jake (beard) sits up in bed, gasping"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 16,
+   "len": 36,
+   "first": 674,
+   "line": "He checks the mirror.",
+   "note": "Jake at the mirror, leaning in"
+  },
+  {
+   "id": "S15",
+   "size": "close-up",
+   "key": 10,
+   "len": 15,
+   "first": 710,
+   "line": "Beard intact.",
+   "note": "mirror: the beard, BEARD tick, sparkle"
+  },
+  {
+   "id": "S16",
+   "size": "medium",
+   "key": 20,
+   "len": 45,
+   "first": 725,
+   "line": "He cries with relief.",
+   "note": "Jake cries with relief, arms up, tears"
+  },
+  {
+   "id": "S17",
+   "size": "macro insert",
+   "key": 20,
+   "len": 45,
+   "first": 770,
+   "line": "Then his phone buzzes:",
+   "note": "his phone buzzes on the bedside"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "key": 16,
+   "len": 34,
+   "first": 815,
+   "line": "You're late for work.\"",
+   "note": "phone screen: YOU'RE LATE FOR WORK"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 16,
+   "len": 41,
+   "first": 849,
+   "line": "Worst day ever,",
+   "note": "Jake shock, the clock 09:47"
+  },
+  {
+   "id": "S20",
+   "size": "close-up",
+   "key": 16,
+   "len": 39,
+   "first": 890,
+   "line": "but at least it's his.",
+   "note": "Jake strokes the beard, smug: HIS, tick"
+  },
+  {
+   "id": "S21",
+   "size": "close-up",
+   "key": 10,
+   "len": 22,
+   "first": 929,
+   "line": "Be honest:",
+   "note": "Jake to camera: be honest"
+  },
+  {
+   "id": "S22",
+   "size": "schematic",
+   "key": 30,
+   "len": 70,
+   "first": 951,
+   "line": "could you survive one day in the other body?",
+   "note": "two body outlines, swap arrows: 1 DAY?"
+  },
+  {
+   "id": "S23",
+   "size": "ui",
+   "key": 16,
+   "len": 33,
+   "first": 1021,
+   "line": "Tell me in the comments.",
+   "note": "comment box typing: tell me"
+  },
+  {
+   "id": "S24",
+   "size": "ui",
+   "key": 12,
+   "len": 26,
+   "first": 1054,
+   "line": "And subscribe.",
+   "note": "subscribe button pressed, bell"
+  },
+  {
+   "id": "S25",
+   "size": "schematic",
+   "key": 24,
+   "len": 56,
+   "first": 1080,
+   "line": "I open a new case every week.",
+   "note": "case files: NEW CASE EVERY WEEK"
+  },
+  {
+   "id": "S26",
+   "size": "close-up",
+   "key": 30,
+   "len": 84,
+   "first": 1136,
+   "line": "I'd rather you watch them than star in one.",
+   "note": "Jake winks at camera; end"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "wake-p04/voice.wav"
+ }
+}

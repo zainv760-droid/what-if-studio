@@ -1,17 +1,312 @@
 {
- "id": "WakeP04",
- "slug": "wake-p04",
- "part": 4,
- "parts": 4,
- "script": [
-  {
-   "beat": "part 4",
-   "text": "Six: the twist. Here's the darkest part. Every one of your trillions of cells carries a Y chromosome. To truly wake up as a woman, every single one would have to be rewritten overnight. Hormones can't do that. Surgery can't do that. Nothing can. So no, Jake didn't become a woman. Jake ate pizza at midnight. Wake up, Jake. Jake wakes up. He checks the mirror. Beard intact. He cries with relief. Then his phone buzzes: You're late for work.\" Worst day ever, but at least it's his. Be honest: could you survive one day in the other body? Tell me in the comments. And subscribe. I open a new case every week. I'd rather you watch them than star in one."
-  }
- ],
- "voice": {
-  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
- },
- "title": [],
- "tail": 1.0
+  "id": "WakeP04",
+  "slug": "wake-p04",
+  "part": 4,
+  "parts": 4,
+  "script": [
+    {
+      "beat": "part 4",
+      "text": "Six: the twist. Here's the darkest part. Every one of your trillions of cells carries a Y chromosome. To truly wake up as a woman, every single one would have to be rewritten overnight. Hormones can't do that. Surgery can't do that. Nothing can. So no, Jake didn't become a woman. Jake ate pizza at midnight. Wake up, Jake. Jake wakes up. He checks the mirror. Beard intact. He cries with relief. Then his phone buzzes: You're late for work.\" Worst day ever, but at least it's his. Be honest: could you survive one day in the other body? Tell me in the comments. And subscribe. I open a new case every week. I'd rather you watch them than star in one."
+    }
+  ],
+  "voice": {
+    "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+  },
+  "title": [],
+  "tail": 1.0,
+  "shots": [
+    {
+      "id": "S1",
+      "size": "chapter card",
+      "set": "",
+      "note": "6 / THE TWIST",
+      "key": 30
+    },
+    {
+      "id": "S2",
+      "size": "close-up",
+      "set": "",
+      "note": "her face in the dark, the light drops: the darkest part",
+      "key": 20
+    },
+    {
+      "id": "S3",
+      "size": "schematic",
+      "set": "",
+      "note": "cells multiply into a grid: TRILLIONS OF CELLS",
+      "key": 30
+    },
+    {
+      "id": "S4",
+      "size": "schematic",
+      "set": "",
+      "note": "zoom into one cell: X and Y chromosomes, the Y lit",
+      "key": 20
+    },
+    {
+      "id": "S5",
+      "size": "medium",
+      "set": "",
+      "note": "her in the bedroom, staring at her hands",
+      "key": 20
+    },
+    {
+      "id": "S6",
+      "size": "schematic",
+      "set": "",
+      "note": "a scan sweeps the cell grid: REWRITE EVERY ONE, OVERNIGHT",
+      "key": 40
+    },
+    {
+      "id": "S7",
+      "size": "schematic",
+      "set": "",
+      "note": "hormone vial: HORMONES, crossed",
+      "key": 16
+    },
+    {
+      "id": "S8",
+      "size": "schematic",
+      "set": "",
+      "note": "scalpel: SURGERY, crossed",
+      "key": 16
+    },
+    {
+      "id": "S9",
+      "size": "schematic",
+      "set": "",
+      "note": "the Y glows, untouched: NOTHING CAN",
+      "key": 14
+    },
+    {
+      "id": "S10",
+      "size": "medium",
+      "set": "",
+      "note": "her flickers with Jake's ghost: glitch",
+      "key": 30
+    },
+    {
+      "id": "S11",
+      "size": "macro insert",
+      "set": "",
+      "note": "pizza box and slice, the clock at 00:00",
+      "key": 24
+    },
+    {
+      "id": "S12",
+      "size": "close-up",
+      "set": "",
+      "note": "her in bed, the dream ripples and whites out: WAKE UP",
+      "key": 30
+    },
+    {
+      "id": "S13",
+      "size": "medium",
+      "set": "",
+      "note": "Jake (beard) sits up in bed, gasping",
+      "key": 14
+    },
+    {
+      "id": "S14",
+      "size": "medium",
+      "set": "",
+      "note": "Jake at the mirror, leaning in",
+      "key": 16
+    },
+    {
+      "id": "S15",
+      "size": "close-up",
+      "set": "",
+      "note": "mirror: the beard, BEARD tick, sparkle",
+      "key": 10
+    },
+    {
+      "id": "S16",
+      "size": "medium",
+      "set": "",
+      "note": "Jake cries with relief, arms up, tears",
+      "key": 20
+    },
+    {
+      "id": "S17",
+      "size": "macro insert",
+      "set": "",
+      "note": "his phone buzzes on the bedside",
+      "key": 20
+    },
+    {
+      "id": "S18",
+      "size": "insert",
+      "set": "",
+      "note": "phone screen: YOU'RE LATE FOR WORK",
+      "key": 16
+    },
+    {
+      "id": "S19",
+      "size": "wide",
+      "set": "",
+      "note": "Jake shock, the clock 09:47",
+      "key": 16
+    },
+    {
+      "id": "S20",
+      "size": "close-up",
+      "set": "",
+      "note": "Jake strokes the beard, smug: HIS, tick",
+      "key": 16
+    },
+    {
+      "id": "S21",
+      "size": "close-up",
+      "set": "",
+      "note": "Jake to camera: be honest",
+      "key": 10
+    },
+    {
+      "id": "S22",
+      "size": "schematic",
+      "set": "",
+      "note": "two body outlines, swap arrows: 1 DAY?",
+      "key": 30
+    },
+    {
+      "id": "S23",
+      "size": "ui",
+      "set": "",
+      "note": "comment box typing: tell me",
+      "key": 16
+    },
+    {
+      "id": "S24",
+      "size": "ui",
+      "set": "",
+      "note": "subscribe button pressed, bell",
+      "key": 12
+    },
+    {
+      "id": "S25",
+      "size": "schematic",
+      "set": "",
+      "note": "case files: NEW CASE EVERY WEEK",
+      "key": 24
+    },
+    {
+      "id": "S26",
+      "size": "close-up",
+      "set": "",
+      "note": "Jake winks at camera; end",
+      "key": 30
+    }
+  ],
+  "edit": [
+    {
+      "shot": "S1",
+      "at": "s:0.21"
+    },
+    {
+      "shot": "S2",
+      "at": "s:1.94"
+    },
+    {
+      "shot": "S3",
+      "at": "s:3.18"
+    },
+    {
+      "shot": "S4",
+      "at": "s:5.08"
+    },
+    {
+      "shot": "S5",
+      "at": "s:6.61"
+    },
+    {
+      "shot": "S6",
+      "at": "s:8.29"
+    },
+    {
+      "shot": "S7",
+      "at": "s:11.23"
+    },
+    {
+      "shot": "S8",
+      "at": "s:12.41"
+    },
+    {
+      "shot": "S9",
+      "at": "s:13.81"
+    },
+    {
+      "shot": "S10",
+      "at": "s:14.76"
+    },
+    {
+      "shot": "S11",
+      "at": "s:17.63"
+    },
+    {
+      "shot": "S12",
+      "at": "s:19.48"
+    },
+    {
+      "shot": "S13",
+      "at": "s:21.41"
+    },
+    {
+      "shot": "S14",
+      "at": "s:22.47"
+    },
+    {
+      "shot": "S15",
+      "at": "s:23.67"
+    },
+    {
+      "shot": "S16",
+      "at": "s:24.18"
+    },
+    {
+      "shot": "S17",
+      "at": "s:25.68"
+    },
+    {
+      "shot": "S18",
+      "at": "s:27.18"
+    },
+    {
+      "shot": "S19",
+      "at": "s:28.31"
+    },
+    {
+      "shot": "S20",
+      "at": "s:29.66"
+    },
+    {
+      "shot": "S21",
+      "at": "s:30.96"
+    },
+    {
+      "shot": "S22",
+      "at": "s:31.71"
+    },
+    {
+      "shot": "S23",
+      "at": "s:34.03"
+    },
+    {
+      "shot": "S24",
+      "at": "s:35.14"
+    },
+    {
+      "shot": "S25",
+      "at": "s:36.0"
+    },
+    {
+      "shot": "S26",
+      "at": "s:37.87"
+    }
+  ],
+  "cast": [
+    "jakeLong",
+    "jake"
+  ],
+  "fx": []
 }

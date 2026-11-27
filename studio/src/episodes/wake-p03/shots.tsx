@@ -54,7 +54,7 @@ const Jar: React.FC<{ x: number; y: number; s?: number; lidRot?: number }> = ({ 
 );
 
 /** A phone held flat in front of camera: a big frame and a screen you fill. Centre x, y; w wide. */
-const PhoneFrame: React.FC<{ x: number; y: number; w?: number; rot?: number; glow?: string; children?: React.ReactNode; id: string }> = ({ x, y, w = 440, rot = 0, glow = '#6FA8FF', children, id }) => {
+export const PhoneFrame: React.FC<{ x: number; y: number; w?: number; rot?: number; glow?: string; children?: React.ReactNode; id: string }> = ({ x, y, w = 440, rot = 0, glow = '#6FA8FF', children, id }) => {
   const h = w * 2.05;
   return (
     <g transform={`translate(${x} ${y}) rotate(${rot})`}>
@@ -72,7 +72,7 @@ const PhoneFrame: React.FC<{ x: number; y: number; w?: number; rot?: number; glo
 };
 
 /** A head-and-shoulders portrait of a look inside a circle (for call screens, the ID card, the face check). */
-const Portrait: React.FC<{ id: string; look: Look; x: number; y: number; r: number; expr?: any; t?: number; bg?: string }> = ({ id, look, x, y, r, expr = 'neutral', t = 0, bg = '#8FA5C0' }) => {
+export const Portrait: React.FC<{ id: string; look: Look; x: number; y: number; r: number; expr?: any; t?: number; bg?: string }> = ({ id, look, x, y, r, expr = 'neutral', t = 0, bg = '#8FA5C0' }) => {
   const s = (r / 62) * 0.62;
   return (
     <g>

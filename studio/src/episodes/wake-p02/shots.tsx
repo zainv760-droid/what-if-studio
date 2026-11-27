@@ -19,7 +19,7 @@ const PAPER = '#F3EAD6';
 // ---------------------------------------------------------------- shared pieces
 
 /** A framed mirror: dark frame, glass, children drawn inside (clipped), a diagonal glint. */
-const Mirror: React.FC<{ id: string; x: number; y: number; w: number; h: number; children: React.ReactNode }> = ({ id, x, y, w, h, children }) => (
+export const Mirror: React.FC<{ id: string; x: number; y: number; w: number; h: number; children: React.ReactNode }> = ({ id, x, y, w, h, children }) => (
   <g>
     <defs>
       <clipPath id={`${id}c`}><rect x={x - w / 2} y={y - h / 2} width={w} height={h} rx={26} /></clipPath>
@@ -39,17 +39,17 @@ const Mirror: React.FC<{ id: string; x: number; y: number; w: number; h: number;
   </g>
 );
 
-const MX = 960;
-const MY = 540;
-const MW = 760;
-const MH = 940;
+export const MX = 960;
+export const MY = 540;
+export const MW = 760;
+export const MH = 940;
 /** Her reflection: scale 1.25, hips at (960, 770), so the head is near (960, 540). */
-const REFL: Pose = { x: 960, y: 770, scale: 1.25, yaw: 0, look: 0 } as Pose;
+export const REFL: Pose = { x: 960, y: 770, scale: 1.25, yaw: 0, look: 0 } as Pose;
 export const full = (t: number, p: Partial<Pose>): Pose => poseAt(t, [{ f: 0, p }]);
-const reflHead = { x: 960, y: 770 - 176 * 1.25 };
+export const reflHead = { x: 960, y: 770 - 176 * 1.25 };
 
 /** The room behind a mirror shot: the morning bedroom, soft, with the morning wash. */
-const MirrorBg: React.FC<{ id: string; t: number }> = ({ id, t }) => (
+export const MirrorBg: React.FC<{ id: string; t: number }> = ({ id, t }) => (
   <g>
     <rect x={-600} y={-600} width={3120} height={2280} fill="#241E30" />
     <g filter="url(#blur10)"><Bedroom t={t} id={id} day duvet={false} clock="07:05" crossed={0} /></g>
