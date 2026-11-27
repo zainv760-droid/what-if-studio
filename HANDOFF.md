@@ -22,16 +22,17 @@
 |---|---|---|---|---|---|---|---|
 | wake-p01 | 30.7 s | intro, "One: the voice" | done | done | done | done | claude-zain |
 | wake-p02 | 29.6 s | "Two: the mirror", "Three: the bathroom", monthly bill | done | done | done | done | claude-zain |
-| wake-p03 | 31.7 s | "Four: the pickle jar", "Five: the phone calls" | done | done | done | doing | claude-zain |
-| wake-p04 | 39.8 s | "Six: the twist", dream ending, CTA | done | done | done | todo | claude-zain |
+| wake-p03 | 31.7 s | "Four: the pickle jar", "Five: the phone calls" | done | done | done | done | claude-zain |
+| wake-p04 | 39.8 s | "Six: the twist", dream ending, CTA | done | done | done | done | claude-zain |
 
 Status words: `todo` · `doing` · `done`
 
 ## Next action
-p01, p02 mastered. p03 sound done, master NOT rendered yet (a background render here was killed when the turn
-ended: run `master.py wake-p03` in the foreground or on PC). p04: 26 shots written + storyboard checked.
-Now: p04 sound DONE (mixcheck ok). Remaining: master p03 + p04 (foreground), then `concat_parts.py wake`.
-pauses of `wake-p04/words.json`), sfx.py, mixcheck, master p03 + p04, then `concat_parts.py wake`.
+`wake` is DONE: all 4 parts mastered and joined -> `studio/out/wake/wake-full.mp4` (2:12.6), delivered to the owner.
+Next video: start a new slug (put the voice + script in `inbox/`, split_long.py, then part 01).
+Render tip (cloud sandbox): a full-part render takes >10 min and background jobs are killed between turns. Render in
+chunks: `npx remotion render src/index.ts <Id> out/chunks/a.mp4 --frames=0-319 --muted` (about 4.5 min per 320
+frames), then audio `--codec=wav`, ffmpeg concat + mux into `out/<slug>/<slug>-raw.mp4`, then `master.py <slug> --skip-render`.
 Sound tip (learned on p02): the voice is dense, pauses are ~0.3 s. Put hits on `s:` cues inside pauses (read
 `words.json`), keep few events, and keep `sfx_lu` around -9 (sfx.py levels the whole stem, so a sparse stem gets loud).
 Reusable from `wake-p02/shots.tsx` (export them if needed): `Mirror`, `Sheet`, `Stamp`, `Mono`, `Lines`, `Body` (schematic outline), `TableLight`.
@@ -50,6 +51,7 @@ Kitchen set (pickle jar, top shelf) for p03: `Kitchen`, `KITCHEN`, `stand(KITCHE
 ## Finished videos
 | slug | length | notes |
 |---|---|---|
+| wake | 2:12.6 | 4 parts, made across sessions with the HANDOFF system |
 | girl-for-a-day | 26 s | first test short; pipLong character added to the rig |
 
 ## Session log
@@ -63,3 +65,4 @@ Kitchen set (pickle jar, top shelf) for p03: `Kitchen`, `KITCHEN`, `stand(KITCHE
 - 2026-11-27 — p03: 23 shots written + storyboard checked. Next: p03 sound (p02 master rendering).
 - 2026-11-27 — p02 mastered. p03: sound done. Next: master p03, then p04 shots.
 - 2026-11-28 — p04: 26 shots + storyboard. Next: p04 sound, master p03/p04, concat.
+- 2026-11-28 — all parts mastered (chunked renders), joined: wake-full.mp4 delivered.
