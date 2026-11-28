@@ -27,16 +27,16 @@
 | bunker-p01 | 54.5 s | cold open (sirens, day 60, day 170 knock), premise, rules | todo | todo | todo | pc | |
 | bunker-p02 | 49.7 s | One: the secret room | todo | todo | todo | pc | |
 | bunker-p03 | 48.6 s | Two: the snack wall | todo | todo | todo | pc | |
-| bunker-p04 | 48.6 s | Three: the one-person door (sirens, you close the door) | todo | todo | todo | pc | |
-| bunker-p05 | 51.2 s | Four: the thirsty week (water) | todo | todo | todo | pc | |
-| bunker-p06 | 48.5 s | Five: the stuffy air (CO2) | todo | todo | todo | pc | |
-| bunker-p07 | 50.4 s | Six: the sore gums (scurvy) | todo | todo | todo | pc | |
-| bunker-p08 | 49.9 s | Seven: the long quiet (Gary, Mars-500) | todo | todo | todo | pc | |
-| bunker-p09 | 49.8 s | Eight: the tap (Mr. Grant on the monitor) | todo | todo | todo | pc | |
-| bunker-p10 | 45.9 s | Nine: the torch | todo | todo | todo | pc | |
-| bunker-p11 | 49.3 s | Ten: Mom's voice (7-10 rule) | todo | todo | todo | pc | |
-| bunker-p12 | 52.1 s | Eleven: the choice (door opens) | todo | todo | todo | pc | |
-| bunker-p13 | 52.7 s | Grant locks himself in, CTA | todo | todo | todo | pc | |
+| bunker-p04 | 51.2 s | Three: the one-person door (sirens, you close the door) | todo | todo | todo | pc | |
+| bunker-p05 | 48.5 s | Four: the thirsty week (water) | todo | todo | todo | pc | |
+| bunker-p06 | 50.4 s | Five: the stuffy air (CO2) | todo | todo | todo | pc | |
+| bunker-p07 | 49.9 s | Six: the sore gums (scurvy) | todo | todo | todo | pc | |
+| bunker-p08 | 49.8 s | Seven: the long quiet (Gary, Mars-500) | todo | todo | todo | pc | |
+| bunker-p09 | 45.9 s | Eight: the tap (Mr. Grant on the monitor) | todo | todo | todo | pc | |
+| bunker-p10 | 49.3 s | Nine: the torch | todo | todo | todo | pc | |
+| bunker-p11 | 52.1 s | Ten: Mom's voice (7-10 rule) | todo | todo | todo | pc | |
+| bunker-p12 | 52.7 s | Eleven: the choice (door opens) | todo | todo | todo | pc | |
+| bunker-p13 | 55.8 s | Grant locks himself in, CTA | todo | todo | todo | pc | |
 
 Status words: `todo` · `doing` · `done` · `pc` (= owner renders on his PC)
 
