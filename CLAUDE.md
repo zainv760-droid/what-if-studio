@@ -23,13 +23,18 @@ different accounts, take turns on the same video. **The repo is the only shared 
 - Only part 01 has the title card. All parts share the same cast/look; keep characters and sets consistent with
   earlier parts (open the previous part's `shots.tsx` for the placements you reuse).
 - Aim ~25–35 shots per minute of voice (about one cut every 2 s).
-- Rendering: long renders are slow in cloud sandboxes. Prefer: write + check stills here, and let the owner render
-  final parts on his PC (`README.md` has the commands). If you do render here, render one part at a time.
+- Rendering: the owner renders ALL final parts on his PC. Do NOT render final videos in the sandbox (slow, eats the
+  session limit, and out/ is not in git so the files are lost). A part counts as "ready" when shots + storyboard +
+  sound (sfx.wav in public/) are pushed; mark the `mastered` column `pc` and move on.
 
 ## No ElevenLabs API from the sandbox
 - The owner supplies the voiceover MP3. Word timings come from `scripts/align_offline.py` (offline). Never call
   voice.py with `--force` (that would hit the API). sfx.py works offline only for clips already in
   `studio/library/sfx` — reuse those clips' exact prompts (see existing episode.json files).
+
+## Who did what
+- Give yourself a short name in the HANDOFF "who" column and in the session log (e.g. `claude-zain`, `claude-bhai`),
+  and start every commit message with it: `[claude-bhai] p03: sound done`.
 
 ## Commit messages
 Short, Roman Urdu or English, saying the part and step, e.g. `p03: shots S1-S18 likhe, S19+ baqi`.
