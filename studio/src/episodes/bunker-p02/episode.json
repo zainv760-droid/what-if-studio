@@ -1,0 +1,17 @@
+{
+ "id": "BunkerP02",
+ "slug": "bunker-p02",
+ "part": 2,
+ "parts": 13,
+ "script": [
+  {
+   "beat": "part 2",
+   "text": "One: the secret room. Day one. You clear the basement. Old boxes. A broken bike. Mom's ugly lamp. You tape the cracks in the wall. Sealed. You tape the tiny window. Sealed. You tape the big window. Sealed. Max walks in. That's a lot of tape,\" he says. Tape is life,\" you say. You tape his sleeve to the wall. Sealed. He is not amused. Mom asks what you're doing. Science project,\" you say. Of course,\" she says. Your little sister Lily peeks in. You hang a sign: Lily, keep out.\" She draws a skull on it. Day two. You drag in a couch. A rug. A mini fridge with no power. You invent a secret password. Lily guesses it in one try. It's password.\" Still, it's the best clubhouse ever. Sealed. And nobody else is allowed in."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

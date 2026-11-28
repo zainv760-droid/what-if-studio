@@ -1,0 +1,17 @@
+{
+ "id": "BunkerP07",
+ "slug": "bunker-p07",
+ "part": 7,
+ "parts": 13,
+ "script": [
+  {
+   "beat": "part 7",
+   "text": "Six: the sore gums. Day sixty. You brush your teeth. The brush turns pink. Your gums bleed. Your joints ache. A tiny scratch won't heal. Day sixty- one. Your knee swells. The scrape from the door is still open. It should have healed weeks ago. Your pantry is rice, beans, and pasta. Almost no vitamin C. Here's the science. Get below about ten milligrams a day, for many weeks, and you can get scurvy. Tiredness. Bleeding gums. Spots on your skin. Aching joints. Wounds that won't heal. That's real. Sailors got it centuries ago. Now you've got it in a basement. Without the ship. Or the parrot. Mom would have shoved an orange in your hand by now. You find one lonely can of fruit. You eat it like a king. You thank the can out loud."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

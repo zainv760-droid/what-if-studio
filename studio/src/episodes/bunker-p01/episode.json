@@ -1,0 +1,20 @@
+{
+ "id": "BunkerP01",
+ "slug": "bunker-p01",
+ "part": 1,
+ "parts": 13,
+ "script": [
+  {
+   "beat": "part 1",
+   "text": "The sirens scream. You sprint down the stairs. You slam the steel door. Sealed. Day sixty. Your gums are bleeding. The light flickers. Sealed. Day one hundred seventy. Someone knocks. Knock. Knock. Knock. A voice says your name. Your hand shakes on the lock. Sealed. Nobody should be alive up there. No sun. No signal. No people. So who is knocking? And why do they sound like Mom? What if you had seven days to build a nuclear bunker in your basement? And then had to live inside for three hundred sixty- five days? Here are the rules. Rule one: you have seven days. Rule two: when the sirens sound, you seal the door. Officials say stay inside at least twenty- four hours. You're staying a year. Rule three: nothing gets in. Nobody gets out. Sounds like a fun project. Right? Let's build."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [
+  "TITLE LINE 1",
+  "TITLE LINE 2"
+ ],
+ "tail": 0.0
+}

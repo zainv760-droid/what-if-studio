@@ -1,0 +1,17 @@
+{
+ "id": "BunkerP10",
+ "slug": "bunker-p10",
+ "part": 10,
+ "parts": 13,
+ "script": [
+  {
+   "beat": "part 10",
+   "text": "Nine: the torch. You have until sunrise,\" Mr. Grant says. Then we cut.\" A hiss. Sparks fly under the door. A white- hot line crawls across the steel. Your heart pounds. The room fills with a burning smell. It will take hours,\" he says kindly. But I'm patient.\" You look for a plan. Any plan. You have a hand- crank radio. A mini fridge with no power. A banana flashlight. You are not ready for this. You drag the one chair in front of the door. You sit. Gary watches from the shelf. Sparks. Silence. Sparks. The line grows longer. Your eyes sting. Your hands tremble. Then the hissing stops. Real silence. Mr. Grant leans close to the pipe. His voice goes soft. I think you'll want to hear this. I brought someone who wants to say hello.\""
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

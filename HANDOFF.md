@@ -3,50 +3,60 @@
 > Every Claude: update this file and push after each finished step. The next session starts from "Next action".
 
 ## Current video
-- **Slug:** `wake` (parts `wake-p01` … `wake-p04`)
-- **Topic:** What if you (Jake, 25, bearded) woke up as a woman for one day? Six ways the day gets worse; the twist
-  (the Y chromosome in every cell) says it can't happen; it was a dream (pizza at midnight).
-- **Voice:** `inbox/wake-up-as-woman.mp3` (ElevenLabs Adam, owner-supplied, 2:17). Script: `inbox/wake-up-as-woman.txt`.
-- **Split:** `split_long.py wake ... --at "Two: the mirror" --at "Four: the pickle jar" --at "Six: the twist"`
-- **Total after pause tightening:** ~132 s.
+- **Slug:** `bunker` (parts `bunker-p01` … `bunker-p13`), 10:58 of voice
+- **Topic:** What if you had seven days to build a nuclear bunker in your basement, then had to live inside for 365
+  days? Build week (tape, snack wall, steel door), the sirens, water / CO2 / scurvy / isolation, then Mr. Grant at
+  the door with Mom and Lily, you open it, and he locks himself in with your food.
+- **Voice:** `inbox/bunker.mp3` (ElevenLabs, owner-supplied). Script: `inbox/bunker.txt`. Don't change words.
+- **Split:** one part per chapter: cold open+premise / One … Eleven / "Mr. Grant steps inside" (ending + CTA).
+- **Rendering:** the owner renders final parts on his PC. Here: shots + storyboard + sound, then push.
 
 ## Cast and look (keep identical in every part)
-- **Jake (man):** look `jake` in `studio/src/engine/rig.tsx` (short messy hair, beard, blue tee, grey joggers).
-- **Jake (woman):** look `jakeLong` — same clothes as `jake`, long hair, no beard (based on `pipLong`).
-- **Mike:** look `mo`. **Mom:** look `mom`. Bank: a phone/app UI, no person.
-- Sets: bedroom (wake, mirror, phone calls), kitchen (pickle jar, top shelf), schematic (vocal cords, Y chromosome).
-- No title card except in part 01 (title: WHAT IF YOU WOKE UP / AS A WOMAN?).
+- **You:** look `pip`. **Max (best friend):** `mo`. **Lily (little sister):** `sis`. **Mom:** `mom`.
+  **Mr. Grant (gray suit, clean shoes, teeth-only smile):** `suit`. **Gary:** a can of beans with a label face.
+- Sets: the basement bunker (new set `Basement`, the main location), stairwell (cold open sprint), kitchen/house
+  upstairs (Mom), schematic (facts: water barrels, CO2 ppm, vitamin C, Mars-500, 7-10 rule).
+- Props that recur: tape roll, the "LILY KEEP OUT" sign with a skull, snack wall of cans/rice, hand-crank radio,
+  banana flashlight, steel door with inside-only lock, ONE bed / ONE chair / ONE mug, water barrels, vent pipe +
+  little fan, day tally marks on the wall, baby monitor (hallway camera), Gary.
+- Title card only in part 01: WHAT IF YOU HAD 7 DAYS / TO BUILD A BUNKER?
 
 ## Parts status
 | part | voice | covers | shots written | storyboard ok | sound | mastered | who |
 |---|---|---|---|---|---|---|---|
-| wake-p01 | 30.7 s | intro, "One: the voice" | done | done | done | done | claude-zain |
-| wake-p02 | 29.6 s | "Two: the mirror", "Three: the bathroom", monthly bill | done | done | done | done | claude-zain |
-| wake-p03 | 31.7 s | "Four: the pickle jar", "Five: the phone calls" | done | done | done | done | claude-zain |
-| wake-p04 | 39.8 s | "Six: the twist", dream ending, CTA | done | done | done | done | claude-zain |
+| bunker-p01 | 54.5 s | cold open (sirens, day 60, day 170 knock), premise, rules | todo | todo | todo | pc | |
+| bunker-p02 | 49.7 s | One: the secret room | todo | todo | todo | pc | |
+| bunker-p03 | 48.6 s | Two: the snack wall | todo | todo | todo | pc | |
+| bunker-p04 | 48.6 s | Three: the one-person door (sirens, you close the door) | todo | todo | todo | pc | |
+| bunker-p05 | 51.2 s | Four: the thirsty week (water) | todo | todo | todo | pc | |
+| bunker-p06 | 48.5 s | Five: the stuffy air (CO2) | todo | todo | todo | pc | |
+| bunker-p07 | 50.4 s | Six: the sore gums (scurvy) | todo | todo | todo | pc | |
+| bunker-p08 | 49.9 s | Seven: the long quiet (Gary, Mars-500) | todo | todo | todo | pc | |
+| bunker-p09 | 49.8 s | Eight: the tap (Mr. Grant on the monitor) | todo | todo | todo | pc | |
+| bunker-p10 | 45.9 s | Nine: the torch | todo | todo | todo | pc | |
+| bunker-p11 | 49.3 s | Ten: Mom's voice (7-10 rule) | todo | todo | todo | pc | |
+| bunker-p12 | 52.1 s | Eleven: the choice (door opens) | todo | todo | todo | pc | |
+| bunker-p13 | 52.7 s | Grant locks himself in, CTA | todo | todo | todo | pc | |
 
-Status words: `todo` · `doing` · `done`
+Status words: `todo` · `doing` · `done` · `pc` (= owner renders on his PC)
 
 ## Next action
-`wake` is DONE: all 4 parts mastered and joined -> `studio/out/wake/wake-full.mp4` (2:12.6), delivered to the owner.
-Next video: start a new slug (put the voice + script in `inbox/`, split_long.py, then part 01).
-Rendering is done on the owner's PC from now on (see CLAUDE.md). Old tip, only if asked to render here: a full-part render takes >10 min and background jobs are killed between turns. Render in
-chunks: `npx remotion render src/index.ts <Id> out/chunks/a.mp4 --frames=0-319 --muted` (about 4.5 min per 320
-frames), then audio `--codec=wav`, ffmpeg concat + mux into `out/<slug>/<slug>-raw.mp4`, then `master.py <slug> --skip-render`.
-Sound tip (learned on p02): the voice is dense, pauses are ~0.3 s. Put hits on `s:` cues inside pauses (read
-`words.json`), keep few events, and keep `sfx_lu` around -9 (sfx.py levels the whole stem, so a sparse stem gets loud).
-Reusable from `wake-p02/shots.tsx` (export them if needed): `Mirror`, `Sheet`, `Stamp`, `Mono`, `Lines`, `Body` (schematic outline), `TableLight`.
-From `wake-p01/shots.tsx` (exported): `SIT`, `sitBase`, `STAND`, `Morning`, `Waves`, `Sparkle`, `ChapterCard`, `headOf`, `shk`, `PINK`.
-Trap: a `Hero` pose needs a full pose — wrap partial poses with `poseAt(t, [{ f: 0, p }])` (see `full()` in p02).
-Kitchen set (pickle jar, top shelf) for p03: `Kitchen`, `KITCHEN`, `stand(KITCHEN, u, 0.4)`, `KitchenIsland`.
+1. Build the `Basement` set in `studio/src/engine/sets/basement.tsx` (export from engine index), modelled on
+   `bedroom.tsx`: concrete walls, a staircase coming down on the left, the steel door, one bare bulb + lamp light.
+   Props as listed above (some per state: empty / taped / furnished / stocked / lived-in with tally marks).
+2. Then bunker-p01 shots (shot list + edit in `bunker-p01/episode.json`, plan.py, shots.tsx, index.tsx, register).
+Sound tip: hits on `s:` cues inside pauses (read `words.json`), few events, `sfx_lu` around -9.
+Kitchen set: `Kitchen`, `KITCHEN`, `stand(KITCHEN, u, 0.4)`. Stairwell set exists (`sets/stairwell.tsx`).
+Trap: a `Hero` pose needs a full pose — wrap partial poses with `poseAt(t, [{ f: 0, p }])`.
 
-## Fact notes (script is the owner's, voice already recorded — don't change words)
-- Shorter, thinner vocal folds in women → higher pitch: correct.
-- Fat stored more on hips/thighs (gynoid) in women: correct.
-- Upper-body strength: women average roughly 50–60% of men's: "roughly half" is fair.
-- Height: average gap about 5 in (US) / ~12 cm globally: "about four inches" is a slight understatement, fine.
-- "Every one of your trillions of cells carries a Y chromosome": nearly — red blood cells have no nucleus, and some
-  blood cells lose the Y with age. Fine for the video; don't put "100%" on screen.
+## Fact notes (bunker; checked 2026-11-28, script is the owner's, voice already recorded)
+- 1 gallon of water per person per day (Ready.gov): correct. 365 gal / 55 = 6.6 barrels ("almost seven"): correct.
+  55 gal of water = ~459 lb + barrel: "about 480" fine.
+- Stay inside at least 24 hours after a nuclear detonation (Ready.gov): correct.
+- CO2: OSHA PEL 5,000 ppm (8-h TWA); NIOSH IDLH 40,000 ppm: correct.
+- Scurvy below ~10 mg/day vitamin C for weeks (NIH ODS): correct.
+- Mars-500: 6 men, 520 days; 4 of 6 had sleep/activity problems (Basner et al., PNAS 2013): correct.
+- 7-10 rule of fallout decay: 7 h → 1/10, ~2 days → 1/100, ~2 weeks → 1/1000: correct.
 
 ## Finished videos
 | slug | length | notes |
@@ -66,3 +76,4 @@ Kitchen set (pickle jar, top shelf) for p03: `Kitchen`, `KITCHEN`, `stand(KITCHE
 - 2026-11-27 — p02 mastered. p03: sound done. Next: master p03, then p04 shots.
 - 2026-11-28 — p04: 26 shots + storyboard. Next: p04 sound, master p03/p04, concat.
 - 2026-11-28 — all parts mastered (chunked renders), joined: wake-full.mp4 delivered.
+- 2026-11-28 — [claude-zain] `bunker` voice split into 13 parts (one per chapter), voice.py offline. Next: Basement set, p01.

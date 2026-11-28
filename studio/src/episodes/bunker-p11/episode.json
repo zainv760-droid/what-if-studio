@@ -1,0 +1,17 @@
+{
+ "id": "BunkerP11",
+ "slug": "bunker-p11",
+ "part": 11,
+ "parts": 13,
+ "script": [
+  {
+   "beat": "part 11",
+   "text": "Ten: Mom's voice. A crackle in the pipe. Then a voice you know. Honey? It's Mom.\" Your knees buckle. You've dreamed of this voice for months. Lily and I were at the school shelter. Mr. Grant brought us here.\" Lily's voice, tiny. I'm cold.\" Mom's voice cracks. We miss you so much.\" You press your forehead against the steel. Mr. Grant returns. Open up. They'll be fed. I promise.\" You do the math. One gallon a day. Three people. Your water lasts a third as long. Then you remember day seven. You closed the door. You chose the bunker. Radiation fades fast,\" Mr. Grant says. Seven hours, ten times weaker. Two days, a hundred times weaker. Two weeks, a thousand times weaker.\" That's real. The scary part? He's telling the truth."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

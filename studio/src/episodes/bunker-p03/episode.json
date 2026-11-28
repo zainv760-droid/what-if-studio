@@ -1,0 +1,17 @@
+{
+ "id": "BunkerP03",
+ "slug": "bunker-p03",
+ "part": 3,
+ "parts": 13,
+ "script": [
+  {
+   "beat": "part 3",
+   "text": "Two: the snack wall. Day three. You buy so much food, the cashier asks if you're opening a store. Rice. Beans. Pasta. Peanut butter. A mountain of canned corn. A bag of rice taller than Lily. She tries to wrestle it. The rice wins. You stack it all into one wall. Floor to ceiling. Sealed. Day four. You find a hand- crank radio. You spin the handle. Static. You spin faster. Static. You spin harder. More static. Max says, Maybe it's broken.\" You say, Maybe the world is just quiet.\" Then you buy a flashlight. Then another. Then a flashlight shaped like a banana. Mom finds the receipt. Why?\" she asks. Safety,\" you say. Banana safety.\" She shakes her head. But she's smiling. You're really doing this. And it's working."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

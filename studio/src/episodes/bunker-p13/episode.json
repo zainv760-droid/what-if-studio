@@ -1,0 +1,17 @@
+{
+ "id": "BunkerP13",
+ "slug": "bunker-p13",
+ "part": 13,
+ "parts": 13,
+ "script": [
+  {
+   "beat": "part 13",
+   "text": "Mr. Grant steps inside. His men follow. They tear open the rice. They stack the cans onto carts. Mom pulls Lily close. You can't,\" you say. Of course I can,\" he says gently. You opened the door.\" Your stomach drops. You didn't just open a door. You opened everything. Lily squeezes your hand. She looks sorry. Mom looks angry. Not at you. At him. He picks up Gary. He studies the label. He sets him down. Cute,\" he says. He walks to the steel door. He pulls it shut. Click. The lock works from the inside only. And he's on the inside. Mr. Grant smiles. Sealed.\" So tell me in the comments. Would you have opened the door? Or stayed sealed? Tell me why. And subscribe, so you find out what happens next. Because the lock still works. And you're not holding the key anymore. So how long can this much food feed this many mouths?"
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 1.0
+}
