@@ -1,0 +1,563 @@
+{
+ "slug": "bunker-p02",
+ "title": "",
+ "fps": 30,
+ "total": 1466,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 58,
+   "t0": 0,
+   "t1": 58,
+   "line": "One: the secret room."
+  },
+  {
+   "shot": "S2",
+   "a": 58,
+   "b": 123,
+   "t0": 0,
+   "t1": 65,
+   "line": "Day one. You clear the basement."
+  },
+  {
+   "shot": "S3",
+   "a": 123,
+   "b": 147,
+   "t0": 0,
+   "t1": 24,
+   "line": "Old boxes."
+  },
+  {
+   "shot": "S4",
+   "a": 147,
+   "b": 185,
+   "t0": 0,
+   "t1": 38,
+   "line": "A broken bike."
+  },
+  {
+   "shot": "S5",
+   "a": 185,
+   "b": 229,
+   "t0": 0,
+   "t1": 44,
+   "line": "Mom's ugly lamp."
+  },
+  {
+   "shot": "S6",
+   "a": 229,
+   "b": 278,
+   "t0": 0,
+   "t1": 49,
+   "line": "You tape the cracks in the wall."
+  },
+  {
+   "shot": "S7",
+   "a": 278,
+   "b": 301,
+   "t0": 0,
+   "t1": 23,
+   "line": "Sealed."
+  },
+  {
+   "shot": "S8",
+   "a": 301,
+   "b": 344,
+   "t0": 0,
+   "t1": 43,
+   "line": "You tape the tiny window."
+  },
+  {
+   "shot": "S9",
+   "a": 344,
+   "b": 366,
+   "t0": 0,
+   "t1": 22,
+   "line": "Sealed."
+  },
+  {
+   "shot": "S10",
+   "a": 366,
+   "b": 410,
+   "t0": 0,
+   "t1": 44,
+   "line": "You tape the big window."
+  },
+  {
+   "shot": "S11",
+   "a": 410,
+   "b": 433,
+   "t0": 0,
+   "t1": 23,
+   "line": "Sealed."
+  },
+  {
+   "shot": "S12",
+   "a": 433,
+   "b": 467,
+   "t0": 0,
+   "t1": 34,
+   "line": "Max walks in."
+  },
+  {
+   "shot": "S13",
+   "a": 467,
+   "b": 526,
+   "t0": 0,
+   "t1": 59,
+   "line": "That's a lot of tape,\" he says."
+  },
+  {
+   "shot": "S14",
+   "a": 526,
+   "b": 576,
+   "t0": 0,
+   "t1": 50,
+   "line": "Tape is life,\" you say."
+  },
+  {
+   "shot": "S15",
+   "a": 576,
+   "b": 628,
+   "t0": 0,
+   "t1": 52,
+   "line": "You tape his sleeve to the wall."
+  },
+  {
+   "shot": "S16",
+   "a": 628,
+   "b": 651,
+   "t0": 0,
+   "t1": 23,
+   "line": "Sealed."
+  },
+  {
+   "shot": "S17",
+   "a": 651,
+   "b": 696,
+   "t0": 0,
+   "t1": 45,
+   "line": "He is not amused."
+  },
+  {
+   "shot": "S18",
+   "a": 696,
+   "b": 741,
+   "t0": 0,
+   "t1": 45,
+   "line": "Mom asks what you're doing."
+  },
+  {
+   "shot": "S19",
+   "a": 741,
+   "b": 790,
+   "t0": 0,
+   "t1": 49,
+   "line": "Science project,\" you say."
+  },
+  {
+   "shot": "S20",
+   "a": 790,
+   "b": 839,
+   "t0": 0,
+   "t1": 49,
+   "line": "Of course,\" she says."
+  },
+  {
+   "shot": "S21",
+   "a": 839,
+   "b": 898,
+   "t0": 0,
+   "t1": 59,
+   "line": "Your little sister Lily peeks in."
+  },
+  {
+   "shot": "S22",
+   "a": 898,
+   "b": 971,
+   "t0": 0,
+   "t1": 73,
+   "line": "You hang a sign: Lily, keep out.\""
+  },
+  {
+   "shot": "S23",
+   "a": 971,
+   "b": 1016,
+   "t0": 0,
+   "t1": 45,
+   "line": "She draws a skull on it."
+  },
+  {
+   "shot": "S24",
+   "a": 1016,
+   "b": 1081,
+   "t0": 0,
+   "t1": 65,
+   "line": "Day two. You drag in a couch."
+  },
+  {
+   "shot": "S25",
+   "a": 1081,
+   "b": 1102,
+   "t0": 0,
+   "t1": 21,
+   "line": "A rug."
+  },
+  {
+   "shot": "S26",
+   "a": 1102,
+   "b": 1153,
+   "t0": 0,
+   "t1": 51,
+   "line": "A mini fridge with no power."
+  },
+  {
+   "shot": "S27",
+   "a": 1153,
+   "b": 1208,
+   "t0": 0,
+   "t1": 55,
+   "line": "You invent a secret password."
+  },
+  {
+   "shot": "S28",
+   "a": 1208,
+   "b": 1265,
+   "t0": 0,
+   "t1": 57,
+   "line": "Lily guesses it in one try."
+  },
+  {
+   "shot": "S29",
+   "a": 1265,
+   "b": 1303,
+   "t0": 0,
+   "t1": 38,
+   "line": "It's password.\""
+  },
+  {
+   "shot": "S30",
+   "a": 1303,
+   "b": 1377,
+   "t0": 0,
+   "t1": 74,
+   "line": "Still, it's the best clubhouse ever."
+  },
+  {
+   "shot": "S31",
+   "a": 1377,
+   "b": 1400,
+   "t0": 0,
+   "t1": 23,
+   "line": "Sealed."
+  },
+  {
+   "shot": "S32",
+   "a": 1400,
+   "b": 1466,
+   "t0": 0,
+   "t1": 66,
+   "line": "And nobody else is allowed in."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "key": 29,
+   "len": 58,
+   "first": 0,
+   "line": "One: the secret room.",
+   "note": "1 / THE SECRET ROOM"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "key": 32,
+   "len": 65,
+   "first": 58,
+   "line": "Day one. You clear the basement.",
+   "note": "DAY 1: you push boxes in the cluttered basement"
+  },
+  {
+   "id": "S3",
+   "size": "medium",
+   "key": 12,
+   "len": 24,
+   "first": 123,
+   "line": "Old boxes.",
+   "note": "you carry an old box"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 19,
+   "len": 38,
+   "first": 147,
+   "line": "A broken bike.",
+   "note": "you toss the broken bike"
+  },
+  {
+   "id": "S5",
+   "size": "close-up",
+   "key": 22,
+   "len": 44,
+   "first": 185,
+   "line": "Mom's ugly lamp.",
+   "note": "you hold Mom's ugly lamp at arm's length"
+  },
+  {
+   "id": "S6",
+   "size": "close-up",
+   "key": 24,
+   "len": 49,
+   "first": 229,
+   "line": "You tape the cracks in the wall.",
+   "note": "you tape the crack in the wall"
+  },
+  {
+   "id": "S7",
+   "size": "close-up",
+   "key": 11,
+   "len": 23,
+   "first": 278,
+   "line": "Sealed.",
+   "note": "taped crack: SEALED"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "key": 21,
+   "len": 43,
+   "first": 301,
+   "line": "You tape the tiny window.",
+   "note": "you tape the tiny window"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "key": 11,
+   "len": 22,
+   "first": 344,
+   "line": "Sealed.",
+   "note": "tiny window: SEALED"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 22,
+   "len": 44,
+   "first": 366,
+   "line": "You tape the big window.",
+   "note": "you tape the big window on tiptoe"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "key": 11,
+   "len": 23,
+   "first": 410,
+   "line": "Sealed.",
+   "note": "big window: SEALED"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 17,
+   "len": 34,
+   "first": 433,
+   "line": "Max walks in.",
+   "note": "Max walks in through the door"
+  },
+  {
+   "id": "S13",
+   "size": "two-shot",
+   "key": 29,
+   "len": 59,
+   "first": 467,
+   "line": "That's a lot of tape,\" he says.",
+   "note": "Max: that's a lot of tape"
+  },
+  {
+   "id": "S14",
+   "size": "close-up",
+   "key": 25,
+   "len": 50,
+   "first": 526,
+   "line": "Tape is life,\" you say.",
+   "note": "you hold the tape like a trophy: TAPE IS LIFE"
+  },
+  {
+   "id": "S15",
+   "size": "two-shot",
+   "key": 26,
+   "len": 52,
+   "first": 576,
+   "line": "You tape his sleeve to the wall.",
+   "note": "you tape Max's sleeve to the wall"
+  },
+  {
+   "id": "S16",
+   "size": "close-up",
+   "key": 11,
+   "len": 23,
+   "first": 628,
+   "line": "Sealed.",
+   "note": "Max's taped sleeve: SEALED"
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "key": 22,
+   "len": 45,
+   "first": 651,
+   "line": "He is not amused.",
+   "note": "Max, not amused"
+  },
+  {
+   "id": "S18",
+   "size": "medium",
+   "key": 22,
+   "len": 45,
+   "first": 696,
+   "line": "Mom asks what you're doing.",
+   "note": "Mom in the doorway: what are you doing?"
+  },
+  {
+   "id": "S19",
+   "size": "close-up",
+   "key": 24,
+   "len": 49,
+   "first": 741,
+   "line": "Science project,\" you say.",
+   "note": "you, innocent smile, tape behind your back: SCIENCE PROJECT"
+  },
+  {
+   "id": "S20",
+   "size": "close-up",
+   "key": 24,
+   "len": 49,
+   "first": 790,
+   "line": "Of course,\" she says.",
+   "note": "Mom, flat: of course"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 29,
+   "len": 59,
+   "first": 839,
+   "line": "Your little sister Lily peeks in.",
+   "note": "Lily peeks in at the door"
+  },
+  {
+   "id": "S22",
+   "size": "medium",
+   "key": 36,
+   "len": 73,
+   "first": 898,
+   "line": "You hang a sign: Lily, keep out.\"",
+   "note": "you hang the sign: LILY KEEP OUT"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "key": 22,
+   "len": 45,
+   "first": 971,
+   "line": "She draws a skull on it.",
+   "note": "the sign: Lily draws a skull on it"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 32,
+   "len": 65,
+   "first": 1016,
+   "line": "Day two. You drag in a couch.",
+   "note": "DAY 2: you drag in a couch"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 10,
+   "len": 21,
+   "first": 1081,
+   "line": "A rug.",
+   "note": "a rug unrolls"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 25,
+   "len": 51,
+   "first": 1102,
+   "line": "A mini fridge with no power.",
+   "note": "a mini fridge, unplugged: NO POWER"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "key": 27,
+   "len": 55,
+   "first": 1153,
+   "line": "You invent a secret password.",
+   "note": "you hide a note: SECRET PASSWORD"
+  },
+  {
+   "id": "S28",
+   "size": "medium",
+   "key": 28,
+   "len": 57,
+   "first": 1208,
+   "line": "Lily guesses it in one try.",
+   "note": "Lily at the door, smug: one try"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 19,
+   "len": 38,
+   "first": 1265,
+   "line": "It's password.\"",
+   "note": "the note: PASSWORD = password"
+  },
+  {
+   "id": "S30",
+   "size": "wide",
+   "key": 37,
+   "len": 74,
+   "first": 1303,
+   "line": "Still, it's the best clubhouse ever.",
+   "note": "the clubhouse: you and Max on the couch: BEST CLUBHOUSE EVER"
+  },
+  {
+   "id": "S31",
+   "size": "close-up",
+   "key": 11,
+   "len": 23,
+   "first": 1377,
+   "line": "Sealed.",
+   "note": "the clubhouse door shuts: SEALED"
+  },
+  {
+   "id": "S32",
+   "size": "medium",
+   "key": 33,
+   "len": 66,
+   "first": 1400,
+   "line": "And nobody else is allowed in.",
+   "note": "you at the door, arms crossed: nobody else allowed"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "bunker-p02/voice.wav",
+  "sfx": "bunker-p02/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.3785,
+  "music": "bunker-p02/music.wav",
+  "musicVol": 0.1079
+ }
+}

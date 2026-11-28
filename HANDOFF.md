@@ -25,7 +25,7 @@
 | part | voice | covers | shots written | storyboard ok | sound | mastered | who |
 |---|---|---|---|---|---|---|---|
 | bunker-p01 | 54.5 s | cold open (sirens, day 60, day 170 knock), premise, rules | done | done | done | pc | claude-zain |
-| bunker-p02 | 49.7 s | One: the secret room | todo | todo | todo | pc | |
+| bunker-p02 | 49.7 s | One: the secret room | done | done | done | pc | claude-zain |
 | bunker-p03 | 48.6 s | Two: the snack wall | todo | todo | todo | pc | |
 | bunker-p04 | 51.2 s | Three: the one-person door (sirens, you close the door) | todo | todo | todo | pc | |
 | bunker-p05 | 48.5 s | Four: the thirsty week (water) | todo | todo | todo | pc | |
@@ -45,10 +45,12 @@ Basement set done (`sets/basement.tsx`: `Basement` with a `stage` object, `BASEM
 `Gary`, `Barrel`, `TapeRoll`, `BananaLight`, `CrankRadio`, `Mug`, `SteelDoorFace`, `Tally`). p01 done (27 shots,
 storyboard, sound). Shared bunker helpers are exported from `bunker-p01/shots.tsx`: `YOU`, `MOM`, `RED`, `STAGE`
 (day1 / club / stocked / sealed / lived), `SPOT`, `standAt`, `WheelShot` (the SEALED wheel + stamp), `DayCard`.
-Now: bunker-p02 ("One: the secret room", 49.7 s): shot list + edit in `bunker-p02/episode.json` (cues `s:<sec>`
-from `bunker-p02/words.json`), plan.py, shots.tsx, index.tsx, register in `src/episodes/index.ts`, stills+board,
-sound (same clip set as p01; `sfx_lu` -11 works better for this voice). Cast for p02: YOU=pip, Max=`mo`, Mom=`mom`,
-Lily=`sis`. Stages: day1 -> tape 1..3 -> club (couch, sign).
+p02 done too (32 shots; it has a reusable `Room` shot wrapper: set + camera + people + SEALED stamp; copy it).
+Now: bunker-p03 ("Two: the snack wall", 48.6 s): shot list + edit in `bunker-p03/episode.json` (cues `s:<sec>`
+from `bunker-p03/words.json`), plan.py, shots.tsx, index.tsx, register in `src/episodes/index.ts`, stills+board,
+sound (library clips as in p01/p02; `sfx_lu` -11). Cast: YOU=pip, Max=`mo`, Mom=`mom`, Lily=`sis` (kid scale:
+`stand(BASEMENT, u, w, 0.45)`). Stage: club + snacks 0->1 (day 3), radio + banana flashlight props (day 4).
+Clunk for "Sealed": `switch_off` 0.15 in the pause before the word.
 No siren clip in the library: p01 uses `drone_hit` for the sirens. If the owner adds a siren sfx on his PC, put it at s:0.0.
 Sound tip: hits on `s:` cues inside pauses (read `words.json`), few events, `sfx_lu` around -9.
 Kitchen set: `Kitchen`, `KITCHEN`, `stand(KITCHEN, u, 0.4)`. Stairwell set exists (`sets/stairwell.tsx`).
@@ -83,3 +85,4 @@ Trap: a `Hero` pose needs a full pose — wrap partial poses with `poseAt(t, [{ 
 - 2026-11-28 — all parts mastered (chunked renders), joined: wake-full.mp4 delivered.
 - 2026-11-28 — [claude-zain] `bunker` voice split into 13 parts (one per chapter), voice.py offline. Next: Basement set, p01.
 - 2026-11-28 — [claude-zain] Basement set + bunker-p01 shots/storyboard/sound done. Next: p02.
+- 2026-11-28 — [claude-zain] bunker-p02 shots/storyboard/sound done. Next: p03.

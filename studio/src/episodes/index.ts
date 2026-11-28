@@ -7,5 +7,6 @@ import { wakeP02 } from './wake-p02';
 import { wakeP03 } from './wake-p03';
 import { wakeP04 } from './wake-p04';
 import { bunkerP01 } from './bunker-p01';
+import { bunkerP02 } from './bunker-p02';
 
-export const EPISODES = [rewind, copyPaste, girlForADay, wakeP01, wakeP02, wakeP03, wakeP04, bunkerP01];
+export const EPISODES = [rewind, copyPaste, girlForADay, wakeP01, wakeP02, wakeP03, wakeP04, bunkerP01, bunkerP02];

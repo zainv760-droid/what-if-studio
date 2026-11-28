@@ -1,17 +1,557 @@
 {
- "id": "BunkerP02",
- "slug": "bunker-p02",
- "part": 2,
- "parts": 13,
- "script": [
-  {
-   "beat": "part 2",
-   "text": "One: the secret room. Day one. You clear the basement. Old boxes. A broken bike. Mom's ugly lamp. You tape the cracks in the wall. Sealed. You tape the tiny window. Sealed. You tape the big window. Sealed. Max walks in. That's a lot of tape,\" he says. Tape is life,\" you say. You tape his sleeve to the wall. Sealed. He is not amused. Mom asks what you're doing. Science project,\" you say. Of course,\" she says. Your little sister Lily peeks in. You hang a sign: Lily, keep out.\" She draws a skull on it. Day two. You drag in a couch. A rug. A mini fridge with no power. You invent a secret password. Lily guesses it in one try. It's password.\" Still, it's the best clubhouse ever. Sealed. And nobody else is allowed in."
+  "id": "BunkerP02",
+  "slug": "bunker-p02",
+  "part": 2,
+  "parts": 13,
+  "script": [
+    {
+      "beat": "part 2",
+      "text": "One: the secret room. Day one. You clear the basement. Old boxes. A broken bike. Mom's ugly lamp. You tape the cracks in the wall. Sealed. You tape the tiny window. Sealed. You tape the big window. Sealed. Max walks in. That's a lot of tape,\" he says. Tape is life,\" you say. You tape his sleeve to the wall. Sealed. He is not amused. Mom asks what you're doing. Science project,\" you say. Of course,\" she says. Your little sister Lily peeks in. You hang a sign: Lily, keep out.\" She draws a skull on it. Day two. You drag in a couch. A rug. A mini fridge with no power. You invent a secret password. Lily guesses it in one try. It's password.\" Still, it's the best clubhouse ever. Sealed. And nobody else is allowed in."
+    }
+  ],
+  "voice": {
+    "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+  },
+  "title": [],
+  "tail": 0.4,
+  "shots": [
+    {
+      "id": "S1",
+      "size": "chapter card",
+      "set": "",
+      "note": "1 / THE SECRET ROOM"
+    },
+    {
+      "id": "S2",
+      "size": "wide",
+      "set": "",
+      "note": "DAY 1: you push boxes in the cluttered basement"
+    },
+    {
+      "id": "S3",
+      "size": "medium",
+      "set": "",
+      "note": "you carry an old box"
+    },
+    {
+      "id": "S4",
+      "size": "medium",
+      "set": "",
+      "note": "you toss the broken bike"
+    },
+    {
+      "id": "S5",
+      "size": "close-up",
+      "set": "",
+      "note": "you hold Mom's ugly lamp at arm's length"
+    },
+    {
+      "id": "S6",
+      "size": "close-up",
+      "set": "",
+      "note": "you tape the crack in the wall"
+    },
+    {
+      "id": "S7",
+      "size": "close-up",
+      "set": "",
+      "note": "taped crack: SEALED"
+    },
+    {
+      "id": "S8",
+      "size": "close-up",
+      "set": "",
+      "note": "you tape the tiny window"
+    },
+    {
+      "id": "S9",
+      "size": "close-up",
+      "set": "",
+      "note": "tiny window: SEALED"
+    },
+    {
+      "id": "S10",
+      "size": "medium",
+      "set": "",
+      "note": "you tape the big window on tiptoe"
+    },
+    {
+      "id": "S11",
+      "size": "close-up",
+      "set": "",
+      "note": "big window: SEALED"
+    },
+    {
+      "id": "S12",
+      "size": "wide",
+      "set": "",
+      "note": "Max walks in through the door"
+    },
+    {
+      "id": "S13",
+      "size": "two-shot",
+      "set": "",
+      "note": "Max: that's a lot of tape"
+    },
+    {
+      "id": "S14",
+      "size": "close-up",
+      "set": "",
+      "note": "you hold the tape like a trophy: TAPE IS LIFE"
+    },
+    {
+      "id": "S15",
+      "size": "two-shot",
+      "set": "",
+      "note": "you tape Max's sleeve to the wall"
+    },
+    {
+      "id": "S16",
+      "size": "close-up",
+      "set": "",
+      "note": "Max's taped sleeve: SEALED"
+    },
+    {
+      "id": "S17",
+      "size": "close-up",
+      "set": "",
+      "note": "Max, not amused"
+    },
+    {
+      "id": "S18",
+      "size": "medium",
+      "set": "",
+      "note": "Mom in the doorway: what are you doing?"
+    },
+    {
+      "id": "S19",
+      "size": "close-up",
+      "set": "",
+      "note": "you, innocent smile, tape behind your back: SCIENCE PROJECT"
+    },
+    {
+      "id": "S20",
+      "size": "close-up",
+      "set": "",
+      "note": "Mom, flat: of course"
+    },
+    {
+      "id": "S21",
+      "size": "medium",
+      "set": "",
+      "note": "Lily peeks in at the door"
+    },
+    {
+      "id": "S22",
+      "size": "medium",
+      "set": "",
+      "note": "you hang the sign: LILY KEEP OUT"
+    },
+    {
+      "id": "S23",
+      "size": "insert",
+      "set": "",
+      "note": "the sign: Lily draws a skull on it"
+    },
+    {
+      "id": "S24",
+      "size": "wide",
+      "set": "",
+      "note": "DAY 2: you drag in a couch"
+    },
+    {
+      "id": "S25",
+      "size": "insert",
+      "set": "",
+      "note": "a rug unrolls"
+    },
+    {
+      "id": "S26",
+      "size": "insert",
+      "set": "",
+      "note": "a mini fridge, unplugged: NO POWER"
+    },
+    {
+      "id": "S27",
+      "size": "insert",
+      "set": "",
+      "note": "you hide a note: SECRET PASSWORD"
+    },
+    {
+      "id": "S28",
+      "size": "medium",
+      "set": "",
+      "note": "Lily at the door, smug: one try"
+    },
+    {
+      "id": "S29",
+      "size": "insert",
+      "set": "",
+      "note": "the note: PASSWORD = password"
+    },
+    {
+      "id": "S30",
+      "size": "wide",
+      "set": "",
+      "note": "the clubhouse: you and Max on the couch: BEST CLUBHOUSE EVER"
+    },
+    {
+      "id": "S31",
+      "size": "close-up",
+      "set": "",
+      "note": "the clubhouse door shuts: SEALED"
+    },
+    {
+      "id": "S32",
+      "size": "medium",
+      "set": "",
+      "note": "you at the door, arms crossed: nobody else allowed"
+    }
+  ],
+  "edit": [
+    {
+      "shot": "S1",
+      "at": "s:0.0"
+    },
+    {
+      "shot": "S2",
+      "at": "s:1.95"
+    },
+    {
+      "shot": "S3",
+      "at": "s:4.1"
+    },
+    {
+      "shot": "S4",
+      "at": "s:4.9"
+    },
+    {
+      "shot": "S5",
+      "at": "s:6.17"
+    },
+    {
+      "shot": "S6",
+      "at": "s:7.62"
+    },
+    {
+      "shot": "S7",
+      "at": "s:9.25"
+    },
+    {
+      "shot": "S8",
+      "at": "s:10.03"
+    },
+    {
+      "shot": "S9",
+      "at": "s:11.48"
+    },
+    {
+      "shot": "S10",
+      "at": "s:12.2"
+    },
+    {
+      "shot": "S11",
+      "at": "s:13.65"
+    },
+    {
+      "shot": "S12",
+      "at": "s:14.43"
+    },
+    {
+      "shot": "S13",
+      "at": "s:15.56"
+    },
+    {
+      "shot": "S14",
+      "at": "s:17.55"
+    },
+    {
+      "shot": "S15",
+      "at": "s:19.19"
+    },
+    {
+      "shot": "S16",
+      "at": "s:20.93"
+    },
+    {
+      "shot": "S17",
+      "at": "s:21.71"
+    },
+    {
+      "shot": "S18",
+      "at": "s:23.2"
+    },
+    {
+      "shot": "S19",
+      "at": "s:24.7"
+    },
+    {
+      "shot": "S20",
+      "at": "s:26.33"
+    },
+    {
+      "shot": "S21",
+      "at": "s:27.98"
+    },
+    {
+      "shot": "S22",
+      "at": "s:29.92"
+    },
+    {
+      "shot": "S23",
+      "at": "s:32.36"
+    },
+    {
+      "shot": "S24",
+      "at": "s:33.85"
+    },
+    {
+      "shot": "S25",
+      "at": "s:36.03"
+    },
+    {
+      "shot": "S26",
+      "at": "s:36.72"
+    },
+    {
+      "shot": "S27",
+      "at": "s:38.42"
+    },
+    {
+      "shot": "S28",
+      "at": "s:40.25"
+    },
+    {
+      "shot": "S29",
+      "at": "s:42.16"
+    },
+    {
+      "shot": "S30",
+      "at": "s:43.44"
+    },
+    {
+      "shot": "S31",
+      "at": "s:45.9"
+    },
+    {
+      "shot": "S32",
+      "at": "s:46.68"
+    }
+  ],
+  "cast": [
+    "pip",
+    "mo",
+    "mom",
+    "sis"
+  ],
+  "fx": [],
+  "sound": {
+    "clips": {
+      "ding": [
+        "a correct answer ding, bright bell chime",
+        0.8
+      ],
+      "paper_land": [
+        "a thick stack of paper sheets dropped flat on a wooden desk, a soft slap and rustle",
+        0.7
+      ],
+      "select_draw": [
+        "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+        0.6
+      ],
+      "sparkle": [
+        "a short bright magical sparkle twinkle, cartoon",
+        0.8
+      ],
+      "buzzer": [
+        "a game show wrong answer buzzer, short",
+        0.8
+      ],
+      "music": [
+        "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+        17.0
+      ],
+      "point_chime": [
+        "a short bright soft arcade point-gain chime, two rising notes",
+        0.5
+      ],
+      "step": [
+        "a single sneaker footstep on a wooden stair, close",
+        0.5
+      ],
+      "pop": [
+        "a cartoon speech bubble pop, short and bright",
+        0.5
+      ],
+      "fall_whoosh": [
+        "a small object falling fast through the air, short soft whoosh",
+        0.6
+      ],
+      "copy_click": [
+        "a crisp satisfying computer copy click with a tiny soft digital chime, short",
+        0.5
+      ],
+      "switch_off": [
+        "a heavy electrical breaker switching off with a dull clunk",
+        0.5
+      ],
+      "gulp": [
+        "a nervous cartoon gulp, short",
+        0.5
+      ],
+      "land": [
+        "a heavy body landing flat on a wooden floor, cartoon thud",
+        0.6
+      ]
+    },
+    "events": [
+      [
+        "s:0.0",
+        "pop",
+        0.08
+      ],
+      [
+        "s:1.97",
+        "pop",
+        0.05
+      ],
+      [
+        "s:4.15",
+        "land",
+        0.05
+      ],
+      [
+        "s:5.1",
+        "fall_whoosh",
+        0.05
+      ],
+      [
+        "s:5.8",
+        "land",
+        0.06
+      ],
+      [
+        "s:7.42",
+        "buzzer",
+        0.015
+      ],
+      [
+        "s:9.18",
+        "switch_off",
+        0.15
+      ],
+      [
+        "s:11.42",
+        "switch_off",
+        0.15
+      ],
+      [
+        "s:13.6",
+        "switch_off",
+        0.15
+      ],
+      [
+        "s:14.4",
+        "step",
+        0.06
+      ],
+      [
+        "s:14.95",
+        "step",
+        0.05
+      ],
+      [
+        "s:17.55",
+        "sparkle",
+        0.05
+      ],
+      [
+        "s:20.88",
+        "switch_off",
+        0.15
+      ],
+      [
+        "s:23.2",
+        "step",
+        0.05
+      ],
+      [
+        "s:24.72",
+        "ding",
+        0.035
+      ],
+      [
+        "s:27.85",
+        "gulp",
+        0.06
+      ],
+      [
+        "s:30.85",
+        "paper_land",
+        0.05
+      ],
+      [
+        "s:32.4",
+        "select_draw",
+        0.04
+      ],
+      [
+        "s:33.9",
+        "pop",
+        0.05
+      ],
+      [
+        "s:35.75",
+        "land",
+        0.05
+      ],
+      [
+        "s:36.05",
+        "fall_whoosh",
+        0.05
+      ],
+      [
+        "s:38.0",
+        "buzzer",
+        0.015
+      ],
+      [
+        "s:38.45",
+        "copy_click",
+        0.04
+      ],
+      [
+        "s:40.3",
+        "point_chime",
+        0.04
+      ],
+      [
+        "s:43.2",
+        "pop",
+        0.04
+      ],
+      [
+        "s:43.45",
+        "sparkle",
+        0.05
+      ],
+      [
+        "s:45.88",
+        "switch_off",
+        0.15
+      ],
+      [
+        "s:48.4",
+        "pop",
+        0.05
+      ]
+    ],
+    "music": {
+      "clip": "music"
+    },
+    "levels": {
+      "sfx_lu": -11,
+      "music_lu": -14
+    }
   }
- ],
- "voice": {
-  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
- },
- "title": [],
- "tail": 0.0
 }
