@@ -1,0 +1,478 @@
+{
+ "slug": "bunker-p01",
+ "title": "WHAT IF YOU HAD 7 DAYS TO BUILD A BUNKER?",
+ "fps": 30,
+ "total": 1592,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 48,
+   "t0": 0,
+   "t1": 48,
+   "line": "The sirens scream."
+  },
+  {
+   "shot": "S2",
+   "a": 48,
+   "b": 98,
+   "t0": 0,
+   "t1": 50,
+   "line": "You sprint down the stairs."
+  },
+  {
+   "shot": "S3",
+   "a": 98,
+   "b": 146,
+   "t0": 0,
+   "t1": 48,
+   "line": "You slam the steel door."
+  },
+  {
+   "shot": "S4",
+   "a": 146,
+   "b": 172,
+   "t0": 0,
+   "t1": 26,
+   "line": "Sealed."
+  },
+  {
+   "shot": "S5",
+   "a": 172,
+   "b": 204,
+   "t0": 0,
+   "t1": 32,
+   "line": "Day sixty."
+  },
+  {
+   "shot": "S6",
+   "a": 204,
+   "b": 249,
+   "t0": 0,
+   "t1": 45,
+   "line": "Your gums are bleeding."
+  },
+  {
+   "shot": "S7",
+   "a": 249,
+   "b": 286,
+   "t0": 0,
+   "t1": 37,
+   "line": "The light flickers."
+  },
+  {
+   "shot": "S8",
+   "a": 286,
+   "b": 312,
+   "t0": 0,
+   "t1": 26,
+   "line": "Sealed."
+  },
+  {
+   "shot": "S9",
+   "a": 312,
+   "b": 362,
+   "t0": 0,
+   "t1": 50,
+   "line": "Day one hundred seventy."
+  },
+  {
+   "shot": "S10",
+   "a": 362,
+   "b": 447,
+   "t0": 0,
+   "t1": 85,
+   "line": "Someone knocks. Knock. Knock. Knock."
+  },
+  {
+   "shot": "S11",
+   "a": 447,
+   "b": 492,
+   "t0": 0,
+   "t1": 45,
+   "line": "A voice says your name."
+  },
+  {
+   "shot": "S12",
+   "a": 492,
+   "b": 544,
+   "t0": 0,
+   "t1": 52,
+   "line": "Your hand shakes on the lock."
+  },
+  {
+   "shot": "S13",
+   "a": 544,
+   "b": 570,
+   "t0": 0,
+   "t1": 26,
+   "line": "Sealed."
+  },
+  {
+   "shot": "S14",
+   "a": 570,
+   "b": 628,
+   "t0": 0,
+   "t1": 58,
+   "line": "Nobody should be alive up there."
+  },
+  {
+   "shot": "S15",
+   "a": 628,
+   "b": 712,
+   "t0": 0,
+   "t1": 84,
+   "line": "No sun. No signal. No people."
+  },
+  {
+   "shot": "S16",
+   "a": 712,
+   "b": 759,
+   "t0": 0,
+   "t1": 47,
+   "line": "So who is knocking?"
+  },
+  {
+   "shot": "S17",
+   "a": 759,
+   "b": 820,
+   "t0": 0,
+   "t1": 61,
+   "line": "And why do they sound like Mom?"
+  },
+  {
+   "shot": "S18",
+   "a": 820,
+   "b": 932,
+   "t0": 0,
+   "t1": 112,
+   "line": "What if you had seven days to build a nuclear bunker in your basement?"
+  },
+  {
+   "shot": "S19",
+   "a": 932,
+   "b": 1048,
+   "t0": 0,
+   "t1": 116,
+   "line": "And then had to live inside for three hundred sixty- five days?"
+  },
+  {
+   "shot": "S20",
+   "a": 1048,
+   "b": 1080,
+   "t0": 0,
+   "t1": 32,
+   "line": "Here are the rules."
+  },
+  {
+   "shot": "S21",
+   "a": 1080,
+   "b": 1152,
+   "t0": 0,
+   "t1": 72,
+   "line": "Rule one: you have seven days."
+  },
+  {
+   "shot": "S22",
+   "a": 1152,
+   "b": 1254,
+   "t0": 0,
+   "t1": 102,
+   "line": "Rule two: when the sirens sound, you seal the door."
+  },
+  {
+   "shot": "S23",
+   "a": 1254,
+   "b": 1344,
+   "t0": 0,
+   "t1": 90,
+   "line": "Officials say stay inside at least twenty- four hours."
+  },
+  {
+   "shot": "S24",
+   "a": 1344,
+   "b": 1392,
+   "t0": 0,
+   "t1": 48,
+   "line": "You're staying a year."
+  },
+  {
+   "shot": "S25",
+   "a": 1392,
+   "b": 1494,
+   "t0": 0,
+   "t1": 102,
+   "line": "Rule three: nothing gets in. Nobody gets out."
+  },
+  {
+   "shot": "S26",
+   "a": 1494,
+   "b": 1556,
+   "t0": 0,
+   "t1": 62,
+   "line": "Sounds like a fun project. Right?"
+  },
+  {
+   "shot": "S27",
+   "a": 1556,
+   "b": 1592,
+   "t0": 0,
+   "t1": 36,
+   "line": "Let's build."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 24,
+   "len": 48,
+   "first": 0,
+   "line": "The sirens scream.",
+   "note": "stairwell top, red siren light pulsing, a siren wail icon"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "key": 25,
+   "len": 50,
+   "first": 48,
+   "line": "You sprint down the stairs.",
+   "note": "you sprint down the stairs"
+  },
+  {
+   "id": "S3",
+   "size": "medium",
+   "key": 24,
+   "len": 48,
+   "first": 98,
+   "line": "You slam the steel door.",
+   "note": "basement: you slam the steel door, camera shake"
+  },
+  {
+   "id": "S4",
+   "size": "close-up",
+   "key": 13,
+   "len": 26,
+   "first": 146,
+   "line": "Sealed.",
+   "note": "the wheel lock spins shut: SEALED stamp"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 16,
+   "len": 32,
+   "first": 172,
+   "line": "Day sixty.",
+   "note": "tally wall: DAY 60"
+  },
+  {
+   "id": "S6",
+   "size": "close-up",
+   "key": 22,
+   "len": 45,
+   "first": 204,
+   "line": "Your gums are bleeding.",
+   "note": "you brushing teeth, pink brush, worried"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "key": 18,
+   "len": 37,
+   "first": 249,
+   "line": "The light flickers.",
+   "note": "the bulb flickers, the bunker dims"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "key": 13,
+   "len": 26,
+   "first": 286,
+   "line": "Sealed.",
+   "note": "the wheel lock: SEALED stamp"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 25,
+   "len": 50,
+   "first": 312,
+   "line": "Day one hundred seventy.",
+   "note": "tally wall full: DAY 170"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 42,
+   "len": 85,
+   "first": 362,
+   "line": "Someone knocks. Knock. Knock. Knock.",
+   "note": "the steel door from inside: KNOCK x3, dust shakes"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "key": 22,
+   "len": 45,
+   "first": 447,
+   "line": "A voice says your name.",
+   "note": "you in the dark, a voice wave from the door"
+  },
+  {
+   "id": "S12",
+   "size": "macro",
+   "key": 26,
+   "len": 52,
+   "first": 492,
+   "line": "Your hand shakes on the lock.",
+   "note": "your hand trembles on the wheel"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "key": 13,
+   "len": 26,
+   "first": 544,
+   "line": "Sealed.",
+   "note": "the wheel holds: SEALED"
+  },
+  {
+   "id": "S14",
+   "size": "schematic",
+   "key": 29,
+   "len": 58,
+   "first": 570,
+   "line": "Nobody should be alive up there.",
+   "note": "cross-section: grey ash world up there, the tiny bunker below"
+  },
+  {
+   "id": "S15",
+   "size": "schematic",
+   "key": 42,
+   "len": 84,
+   "first": 628,
+   "line": "No sun. No signal. No people.",
+   "note": "NO SUN, NO SIGNAL, NO PEOPLE icons crossed"
+  },
+  {
+   "id": "S16",
+   "size": "close-up",
+   "key": 23,
+   "len": 47,
+   "first": 712,
+   "line": "So who is knocking?",
+   "note": "under the door gap: a shadow of two feet"
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "key": 30,
+   "len": 61,
+   "first": 759,
+   "line": "And why do they sound like Mom?",
+   "note": "you, shock; Mom's face in a ghostly cloud"
+  },
+  {
+   "id": "S18",
+   "size": "title",
+   "key": 56,
+   "len": 112,
+   "first": 820,
+   "line": "What if you had seven days to build a nuclear bunker in your basement?",
+   "note": "WHAT IF YOU HAD 7 DAYS / TO BUILD A BUNKER?"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 58,
+   "len": 116,
+   "first": 932,
+   "line": "And then had to live inside for three hundred sixty- five days?",
+   "note": "day counter 1 to 365"
+  },
+  {
+   "id": "S20",
+   "size": "schematic",
+   "key": 16,
+   "len": 32,
+   "first": 1048,
+   "line": "Here are the rules.",
+   "note": "clipboard: THE RULES"
+  },
+  {
+   "id": "S21",
+   "size": "schematic",
+   "key": 36,
+   "len": 72,
+   "first": 1080,
+   "line": "Rule one: you have seven days.",
+   "note": "RULE 1: 7 DAYS calendar"
+  },
+  {
+   "id": "S22",
+   "size": "schematic",
+   "key": 51,
+   "len": 102,
+   "first": 1152,
+   "line": "Rule two: when the sirens sound, you seal the door.",
+   "note": "RULE 2: siren then door"
+  },
+  {
+   "id": "S23",
+   "size": "schematic",
+   "key": 45,
+   "len": 90,
+   "first": 1254,
+   "line": "Officials say stay inside at least twenty- four hours.",
+   "note": "OFFICIALS: 24 H clock"
+  },
+  {
+   "id": "S24",
+   "size": "schematic",
+   "key": 24,
+   "len": 48,
+   "first": 1344,
+   "line": "You're staying a year.",
+   "note": "24 H crossed, 365 DAYS"
+  },
+  {
+   "id": "S25",
+   "size": "schematic",
+   "key": 51,
+   "len": 102,
+   "first": 1392,
+   "line": "Rule three: nothing gets in. Nobody gets out.",
+   "note": "RULE 3: arrows blocked both ways at the door"
+  },
+  {
+   "id": "S26",
+   "size": "medium",
+   "key": 31,
+   "len": 62,
+   "first": 1494,
+   "line": "Sounds like a fun project. Right?",
+   "note": "you in the cluttered basement, thumbs up, then unsure"
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 18,
+   "len": 36,
+   "first": 1556,
+   "line": "Let's build.",
+   "note": "you roll up sleeves with a tape roll: LET'S BUILD"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "bunker-p01/voice.wav",
+  "sfx": "bunker-p01/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.4247,
+  "music": "bunker-p01/music.wav",
+  "musicVol": 0.1143
+ }
+}

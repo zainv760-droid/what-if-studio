@@ -1,20 +1,534 @@
 {
- "id": "BunkerP01",
- "slug": "bunker-p01",
- "part": 1,
- "parts": 13,
- "script": [
-  {
-   "beat": "part 1",
-   "text": "The sirens scream. You sprint down the stairs. You slam the steel door. Sealed. Day sixty. Your gums are bleeding. The light flickers. Sealed. Day one hundred seventy. Someone knocks. Knock. Knock. Knock. A voice says your name. Your hand shakes on the lock. Sealed. Nobody should be alive up there. No sun. No signal. No people. So who is knocking? And why do they sound like Mom? What if you had seven days to build a nuclear bunker in your basement? And then had to live inside for three hundred sixty- five days? Here are the rules. Rule one: you have seven days. Rule two: when the sirens sound, you seal the door. Officials say stay inside at least twenty- four hours. You're staying a year. Rule three: nothing gets in. Nobody gets out. Sounds like a fun project. Right? Let's build."
+  "id": "BunkerP01",
+  "slug": "bunker-p01",
+  "part": 1,
+  "parts": 13,
+  "script": [
+    {
+      "beat": "part 1",
+      "text": "The sirens scream. You sprint down the stairs. You slam the steel door. Sealed. Day sixty. Your gums are bleeding. The light flickers. Sealed. Day one hundred seventy. Someone knocks. Knock. Knock. Knock. A voice says your name. Your hand shakes on the lock. Sealed. Nobody should be alive up there. No sun. No signal. No people. So who is knocking? And why do they sound like Mom? What if you had seven days to build a nuclear bunker in your basement? And then had to live inside for three hundred sixty- five days? Here are the rules. Rule one: you have seven days. Rule two: when the sirens sound, you seal the door. Officials say stay inside at least twenty- four hours. You're staying a year. Rule three: nothing gets in. Nobody gets out. Sounds like a fun project. Right? Let's build."
+    }
+  ],
+  "voice": {
+    "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+  },
+  "title": [
+    "WHAT IF YOU HAD 7 DAYS",
+    "TO BUILD A BUNKER?"
+  ],
+  "tail": 0.6,
+  "shots": [
+    {
+      "id": "S1",
+      "size": "wide",
+      "set": "",
+      "note": "stairwell top, red siren light pulsing, a siren wail icon"
+    },
+    {
+      "id": "S2",
+      "size": "wide",
+      "set": "",
+      "note": "you sprint down the stairs"
+    },
+    {
+      "id": "S3",
+      "size": "medium",
+      "set": "",
+      "note": "basement: you slam the steel door, camera shake"
+    },
+    {
+      "id": "S4",
+      "size": "close-up",
+      "set": "",
+      "note": "the wheel lock spins shut: SEALED stamp"
+    },
+    {
+      "id": "S5",
+      "size": "insert",
+      "set": "",
+      "note": "tally wall: DAY 60"
+    },
+    {
+      "id": "S6",
+      "size": "close-up",
+      "set": "",
+      "note": "you brushing teeth, pink brush, worried"
+    },
+    {
+      "id": "S7",
+      "size": "wide",
+      "set": "",
+      "note": "the bulb flickers, the bunker dims"
+    },
+    {
+      "id": "S8",
+      "size": "close-up",
+      "set": "",
+      "note": "the wheel lock: SEALED stamp"
+    },
+    {
+      "id": "S9",
+      "size": "insert",
+      "set": "",
+      "note": "tally wall full: DAY 170"
+    },
+    {
+      "id": "S10",
+      "size": "medium",
+      "set": "",
+      "note": "the steel door from inside: KNOCK x3, dust shakes"
+    },
+    {
+      "id": "S11",
+      "size": "close-up",
+      "set": "",
+      "note": "you in the dark, a voice wave from the door"
+    },
+    {
+      "id": "S12",
+      "size": "macro",
+      "set": "",
+      "note": "your hand trembles on the wheel"
+    },
+    {
+      "id": "S13",
+      "size": "close-up",
+      "set": "",
+      "note": "the wheel holds: SEALED"
+    },
+    {
+      "id": "S14",
+      "size": "schematic",
+      "set": "",
+      "note": "cross-section: grey ash world up there, the tiny bunker below"
+    },
+    {
+      "id": "S15",
+      "size": "schematic",
+      "set": "",
+      "note": "NO SUN, NO SIGNAL, NO PEOPLE icons crossed"
+    },
+    {
+      "id": "S16",
+      "size": "close-up",
+      "set": "",
+      "note": "under the door gap: a shadow of two feet"
+    },
+    {
+      "id": "S17",
+      "size": "close-up",
+      "set": "",
+      "note": "you, shock; Mom's face in a ghostly cloud"
+    },
+    {
+      "id": "S18",
+      "size": "title",
+      "set": "",
+      "note": "WHAT IF YOU HAD 7 DAYS / TO BUILD A BUNKER?"
+    },
+    {
+      "id": "S19",
+      "size": "insert",
+      "set": "",
+      "note": "day counter 1 to 365"
+    },
+    {
+      "id": "S20",
+      "size": "schematic",
+      "set": "",
+      "note": "clipboard: THE RULES"
+    },
+    {
+      "id": "S21",
+      "size": "schematic",
+      "set": "",
+      "note": "RULE 1: 7 DAYS calendar"
+    },
+    {
+      "id": "S22",
+      "size": "schematic",
+      "set": "",
+      "note": "RULE 2: siren then door"
+    },
+    {
+      "id": "S23",
+      "size": "schematic",
+      "set": "",
+      "note": "OFFICIALS: 24 H clock"
+    },
+    {
+      "id": "S24",
+      "size": "schematic",
+      "set": "",
+      "note": "24 H crossed, 365 DAYS"
+    },
+    {
+      "id": "S25",
+      "size": "schematic",
+      "set": "",
+      "note": "RULE 3: arrows blocked both ways at the door"
+    },
+    {
+      "id": "S26",
+      "size": "medium",
+      "set": "",
+      "note": "you in the cluttered basement, thumbs up, then unsure"
+    },
+    {
+      "id": "S27",
+      "size": "medium",
+      "set": "",
+      "note": "you roll up sleeves with a tape roll: LET'S BUILD"
+    }
+  ],
+  "edit": [
+    {
+      "shot": "S1",
+      "at": "s:0.0"
+    },
+    {
+      "shot": "S2",
+      "at": "s:1.6"
+    },
+    {
+      "shot": "S3",
+      "at": "s:3.25"
+    },
+    {
+      "shot": "S4",
+      "at": "s:4.85"
+    },
+    {
+      "shot": "S5",
+      "at": "s:5.75"
+    },
+    {
+      "shot": "S6",
+      "at": "s:6.8"
+    },
+    {
+      "shot": "S7",
+      "at": "s:8.3"
+    },
+    {
+      "shot": "S8",
+      "at": "s:9.55"
+    },
+    {
+      "shot": "S9",
+      "at": "s:10.4"
+    },
+    {
+      "shot": "S10",
+      "at": "s:12.05"
+    },
+    {
+      "shot": "S11",
+      "at": "s:14.9"
+    },
+    {
+      "shot": "S12",
+      "at": "s:16.4"
+    },
+    {
+      "shot": "S13",
+      "at": "s:18.15"
+    },
+    {
+      "shot": "S14",
+      "at": "s:19.0"
+    },
+    {
+      "shot": "S15",
+      "at": "s:20.95"
+    },
+    {
+      "shot": "S16",
+      "at": "s:23.75"
+    },
+    {
+      "shot": "S17",
+      "at": "s:25.3"
+    },
+    {
+      "shot": "S18",
+      "at": "s:27.35"
+    },
+    {
+      "shot": "S19",
+      "at": "s:31.05"
+    },
+    {
+      "shot": "S20",
+      "at": "s:34.95"
+    },
+    {
+      "shot": "S21",
+      "at": "s:36.0"
+    },
+    {
+      "shot": "S22",
+      "at": "s:38.4"
+    },
+    {
+      "shot": "S23",
+      "at": "s:41.8"
+    },
+    {
+      "shot": "S24",
+      "at": "s:44.8"
+    },
+    {
+      "shot": "S25",
+      "at": "s:46.4"
+    },
+    {
+      "shot": "S26",
+      "at": "s:49.8"
+    },
+    {
+      "shot": "S27",
+      "at": "s:51.85"
+    }
+  ],
+  "cast": [
+    "pip",
+    "mom"
+  ],
+  "fx": [],
+  "sound": {
+    "clips": {
+      "dread_drone": [
+        "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+        2.5
+      ],
+      "paper_land": [
+        "a thick stack of paper sheets dropped flat on a wooden desk, a soft slap and rustle",
+        0.7
+      ],
+      "pop": [
+        "a cartoon speech bubble pop, short and bright",
+        0.5
+      ],
+      "heartbeat": [
+        "one single deep slow human heartbeat thump, close and low",
+        0.7
+      ],
+      "switch_off": [
+        "a heavy electrical breaker switching off with a dull clunk",
+        0.5
+      ],
+      "glitch": [
+        "a short digital glitch, an electric buzz and crackle flickering like an unstable hologram",
+        1.5
+      ],
+      "drone_hit": [
+        "a dark ominous low drone hit, deep cinematic horror sting",
+        2.6
+      ],
+      "scan_beep": [
+        "a short electronic scanner sweep, thin rising beeps, science lab",
+        0.7
+      ],
+      "title_boom": [
+        "a cinematic whoosh rising into a deep boom impact",
+        1.6
+      ],
+      "land": [
+        "a heavy body landing flat on a wooden floor, cartoon thud",
+        0.6
+      ],
+      "counter_tick": [
+        "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+        1.6
+      ],
+      "step": [
+        "a single sneaker footstep on a wooden stair, close",
+        0.5
+      ],
+      "point_chime": [
+        "a short bright soft arcade point-gain chime, two rising notes",
+        0.5
+      ],
+      "copy_click": [
+        "a crisp satisfying computer copy click with a tiny soft digital chime, short",
+        0.5
+      ],
+      "music": [
+        "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+        17.0
+      ],
+      "buzzer": [
+        "a game show wrong answer buzzer, short",
+        0.8
+      ]
+    },
+    "events": [
+      [
+        "s:0.0",
+        "drone_hit",
+        0.05
+      ],
+      [
+        "s:1.43",
+        "step",
+        0.07
+      ],
+      [
+        "s:2.05",
+        "step",
+        0.05
+      ],
+      [
+        "s:2.6",
+        "step",
+        0.05
+      ],
+      [
+        "s:3.8",
+        "land",
+        0.07
+      ],
+      [
+        "s:4.72",
+        "switch_off",
+        0.15
+      ],
+      [
+        "s:5.56",
+        "heartbeat",
+        0.1
+      ],
+      [
+        "s:8.1",
+        "glitch",
+        0.05
+      ],
+      [
+        "s:9.38",
+        "switch_off",
+        0.15
+      ],
+      [
+        "s:11.86",
+        "heartbeat",
+        0.12
+      ],
+      [
+        "s:13.05",
+        "land",
+        0.05
+      ],
+      [
+        "s:13.6",
+        "land",
+        0.05
+      ],
+      [
+        "s:14.08",
+        "land",
+        0.05
+      ],
+      [
+        "s:14.73",
+        "dread_drone",
+        0.025
+      ],
+      [
+        "s:16.18",
+        "heartbeat",
+        0.1
+      ],
+      [
+        "s:17.99",
+        "switch_off",
+        0.15
+      ],
+      [
+        "s:18.86",
+        "scan_beep",
+        0.04
+      ],
+      [
+        "s:21.7",
+        "buzzer",
+        0.018
+      ],
+      [
+        "s:22.66",
+        "buzzer",
+        0.018
+      ],
+      [
+        "s:23.56",
+        "heartbeat",
+        0.12
+      ],
+      [
+        "s:25.05",
+        "dread_drone",
+        0.025
+      ],
+      [
+        "s:27.02",
+        "title_boom",
+        0.035
+      ],
+      [
+        "s:31.0",
+        "counter_tick",
+        0.04,
+        "onset",
+        "s:34.6"
+      ],
+      [
+        "s:34.7",
+        "paper_land",
+        0.05
+      ],
+      [
+        "s:35.81",
+        "pop",
+        0.06
+      ],
+      [
+        "s:38.2",
+        "pop",
+        0.06
+      ],
+      [
+        "s:41.58",
+        "scan_beep",
+        0.03
+      ],
+      [
+        "s:44.67",
+        "buzzer",
+        0.018
+      ],
+      [
+        "s:46.2",
+        "pop",
+        0.06
+      ],
+      [
+        "s:49.6",
+        "point_chime",
+        0.03
+      ],
+      [
+        "s:51.61",
+        "copy_click",
+        0.05
+      ]
+    ],
+    "music": {
+      "clip": "music",
+      "from": "S18"
+    },
+    "levels": {
+      "sfx_lu": -11,
+      "music_lu": -14
+    }
   }
- ],
- "voice": {
-  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
- },
- "title": [
-  "TITLE LINE 1",
-  "TITLE LINE 2"
- ],
- "tail": 0.0
 }
