@@ -25,6 +25,7 @@ export const Sparkle: React.FC<{ x: number; y: number; t: number; s?: number }> 
 /** A short answer or value as a small label (a sum's answer, a price, "x10"), with an optional mark drawn on after markT. */
 export const Tag: React.FC<{ x: number; y: number; t: number; text: string; mark?: 'x' | 'check'; markT?: number; w?: number }> = ({ x, y, t, text, mark, markT = 8, w = 148 }) => {
   if (t < 0) return null;
+  w = Math.max(w, text.length * 35 + 70); // the pill always fits its text (58 px mono ~ 35 px a char)
   const s = backOut(clamp(t / 6));
   const m = clamp((t - markT) / 4);
   return (

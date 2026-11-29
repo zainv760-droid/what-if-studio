@@ -112,7 +112,7 @@ export const CrankRadio: React.FC<{ x: number; y: number; s?: number; crank?: nu
 );
 
 /** A mug, base at (x, y). */
-export const Mug: React.FC<{ x: number; y: number; s?: number; color?: string }> = ({ x, y, s = 1, color = '#E9C46A' }) => (
+export const BaseMug: React.FC<{ x: number; y: number; s?: number; color?: string }> = ({ x, y, s = 1, color = '#E9C46A' }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <path d="M 18 -34 Q 34 -30 30 -18 Q 28 -10 18 -10" stroke="#1A1622" strokeWidth={4} fill="none" />
     <rect x={-18} y={-40} width={36} height={40} rx={5} fill={color} stroke="#1A1622" strokeWidth={3} />
@@ -430,7 +430,7 @@ export const Basement: React.FC<{ t: number; id?: string; veil?: number; bulb?: 
             const s = r.s(0.41);
             return (
               <g>
-                <Mug x={m.x} y={m.y} s={0.42 * s} />
+                <BaseMug x={m.x} y={m.y} s={0.42 * s} />
                 <CrankRadio x={rd.x} y={rd.y - 13 * s} s={0.3 * s} />
                 {st.gary ? <Gary x={m.x - 32 * s} y={m.y} s={0.5 * s} face="calm" /> : null}
               </g>

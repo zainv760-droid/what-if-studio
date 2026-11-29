@@ -1,0 +1,580 @@
+{
+ "slug": "bunker-p03",
+ "title": "",
+ "fps": 30,
+ "total": 1445,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 53,
+   "t0": 0,
+   "t1": 53,
+   "line": "Two: the snack wall."
+  },
+  {
+   "shot": "S2",
+   "a": 53,
+   "b": 191,
+   "t0": 0,
+   "t1": 138,
+   "line": "Day three. You buy so much food, the cashier asks if you're opening a store."
+  },
+  {
+   "shot": "S3",
+   "a": 191,
+   "b": 209,
+   "t0": 0,
+   "t1": 18,
+   "line": "Rice."
+  },
+  {
+   "shot": "S4",
+   "a": 209,
+   "b": 230,
+   "t0": 0,
+   "t1": 21,
+   "line": "Beans."
+  },
+  {
+   "shot": "S5",
+   "a": 230,
+   "b": 251,
+   "t0": 0,
+   "t1": 21,
+   "line": "Pasta."
+  },
+  {
+   "shot": "S6",
+   "a": 251,
+   "b": 277,
+   "t0": 0,
+   "t1": 26,
+   "line": "Peanut butter."
+  },
+  {
+   "shot": "S7",
+   "a": 277,
+   "b": 329,
+   "t0": 0,
+   "t1": 52,
+   "line": "A mountain of canned corn."
+  },
+  {
+   "shot": "S8",
+   "a": 329,
+   "b": 391,
+   "t0": 0,
+   "t1": 62,
+   "line": "A bag of rice taller than Lily."
+  },
+  {
+   "shot": "S9",
+   "a": 391,
+   "b": 429,
+   "t0": 0,
+   "t1": 38,
+   "line": "She tries to wrestle it."
+  },
+  {
+   "shot": "S10",
+   "a": 429,
+   "b": 466,
+   "t0": 0,
+   "t1": 37,
+   "line": "The rice wins."
+  },
+  {
+   "shot": "S11",
+   "a": 466,
+   "b": 526,
+   "t0": 0,
+   "t1": 60,
+   "line": "You stack it all into one wall."
+  },
+  {
+   "shot": "S12",
+   "a": 526,
+   "b": 564,
+   "t0": 0,
+   "t1": 38,
+   "line": "Floor to ceiling."
+  },
+  {
+   "shot": "S13",
+   "a": 564,
+   "b": 588,
+   "t0": 0,
+   "t1": 24,
+   "line": "Sealed."
+  },
+  {
+   "shot": "S14",
+   "a": 588,
+   "b": 670,
+   "t0": 0,
+   "t1": 82,
+   "line": "Day four. You find a hand- crank radio."
+  },
+  {
+   "shot": "S15",
+   "a": 670,
+   "b": 703,
+   "t0": 0,
+   "t1": 33,
+   "line": "You spin the handle."
+  },
+  {
+   "shot": "S16",
+   "a": 703,
+   "b": 728,
+   "t0": 0,
+   "t1": 25,
+   "line": "Static."
+  },
+  {
+   "shot": "S17",
+   "a": 728,
+   "b": 761,
+   "t0": 0,
+   "t1": 33,
+   "line": "You spin faster."
+  },
+  {
+   "shot": "S18",
+   "a": 761,
+   "b": 788,
+   "t0": 0,
+   "t1": 27,
+   "line": "Static."
+  },
+  {
+   "shot": "S19",
+   "a": 788,
+   "b": 821,
+   "t0": 0,
+   "t1": 33,
+   "line": "You spin harder."
+  },
+  {
+   "shot": "S20",
+   "a": 821,
+   "b": 854,
+   "t0": 0,
+   "t1": 33,
+   "line": "More static."
+  },
+  {
+   "shot": "S21",
+   "a": 854,
+   "b": 916,
+   "t0": 0,
+   "t1": 62,
+   "line": "Max says, Maybe it's broken.\""
+  },
+  {
+   "shot": "S22",
+   "a": 916,
+   "b": 993,
+   "t0": 0,
+   "t1": 77,
+   "line": "You say, Maybe the world is just quiet.\""
+  },
+  {
+   "shot": "S23",
+   "a": 993,
+   "b": 1039,
+   "t0": 0,
+   "t1": 46,
+   "line": "Then you buy a flashlight."
+  },
+  {
+   "shot": "S24",
+   "a": 1039,
+   "b": 1064,
+   "t0": 0,
+   "t1": 25,
+   "line": "Then another."
+  },
+  {
+   "shot": "S25",
+   "a": 1064,
+   "b": 1134,
+   "t0": 0,
+   "t1": 70,
+   "line": "Then a flashlight shaped like a banana."
+  },
+  {
+   "shot": "S26",
+   "a": 1134,
+   "b": 1175,
+   "t0": 0,
+   "t1": 41,
+   "line": "Mom finds the receipt."
+  },
+  {
+   "shot": "S27",
+   "a": 1175,
+   "b": 1222,
+   "t0": 0,
+   "t1": 47,
+   "line": "Why?\" she asks."
+  },
+  {
+   "shot": "S28",
+   "a": 1222,
+   "b": 1261,
+   "t0": 0,
+   "t1": 39,
+   "line": "Safety,\" you say."
+  },
+  {
+   "shot": "S29",
+   "a": 1261,
+   "b": 1293,
+   "t0": 0,
+   "t1": 32,
+   "line": "Banana safety.\""
+  },
+  {
+   "shot": "S30",
+   "a": 1293,
+   "b": 1326,
+   "t0": 0,
+   "t1": 33,
+   "line": "She shakes her head."
+  },
+  {
+   "shot": "S31",
+   "a": 1326,
+   "b": 1362,
+   "t0": 0,
+   "t1": 36,
+   "line": "But she's smiling."
+  },
+  {
+   "shot": "S32",
+   "a": 1362,
+   "b": 1403,
+   "t0": 0,
+   "t1": 41,
+   "line": "You're really doing this."
+  },
+  {
+   "shot": "S33",
+   "a": 1403,
+   "b": 1445,
+   "t0": 0,
+   "t1": 42,
+   "line": "And it's working."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "key": 26,
+   "len": 53,
+   "first": 0,
+   "line": "Two: the snack wall.",
+   "note": "2 / THE SNACK WALL"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "key": 69,
+   "len": 138,
+   "first": 53,
+   "line": "Day three. You buy so much food, the cashier asks if you're opening a store.",
+   "note": "DAY 3: checkout, a cart piled high; cashier: OPENING A STORE?"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 9,
+   "len": 18,
+   "first": 191,
+   "line": "Rice.",
+   "note": "RICE"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 10,
+   "len": 21,
+   "first": 209,
+   "line": "Beans.",
+   "note": "BEANS"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 10,
+   "len": 21,
+   "first": 230,
+   "line": "Pasta.",
+   "note": "PASTA"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 13,
+   "len": 26,
+   "first": 251,
+   "line": "Peanut butter.",
+   "note": "PEANUT BUTTER"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 26,
+   "len": 52,
+   "first": 277,
+   "line": "A mountain of canned corn.",
+   "note": "a mountain of canned corn"
+  },
+  {
+   "id": "S8",
+   "size": "medium",
+   "key": 31,
+   "len": 62,
+   "first": 329,
+   "line": "A bag of rice taller than Lily.",
+   "note": "a rice bag taller than Lily"
+  },
+  {
+   "id": "S9",
+   "size": "medium",
+   "key": 19,
+   "len": 38,
+   "first": 391,
+   "line": "She tries to wrestle it.",
+   "note": "Lily wrestles the bag"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 18,
+   "len": 37,
+   "first": 429,
+   "line": "The rice wins.",
+   "note": "the rice wins: Lily flat under the bag"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 30,
+   "len": 60,
+   "first": 466,
+   "line": "You stack it all into one wall.",
+   "note": "you stack the snack wall, it fills"
+  },
+  {
+   "id": "S12",
+   "size": "medium",
+   "key": 19,
+   "len": 38,
+   "first": 526,
+   "line": "Floor to ceiling.",
+   "note": "tilt up the full wall: FLOOR TO CEILING"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "key": 12,
+   "len": 24,
+   "first": 564,
+   "line": "Sealed.",
+   "note": "the snack wall: SEALED"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 41,
+   "len": 82,
+   "first": 588,
+   "line": "Day four. You find a hand- crank radio.",
+   "note": "DAY 4: you hold up a hand-crank radio"
+  },
+  {
+   "id": "S15",
+   "size": "macro",
+   "key": 16,
+   "len": 33,
+   "first": 670,
+   "line": "You spin the handle.",
+   "note": "you spin the handle"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 12,
+   "len": 25,
+   "first": 703,
+   "line": "Static.",
+   "note": "STATIC"
+  },
+  {
+   "id": "S17",
+   "size": "macro",
+   "key": 16,
+   "len": 33,
+   "first": 728,
+   "line": "You spin faster.",
+   "note": "spin faster"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "key": 13,
+   "len": 27,
+   "first": 761,
+   "line": "Static.",
+   "note": "STATIC"
+  },
+  {
+   "id": "S19",
+   "size": "close-up",
+   "key": 16,
+   "len": 33,
+   "first": 788,
+   "line": "You spin harder.",
+   "note": "you spin harder, sweating"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "key": 16,
+   "len": 33,
+   "first": 821,
+   "line": "More static.",
+   "note": "MORE STATIC"
+  },
+  {
+   "id": "S21",
+   "size": "two-shot",
+   "key": 31,
+   "len": 62,
+   "first": 854,
+   "line": "Max says, Maybe it's broken.\"",
+   "note": "Max: maybe it's broken"
+  },
+  {
+   "id": "S22",
+   "size": "close-up",
+   "key": 38,
+   "len": 77,
+   "first": 916,
+   "line": "You say, Maybe the world is just quiet.\"",
+   "note": "you: maybe the world is just quiet"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "key": 23,
+   "len": 46,
+   "first": 993,
+   "line": "Then you buy a flashlight.",
+   "note": "a flashlight"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "key": 12,
+   "len": 25,
+   "first": 1039,
+   "line": "Then another.",
+   "note": "another flashlight"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 35,
+   "len": 70,
+   "first": 1064,
+   "line": "Then a flashlight shaped like a banana.",
+   "note": "a banana flashlight, beam on"
+  },
+  {
+   "id": "S26",
+   "size": "medium",
+   "key": 20,
+   "len": 41,
+   "first": 1134,
+   "line": "Mom finds the receipt.",
+   "note": "Mom finds the receipt, it unrolls to the floor"
+  },
+  {
+   "id": "S27",
+   "size": "close-up",
+   "key": 23,
+   "len": 47,
+   "first": 1175,
+   "line": "Why?\" she asks.",
+   "note": "Mom: WHY?"
+  },
+  {
+   "id": "S28",
+   "size": "close-up",
+   "key": 19,
+   "len": 39,
+   "first": 1222,
+   "line": "Safety,\" you say.",
+   "note": "you, serious, banana light: SAFETY"
+  },
+  {
+   "id": "S29",
+   "size": "close-up",
+   "key": 16,
+   "len": 32,
+   "first": 1261,
+   "line": "Banana safety.\"",
+   "note": "banana light clicks on in your face: BANANA SAFETY"
+  },
+  {
+   "id": "S30",
+   "size": "close-up",
+   "key": 16,
+   "len": 33,
+   "first": 1293,
+   "line": "She shakes her head.",
+   "note": "Mom shakes her head"
+  },
+  {
+   "id": "S31",
+   "size": "close-up",
+   "key": 18,
+   "len": 36,
+   "first": 1326,
+   "line": "But she's smiling.",
+   "note": "but she's smiling"
+  },
+  {
+   "id": "S32",
+   "size": "wide",
+   "key": 20,
+   "len": 41,
+   "first": 1362,
+   "line": "You're really doing this.",
+   "note": "the stocked basement, you proud"
+  },
+  {
+   "id": "S33",
+   "size": "schematic",
+   "key": 21,
+   "len": 42,
+   "first": 1403,
+   "line": "And it's working.",
+   "note": "bunker progress bar: IT'S WORKING"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "bunker-p03/voice.wav",
+  "sfx": "bunker-p03/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.4346,
+  "music": "bunker-p03/music.wav",
+  "musicVol": 0.1079
+ }
+}
