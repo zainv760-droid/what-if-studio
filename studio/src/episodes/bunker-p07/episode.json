@@ -13,5 +13,490 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.5,
+ "cast": [
+  "pip"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "set": "",
+   "note": "6 / THE SORE GUMS"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "set": "",
+   "note": "DAY 60 on the tally wall"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "",
+   "note": "you brush your teeth: brush on teeth",
+   "key": 20
+  },
+  {
+   "id": "S4",
+   "size": "macro",
+   "set": "",
+   "note": "the brush turns pink",
+   "key": 40
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "",
+   "note": "your gums bleed: red gum line, drops",
+   "key": 36
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "set": "",
+   "note": "your joints ache: pain stars at the knee",
+   "key": 40
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "",
+   "note": "a tiny scratch won't heal: scratch, bandage crossed",
+   "key": 58
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "set": "",
+   "note": "DAY 61 on the tally wall"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "set": "",
+   "note": "your knee swells",
+   "key": 40
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "set": "",
+   "note": "the scrape from the door is still open",
+   "key": 50
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "",
+   "note": "it should have healed weeks ago: calendar",
+   "key": 48
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "your pantry: the snack wall"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "set": "",
+   "note": "rice"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "set": "",
+   "note": "beans"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "set": "",
+   "note": "pasta"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "set": "",
+   "note": "almost no vitamin C: empty gauge",
+   "key": 40
+  },
+  {
+   "id": "S17",
+   "size": "schematic",
+   "set": "",
+   "note": "here's the science: flask",
+   "key": 30
+  },
+  {
+   "id": "S18",
+   "size": "schematic",
+   "set": "",
+   "note": "below about ten milligrams a day",
+   "key": 40
+  },
+  {
+   "id": "S19",
+   "size": "schematic",
+   "set": "",
+   "note": "for many weeks: 12 weeks fill",
+   "key": 50
+  },
+  {
+   "id": "S20",
+   "size": "schematic",
+   "set": "",
+   "note": "you can get scurvy",
+   "key": 34
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "set": "",
+   "note": "tiredness: empty battery",
+   "key": 30
+  },
+  {
+   "id": "S22",
+   "size": "schematic",
+   "set": "",
+   "note": "bleeding gums: tooth + drops",
+   "key": 26
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "set": "",
+   "note": "spots on your skin",
+   "key": 30
+  },
+  {
+   "id": "S24",
+   "size": "schematic",
+   "set": "",
+   "note": "aching joints: joint + burst",
+   "key": 22
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "set": "",
+   "note": "wounds that won't heal",
+   "key": 40
+  },
+  {
+   "id": "S26",
+   "size": "schematic",
+   "set": "",
+   "note": "THAT'S REAL (check)",
+   "key": 24
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "set": "",
+   "note": "sailors got it centuries ago: ship",
+   "key": 50
+  },
+  {
+   "id": "S28",
+   "size": "medium",
+   "set": "",
+   "note": "now you've got it in a basement",
+   "key": 40
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "set": "",
+   "note": "without the ship: crossed ship",
+   "key": 24
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "set": "",
+   "note": "or the parrot: crossed parrot",
+   "key": 26
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "set": "",
+   "note": "Mom shoves an orange in your hand",
+   "key": 40
+  },
+  {
+   "id": "S32",
+   "size": "insert",
+   "set": "",
+   "note": "one lonely can of fruit",
+   "key": 40
+  },
+  {
+   "id": "S33",
+   "size": "medium",
+   "set": "",
+   "note": "you eat it like a king: crown + can",
+   "key": 40
+  },
+  {
+   "id": "S34",
+   "size": "close-up",
+   "set": "",
+   "note": "you thank the can out loud",
+   "key": 40
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:2.4"
+  },
+  {
+   "shot": "S3",
+   "at": "s:3.45"
+  },
+  {
+   "shot": "S4",
+   "at": "s:4.7"
+  },
+  {
+   "shot": "S5",
+   "at": "s:6.25"
+  },
+  {
+   "shot": "S6",
+   "at": "s:7.45"
+  },
+  {
+   "shot": "S7",
+   "at": "s:8.8"
+  },
+  {
+   "shot": "S8",
+   "at": "s:10.8"
+  },
+  {
+   "shot": "S9",
+   "at": "s:12.1"
+  },
+  {
+   "shot": "S10",
+   "at": "s:13.35"
+  },
+  {
+   "shot": "S11",
+   "at": "s:15.55"
+  },
+  {
+   "shot": "S12",
+   "at": "s:17.2"
+  },
+  {
+   "shot": "S13",
+   "at": "s:18.25"
+  },
+  {
+   "shot": "S14",
+   "at": "s:18.62"
+  },
+  {
+   "shot": "S15",
+   "at": "s:19.3"
+  },
+  {
+   "shot": "S16",
+   "at": "s:20.1"
+  },
+  {
+   "shot": "S17",
+   "at": "s:21.8"
+  },
+  {
+   "shot": "S18",
+   "at": "s:22.95"
+  },
+  {
+   "shot": "S19",
+   "at": "s:25.0"
+  },
+  {
+   "shot": "S20",
+   "at": "s:26.05"
+  },
+  {
+   "shot": "S21",
+   "at": "s:27.35"
+  },
+  {
+   "shot": "S22",
+   "at": "s:28.15"
+  },
+  {
+   "shot": "S23",
+   "at": "s:29.15"
+  },
+  {
+   "shot": "S24",
+   "at": "s:30.5"
+  },
+  {
+   "shot": "S25",
+   "at": "s:31.55"
+  },
+  {
+   "shot": "S26",
+   "at": "s:33.05"
+  },
+  {
+   "shot": "S27",
+   "at": "s:33.98"
+  },
+  {
+   "shot": "S28",
+   "at": "s:35.85"
+  },
+  {
+   "shot": "S29",
+   "at": "s:37.7"
+  },
+  {
+   "shot": "S30",
+   "at": "s:38.85"
+  },
+  {
+   "shot": "S31",
+   "at": "s:39.85"
+  },
+  {
+   "shot": "S32",
+   "at": "s:42.35"
+  },
+  {
+   "shot": "S33",
+   "at": "s:44.8"
+  },
+  {
+   "shot": "S34",
+   "at": "s:46.4"
+  }
+ ],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "fall_whoosh": [
+    "a small object falling fast through the air, short soft whoosh",
+    0.6
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "s:0.0",
+    "pop",
+    0.08
+   ],
+   [
+    "s:2.36",
+    "pop",
+    0.05
+   ],
+   [
+    "s:7.3",
+    "fall_whoosh",
+    0.04
+   ],
+   [
+    "s:10.72",
+    "buzzer",
+    0.015
+   ],
+   [
+    "s:13.3",
+    "gulp",
+    0.04
+   ],
+   [
+    "s:27.32",
+    "heartbeat",
+    0.04
+   ],
+   [
+    "s:33.88",
+    "ding",
+    0.05,
+    "onset",
+    "s:33.98"
+   ],
+   [
+    "s:37.64",
+    "gulp",
+    0.05
+   ],
+   [
+    "s:42.22",
+    "sparkle",
+    0.04,
+    "onset",
+    "s:42.36"
+   ],
+   [
+    "s:46.38",
+    "sparkle",
+    0.04,
+    "onset",
+    "s:46.45"
+   ],
+   [
+    "s:48.15",
+    "point_chime",
+    0.04
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -9,
+   "music_lu": -14
+  }
+ }
 }

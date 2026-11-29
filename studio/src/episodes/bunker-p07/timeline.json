@@ -1,0 +1,597 @@
+{
+ "slug": "bunker-p07",
+ "title": "",
+ "fps": 30,
+ "total": 1451,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 72,
+   "t0": 0,
+   "t1": 72,
+   "line": "Six: the sore gums."
+  },
+  {
+   "shot": "S2",
+   "a": 72,
+   "b": 104,
+   "t0": 0,
+   "t1": 32,
+   "line": "Day sixty."
+  },
+  {
+   "shot": "S3",
+   "a": 104,
+   "b": 141,
+   "t0": 0,
+   "t1": 37,
+   "line": "You brush your teeth."
+  },
+  {
+   "shot": "S4",
+   "a": 141,
+   "b": 188,
+   "t0": 0,
+   "t1": 47,
+   "line": "The brush turns pink."
+  },
+  {
+   "shot": "S5",
+   "a": 188,
+   "b": 224,
+   "t0": 0,
+   "t1": 36,
+   "line": "Your gums bleed."
+  },
+  {
+   "shot": "S6",
+   "a": 224,
+   "b": 264,
+   "t0": 0,
+   "t1": 40,
+   "line": "Your joints ache."
+  },
+  {
+   "shot": "S7",
+   "a": 264,
+   "b": 324,
+   "t0": 0,
+   "t1": 60,
+   "line": "A tiny scratch won't heal."
+  },
+  {
+   "shot": "S8",
+   "a": 324,
+   "b": 363,
+   "t0": 0,
+   "t1": 39,
+   "line": "Day sixty- one."
+  },
+  {
+   "shot": "S9",
+   "a": 363,
+   "b": 400,
+   "t0": 0,
+   "t1": 37,
+   "line": "Your knee swells."
+  },
+  {
+   "shot": "S10",
+   "a": 400,
+   "b": 466,
+   "t0": 0,
+   "t1": 66,
+   "line": "The scrape from the door is still open."
+  },
+  {
+   "shot": "S11",
+   "a": 466,
+   "b": 516,
+   "t0": 0,
+   "t1": 50,
+   "line": "It should have healed weeks ago."
+  },
+  {
+   "shot": "S12",
+   "a": 516,
+   "b": 548,
+   "t0": 0,
+   "t1": 32,
+   "line": "Your pantry is"
+  },
+  {
+   "shot": "S13",
+   "a": 548,
+   "b": 559,
+   "t0": 0,
+   "t1": 11,
+   "line": "rice,"
+  },
+  {
+   "shot": "S14",
+   "a": 559,
+   "b": 579,
+   "t0": 0,
+   "t1": 20,
+   "line": "beans, and"
+  },
+  {
+   "shot": "S15",
+   "a": 579,
+   "b": 603,
+   "t0": 0,
+   "t1": 24,
+   "line": "pasta."
+  },
+  {
+   "shot": "S16",
+   "a": 603,
+   "b": 654,
+   "t0": 0,
+   "t1": 51,
+   "line": "Almost no vitamin C."
+  },
+  {
+   "shot": "S17",
+   "a": 654,
+   "b": 688,
+   "t0": 0,
+   "t1": 34,
+   "line": "Here's the science."
+  },
+  {
+   "shot": "S18",
+   "a": 688,
+   "b": 750,
+   "t0": 0,
+   "t1": 62,
+   "line": "Get below about ten milligrams a day,"
+  },
+  {
+   "shot": "S19",
+   "a": 750,
+   "b": 782,
+   "t0": 0,
+   "t1": 32,
+   "line": "for many weeks, and"
+  },
+  {
+   "shot": "S20",
+   "a": 782,
+   "b": 820,
+   "t0": 0,
+   "t1": 38,
+   "line": "you can get scurvy."
+  },
+  {
+   "shot": "S21",
+   "a": 820,
+   "b": 844,
+   "t0": 0,
+   "t1": 24,
+   "line": "Tiredness."
+  },
+  {
+   "shot": "S22",
+   "a": 844,
+   "b": 874,
+   "t0": 0,
+   "t1": 30,
+   "line": "Bleeding gums."
+  },
+  {
+   "shot": "S23",
+   "a": 874,
+   "b": 915,
+   "t0": 0,
+   "t1": 41,
+   "line": "Spots on your skin."
+  },
+  {
+   "shot": "S24",
+   "a": 915,
+   "b": 946,
+   "t0": 0,
+   "t1": 31,
+   "line": "Aching joints."
+  },
+  {
+   "shot": "S25",
+   "a": 946,
+   "b": 991,
+   "t0": 0,
+   "t1": 45,
+   "line": "Wounds that won't heal."
+  },
+  {
+   "shot": "S26",
+   "a": 991,
+   "b": 1019,
+   "t0": 0,
+   "t1": 28,
+   "line": "That's real."
+  },
+  {
+   "shot": "S27",
+   "a": 1019,
+   "b": 1076,
+   "t0": 0,
+   "t1": 57,
+   "line": "Sailors got it centuries ago."
+  },
+  {
+   "shot": "S28",
+   "a": 1076,
+   "b": 1131,
+   "t0": 0,
+   "t1": 55,
+   "line": "Now you've got it in a basement."
+  },
+  {
+   "shot": "S29",
+   "a": 1131,
+   "b": 1166,
+   "t0": 0,
+   "t1": 35,
+   "line": "Without the ship."
+  },
+  {
+   "shot": "S30",
+   "a": 1166,
+   "b": 1196,
+   "t0": 0,
+   "t1": 30,
+   "line": "Or the parrot."
+  },
+  {
+   "shot": "S31",
+   "a": 1196,
+   "b": 1270,
+   "t0": 0,
+   "t1": 74,
+   "line": "Mom would have shoved an orange in your hand by now."
+  },
+  {
+   "shot": "S32",
+   "a": 1270,
+   "b": 1344,
+   "t0": 0,
+   "t1": 74,
+   "line": "You find one lonely can of fruit."
+  },
+  {
+   "shot": "S33",
+   "a": 1344,
+   "b": 1392,
+   "t0": 0,
+   "t1": 48,
+   "line": "You eat it like a king."
+  },
+  {
+   "shot": "S34",
+   "a": 1392,
+   "b": 1451,
+   "t0": 0,
+   "t1": 59,
+   "line": "You thank the can out loud."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "key": 36,
+   "len": 72,
+   "first": 0,
+   "line": "Six: the sore gums.",
+   "note": "6 / THE SORE GUMS"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 16,
+   "len": 32,
+   "first": 72,
+   "line": "Day sixty.",
+   "note": "DAY 60 on the tally wall"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 20,
+   "len": 37,
+   "first": 104,
+   "line": "You brush your teeth.",
+   "note": "you brush your teeth: brush on teeth"
+  },
+  {
+   "id": "S4",
+   "size": "macro",
+   "key": 40,
+   "len": 47,
+   "first": 141,
+   "line": "The brush turns pink.",
+   "note": "the brush turns pink"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 36,
+   "len": 36,
+   "first": 188,
+   "line": "Your gums bleed.",
+   "note": "your gums bleed: red gum line, drops"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "key": 40,
+   "len": 40,
+   "first": 224,
+   "line": "Your joints ache.",
+   "note": "your joints ache: pain stars at the knee"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 58,
+   "len": 60,
+   "first": 264,
+   "line": "A tiny scratch won't heal.",
+   "note": "a tiny scratch won't heal: scratch, bandage crossed"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 19,
+   "len": 39,
+   "first": 324,
+   "line": "Day sixty- one.",
+   "note": "DAY 61 on the tally wall"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 40,
+   "len": 37,
+   "first": 363,
+   "line": "Your knee swells.",
+   "note": "your knee swells"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "key": 50,
+   "len": 66,
+   "first": 400,
+   "line": "The scrape from the door is still open.",
+   "note": "the scrape from the door is still open"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 48,
+   "len": 50,
+   "first": 466,
+   "line": "It should have healed weeks ago.",
+   "note": "it should have healed weeks ago: calendar"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 16,
+   "len": 32,
+   "first": 516,
+   "line": "Your pantry is",
+   "note": "your pantry: the snack wall"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "key": 5,
+   "len": 11,
+   "first": 548,
+   "line": "rice,",
+   "note": "rice"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 10,
+   "len": 20,
+   "first": 559,
+   "line": "beans, and",
+   "note": "beans"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 12,
+   "len": 24,
+   "first": 579,
+   "line": "pasta.",
+   "note": "pasta"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 40,
+   "len": 51,
+   "first": 603,
+   "line": "Almost no vitamin C.",
+   "note": "almost no vitamin C: empty gauge"
+  },
+  {
+   "id": "S17",
+   "size": "schematic",
+   "key": 30,
+   "len": 34,
+   "first": 654,
+   "line": "Here's the science.",
+   "note": "here's the science: flask"
+  },
+  {
+   "id": "S18",
+   "size": "schematic",
+   "key": 40,
+   "len": 62,
+   "first": 688,
+   "line": "Get below about ten milligrams a day,",
+   "note": "below about ten milligrams a day"
+  },
+  {
+   "id": "S19",
+   "size": "schematic",
+   "key": 50,
+   "len": 32,
+   "first": 750,
+   "line": "for many weeks, and",
+   "note": "for many weeks: 12 weeks fill"
+  },
+  {
+   "id": "S20",
+   "size": "schematic",
+   "key": 34,
+   "len": 38,
+   "first": 782,
+   "line": "you can get scurvy.",
+   "note": "you can get scurvy"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "key": 30,
+   "len": 24,
+   "first": 820,
+   "line": "Tiredness.",
+   "note": "tiredness: empty battery"
+  },
+  {
+   "id": "S22",
+   "size": "schematic",
+   "key": 26,
+   "len": 30,
+   "first": 844,
+   "line": "Bleeding gums.",
+   "note": "bleeding gums: tooth + drops"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "key": 30,
+   "len": 41,
+   "first": 874,
+   "line": "Spots on your skin.",
+   "note": "spots on your skin"
+  },
+  {
+   "id": "S24",
+   "size": "schematic",
+   "key": 22,
+   "len": 31,
+   "first": 915,
+   "line": "Aching joints.",
+   "note": "aching joints: joint + burst"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 40,
+   "len": 45,
+   "first": 946,
+   "line": "Wounds that won't heal.",
+   "note": "wounds that won't heal"
+  },
+  {
+   "id": "S26",
+   "size": "schematic",
+   "key": 24,
+   "len": 28,
+   "first": 991,
+   "line": "That's real.",
+   "note": "THAT'S REAL (check)"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "key": 50,
+   "len": 57,
+   "first": 1019,
+   "line": "Sailors got it centuries ago.",
+   "note": "sailors got it centuries ago: ship"
+  },
+  {
+   "id": "S28",
+   "size": "medium",
+   "key": 40,
+   "len": 55,
+   "first": 1076,
+   "line": "Now you've got it in a basement.",
+   "note": "now you've got it in a basement"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 24,
+   "len": 35,
+   "first": 1131,
+   "line": "Without the ship.",
+   "note": "without the ship: crossed ship"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 26,
+   "len": 30,
+   "first": 1166,
+   "line": "Or the parrot.",
+   "note": "or the parrot: crossed parrot"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "key": 40,
+   "len": 74,
+   "first": 1196,
+   "line": "Mom would have shoved an orange in your hand by now.",
+   "note": "Mom shoves an orange in your hand"
+  },
+  {
+   "id": "S32",
+   "size": "insert",
+   "key": 40,
+   "len": 74,
+   "first": 1270,
+   "line": "You find one lonely can of fruit.",
+   "note": "one lonely can of fruit"
+  },
+  {
+   "id": "S33",
+   "size": "medium",
+   "key": 40,
+   "len": 48,
+   "first": 1344,
+   "line": "You eat it like a king.",
+   "note": "you eat it like a king: crown + can"
+  },
+  {
+   "id": "S34",
+   "size": "close-up",
+   "key": 40,
+   "len": 59,
+   "first": 1392,
+   "line": "You thank the can out loud.",
+   "note": "you thank the can out loud"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "bunker-p07/voice.wav",
+  "sfx": "bunker-p07/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.3148,
+  "music": "bunker-p07/music.wav",
+  "musicVol": 0.1007
+ }
+}
