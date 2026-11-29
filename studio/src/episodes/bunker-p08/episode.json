@@ -13,5 +13,429 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.5,
+ "cast": [
+  "pip"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "set": "",
+   "note": "7 / THE LONG QUIET"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "set": "",
+   "note": "DAY 150 on the tally wall"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "set": "",
+   "note": "the silence has a sound: you alone, small, still",
+   "key": 30
+  },
+  {
+   "id": "S4",
+   "size": "macro",
+   "set": "",
+   "note": "a low hum: the bare bulb with hum rings",
+   "key": 24
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "",
+   "note": "your own heartbeat: heart + pulse line",
+   "key": 22
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "set": "",
+   "note": "you start talking to a can (plain can on the crate)",
+   "key": 40
+  },
+  {
+   "id": "S7",
+   "size": "macro",
+   "set": "",
+   "note": "a can of beans, no face yet",
+   "key": 30
+  },
+  {
+   "id": "S8",
+   "size": "macro",
+   "set": "",
+   "note": "you name him Gary: eyes drawn on, GARY tag",
+   "key": 32
+  },
+  {
+   "id": "S9",
+   "size": "medium",
+   "set": "",
+   "note": "Gary never answers: you wait, he is silent",
+   "key": 40
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "set": "",
+   "note": "that's good, honestly: you shrug, almost smile",
+   "key": 30
+  },
+  {
+   "id": "S11",
+   "size": "schematic",
+   "set": "",
+   "note": "scientists locked six men in...",
+   "key": 40
+  },
+  {
+   "id": "S12",
+   "size": "schematic",
+   "set": "",
+   "note": "...a windowless capsule",
+   "key": 32
+  },
+  {
+   "id": "S13",
+   "size": "schematic",
+   "set": "",
+   "note": "for 520 days",
+   "key": 50
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "set": "",
+   "note": "a pretend trip to Mars",
+   "key": 44
+  },
+  {
+   "id": "S15",
+   "size": "schematic",
+   "set": "",
+   "note": "four of the six: sleep problems",
+   "key": 50
+  },
+  {
+   "id": "S16",
+   "size": "schematic",
+   "set": "",
+   "note": "THAT'S REAL (check)",
+   "key": 24
+  },
+  {
+   "id": "S17",
+   "size": "schematic",
+   "set": "",
+   "note": "one slept less and less: bars shrink",
+   "key": 56
+  },
+  {
+   "id": "S18",
+   "size": "schematic",
+   "set": "",
+   "note": "one's body clock drifted out of sync",
+   "key": 56
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "",
+   "note": "you have no crew: alone, ghost seats",
+   "key": 24
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "set": "",
+   "note": "you have Gary",
+   "key": 26
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "set": "",
+   "note": "at night you stare at the ceiling: eyes looking up",
+   "key": 44
+  },
+  {
+   "id": "S22",
+   "size": "medium",
+   "set": "",
+   "note": "you hear footsteps: dust from the ceiling",
+   "key": 21
+  },
+  {
+   "id": "S23",
+   "size": "medium",
+   "set": "",
+   "note": "you hear Lily's voice: Lily in a haze by the door",
+   "key": 40
+  },
+  {
+   "id": "S24",
+   "size": "close-up",
+   "set": "",
+   "note": "you're not sure it's real: ghost flickers",
+   "key": 40
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "set": "",
+   "note": "you can't remember her laugh: Lily fading out",
+   "key": 30
+  },
+  {
+   "id": "S26",
+   "size": "close-up",
+   "set": "",
+   "note": "that scares you most",
+   "key": 36
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "set": "",
+   "note": "you mark every day with a pen",
+   "key": 50
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "set": "",
+   "note": "the wall is almost full",
+   "key": 46
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "set": "",
+   "note": "DAY 170 on the tally wall"
+  },
+  {
+   "id": "S30",
+   "size": "close-up",
+   "set": "",
+   "note": "then you hear...",
+   "key": 24
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "set": "",
+   "note": "...a tap: the steel door, rings",
+   "key": 14
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:2.4"
+  },
+  {
+   "shot": "S3",
+   "at": "s:3.9"
+  },
+  {
+   "shot": "S4",
+   "at": "s:5.6"
+  },
+  {
+   "shot": "S5",
+   "at": "s:6.75"
+  },
+  {
+   "shot": "S6",
+   "at": "s:7.95"
+  },
+  {
+   "shot": "S7",
+   "at": "s:9.1"
+  },
+  {
+   "shot": "S8",
+   "at": "s:10.05"
+  },
+  {
+   "shot": "S9",
+   "at": "s:11.2"
+  },
+  {
+   "shot": "S10",
+   "at": "s:12.65"
+  },
+  {
+   "shot": "S11",
+   "at": "s:14.1"
+  },
+  {
+   "shot": "S12",
+   "at": "s:16.1"
+  },
+  {
+   "shot": "S13",
+   "at": "s:17.25"
+  },
+  {
+   "shot": "S14",
+   "at": "s:19.05"
+  },
+  {
+   "shot": "S15",
+   "at": "s:20.65"
+  },
+  {
+   "shot": "S16",
+   "at": "s:23.1"
+  },
+  {
+   "shot": "S17",
+   "at": "s:24.0"
+  },
+  {
+   "shot": "S18",
+   "at": "s:26.05"
+  },
+  {
+   "shot": "S19",
+   "at": "s:28.75"
+  },
+  {
+   "shot": "S20",
+   "at": "s:29.95"
+  },
+  {
+   "shot": "S21",
+   "at": "s:30.95"
+  },
+  {
+   "shot": "S22",
+   "at": "s:33.0"
+  },
+  {
+   "shot": "S23",
+   "at": "s:34.3"
+  },
+  {
+   "shot": "S24",
+   "at": "s:35.8"
+  },
+  {
+   "shot": "S25",
+   "at": "s:37.15"
+  },
+  {
+   "shot": "S26",
+   "at": "s:38.85"
+  },
+  {
+   "shot": "S27",
+   "at": "s:40.4"
+  },
+  {
+   "shot": "S28",
+   "at": "s:42.8"
+  },
+  {
+   "shot": "S29",
+   "at": "s:44.5"
+  },
+  {
+   "shot": "S30",
+   "at": "s:46.1"
+  },
+  {
+   "shot": "S31",
+   "at": "s:47.2"
+  }
+ ],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "clink": [
+    "a ceramic coffee mug knocked by a hand on a wooden desk, short clink and scrape",
+    0.7
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "s:0.0",
+    "pop",
+    0.08
+   ],
+   [
+    "s:2.36",
+    "pop",
+    0.05
+   ],
+   [
+    "s:7.73",
+    "heartbeat",
+    0.05
+   ],
+   [
+    "s:11.03",
+    "pop",
+    0.04
+   ],
+   [
+    "s:23.86",
+    "ding",
+    0.05
+   ],
+   [
+    "s:40.21",
+    "heartbeat",
+    0.05
+   ],
+   [
+    "s:45.93",
+    "heartbeat",
+    0.05
+   ],
+   [
+    "s:47.58",
+    "clink",
+    0.06
+   ],
+   [
+    "s:47.84",
+    "clink",
+    0.04
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -9,
+   "music_lu": -14
+  }
+ }
 }

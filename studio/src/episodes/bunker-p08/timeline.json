@@ -1,0 +1,546 @@
+{
+ "slug": "bunker-p08",
+ "title": "",
+ "fps": 30,
+ "total": 1440,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 72,
+   "t0": 0,
+   "t1": 72,
+   "line": "Seven: the long quiet."
+  },
+  {
+   "shot": "S2",
+   "a": 72,
+   "b": 117,
+   "t0": 0,
+   "t1": 45,
+   "line": "Day one hundred fifty."
+  },
+  {
+   "shot": "S3",
+   "a": 117,
+   "b": 168,
+   "t0": 0,
+   "t1": 51,
+   "line": "The silence has a sound."
+  },
+  {
+   "shot": "S4",
+   "a": 168,
+   "b": 202,
+   "t0": 0,
+   "t1": 34,
+   "line": "A low hum."
+  },
+  {
+   "shot": "S5",
+   "a": 202,
+   "b": 238,
+   "t0": 0,
+   "t1": 36,
+   "line": "Your own heartbeat."
+  },
+  {
+   "shot": "S6",
+   "a": 238,
+   "b": 273,
+   "t0": 0,
+   "t1": 35,
+   "line": "You start talking to a"
+  },
+  {
+   "shot": "S7",
+   "a": 273,
+   "b": 302,
+   "t0": 0,
+   "t1": 29,
+   "line": "can of beans."
+  },
+  {
+   "shot": "S8",
+   "a": 302,
+   "b": 336,
+   "t0": 0,
+   "t1": 34,
+   "line": "You name him Gary."
+  },
+  {
+   "shot": "S9",
+   "a": 336,
+   "b": 380,
+   "t0": 0,
+   "t1": 44,
+   "line": "Gary never answers."
+  },
+  {
+   "shot": "S10",
+   "a": 380,
+   "b": 423,
+   "t0": 0,
+   "t1": 43,
+   "line": "That's good, honestly."
+  },
+  {
+   "shot": "S11",
+   "a": 423,
+   "b": 483,
+   "t0": 0,
+   "t1": 60,
+   "line": "Scientists once locked six men in a"
+  },
+  {
+   "shot": "S12",
+   "a": 483,
+   "b": 518,
+   "t0": 0,
+   "t1": 35,
+   "line": "windowless capsule"
+  },
+  {
+   "shot": "S13",
+   "a": 518,
+   "b": 572,
+   "t0": 0,
+   "t1": 54,
+   "line": "for five hundred twenty days."
+  },
+  {
+   "shot": "S14",
+   "a": 572,
+   "b": 620,
+   "t0": 0,
+   "t1": 48,
+   "line": "A pretend trip to Mars."
+  },
+  {
+   "shot": "S15",
+   "a": 620,
+   "b": 693,
+   "t0": 0,
+   "t1": 73,
+   "line": "Four of the six developed sleep problems."
+  },
+  {
+   "shot": "S16",
+   "a": 693,
+   "b": 720,
+   "t0": 0,
+   "t1": 27,
+   "line": "That's real."
+  },
+  {
+   "shot": "S17",
+   "a": 720,
+   "b": 782,
+   "t0": 0,
+   "t1": 62,
+   "line": "One slept less and less."
+  },
+  {
+   "shot": "S18",
+   "a": 782,
+   "b": 862,
+   "t0": 0,
+   "t1": 80,
+   "line": "One's body clock drifted out of sync with the crew."
+  },
+  {
+   "shot": "S19",
+   "a": 862,
+   "b": 898,
+   "t0": 0,
+   "t1": 36,
+   "line": "You have no crew."
+  },
+  {
+   "shot": "S20",
+   "a": 898,
+   "b": 928,
+   "t0": 0,
+   "t1": 30,
+   "line": "You have Gary."
+  },
+  {
+   "shot": "S21",
+   "a": 928,
+   "b": 990,
+   "t0": 0,
+   "t1": 62,
+   "line": "At night, you stare at the ceiling."
+  },
+  {
+   "shot": "S22",
+   "a": 990,
+   "b": 1029,
+   "t0": 0,
+   "t1": 39,
+   "line": "You hear footsteps."
+  },
+  {
+   "shot": "S23",
+   "a": 1029,
+   "b": 1074,
+   "t0": 0,
+   "t1": 45,
+   "line": "You hear Lily's voice."
+  },
+  {
+   "shot": "S24",
+   "a": 1074,
+   "b": 1114,
+   "t0": 0,
+   "t1": 40,
+   "line": "You're not sure it's real."
+  },
+  {
+   "shot": "S25",
+   "a": 1114,
+   "b": 1166,
+   "t0": 0,
+   "t1": 52,
+   "line": "You can't remember her laugh."
+  },
+  {
+   "shot": "S26",
+   "a": 1166,
+   "b": 1212,
+   "t0": 0,
+   "t1": 46,
+   "line": "That scares you most."
+  },
+  {
+   "shot": "S27",
+   "a": 1212,
+   "b": 1284,
+   "t0": 0,
+   "t1": 72,
+   "line": "You mark every day on the wall with a pen."
+  },
+  {
+   "shot": "S28",
+   "a": 1284,
+   "b": 1335,
+   "t0": 0,
+   "t1": 51,
+   "line": "The wall is almost full."
+  },
+  {
+   "shot": "S29",
+   "a": 1335,
+   "b": 1383,
+   "t0": 0,
+   "t1": 48,
+   "line": "Day one hundred seventy."
+  },
+  {
+   "shot": "S30",
+   "a": 1383,
+   "b": 1416,
+   "t0": 0,
+   "t1": 33,
+   "line": "Then you hear a"
+  },
+  {
+   "shot": "S31",
+   "a": 1416,
+   "b": 1440,
+   "t0": 0,
+   "t1": 24,
+   "line": "tap."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "key": 36,
+   "len": 72,
+   "first": 0,
+   "line": "Seven: the long quiet.",
+   "note": "7 / THE LONG QUIET"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 22,
+   "len": 45,
+   "first": 72,
+   "line": "Day one hundred fifty.",
+   "note": "DAY 150 on the tally wall"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 30,
+   "len": 51,
+   "first": 117,
+   "line": "The silence has a sound.",
+   "note": "the silence has a sound: you alone, small, still"
+  },
+  {
+   "id": "S4",
+   "size": "macro",
+   "key": 24,
+   "len": 34,
+   "first": 168,
+   "line": "A low hum.",
+   "note": "a low hum: the bare bulb with hum rings"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 22,
+   "len": 36,
+   "first": 202,
+   "line": "Your own heartbeat.",
+   "note": "your own heartbeat: heart + pulse line"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "key": 40,
+   "len": 35,
+   "first": 238,
+   "line": "You start talking to a",
+   "note": "you start talking to a can (plain can on the crate)"
+  },
+  {
+   "id": "S7",
+   "size": "macro",
+   "key": 30,
+   "len": 29,
+   "first": 273,
+   "line": "can of beans.",
+   "note": "a can of beans, no face yet"
+  },
+  {
+   "id": "S8",
+   "size": "macro",
+   "key": 32,
+   "len": 34,
+   "first": 302,
+   "line": "You name him Gary.",
+   "note": "you name him Gary: eyes drawn on, GARY tag"
+  },
+  {
+   "id": "S9",
+   "size": "medium",
+   "key": 40,
+   "len": 44,
+   "first": 336,
+   "line": "Gary never answers.",
+   "note": "Gary never answers: you wait, he is silent"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "key": 30,
+   "len": 43,
+   "first": 380,
+   "line": "That's good, honestly.",
+   "note": "that's good, honestly: you shrug, almost smile"
+  },
+  {
+   "id": "S11",
+   "size": "schematic",
+   "key": 40,
+   "len": 60,
+   "first": 423,
+   "line": "Scientists once locked six men in a",
+   "note": "scientists locked six men in..."
+  },
+  {
+   "id": "S12",
+   "size": "schematic",
+   "key": 32,
+   "len": 35,
+   "first": 483,
+   "line": "windowless capsule",
+   "note": "...a windowless capsule"
+  },
+  {
+   "id": "S13",
+   "size": "schematic",
+   "key": 50,
+   "len": 54,
+   "first": 518,
+   "line": "for five hundred twenty days.",
+   "note": "for 520 days"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 44,
+   "len": 48,
+   "first": 572,
+   "line": "A pretend trip to Mars.",
+   "note": "a pretend trip to Mars"
+  },
+  {
+   "id": "S15",
+   "size": "schematic",
+   "key": 50,
+   "len": 73,
+   "first": 620,
+   "line": "Four of the six developed sleep problems.",
+   "note": "four of the six: sleep problems"
+  },
+  {
+   "id": "S16",
+   "size": "schematic",
+   "key": 24,
+   "len": 27,
+   "first": 693,
+   "line": "That's real.",
+   "note": "THAT'S REAL (check)"
+  },
+  {
+   "id": "S17",
+   "size": "schematic",
+   "key": 56,
+   "len": 62,
+   "first": 720,
+   "line": "One slept less and less.",
+   "note": "one slept less and less: bars shrink"
+  },
+  {
+   "id": "S18",
+   "size": "schematic",
+   "key": 56,
+   "len": 80,
+   "first": 782,
+   "line": "One's body clock drifted out of sync with the crew.",
+   "note": "one's body clock drifted out of sync"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 24,
+   "len": 36,
+   "first": 862,
+   "line": "You have no crew.",
+   "note": "you have no crew: alone, ghost seats"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 26,
+   "len": 30,
+   "first": 898,
+   "line": "You have Gary.",
+   "note": "you have Gary"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "key": 44,
+   "len": 62,
+   "first": 928,
+   "line": "At night, you stare at the ceiling.",
+   "note": "at night you stare at the ceiling: eyes looking up"
+  },
+  {
+   "id": "S22",
+   "size": "medium",
+   "key": 21,
+   "len": 39,
+   "first": 990,
+   "line": "You hear footsteps.",
+   "note": "you hear footsteps: dust from the ceiling"
+  },
+  {
+   "id": "S23",
+   "size": "medium",
+   "key": 40,
+   "len": 45,
+   "first": 1029,
+   "line": "You hear Lily's voice.",
+   "note": "you hear Lily's voice: Lily in a haze by the door"
+  },
+  {
+   "id": "S24",
+   "size": "close-up",
+   "key": 40,
+   "len": 40,
+   "first": 1074,
+   "line": "You're not sure it's real.",
+   "note": "you're not sure it's real: ghost flickers"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 30,
+   "len": 52,
+   "first": 1114,
+   "line": "You can't remember her laugh.",
+   "note": "you can't remember her laugh: Lily fading out"
+  },
+  {
+   "id": "S26",
+   "size": "close-up",
+   "key": 36,
+   "len": 46,
+   "first": 1166,
+   "line": "That scares you most.",
+   "note": "that scares you most"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "key": 50,
+   "len": 72,
+   "first": 1212,
+   "line": "You mark every day on the wall with a pen.",
+   "note": "you mark every day with a pen"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 46,
+   "len": 51,
+   "first": 1284,
+   "line": "The wall is almost full.",
+   "note": "the wall is almost full"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 24,
+   "len": 48,
+   "first": 1335,
+   "line": "Day one hundred seventy.",
+   "note": "DAY 170 on the tally wall"
+  },
+  {
+   "id": "S30",
+   "size": "close-up",
+   "key": 24,
+   "len": 33,
+   "first": 1383,
+   "line": "Then you hear a",
+   "note": "then you hear..."
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "key": 14,
+   "len": 24,
+   "first": 1416,
+   "line": "tap.",
+   "note": "...a tap: the steel door, rings"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.3259,
+  "musicVol": 0.0898,
+  "voice": "bunker-p08/voice.wav",
+  "sfx": "bunker-p08/sfx.wav",
+  "music": "bunker-p08/music.wav"
+ }
+}

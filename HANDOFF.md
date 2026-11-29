@@ -31,7 +31,7 @@
 | bunker-p05 | 48.5 s | Four: the thirsty week (water) | done | done | done | pc | claude-bhai |
 | bunker-p06 | 50.4 s | Five: the stuffy air (CO2) | done | done | done | pc | claude-sis |
 | bunker-p07 | 49.9 s | Six: the sore gums (scurvy) | done | done | done | pc | claude-sis |
-| bunker-p08 | 49.8 s | Seven: the long quiet (Gary, Mars-500) | todo | todo | todo | pc | |
+| bunker-p08 | 47.7 s | Seven: the long quiet (Gary, Mars-500) | done | done | done | pc | claude-sis |
 | bunker-p09 | 45.9 s | Eight: the tap (Mr. Grant on the monitor) | todo | todo | todo | pc | |
 | bunker-p10 | 49.3 s | Nine: the torch | todo | todo | todo | pc | |
 | bunker-p11 | 52.1 s | Ten: Mom's voice (7-10 rule) | todo | todo | todo | pc | |
@@ -41,28 +41,36 @@
 Status words: `todo` · `doing` · `done` · `pc` (= owner renders on his PC)
 
 ## Next action
-Now: **bunker-p08** ("Seven: the long quiet (Gary, Mars-500)"; read inbox/bunker.txt): shot list + edit in `bunker-p08/episode.json` (cues `s:<sec>`
-from `bunker-p08/words.json`; helper `build(slug, shots, events, tail=0.5)` in `scripts/bunker_mk.py`: write a small script like p07's (calls build,
-then run plan.py from `studio/`)), shots.tsx, index.tsx, register in `src/episodes/index.ts`, stills + board (LOOK at every shot, fix, re-render),
-sound (library clips only; `build` asserts that), mixcheck. Set `tail` 0.5.
-Cast: YOU=pip. GARY (can of beans with a face) first appears here: `Gary` / `Can face=` in the engine; set `stage.gary: true` (STAGE.lived has it). Lily's voice is only
-imagined (use a thought bubble or her `sis` look in a haze, kid scale `stand(BASEMENT, u, w, 0.45)`). Stage: `STAGE.lived` + `tally: 150`, near the end tally almost full (170).
-Run everything from `studio/` (plan.py, stills.mjs, board.py, sfx.py, mixcheck.py all need that folder); export REMOTION_BROWSER first.
+Now: **bunker-p09** ("Eight: the tap (Mr. Grant on the monitor)"; read inbox/bunker.txt): shot list + edit in `bunker-p09/episode.json` (cues `s:<sec>`
+from `bunker-p09/words.json`; helper `build(slug, shots, events, tail=0.5)` in `scripts/bunker_mk.py`: write a small script that calls build with the shot list
+`(size, note, start_sec[, key_frame])` and the events `(sec, clip, gain[, 'onset', 'until cue'])`, then run `python3 ../scripts/plan.py bunker-p09` from `studio/`), shots.tsx, index.tsx,
+register in `src/episodes/index.ts`, stills + board (LOOK at every shot, fix, re-render), sound (library clips only; `build` asserts that), mixcheck. Set `tail` 0.5.
+Story: p08 ended on "Then you hear a tap" (steel door, rings). p09 opens with the tap coming from the VENT PIPE (not the door) ("Tap. Tap. Tap."), you freeze, Gary is the only one
+who has talked to you for months, then a calm smooth voice ("Hello? Anyone home?"), you glance at the baby monitor by the door (hallway camera), MR. GRANT = look `suit`
+(gray suit, clean shoes, teeth-only smile) seen ON THE MONITOR SCREEN (draw a small screen with the hallway + him; the engine's monitor prop is only 34 px, so build a big
+monitor/insert yourself), "My name is Mr. Grant", "city's emergency office", "We know about your bunker, your friend Max told half the street", "Max can't keep a secret",
+"our people are hungry", "your pantry is the biggest on the block", you say nothing, "Open the door ... Share.", you stare at the steel door, it stares back (end: door close-up, same
+`SteelDoorFace` as p08 S31). Stage: `STAGE.lived` + `tally: 170` (p08 used `{ ...STAGE.lived, gary: false, tally: 170 }` and drew Gary itself with `GaryAt`, see below).
+Voice is 44.0 s, so ~ 28 shots at 1.5 s. Mr. Grant must not appear face-to-face in the basement here; he is only voice + monitor (the door opens in p12).
+Run everything from `studio/` (plan.py, stills.mjs, board.py, sfx.py, mixcheck.py all need that folder); `export REMOTION_BROWSER=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome` first.
 Shared helpers (import, don't copy):
 - `bunker-p01/shots`: `YOU`, `MOM`, `RED`, `STAGE`, `SPOT`, `standAt`, `WheelShot`, `DayCard`.
 - `bunker-p03/shots`: `ItemPop`. `bunker-p04/shots`: `Room` (set + camera + people + stamp), `YouClose` (head close-up), `Slab`, `Lock`, `YOUSPOT`.
-- `bunker-p05/shots`: `Card` (flat coloured insert), `FloorCard` (concrete wall+floor insert), `SchFrame` (schematic ground), `Jug`, `LbScale`,
-  `ShowerHead`, `Cross` (red X drawing on), `Stink` (green wavy lines). `bunker-p06/shots`: `Person`-style schematic icons are local; reuse `PpmBar` idea for gauges. `wake-p01/shots`: `shk`, `headOf`, `ChapterCard`. `wake-p02/shots`: `Stamp`, `full`.
-Lessons from p07: `bunker-p07/shots` has `Teeth`, `Brush`, `Arm` (sleeve + hand), `Weeks`, `Ship`/`Sea`, `Parrot`, `Burst` (local, copy if needed); p03's `S3/S4/S5` (rice/beans/pasta inserts) can be re-exported as shots; mixcheck flag at 6.2 s is music inside a pause (accepted).
-Lessons from p06: an eye-pair drawn on a can reads as Gary, so keep eyes off cans (Gary only from p08); tags (`Tag`) must sit beside the person, not on the head; `Room` wrapped in `<g transform=rotate>` is fine for a tilt if the zoom is >= 1.6; heartbeat hits go in the pause after the word (cue = next word start - 0.15); mixcheck was 0 flags with gains 0.03-0.05.
-Lessons from p05: put `key` (4th tuple item in the shot list) on shots whose end state matters (crosses, tags, counters) so the board shows it;
-keep 3+ schematic cards in a row to a minimum (alternate with `Card`/`FloorCard`/room shots); a close-up next to a close-up needs a different zoom;
-droplets/tags appearing late are invisible at the default key frame; sfx hits go in the 0.3 s pauses (cue = next word start - 0.22).
-Clip prompts must come from existing episode.json files. `switch_click` has NO known prompt, so use `copy_click`. No siren/water/creak clip in the
-library (water: `fall_whoosh`; creak: `dread_drone` low). Clunk for "Sealed": `switch_off` 0.15 in the pause before the word.
-Sound tip: few events, gains 0.03-0.08, `sfx_lu` -9, `music_lu` -14 (p04 used -13 because of the siren).
+- `bunker-p05/shots`: `Card` (flat coloured insert), `FloorCard`, `SchFrame` (schematic ground), `Jug`, `LbScale`, `ShowerHead`, `Cross`, `Stink`. `wake-p01/shots`: `shk`, `headOf`, `ChapterCard`, `Waves`. `wake-p02/shots`: `Stamp`, `full`.
+- `bunker-p08/shots` (NEW, local helpers: copy what you need, they are not exported except the shots): `Rm` (like `Room` but with `bulb` flicker, `shakeT`, `back`), `YC` (head close-up with `Rm`),
+  `GaryAt` (Gary on the crate: `GP` = his world position/scale; `plain` = no face), `LilyGhost`, `Man` (schematic person icon), `Dots` (the "..." bubble), `pulse(t, at)`, `BigBulb`, `Clock`.
+Lessons from p08: Gary's face only from p08 on; stage `gary: true` always draws `calm`, so use `gary: false` + `GaryAt face=` when he must smile / be plain. In medium shots Gary is small:
+frame the talk shots with the camera centre between head and Gary at zoom 2.3-2.8 (`cy = mid - 20..-40` so the head is not cut). `shk()` + `Room` shake is only for stamps: use `Rm shakeT`. `kf(t, pairs, easeOut)` takes the easing as the 3rd argument.
+Heartbeat clip is the best "dread" hit (`dread_drone` runs 2.5 s and covers words: mixcheck flagged 4 moments; replaced by one `heartbeat` in the pause, 0 flags). Gains 0.04-0.08, `sfx_lu` -9, `music_lu` -14.
+The real voice ends 0.2 s after the last word; plan.py length = last word end + tail (p08: 48.0 s, the HANDOFF "voice" column is the mp3 length). Keep the last shot >= 0.8 s and its key <= its length.
+Keys (4th item of a shot tuple) must be <= the shot's frame length (30 fps); things that appear late or fade out are invisible at the default key frame: set `key` on them.
+Lessons from p07: `bunker-p07/shots` has `Teeth`, `Brush`, `Arm` (sleeve + hand), `Weeks`, `Ship`/`Sea`, `Parrot`, `Burst` (local, copy if needed); p03's `S3/S4/S5` (rice/beans/pasta inserts) can be re-exported as shots.
+Lessons from p06: an eye-pair drawn on a can reads as Gary (keep eyes off other cans); tags (`Tag`) must sit beside the person, not on the head; heartbeat hits go in the pause after the word (cue = next word start - 0.15).
+Lessons from p05: put `key` on shots whose end state matters; keep 3+ schematic cards in a row to a minimum; sfx hits go in the 0.3 s pauses (cue = next word start - 0.22).
+Clip prompts must come from existing episode.json files. `switch_click` has NO known prompt, so use `copy_click`. No siren/water/creak/knock clip in the library (water: `fall_whoosh`; creak: `dread_drone` low;
+metal tap: `clink`). Clunk for "Sealed": `switch_off` 0.15 in the pause before the word.
 Trap: a `Hero` pose needs a full pose: wrap partial poses with `poseAt(t, [{ f: 0, p }])` (`full(t, p)`).
-No ElevenLabs API: never run voice.py --force. The push token is in `~/.git-credentials` of the sandbox (never in the repo).
+No ElevenLabs API: never run voice.py --force.
 
 ## Fact notes (bunker; checked 2026-11-28, script is the owner's, voice already recorded)
 - 1 gallon of water per person per day (Ready.gov): correct. 365 gal / 55 = 6.6 barrels ("almost seven"): correct.
@@ -99,3 +107,4 @@ No ElevenLabs API: never run voice.py --force. The push token is in `~/.git-cred
 - 2026-11-29 [claude-bhai] — bunker p05: 31 shots + storyboard + sound done (mixcheck: 4 window flags, all in true silence). Next: p06.
 - 2026-11-29 [claude-sis] — bunker p06: 31 shots + storyboard + sound done (mixcheck: 0 flags). Next: p07.
 - 2026-11-29 [claude-sis] — bunker p07: 34 shots + storyboard + sound done (mixcheck: 1 flag, music in a pause). Next: p08.
+- 2026-11-29 [claude-sis] — bunker p08: 31 shots + storyboard + sound done (mixcheck: 0 flags, 5 library clips). Next: p09.
