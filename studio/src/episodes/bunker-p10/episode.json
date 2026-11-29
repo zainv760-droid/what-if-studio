@@ -13,5 +13,493 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.5,
+ "cast": [
+  "pip",
+  "suit"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "set": "",
+   "note": "9 / THE TORCH"
+  },
+  {
+   "id": "S2",
+   "size": "monitor medium",
+   "set": "",
+   "note": "You have until sunrise: Grant on the monitor, gas tank by his side"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "",
+   "note": "sunrise: the deadline",
+   "key": 40
+  },
+  {
+   "id": "S4",
+   "size": "monitor close-up",
+   "set": "",
+   "note": "Then we cut: teeth smile, torch glow",
+   "key": 30
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "",
+   "note": "a hiss: the nozzle lights, blue flame",
+   "key": 20
+  },
+  {
+   "id": "S6",
+   "size": "low",
+   "set": "",
+   "note": "sparks fly under the door"
+  },
+  {
+   "id": "S7",
+   "size": "close-up",
+   "set": "",
+   "note": "you jump, sparks light your face"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "set": "",
+   "note": "a white-hot line starts across the steel"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "set": "",
+   "note": "the tip of the line crawls, sparks"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "set": "",
+   "note": "your heart pounds, red pulse"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "the room fills with smoke"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "set": "",
+   "note": "burning smell, you squint and gag"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "set": "",
+   "note": "it will take hours: a clock racing"
+  },
+  {
+   "id": "S14",
+   "size": "monitor close-up",
+   "set": "",
+   "note": "kindly, Grant with the torch lit"
+  },
+  {
+   "id": "S15",
+   "size": "monitor close-up",
+   "set": "",
+   "note": "but I am patient: teeth",
+   "key": 20
+  },
+  {
+   "id": "S16",
+   "size": "medium",
+   "set": "",
+   "note": "you look around for a plan"
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "set": "",
+   "note": "any plan: question marks",
+   "key": 20
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "set": "",
+   "note": "the hand-crank radio"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "set": "",
+   "note": "the mini fridge with no power"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "set": "",
+   "note": "the banana flashlight",
+   "key": 20
+  },
+  {
+   "id": "S21",
+   "size": "close-up",
+   "set": "",
+   "note": "you are not ready for this"
+  },
+  {
+   "id": "S22",
+   "size": "medium",
+   "set": "",
+   "note": "you drag the one chair toward the door"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "set": "",
+   "note": "the chair in front of the door"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "set": "",
+   "note": "you sit, facing the door",
+   "key": 20
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "set": "",
+   "note": "Gary watches from the shelf",
+   "key": 30
+  },
+  {
+   "id": "S26",
+   "size": "low",
+   "set": "",
+   "note": "sparks"
+  },
+  {
+   "id": "S27",
+   "size": "close-up",
+   "set": "",
+   "note": "silence: you in the dark"
+  },
+  {
+   "id": "S28",
+   "size": "close-up",
+   "set": "",
+   "note": "sparks on the line"
+  },
+  {
+   "id": "S29",
+   "size": "wide",
+   "set": "",
+   "note": "the line grows longer"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "set": "",
+   "note": "your eyes sting",
+   "key": 30
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "set": "",
+   "note": "your hands tremble"
+  },
+  {
+   "id": "S32",
+   "size": "close-up",
+   "set": "",
+   "note": "the hissing stops, the glow dies",
+   "key": 30
+  },
+  {
+   "id": "S33",
+   "size": "close-up",
+   "set": "",
+   "note": "real silence: you listen"
+  },
+  {
+   "id": "S34",
+   "size": "monitor medium",
+   "set": "",
+   "note": "Grant leans closer"
+  },
+  {
+   "id": "S35",
+   "size": "insert",
+   "set": "",
+   "note": "Grant at the pipe"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "set": "",
+   "note": "his voice goes soft: a gentle wave"
+  },
+  {
+   "id": "S37",
+   "size": "close-up",
+   "set": "",
+   "note": "you listen to the pipe"
+  },
+  {
+   "id": "S38",
+   "size": "insert",
+   "set": "",
+   "note": "the pipe crackles"
+  },
+  {
+   "id": "S39",
+   "size": "close-up",
+   "set": "",
+   "note": "hello: you, shock",
+   "key": 30
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.7"
+  },
+  {
+   "shot": "S3",
+   "at": "s:2.75"
+  },
+  {
+   "shot": "S4",
+   "at": "s:4.4"
+  },
+  {
+   "shot": "S5",
+   "at": "s:5.7"
+  },
+  {
+   "shot": "S6",
+   "at": "s:6.5"
+  },
+  {
+   "shot": "S7",
+   "at": "s:7.5"
+  },
+  {
+   "shot": "S8",
+   "at": "s:8.3"
+  },
+  {
+   "shot": "S9",
+   "at": "s:9.5"
+  },
+  {
+   "shot": "S10",
+   "at": "s:11.0"
+  },
+  {
+   "shot": "S11",
+   "at": "s:12.3"
+  },
+  {
+   "shot": "S12",
+   "at": "s:13.6"
+  },
+  {
+   "shot": "S13",
+   "at": "s:14.5"
+  },
+  {
+   "shot": "S14",
+   "at": "s:15.7"
+  },
+  {
+   "shot": "S15",
+   "at": "s:16.8"
+  },
+  {
+   "shot": "S16",
+   "at": "s:17.75"
+  },
+  {
+   "shot": "S17",
+   "at": "s:19.0"
+  },
+  {
+   "shot": "S18",
+   "at": "s:19.95"
+  },
+  {
+   "shot": "S19",
+   "at": "s:21.4"
+  },
+  {
+   "shot": "S20",
+   "at": "s:23.1"
+  },
+  {
+   "shot": "S21",
+   "at": "s:24.5"
+  },
+  {
+   "shot": "S22",
+   "at": "s:26.3"
+  },
+  {
+   "shot": "S23",
+   "at": "s:27.8"
+  },
+  {
+   "shot": "S24",
+   "at": "s:28.75"
+  },
+  {
+   "shot": "S25",
+   "at": "s:29.4"
+  },
+  {
+   "shot": "S26",
+   "at": "s:31.2"
+  },
+  {
+   "shot": "S27",
+   "at": "s:32.15"
+  },
+  {
+   "shot": "S28",
+   "at": "s:33.1"
+  },
+  {
+   "shot": "S29",
+   "at": "s:34.0"
+  },
+  {
+   "shot": "S30",
+   "at": "s:35.4"
+  },
+  {
+   "shot": "S31",
+   "at": "s:36.7"
+  },
+  {
+   "shot": "S32",
+   "at": "s:38.0"
+  },
+  {
+   "shot": "S33",
+   "at": "s:39.8"
+  },
+  {
+   "shot": "S34",
+   "at": "s:40.6"
+  },
+  {
+   "shot": "S35",
+   "at": "s:41.9"
+  },
+  {
+   "shot": "S36",
+   "at": "s:43.2"
+  },
+  {
+   "shot": "S37",
+   "at": "s:44.7"
+  },
+  {
+   "shot": "S38",
+   "at": "s:46.3"
+  },
+  {
+   "shot": "S39",
+   "at": "s:47.5"
+  }
+ ],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "bulb_pop": [
+    "a small light bulb popping out, a tiny glass tink and fizz",
+    0.5
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "switch_off": [
+    "a heavy electrical breaker switching off with a dull clunk",
+    0.5
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "s:5.56",
+    "bulb_pop",
+    0.04
+   ],
+   [
+    "s:6.45",
+    "bulb_pop",
+    0.04
+   ],
+   [
+    "s:12.25",
+    "heartbeat",
+    0.05
+   ],
+   [
+    "s:28.55",
+    "land",
+    0.05
+   ],
+   [
+    "s:31.1",
+    "bulb_pop",
+    0.04
+   ],
+   [
+    "s:32.95",
+    "bulb_pop",
+    0.04
+   ],
+   [
+    "s:39.58",
+    "switch_off",
+    0.05
+   ],
+   [
+    "s:44.45",
+    "heartbeat",
+    0.04
+   ],
+   [
+    "s:48.22",
+    "heartbeat",
+    0.06
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -9,
+   "music_lu": -14
+  }
+ }
 }

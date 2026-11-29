@@ -1,0 +1,682 @@
+{
+ "slug": "bunker-p10",
+ "title": "",
+ "fps": 30,
+ "total": 1460,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 51,
+   "t0": 0,
+   "t1": 51,
+   "line": "Nine: the torch."
+  },
+  {
+   "shot": "S2",
+   "a": 51,
+   "b": 82,
+   "t0": 0,
+   "t1": 31,
+   "line": "You have until"
+  },
+  {
+   "shot": "S3",
+   "a": 82,
+   "b": 132,
+   "t0": 0,
+   "t1": 50,
+   "line": "sunrise,\" Mr. Grant says."
+  },
+  {
+   "shot": "S4",
+   "a": 132,
+   "b": 171,
+   "t0": 0,
+   "t1": 39,
+   "line": "Then we cut.\""
+  },
+  {
+   "shot": "S5",
+   "a": 171,
+   "b": 195,
+   "t0": 0,
+   "t1": 24,
+   "line": "A hiss."
+  },
+  {
+   "shot": "S6",
+   "a": 195,
+   "b": 225,
+   "t0": 0,
+   "t1": 30,
+   "line": "Sparks fly under"
+  },
+  {
+   "shot": "S7",
+   "a": 225,
+   "b": 249,
+   "t0": 0,
+   "t1": 24,
+   "line": "the door."
+  },
+  {
+   "shot": "S8",
+   "a": 249,
+   "b": 285,
+   "t0": 0,
+   "t1": 36,
+   "line": "A white- hot line"
+  },
+  {
+   "shot": "S9",
+   "a": 285,
+   "b": 330,
+   "t0": 0,
+   "t1": 45,
+   "line": "crawls across the steel."
+  },
+  {
+   "shot": "S10",
+   "a": 330,
+   "b": 369,
+   "t0": 0,
+   "t1": 39,
+   "line": "Your heart pounds."
+  },
+  {
+   "shot": "S11",
+   "a": 369,
+   "b": 408,
+   "t0": 0,
+   "t1": 39,
+   "line": "The room fills with a"
+  },
+  {
+   "shot": "S12",
+   "a": 408,
+   "b": 435,
+   "t0": 0,
+   "t1": 27,
+   "line": "burning smell."
+  },
+  {
+   "shot": "S13",
+   "a": 435,
+   "b": 471,
+   "t0": 0,
+   "t1": 36,
+   "line": "It will take hours,\""
+  },
+  {
+   "shot": "S14",
+   "a": 471,
+   "b": 504,
+   "t0": 0,
+   "t1": 33,
+   "line": "he says kindly."
+  },
+  {
+   "shot": "S15",
+   "a": 504,
+   "b": 532,
+   "t0": 0,
+   "t1": 28,
+   "line": "But I'm patient.\""
+  },
+  {
+   "shot": "S16",
+   "a": 532,
+   "b": 570,
+   "t0": 0,
+   "t1": 38,
+   "line": "You look for a plan."
+  },
+  {
+   "shot": "S17",
+   "a": 570,
+   "b": 598,
+   "t0": 0,
+   "t1": 28,
+   "line": "Any plan."
+  },
+  {
+   "shot": "S18",
+   "a": 598,
+   "b": 642,
+   "t0": 0,
+   "t1": 44,
+   "line": "You have a hand- crank radio."
+  },
+  {
+   "shot": "S19",
+   "a": 642,
+   "b": 693,
+   "t0": 0,
+   "t1": 51,
+   "line": "A mini fridge with no power."
+  },
+  {
+   "shot": "S20",
+   "a": 693,
+   "b": 735,
+   "t0": 0,
+   "t1": 42,
+   "line": "A banana flashlight."
+  },
+  {
+   "shot": "S21",
+   "a": 735,
+   "b": 789,
+   "t0": 0,
+   "t1": 54,
+   "line": "You are not ready for this."
+  },
+  {
+   "shot": "S22",
+   "a": 789,
+   "b": 834,
+   "t0": 0,
+   "t1": 45,
+   "line": "You drag the one chair in front"
+  },
+  {
+   "shot": "S23",
+   "a": 834,
+   "b": 862,
+   "t0": 0,
+   "t1": 28,
+   "line": "of the door."
+  },
+  {
+   "shot": "S24",
+   "a": 862,
+   "b": 882,
+   "t0": 0,
+   "t1": 20,
+   "line": "You sit."
+  },
+  {
+   "shot": "S25",
+   "a": 882,
+   "b": 936,
+   "t0": 0,
+   "t1": 54,
+   "line": "Gary watches from the shelf."
+  },
+  {
+   "shot": "S26",
+   "a": 936,
+   "b": 964,
+   "t0": 0,
+   "t1": 28,
+   "line": "Sparks."
+  },
+  {
+   "shot": "S27",
+   "a": 964,
+   "b": 993,
+   "t0": 0,
+   "t1": 29,
+   "line": "Silence."
+  },
+  {
+   "shot": "S28",
+   "a": 993,
+   "b": 1020,
+   "t0": 0,
+   "t1": 27,
+   "line": "Sparks."
+  },
+  {
+   "shot": "S29",
+   "a": 1020,
+   "b": 1062,
+   "t0": 0,
+   "t1": 42,
+   "line": "The line grows longer."
+  },
+  {
+   "shot": "S30",
+   "a": 1062,
+   "b": 1101,
+   "t0": 0,
+   "t1": 39,
+   "line": "Your eyes sting."
+  },
+  {
+   "shot": "S31",
+   "a": 1101,
+   "b": 1140,
+   "t0": 0,
+   "t1": 39,
+   "line": "Your hands tremble."
+  },
+  {
+   "shot": "S32",
+   "a": 1140,
+   "b": 1194,
+   "t0": 0,
+   "t1": 54,
+   "line": "Then the hissing stops."
+  },
+  {
+   "shot": "S33",
+   "a": 1194,
+   "b": 1218,
+   "t0": 0,
+   "t1": 24,
+   "line": "Real silence."
+  },
+  {
+   "shot": "S34",
+   "a": 1218,
+   "b": 1257,
+   "t0": 0,
+   "t1": 39,
+   "line": "Mr. Grant leans"
+  },
+  {
+   "shot": "S35",
+   "a": 1257,
+   "b": 1296,
+   "t0": 0,
+   "t1": 39,
+   "line": "close to the pipe."
+  },
+  {
+   "shot": "S36",
+   "a": 1296,
+   "b": 1341,
+   "t0": 0,
+   "t1": 45,
+   "line": "His voice goes soft."
+  },
+  {
+   "shot": "S37",
+   "a": 1341,
+   "b": 1389,
+   "t0": 0,
+   "t1": 48,
+   "line": "I think you'll want to hear this."
+  },
+  {
+   "shot": "S38",
+   "a": 1389,
+   "b": 1425,
+   "t0": 0,
+   "t1": 36,
+   "line": "I brought someone who wants"
+  },
+  {
+   "shot": "S39",
+   "a": 1425,
+   "b": 1460,
+   "t0": 0,
+   "t1": 35,
+   "line": "to say hello.\""
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "key": 25,
+   "len": 51,
+   "first": 0,
+   "line": "Nine: the torch.",
+   "note": "9 / THE TORCH"
+  },
+  {
+   "id": "S2",
+   "size": "monitor medium",
+   "key": 15,
+   "len": 31,
+   "first": 51,
+   "line": "You have until",
+   "note": "You have until sunrise: Grant on the monitor, gas tank by his side"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 40,
+   "len": 50,
+   "first": 82,
+   "line": "sunrise,\" Mr. Grant says.",
+   "note": "sunrise: the deadline"
+  },
+  {
+   "id": "S4",
+   "size": "monitor close-up",
+   "key": 30,
+   "len": 39,
+   "first": 132,
+   "line": "Then we cut.\"",
+   "note": "Then we cut: teeth smile, torch glow"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 20,
+   "len": 24,
+   "first": 171,
+   "line": "A hiss.",
+   "note": "a hiss: the nozzle lights, blue flame"
+  },
+  {
+   "id": "S6",
+   "size": "low",
+   "key": 15,
+   "len": 30,
+   "first": 195,
+   "line": "Sparks fly under",
+   "note": "sparks fly under the door"
+  },
+  {
+   "id": "S7",
+   "size": "close-up",
+   "key": 12,
+   "len": 24,
+   "first": 225,
+   "line": "the door.",
+   "note": "you jump, sparks light your face"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 18,
+   "len": 36,
+   "first": 249,
+   "line": "A white- hot line",
+   "note": "a white-hot line starts across the steel"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "key": 22,
+   "len": 45,
+   "first": 285,
+   "line": "crawls across the steel.",
+   "note": "the tip of the line crawls, sparks"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "key": 19,
+   "len": 39,
+   "first": 330,
+   "line": "Your heart pounds.",
+   "note": "your heart pounds, red pulse"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 19,
+   "len": 39,
+   "first": 369,
+   "line": "The room fills with a",
+   "note": "the room fills with smoke"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "key": 13,
+   "len": 27,
+   "first": 408,
+   "line": "burning smell.",
+   "note": "burning smell, you squint and gag"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "key": 18,
+   "len": 36,
+   "first": 435,
+   "line": "It will take hours,\"",
+   "note": "it will take hours: a clock racing"
+  },
+  {
+   "id": "S14",
+   "size": "monitor close-up",
+   "key": 16,
+   "len": 33,
+   "first": 471,
+   "line": "he says kindly.",
+   "note": "kindly, Grant with the torch lit"
+  },
+  {
+   "id": "S15",
+   "size": "monitor close-up",
+   "key": 20,
+   "len": 28,
+   "first": 504,
+   "line": "But I'm patient.\"",
+   "note": "but I am patient: teeth"
+  },
+  {
+   "id": "S16",
+   "size": "medium",
+   "key": 19,
+   "len": 38,
+   "first": 532,
+   "line": "You look for a plan.",
+   "note": "you look around for a plan"
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "key": 20,
+   "len": 28,
+   "first": 570,
+   "line": "Any plan.",
+   "note": "any plan: question marks"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "key": 22,
+   "len": 44,
+   "first": 598,
+   "line": "You have a hand- crank radio.",
+   "note": "the hand-crank radio"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 25,
+   "len": 51,
+   "first": 642,
+   "line": "A mini fridge with no power.",
+   "note": "the mini fridge with no power"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "key": 20,
+   "len": 42,
+   "first": 693,
+   "line": "A banana flashlight.",
+   "note": "the banana flashlight"
+  },
+  {
+   "id": "S21",
+   "size": "close-up",
+   "key": 27,
+   "len": 54,
+   "first": 735,
+   "line": "You are not ready for this.",
+   "note": "you are not ready for this"
+  },
+  {
+   "id": "S22",
+   "size": "medium",
+   "key": 22,
+   "len": 45,
+   "first": 789,
+   "line": "You drag the one chair in front",
+   "note": "you drag the one chair toward the door"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "key": 14,
+   "len": 28,
+   "first": 834,
+   "line": "of the door.",
+   "note": "the chair in front of the door"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 20,
+   "len": 20,
+   "first": 862,
+   "line": "You sit.",
+   "note": "you sit, facing the door"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 30,
+   "len": 54,
+   "first": 882,
+   "line": "Gary watches from the shelf.",
+   "note": "Gary watches from the shelf"
+  },
+  {
+   "id": "S26",
+   "size": "low",
+   "key": 14,
+   "len": 28,
+   "first": 936,
+   "line": "Sparks.",
+   "note": "sparks"
+  },
+  {
+   "id": "S27",
+   "size": "close-up",
+   "key": 14,
+   "len": 29,
+   "first": 964,
+   "line": "Silence.",
+   "note": "silence: you in the dark"
+  },
+  {
+   "id": "S28",
+   "size": "close-up",
+   "key": 13,
+   "len": 27,
+   "first": 993,
+   "line": "Sparks.",
+   "note": "sparks on the line"
+  },
+  {
+   "id": "S29",
+   "size": "wide",
+   "key": 21,
+   "len": 42,
+   "first": 1020,
+   "line": "The line grows longer.",
+   "note": "the line grows longer"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 30,
+   "len": 39,
+   "first": 1062,
+   "line": "Your eyes sting.",
+   "note": "your eyes sting"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "key": 19,
+   "len": 39,
+   "first": 1101,
+   "line": "Your hands tremble.",
+   "note": "your hands tremble"
+  },
+  {
+   "id": "S32",
+   "size": "close-up",
+   "key": 30,
+   "len": 54,
+   "first": 1140,
+   "line": "Then the hissing stops.",
+   "note": "the hissing stops, the glow dies"
+  },
+  {
+   "id": "S33",
+   "size": "close-up",
+   "key": 12,
+   "len": 24,
+   "first": 1194,
+   "line": "Real silence.",
+   "note": "real silence: you listen"
+  },
+  {
+   "id": "S34",
+   "size": "monitor medium",
+   "key": 19,
+   "len": 39,
+   "first": 1218,
+   "line": "Mr. Grant leans",
+   "note": "Grant leans closer"
+  },
+  {
+   "id": "S35",
+   "size": "insert",
+   "key": 19,
+   "len": 39,
+   "first": 1257,
+   "line": "close to the pipe.",
+   "note": "Grant at the pipe"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 22,
+   "len": 45,
+   "first": 1296,
+   "line": "His voice goes soft.",
+   "note": "his voice goes soft: a gentle wave"
+  },
+  {
+   "id": "S37",
+   "size": "close-up",
+   "key": 24,
+   "len": 48,
+   "first": 1341,
+   "line": "I think you'll want to hear this.",
+   "note": "you listen to the pipe"
+  },
+  {
+   "id": "S38",
+   "size": "insert",
+   "key": 18,
+   "len": 36,
+   "first": 1389,
+   "line": "I brought someone who wants",
+   "note": "the pipe crackles"
+  },
+  {
+   "id": "S39",
+   "size": "close-up",
+   "key": 30,
+   "len": 35,
+   "first": 1425,
+   "line": "to say hello.\"",
+   "note": "hello: you, shock"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.2649,
+  "musicVol": 0.0857,
+  "voice": "bunker-p10/voice.wav",
+  "sfx": "bunker-p10/sfx.wav",
+  "music": "bunker-p10/music.wav"
+ }
+}
