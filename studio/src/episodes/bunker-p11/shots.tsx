@@ -28,7 +28,7 @@ const BLUE = '#6FB8E8';
 
 // ---------------------------------------------------------------- bits
 /** A person on the monitor feed (feet on the hallway floor). */
-const Fig: React.FC<{ t: number; look: typeof MOMLOOK; x: number; s: number; feet?: number; yaw?: number; tilt?: number; face?: [number, Expr][]; arm?: Partial<Pose>; o?: number }> = ({
+export const Fig: React.FC<{ t: number; look: typeof MOMLOOK; x: number; s: number; feet?: number; yaw?: number; tilt?: number; face?: [number, Expr][]; arm?: Partial<Pose>; o?: number }> = ({
   t, look, x, s, feet = 830, yaw = 0, tilt = 0, face = [[0, 'neutral']], arm = {}, o = 1,
 }) => {
   const y = feet - LEG_LEN * s;
@@ -39,12 +39,12 @@ const Fig: React.FC<{ t: number; look: typeof MOMLOOK; x: number; s: number; fee
     </g>
   );
 };
-const headAt = (x: number, s: number, feet = 830, yaw = 0) => headOf({ x, y: feet - LEG_LEN * s, scale: s, yaw });
+export const headAt = (x: number, s: number, feet = 830, yaw = 0) => headOf({ x, y: feet - LEG_LEN * s, scale: s, yaw });
 
 /** Little rings out of the vent pipe. */
 const VENT_TOP = R.P(0.965, 0, 0.03);
 const VENT_BOT = R.P(0.965, 0.42, 0.03);
-const VentRings: React.FC<{ t: number; col?: string; n?: number; speed?: number; static_?: boolean }> = ({ t, col = '#FFE3C0', n = 3, speed = 0.05, static_ }) => (
+export const VentRings: React.FC<{ t: number; col?: string; n?: number; speed?: number; static_?: boolean }> = ({ t, col = '#FFE3C0', n = 3, speed = 0.05, static_ }) => (
   <g>
     <Glow x={VENT_BOT.x} y={VENT_BOT.y + 22} r={190} o={0.22 + 0.1 * Math.sin(t)} />
     {Array.from({ length: n }).map((_, i) => {
@@ -54,7 +54,7 @@ const VentRings: React.FC<{ t: number; col?: string; n?: number; speed?: number;
   </g>
 );
 
-const Wave: React.FC<{ t: number; amp: number; col: string; w?: number; y?: number; speed?: number; k?: number; o?: number; broken?: number }> = ({ t, amp, col, w = 18, y = 540, speed = 0.12, k = 0.012, o = 1, broken = 0 }) => {
+export const Wave: React.FC<{ t: number; amp: number; col: string; w?: number; y?: number; speed?: number; k?: number; o?: number; broken?: number }> = ({ t, amp, col, w = 18, y = 540, speed = 0.12, k = 0.012, o = 1, broken = 0 }) => {
   const segs: string[] = [];
   let cur: string[] = [];
   for (let i = 0; i <= 80; i++) {
@@ -71,7 +71,7 @@ const Wave: React.FC<{ t: number; amp: number; col: string; w?: number; y?: numb
   return <g fill="none" stroke={col} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" opacity={o}>{segs.map((d, i) => <path key={i} d={d} />)}</g>;
 };
 
-const Hand: React.FC<{ x: number; y: number; s?: number; rot?: number; sleeve?: string }> = ({ x, y, s = 1, rot = 0, sleeve = '#E9A33A' }) => (
+export const Hand: React.FC<{ x: number; y: number; s?: number; rot?: number; sleeve?: string }> = ({ x, y, s = 1, rot = 0, sleeve = '#E9A33A' }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`} stroke={INK} strokeWidth={10} strokeLinejoin="round" strokeLinecap="round">
     <path d="M -150 420 L -120 120 Q -120 40 -60 40 L 60 40 Q 130 40 130 120 L 150 420 Z" fill={sleeve} />
     <rect x={-100} y={-120} width={200} height={190} rx={70} fill={SKIN} />
@@ -174,7 +174,7 @@ export const S9: React.FC<ShotProps> = ({ t, len }) => {
 };
 
 // ---------------------------------------------------------------- S10: the school shelter (cots)
-const Cot: React.FC<{ x: number; y: number; s?: number; col: string }> = ({ x, y, s = 1, col }) => (
+export const Cot: React.FC<{ x: number; y: number; s?: number; col: string }> = ({ x, y, s = 1, col }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`} stroke={INK} strokeWidth={8} strokeLinejoin="round" strokeLinecap="round">
     <ellipse cx={0} cy={118} rx={190} ry={16} fill="#000" opacity={0.35} stroke="none" />
     <path d="M -170 70 L -170 120 M 170 70 L 170 120" />

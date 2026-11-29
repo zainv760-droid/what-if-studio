@@ -1,0 +1,784 @@
+{
+ "slug": "bunker-p12",
+ "title": "",
+ "fps": 30,
+ "total": 1540,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 54,
+   "t0": 0,
+   "t1": 54,
+   "line": "Eleven: the choice."
+  },
+  {
+   "shot": "S2",
+   "a": 54,
+   "b": 88,
+   "t0": 0,
+   "t1": 34,
+   "line": "You look around."
+  },
+  {
+   "shot": "S3",
+   "a": 88,
+   "b": 114,
+   "t0": 0,
+   "t1": 26,
+   "line": "The steel."
+  },
+  {
+   "shot": "S4",
+   "a": 114,
+   "b": 156,
+   "t0": 0,
+   "t1": 42,
+   "line": "The wall of cans."
+  },
+  {
+   "shot": "S5",
+   "a": 156,
+   "b": 183,
+   "t0": 0,
+   "t1": 27,
+   "line": "One bed."
+  },
+  {
+   "shot": "S6",
+   "a": 183,
+   "b": 213,
+   "t0": 0,
+   "t1": 30,
+   "line": "One chair."
+  },
+  {
+   "shot": "S7",
+   "a": 213,
+   "b": 240,
+   "t0": 0,
+   "t1": 27,
+   "line": "One mug."
+  },
+  {
+   "shot": "S8",
+   "a": 240,
+   "b": 262,
+   "t0": 0,
+   "t1": 22,
+   "line": "Gary."
+  },
+  {
+   "shot": "S9",
+   "a": 262,
+   "b": 282,
+   "t0": 0,
+   "t1": 20,
+   "line": "Even Gary"
+  },
+  {
+   "shot": "S10",
+   "a": 282,
+   "b": 324,
+   "t0": 0,
+   "t1": 42,
+   "line": "seems to have an opinion."
+  },
+  {
+   "shot": "S11",
+   "a": 324,
+   "b": 378,
+   "t0": 0,
+   "t1": 54,
+   "line": "A perfect room for one."
+  },
+  {
+   "shot": "S12",
+   "a": 378,
+   "b": 426,
+   "t0": 0,
+   "t1": 48,
+   "line": "A room for one is just"
+  },
+  {
+   "shot": "S13",
+   "a": 426,
+   "b": 444,
+   "t0": 0,
+   "t1": 18,
+   "line": "a cage."
+  },
+  {
+   "shot": "S14",
+   "a": 444,
+   "b": 466,
+   "t0": 0,
+   "t1": 22,
+   "line": "You think about"
+  },
+  {
+   "shot": "S15",
+   "a": 466,
+   "b": 495,
+   "t0": 0,
+   "t1": 29,
+   "line": "Lily, humming."
+  },
+  {
+   "shot": "S16",
+   "a": 495,
+   "b": 522,
+   "t0": 0,
+   "t1": 27,
+   "line": "Mr."
+  },
+  {
+   "shot": "S17",
+   "a": 522,
+   "b": 556,
+   "t0": 0,
+   "t1": 34,
+   "line": "Grant is probably lying."
+  },
+  {
+   "shot": "S18",
+   "a": 556,
+   "b": 582,
+   "t0": 0,
+   "t1": 26,
+   "line": "Probably."
+  },
+  {
+   "shot": "S19",
+   "a": 582,
+   "b": 626,
+   "t0": 0,
+   "t1": 44,
+   "line": "But Lily's voice wasn't."
+  },
+  {
+   "shot": "S20",
+   "a": 626,
+   "b": 651,
+   "t0": 0,
+   "t1": 25,
+   "line": "You think about"
+  },
+  {
+   "shot": "S21",
+   "a": 651,
+   "b": 686,
+   "t0": 0,
+   "t1": 35,
+   "line": "Mom's thin coat."
+  },
+  {
+   "shot": "S22",
+   "a": 686,
+   "b": 735,
+   "t0": 0,
+   "t1": 49,
+   "line": "Lily's cold hands."
+  },
+  {
+   "shot": "S23",
+   "a": 735,
+   "b": 772,
+   "t0": 0,
+   "t1": 37,
+   "line": "You think about"
+  },
+  {
+   "shot": "S24",
+   "a": 772,
+   "b": 812,
+   "t0": 0,
+   "t1": 40,
+   "line": "what safe really means."
+  },
+  {
+   "shot": "S25",
+   "a": 812,
+   "b": 852,
+   "t0": 0,
+   "t1": 40,
+   "line": "Safe from what?"
+  },
+  {
+   "shot": "S26",
+   "a": 852,
+   "b": 870,
+   "t0": 0,
+   "t1": 18,
+   "line": "You grab"
+  },
+  {
+   "shot": "S27",
+   "a": 870,
+   "b": 888,
+   "t0": 0,
+   "t1": 18,
+   "line": "the handle."
+  },
+  {
+   "shot": "S28",
+   "a": 888,
+   "b": 926,
+   "t0": 0,
+   "t1": 38,
+   "line": "Your hands shake."
+  },
+  {
+   "shot": "S29",
+   "a": 926,
+   "b": 951,
+   "t0": 0,
+   "t1": 25,
+   "line": "You turn it."
+  },
+  {
+   "shot": "S30",
+   "a": 951,
+   "b": 999,
+   "t0": 0,
+   "t1": 48,
+   "line": "The door groans open."
+  },
+  {
+   "shot": "S31",
+   "a": 999,
+   "b": 1028,
+   "t0": 0,
+   "t1": 29,
+   "line": "Light pours"
+  },
+  {
+   "shot": "S32",
+   "a": 1028,
+   "b": 1048,
+   "t0": 0,
+   "t1": 20,
+   "line": "in."
+  },
+  {
+   "shot": "S33",
+   "a": 1048,
+   "b": 1082,
+   "t0": 0,
+   "t1": 34,
+   "line": "Mom runs in."
+  },
+  {
+   "shot": "S34",
+   "a": 1082,
+   "b": 1119,
+   "t0": 0,
+   "t1": 37,
+   "line": "Lily runs in."
+  },
+  {
+   "shot": "S35",
+   "a": 1119,
+   "b": 1166,
+   "t0": 0,
+   "t1": 47,
+   "line": "They hug you so hard,"
+  },
+  {
+   "shot": "S36",
+   "a": 1166,
+   "b": 1200,
+   "t0": 0,
+   "t1": 34,
+   "line": "you can't breathe."
+  },
+  {
+   "shot": "S37",
+   "a": 1200,
+   "b": 1251,
+   "t0": 0,
+   "t1": 51,
+   "line": "For the first time in months,"
+  },
+  {
+   "shot": "S38",
+   "a": 1251,
+   "b": 1280,
+   "t0": 0,
+   "t1": 29,
+   "line": "you smile."
+  },
+  {
+   "shot": "S39",
+   "a": 1280,
+   "b": 1310,
+   "t0": 0,
+   "t1": 30,
+   "line": "Then you see him"
+  },
+  {
+   "shot": "S40",
+   "a": 1310,
+   "b": 1348,
+   "t0": 0,
+   "t1": 38,
+   "line": "over their shoulders."
+  },
+  {
+   "shot": "S41",
+   "a": 1348,
+   "b": 1380,
+   "t0": 0,
+   "t1": 32,
+   "line": "Mr. Grant."
+  },
+  {
+   "shot": "S42",
+   "a": 1380,
+   "b": 1410,
+   "t0": 0,
+   "t1": 30,
+   "line": "Two men with carts"
+  },
+  {
+   "shot": "S43",
+   "a": 1410,
+   "b": 1442,
+   "t0": 0,
+   "t1": 32,
+   "line": "stand behind him."
+  },
+  {
+   "shot": "S44",
+   "a": 1442,
+   "b": 1485,
+   "t0": 0,
+   "t1": 43,
+   "line": "Thank you,\" he says."
+  },
+  {
+   "shot": "S45",
+   "a": 1485,
+   "b": 1540,
+   "t0": 0,
+   "t1": 55,
+   "line": "We needed that door open.\""
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "key": 27,
+   "len": 54,
+   "first": 0,
+   "line": "Eleven: the choice.",
+   "note": "11 / THE CHOICE"
+  },
+  {
+   "id": "S2",
+   "size": "medium",
+   "key": 17,
+   "len": 34,
+   "first": 54,
+   "line": "You look around.",
+   "note": "you look around the bunker"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 13,
+   "len": 26,
+   "first": 88,
+   "line": "The steel.",
+   "note": "the steel door"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 21,
+   "len": 42,
+   "first": 114,
+   "line": "The wall of cans.",
+   "note": "the wall of cans"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 13,
+   "len": 27,
+   "first": 156,
+   "line": "One bed.",
+   "note": "one bed"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 15,
+   "len": 30,
+   "first": 183,
+   "line": "One chair.",
+   "note": "one chair"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 13,
+   "len": 27,
+   "first": 213,
+   "line": "One mug.",
+   "note": "one mug"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "key": 11,
+   "len": 22,
+   "first": 240,
+   "line": "Gary.",
+   "note": "Gary"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "key": 10,
+   "len": 20,
+   "first": 262,
+   "line": "Even Gary",
+   "note": "you glance at Gary"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 20,
+   "len": 42,
+   "first": 282,
+   "line": "seems to have an opinion.",
+   "note": "Gary has an opinion: side-eye"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 27,
+   "len": 54,
+   "first": 324,
+   "line": "A perfect room for one.",
+   "note": "a perfect room for one"
+  },
+  {
+   "id": "S12",
+   "size": "medium",
+   "key": 24,
+   "len": 48,
+   "first": 378,
+   "line": "A room for one is just",
+   "note": "a room for one: the walls close in"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "key": 16,
+   "len": 18,
+   "first": 426,
+   "line": "a cage.",
+   "note": "a cage: bars slam down"
+  },
+  {
+   "id": "S14",
+   "size": "close-up",
+   "key": 11,
+   "len": 22,
+   "first": 444,
+   "line": "You think about",
+   "note": "you think about Lily"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 14,
+   "len": 29,
+   "first": 466,
+   "line": "Lily, humming.",
+   "note": "humming: notes rise"
+  },
+  {
+   "id": "S16",
+   "size": "monitor medium",
+   "key": 13,
+   "len": 27,
+   "first": 495,
+   "line": "Mr.",
+   "note": "Mr. Grant steps into the hallway"
+  },
+  {
+   "id": "S17",
+   "size": "monitor close-up",
+   "key": 20,
+   "len": 34,
+   "first": 522,
+   "line": "Grant is probably lying.",
+   "note": "probably lying: teeth smile"
+  },
+  {
+   "id": "S18",
+   "size": "close-up",
+   "key": 13,
+   "len": 26,
+   "first": 556,
+   "line": "Probably.",
+   "note": "probably: you doubt"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 22,
+   "len": 44,
+   "first": 582,
+   "line": "But Lily's voice wasn't.",
+   "note": "but Lily voice was not lying: a steady wave"
+  },
+  {
+   "id": "S20",
+   "size": "close-up",
+   "key": 12,
+   "len": 25,
+   "first": 626,
+   "line": "You think about",
+   "note": "you think about Mom: eyes down"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "key": 20,
+   "len": 35,
+   "first": 651,
+   "line": "Mom's thin coat.",
+   "note": "Mom's thin coat in the snow"
+  },
+  {
+   "id": "S22",
+   "size": "insert",
+   "key": 24,
+   "len": 49,
+   "first": 686,
+   "line": "Lily's cold hands.",
+   "note": "Lily's cold hands"
+  },
+  {
+   "id": "S23",
+   "size": "close-up",
+   "key": 18,
+   "len": 37,
+   "first": 735,
+   "line": "You think about",
+   "note": "you think about what safe means"
+  },
+  {
+   "id": "S24",
+   "size": "schematic",
+   "key": 20,
+   "len": 40,
+   "first": 772,
+   "line": "what safe really means.",
+   "note": "safe: a shield"
+  },
+  {
+   "id": "S25",
+   "size": "schematic",
+   "key": 30,
+   "len": 40,
+   "first": 812,
+   "line": "Safe from what?",
+   "note": "safe from what? the shield cracks"
+  },
+  {
+   "id": "S26",
+   "size": "medium",
+   "key": 14,
+   "len": 18,
+   "first": 852,
+   "line": "You grab",
+   "note": "you grab the handle: reach for the wheel"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "key": 14,
+   "len": 18,
+   "first": 870,
+   "line": "the handle.",
+   "note": "your hand on the wheel"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "key": 20,
+   "len": 38,
+   "first": 888,
+   "line": "Your hands shake.",
+   "note": "your hands shake"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 18,
+   "len": 25,
+   "first": 926,
+   "line": "You turn it.",
+   "note": "you turn it: the wheel spins"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 40,
+   "len": 48,
+   "first": 951,
+   "line": "The door groans open.",
+   "note": "the door groans open"
+  },
+  {
+   "id": "S31",
+   "size": "close-up",
+   "key": 20,
+   "len": 29,
+   "first": 999,
+   "line": "Light pours",
+   "note": "light pours in: you squint"
+  },
+  {
+   "id": "S32",
+   "size": "wide",
+   "key": 18,
+   "len": 20,
+   "first": 1028,
+   "line": "in.",
+   "note": "the room floods with light"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 22,
+   "len": 34,
+   "first": 1048,
+   "line": "Mom runs in.",
+   "note": "Mom runs in"
+  },
+  {
+   "id": "S34",
+   "size": "wide",
+   "key": 22,
+   "len": 37,
+   "first": 1082,
+   "line": "Lily runs in.",
+   "note": "Lily runs in"
+  },
+  {
+   "id": "S35",
+   "size": "medium",
+   "key": 30,
+   "len": 47,
+   "first": 1119,
+   "line": "They hug you so hard,",
+   "note": "they hug you"
+  },
+  {
+   "id": "S36",
+   "size": "close-up",
+   "key": 20,
+   "len": 34,
+   "first": 1166,
+   "line": "you can't breathe.",
+   "note": "you cannot breathe: squeezed"
+  },
+  {
+   "id": "S37",
+   "size": "insert",
+   "key": 30,
+   "len": 51,
+   "first": 1200,
+   "line": "For the first time in months,",
+   "note": "first time in months: the tally wall, light"
+  },
+  {
+   "id": "S38",
+   "size": "close-up",
+   "key": 24,
+   "len": 29,
+   "first": 1251,
+   "line": "you smile.",
+   "note": "you smile"
+  },
+  {
+   "id": "S39",
+   "size": "close-up",
+   "key": 24,
+   "len": 30,
+   "first": 1280,
+   "line": "Then you see him",
+   "note": "then you see him: the smile fades"
+  },
+  {
+   "id": "S40",
+   "size": "over the shoulder",
+   "key": 26,
+   "len": 38,
+   "first": 1310,
+   "line": "over their shoulders.",
+   "note": "over their shoulders: Grant in the doorway"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 24,
+   "len": 32,
+   "first": 1348,
+   "line": "Mr. Grant.",
+   "note": "Mr. Grant, teeth smile"
+  },
+  {
+   "id": "S42",
+   "size": "wide",
+   "key": 20,
+   "len": 30,
+   "first": 1380,
+   "line": "Two men with carts",
+   "note": "two men with carts"
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "key": 28,
+   "len": 32,
+   "first": 1410,
+   "line": "stand behind him.",
+   "note": "they stand behind him"
+  },
+  {
+   "id": "S44",
+   "size": "close-up",
+   "key": 24,
+   "len": 43,
+   "first": 1442,
+   "line": "Thank you,\" he says.",
+   "note": "thank you, he says"
+  },
+  {
+   "id": "S45",
+   "size": "close-up",
+   "key": 30,
+   "len": 55,
+   "first": 1485,
+   "line": "We needed that door open.\"",
+   "note": "we needed that door open: teeth"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.4009,
+  "musicVol": 0.0919,
+  "voice": "bunker-p12/voice.wav",
+  "sfx": "bunker-p12/sfx.wav",
+  "music": "bunker-p12/music.wav"
+ }
+}

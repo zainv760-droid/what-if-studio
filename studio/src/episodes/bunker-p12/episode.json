@@ -13,5 +13,575 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.5,
+ "cast": [
+  "pip",
+  "mom",
+  "sis",
+  "suit"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "set": "",
+   "note": "11 / THE CHOICE"
+  },
+  {
+   "id": "S2",
+   "size": "medium",
+   "set": "",
+   "note": "you look around the bunker"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "",
+   "note": "the steel door"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "set": "",
+   "note": "the wall of cans"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "",
+   "note": "one bed"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "",
+   "note": "one chair"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "",
+   "note": "one mug"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "set": "",
+   "note": "Gary"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "set": "",
+   "note": "you glance at Gary"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "",
+   "note": "Gary has an opinion: side-eye",
+   "key": 20
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "a perfect room for one"
+  },
+  {
+   "id": "S12",
+   "size": "medium",
+   "set": "",
+   "note": "a room for one: the walls close in"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "set": "",
+   "note": "a cage: bars slam down",
+   "key": 16
+  },
+  {
+   "id": "S14",
+   "size": "close-up",
+   "set": "",
+   "note": "you think about Lily"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "set": "",
+   "note": "humming: notes rise"
+  },
+  {
+   "id": "S16",
+   "size": "monitor medium",
+   "set": "",
+   "note": "Mr. Grant steps into the hallway"
+  },
+  {
+   "id": "S17",
+   "size": "monitor close-up",
+   "set": "",
+   "note": "probably lying: teeth smile",
+   "key": 20
+  },
+  {
+   "id": "S18",
+   "size": "close-up",
+   "set": "",
+   "note": "probably: you doubt"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "set": "",
+   "note": "but Lily voice was not lying: a steady wave"
+  },
+  {
+   "id": "S20",
+   "size": "close-up",
+   "set": "",
+   "note": "you think about Mom: eyes down"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "set": "",
+   "note": "Mom's thin coat in the snow",
+   "key": 20
+  },
+  {
+   "id": "S22",
+   "size": "insert",
+   "set": "",
+   "note": "Lily's cold hands",
+   "key": 24
+  },
+  {
+   "id": "S23",
+   "size": "close-up",
+   "set": "",
+   "note": "you think about what safe means"
+  },
+  {
+   "id": "S24",
+   "size": "schematic",
+   "set": "",
+   "note": "safe: a shield",
+   "key": 20
+  },
+  {
+   "id": "S25",
+   "size": "schematic",
+   "set": "",
+   "note": "safe from what? the shield cracks",
+   "key": 30
+  },
+  {
+   "id": "S26",
+   "size": "medium",
+   "set": "",
+   "note": "you grab the handle: reach for the wheel",
+   "key": 14
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "set": "",
+   "note": "your hand on the wheel",
+   "key": 14
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "set": "",
+   "note": "your hands shake",
+   "key": 20
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "set": "",
+   "note": "you turn it: the wheel spins",
+   "key": 18
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "set": "",
+   "note": "the door groans open",
+   "key": 40
+  },
+  {
+   "id": "S31",
+   "size": "close-up",
+   "set": "",
+   "note": "light pours in: you squint",
+   "key": 20
+  },
+  {
+   "id": "S32",
+   "size": "wide",
+   "set": "",
+   "note": "the room floods with light",
+   "key": 18
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "set": "",
+   "note": "Mom runs in",
+   "key": 22
+  },
+  {
+   "id": "S34",
+   "size": "wide",
+   "set": "",
+   "note": "Lily runs in",
+   "key": 22
+  },
+  {
+   "id": "S35",
+   "size": "medium",
+   "set": "",
+   "note": "they hug you",
+   "key": 30
+  },
+  {
+   "id": "S36",
+   "size": "close-up",
+   "set": "",
+   "note": "you cannot breathe: squeezed",
+   "key": 20
+  },
+  {
+   "id": "S37",
+   "size": "insert",
+   "set": "",
+   "note": "first time in months: the tally wall, light",
+   "key": 30
+  },
+  {
+   "id": "S38",
+   "size": "close-up",
+   "set": "",
+   "note": "you smile",
+   "key": 24
+  },
+  {
+   "id": "S39",
+   "size": "close-up",
+   "set": "",
+   "note": "then you see him: the smile fades",
+   "key": 24
+  },
+  {
+   "id": "S40",
+   "size": "over the shoulder",
+   "set": "",
+   "note": "over their shoulders: Grant in the doorway",
+   "key": 26
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "set": "",
+   "note": "Mr. Grant, teeth smile",
+   "key": 24
+  },
+  {
+   "id": "S42",
+   "size": "wide",
+   "set": "",
+   "note": "two men with carts",
+   "key": 20
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "set": "",
+   "note": "they stand behind him",
+   "key": 28
+  },
+  {
+   "id": "S44",
+   "size": "close-up",
+   "set": "",
+   "note": "thank you, he says",
+   "key": 24
+  },
+  {
+   "id": "S45",
+   "size": "close-up",
+   "set": "",
+   "note": "we needed that door open: teeth",
+   "key": 30
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.8"
+  },
+  {
+   "shot": "S3",
+   "at": "s:2.95"
+  },
+  {
+   "shot": "S4",
+   "at": "s:3.8"
+  },
+  {
+   "shot": "S5",
+   "at": "s:5.2"
+  },
+  {
+   "shot": "S6",
+   "at": "s:6.1"
+  },
+  {
+   "shot": "S7",
+   "at": "s:7.1"
+  },
+  {
+   "shot": "S8",
+   "at": "s:8.0"
+  },
+  {
+   "shot": "S9",
+   "at": "s:8.75"
+  },
+  {
+   "shot": "S10",
+   "at": "s:9.4"
+  },
+  {
+   "shot": "S11",
+   "at": "s:10.8"
+  },
+  {
+   "shot": "S12",
+   "at": "s:12.6"
+  },
+  {
+   "shot": "S13",
+   "at": "s:14.2"
+  },
+  {
+   "shot": "S14",
+   "at": "s:14.8"
+  },
+  {
+   "shot": "S15",
+   "at": "s:15.55"
+  },
+  {
+   "shot": "S16",
+   "at": "s:16.5"
+  },
+  {
+   "shot": "S17",
+   "at": "s:17.4"
+  },
+  {
+   "shot": "S18",
+   "at": "s:18.55"
+  },
+  {
+   "shot": "S19",
+   "at": "s:19.4"
+  },
+  {
+   "shot": "S20",
+   "at": "s:20.85"
+  },
+  {
+   "shot": "S21",
+   "at": "s:21.7"
+  },
+  {
+   "shot": "S22",
+   "at": "s:22.85"
+  },
+  {
+   "shot": "S23",
+   "at": "s:24.5"
+  },
+  {
+   "shot": "S24",
+   "at": "s:25.75"
+  },
+  {
+   "shot": "S25",
+   "at": "s:27.05"
+  },
+  {
+   "shot": "S26",
+   "at": "s:28.4"
+  },
+  {
+   "shot": "S27",
+   "at": "s:29.0"
+  },
+  {
+   "shot": "S28",
+   "at": "s:29.6"
+  },
+  {
+   "shot": "S29",
+   "at": "s:30.85"
+  },
+  {
+   "shot": "S30",
+   "at": "s:31.7"
+  },
+  {
+   "shot": "S31",
+   "at": "s:33.3"
+  },
+  {
+   "shot": "S32",
+   "at": "s:34.25"
+  },
+  {
+   "shot": "S33",
+   "at": "s:34.95"
+  },
+  {
+   "shot": "S34",
+   "at": "s:36.05"
+  },
+  {
+   "shot": "S35",
+   "at": "s:37.3"
+  },
+  {
+   "shot": "S36",
+   "at": "s:38.85"
+  },
+  {
+   "shot": "S37",
+   "at": "s:40.0"
+  },
+  {
+   "shot": "S38",
+   "at": "s:41.7"
+  },
+  {
+   "shot": "S39",
+   "at": "s:42.65"
+  },
+  {
+   "shot": "S40",
+   "at": "s:43.65"
+  },
+  {
+   "shot": "S41",
+   "at": "s:44.95"
+  },
+  {
+   "shot": "S42",
+   "at": "s:46.0"
+  },
+  {
+   "shot": "S43",
+   "at": "s:47.0"
+  },
+  {
+   "shot": "S44",
+   "at": "s:48.05"
+  },
+  {
+   "shot": "S45",
+   "at": "s:49.5"
+  }
+ ],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "switch_off": [
+    "a heavy electrical breaker switching off with a dull clunk",
+    0.5
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "clink": [
+    "a ceramic coffee mug knocked by a hand on a wooden desk, short clink and scrape",
+    0.7
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "s:14.75",
+    "switch_off",
+    0.04
+   ],
+   [
+    "s:19.33",
+    "heartbeat",
+    0.03
+   ],
+   [
+    "s:29.62",
+    "clink",
+    0.06
+   ],
+   [
+    "s:31.65",
+    "switch_off",
+    0.035
+   ],
+   [
+    "s:33.42",
+    "sparkle",
+    0.035
+   ],
+   [
+    "s:37.3",
+    "land",
+    0.04
+   ],
+   [
+    "s:42.62",
+    "sparkle",
+    0.035
+   ],
+   [
+    "s:45.95",
+    "heartbeat",
+    0.05
+   ],
+   [
+    "s:49.4",
+    "heartbeat",
+    0.045
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -9,
+   "music_lu": -15.5
+  }
+ }
 }
