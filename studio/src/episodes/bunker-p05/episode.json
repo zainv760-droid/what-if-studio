@@ -13,5 +13,490 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.5,
+ "cast": [
+  "pip"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "set": "",
+   "note": "4 / THE THIRSTY WEEK"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "set": "",
+   "note": "DAY 9 on the tally wall"
+  },
+  {
+   "id": "S3",
+   "size": "medium",
+   "set": "",
+   "note": "you count your water, finger along the barrels",
+   "key": 30
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "set": "",
+   "note": "barrels line the wall"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "",
+   "note": "almost seven: six full barrels and a seventh at 60%",
+   "key": 36
+  },
+  {
+   "id": "S6",
+   "size": "close-up",
+   "set": "",
+   "note": "why so many? (?)"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "",
+   "note": "one gallon a day: jug, 1, sun",
+   "key": 70
+  },
+  {
+   "id": "S8",
+   "size": "schematic",
+   "set": "",
+   "note": "READY.GOV"
+  },
+  {
+   "id": "S9",
+   "size": "schematic",
+   "set": "",
+   "note": "the least a person needs: person + jug"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "",
+   "note": "DRINKING: water into the mug"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "",
+   "note": "WASHING: tap over a basin, bubbles"
+  },
+  {
+   "id": "S12",
+   "size": "schematic",
+   "set": "",
+   "note": "A FULL YEAR: 365 day squares fill"
+  },
+  {
+   "id": "S13",
+   "size": "schematic",
+   "set": "",
+   "note": "365 GALLONS counts up",
+   "key": 44
+  },
+  {
+   "id": "S14",
+   "size": "schematic",
+   "set": "",
+   "note": "a gallon on the floor scale: 8 lb",
+   "key": 40
+  },
+  {
+   "id": "S15",
+   "size": "schematic",
+   "set": "",
+   "note": "a 55-gallon barrel on the scale",
+   "key": 60
+  },
+  {
+   "id": "S16",
+   "size": "schematic",
+   "set": "",
+   "note": "ABOUT 480 LB",
+   "key": 30
+  },
+  {
+   "id": "S17",
+   "size": "schematic",
+   "set": "",
+   "note": "THAT'S REAL (check)",
+   "key": 24
+  },
+  {
+   "id": "S18",
+   "size": "medium",
+   "set": "",
+   "note": "so now you ration: hand on the barrel"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "set": "",
+   "note": "no showers: shower crossed out",
+   "key": 28
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "set": "",
+   "note": "no laundry: dirty shirt crossed out",
+   "key": 28
+  },
+  {
+   "id": "S21",
+   "size": "macro",
+   "set": "",
+   "note": "a splash for your teeth: toothbrush + drop",
+   "key": 38
+  },
+  {
+   "id": "S22",
+   "size": "close-up",
+   "set": "",
+   "note": "a splash for your face",
+   "key": 12
+  },
+  {
+   "id": "S23",
+   "size": "medium",
+   "set": "",
+   "note": "you smell: stink lines and flies"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "set": "",
+   "note": "a wet dog wearing a gym sock"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "set": "",
+   "note": "the canned corn looks away",
+   "key": 52
+  },
+  {
+   "id": "S26",
+   "size": "medium",
+   "set": "",
+   "note": "you sniff your armpit",
+   "key": 30
+  },
+  {
+   "id": "S27",
+   "size": "close-up",
+   "set": "",
+   "note": "you regret it (dizzy, green)"
+  },
+  {
+   "id": "S28",
+   "size": "close-up",
+   "set": "",
+   "note": "\"It's fine,\" you whisper (forced smile)"
+  },
+  {
+   "id": "S29",
+   "size": "wide",
+   "set": "",
+   "note": "trade the snack wall for one hot shower (thought bubble)"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "set": "",
+   "note": "one hot shower: steam, warm glow"
+  },
+  {
+   "id": "S31",
+   "size": "wide",
+   "set": "",
+   "note": "the barrels creak under their own weight (push in, drip)",
+   "key": 60
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:2.3"
+  },
+  {
+   "shot": "S3",
+   "at": "s:3.3"
+  },
+  {
+   "shot": "S4",
+   "at": "s:4.5"
+  },
+  {
+   "shot": "S5",
+   "at": "s:6.0"
+  },
+  {
+   "shot": "S6",
+   "at": "s:7.35"
+  },
+  {
+   "shot": "S7",
+   "at": "s:8.5"
+  },
+  {
+   "shot": "S8",
+   "at": "s:11.0"
+  },
+  {
+   "shot": "S9",
+   "at": "s:12.4"
+  },
+  {
+   "shot": "S10",
+   "at": "s:14.05"
+  },
+  {
+   "shot": "S11",
+   "at": "s:14.7"
+  },
+  {
+   "shot": "S12",
+   "at": "s:15.35"
+  },
+  {
+   "shot": "S13",
+   "at": "s:17.1"
+  },
+  {
+   "shot": "S14",
+   "at": "s:18.9"
+  },
+  {
+   "shot": "S15",
+   "at": "s:20.5"
+  },
+  {
+   "shot": "S16",
+   "at": "s:22.9"
+  },
+  {
+   "shot": "S17",
+   "at": "s:24.1"
+  },
+  {
+   "shot": "S18",
+   "at": "s:25.0"
+  },
+  {
+   "shot": "S19",
+   "at": "s:26.6"
+  },
+  {
+   "shot": "S20",
+   "at": "s:27.6"
+  },
+  {
+   "shot": "S21",
+   "at": "s:28.6"
+  },
+  {
+   "shot": "S22",
+   "at": "s:29.95"
+  },
+  {
+   "shot": "S23",
+   "at": "s:31.4"
+  },
+  {
+   "shot": "S24",
+   "at": "s:33.2"
+  },
+  {
+   "shot": "S25",
+   "at": "s:34.95"
+  },
+  {
+   "shot": "S26",
+   "at": "s:36.85"
+  },
+  {
+   "shot": "S27",
+   "at": "s:38.1"
+  },
+  {
+   "shot": "S28",
+   "at": "s:39.1"
+  },
+  {
+   "shot": "S29",
+   "at": "s:40.85"
+  },
+  {
+   "shot": "S30",
+   "at": "s:43.2"
+  },
+  {
+   "shot": "S31",
+   "at": "s:44.15"
+  }
+ ],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "fall_whoosh": [
+    "a small object falling fast through the air, short soft whoosh",
+    0.6
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "dread_drone": [
+    "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+    2.5
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "s:0.0",
+    "pop",
+    0.08
+   ],
+   [
+    "s:2.13",
+    "pop",
+    0.05
+   ],
+   [
+    "s:5.82",
+    "pop",
+    0.04
+   ],
+   [
+    "s:7.17",
+    "gulp",
+    0.05
+   ],
+   [
+    "s:8.33",
+    "pop",
+    0.05
+   ],
+   [
+    "s:10.8",
+    "select_draw",
+    0.03
+   ],
+   [
+    "s:15.17",
+    "counter_tick",
+    0.03,
+    "onset",
+    "s:16.6"
+   ],
+   [
+    "s:20.34",
+    "land",
+    0.06
+   ],
+   [
+    "s:24.92",
+    "ding",
+    0.05,
+    "onset",
+    "s:25.03"
+   ],
+   [
+    "s:27.35",
+    "buzzer",
+    0.015
+   ],
+   [
+    "s:28.4",
+    "buzzer",
+    0.015
+   ],
+   [
+    "s:29.88",
+    "fall_whoosh",
+    0.04
+   ],
+   [
+    "s:36.69",
+    "gulp",
+    0.05
+   ],
+   [
+    "s:38.9",
+    "heartbeat",
+    0.05,
+    "onset",
+    "s:39.08"
+   ],
+   [
+    "s:40.78",
+    "pop",
+    0.05
+   ],
+   [
+    "s:43.95",
+    "sparkle",
+    0.04
+   ],
+   [
+    "s:44.0",
+    "dread_drone",
+    0.012
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -9,
+   "music_lu": -14
+  }
+ }
 }

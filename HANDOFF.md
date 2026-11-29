@@ -28,7 +28,7 @@
 | bunker-p02 | 49.7 s | One: the secret room | done | done | done | pc | claude-zain |
 | bunker-p03 | 48.6 s | Two: the snack wall | done | done | done | pc | claude-zain |
 | bunker-p04 | 51.2 s | Three: the one-person door (sirens, you close the door) | done | done | done | pc | claude-zain |
-| bunker-p05 | 48.5 s | Four: the thirsty week (water) | todo | todo | todo | pc | |
+| bunker-p05 | 48.5 s | Four: the thirsty week (water) | done | done | done | pc | claude-bhai |
 | bunker-p06 | 50.4 s | Five: the stuffy air (CO2) | todo | todo | todo | pc | |
 | bunker-p07 | 49.9 s | Six: the sore gums (scurvy) | todo | todo | todo | pc | |
 | bunker-p08 | 49.8 s | Seven: the long quiet (Gary, Mars-500) | todo | todo | todo | pc | |
@@ -41,24 +41,25 @@
 Status words: `todo` · `doing` · `done` · `pc` (= owner renders on his PC)
 
 ## Next action
-Basement set done (`sets/basement.tsx`: `Basement` with a `stage` object, `BASEMENT`, `BULB`, `BASE_DOOR`, props `Can`,
-`Gary`, `Barrel`, `TapeRoll`, `BananaLight`, `CrankRadio`, `Mug`, `SteelDoorFace`, `Tally`). p01 done (27 shots,
-storyboard, sound). Shared bunker helpers are exported from `bunker-p01/shots.tsx`: `YOU`, `MOM`, `RED`, `STAGE`
-(day1 / club / stocked / sealed / lived), `SPOT`, `standAt`, `WheelShot` (the SEALED wheel + stamp), `DayCard`.
-p02 done too (32 shots; it has a reusable `Room` shot wrapper: set + camera + people + SEALED stamp; copy it).
-p03 done too (33 shots, storyboard, sound). The Tag pill now auto-widens to fit its text (engine ui.tsx).
-The basement mug is now `BaseMug` (the old props `Mug` name clashed).
-p04 done too (30 shots, storyboard, sound; sfx_lu -13 because of the siren). p03 now exports `ItemPop` (flat insert).
-Now: bunker-p05 ("Four: ..."; read inbox/bunker.txt): shot list + edit in `bunker-p05/episode.json` (cues `s:<sec>`
-from `bunker-p05/words.json`), plan.py, shots.tsx, index.tsx, register in `src/episodes/index.ts`, stills+board,
-sound (copy the p03 `sound` block style; clip prompts must come from existing episode.json files. `switch_click`
-has NO known prompt, so use `copy_click`). Cast: YOU=pip, Max=`mo`, Mom=`mom`, Lily=`sis` (kid scale:
-`stand(BASEMENT, u, w, 0.45)`). Stage: STAGE.sealed (steel door, ONE bed) from here on; check p04's ending (door shut, Mom+Lily out at the store).
-Clunk for "Sealed": `switch_off` 0.15 in the pause before the word.
-No siren clip in the library: p01 uses `drone_hit` for the sirens. If the owner adds a siren sfx on his PC, put it at s:0.0.
-Sound tip: hits on `s:` cues inside pauses (read `words.json`), few events, `sfx_lu` around -9.
-Kitchen set: `Kitchen`, `KITCHEN`, `stand(KITCHEN, u, 0.4)`. Stairwell set exists (`sets/stairwell.tsx`).
-Trap: a `Hero` pose needs a full pose — wrap partial poses with `poseAt(t, [{ f: 0, p }])`.
+Now: **bunker-p06** ("Five: the stuffy air (CO2)"; read inbox/bunker.txt): shot list + edit in `bunker-p06/episode.json` (cues `s:<sec>`
+from `bunker-p06/words.json`; `python3 scripts/bunker_mk.py` helper `build(slug, shots, events)` writes shots/edit/sound; p05's shot list is the
+model), plan.py, shots.tsx, index.tsx, register in `src/episodes/index.ts`, stills + board (LOOK at every shot, fix, re-render), sound
+(library clips only: reuse prompts from existing episode.json; `build` asserts that), mixcheck. Set `tail` 0.5.
+Cast: YOU=pip, Max=`mo`, Mom=`mom`, Lily=`sis` (kid scale `stand(BASEMENT, u, w, 0.45)`). Stage: `STAGE.sealed` (+ `tally: n`), later `STAGE.lived`.
+Vent pipe + little fan are in the back right corner of `Basement` (CO2 part: the vent pipe, "crank the little fan").
+Shared helpers (import, don't copy):
+- `bunker-p01/shots`: `YOU`, `MOM`, `RED`, `STAGE`, `SPOT`, `standAt`, `WheelShot`, `DayCard`.
+- `bunker-p03/shots`: `ItemPop`. `bunker-p04/shots`: `Room` (set + camera + people + stamp), `YouClose` (head close-up), `Slab`, `Lock`, `YOUSPOT`.
+- `bunker-p05/shots`: `Card` (flat coloured insert), `FloorCard` (concrete wall+floor insert), `SchFrame` (schematic ground), `Jug`, `LbScale`,
+  `ShowerHead`, `Cross` (red X drawing on), `Stink` (green wavy lines). `wake-p01/shots`: `shk`, `headOf`, `ChapterCard`. `wake-p02/shots`: `Stamp`, `full`.
+Lessons from p05: put `key` (4th tuple item in the shot list) on shots whose end state matters (crosses, tags, counters) so the board shows it;
+keep 3+ schematic cards in a row to a minimum (alternate with `Card`/`FloorCard`/room shots); a close-up next to a close-up needs a different zoom;
+droplets/tags appearing late are invisible at the default key frame; sfx hits go in the 0.3 s pauses (cue = next word start - 0.22).
+Clip prompts must come from existing episode.json files. `switch_click` has NO known prompt, so use `copy_click`. No siren/water/creak clip in the
+library (water: `fall_whoosh`; creak: `dread_drone` low). Clunk for "Sealed": `switch_off` 0.15 in the pause before the word.
+Sound tip: few events, gains 0.03-0.08, `sfx_lu` -9, `music_lu` -14 (p04 used -13 because of the siren).
+Trap: a `Hero` pose needs a full pose: wrap partial poses with `poseAt(t, [{ f: 0, p }])` (`full(t, p)`).
+No ElevenLabs API: never run voice.py --force. The push token is in `~/.git-credentials` of the sandbox (never in the repo).
 
 ## Fact notes (bunker; checked 2026-11-28, script is the owner's, voice already recorded)
 - 1 gallon of water per person per day (Ready.gov): correct. 365 gal / 55 = 6.6 barrels ("almost seven"): correct.
@@ -92,3 +93,4 @@ Trap: a `Hero` pose needs a full pose — wrap partial poses with `poseAt(t, [{ 
 - 2026-11-28 — [claude-zain] bunker-p02 shots/storyboard/sound done. Next: p03.
 - 2026-11-29 [claude-zain] — bunker p03: 33 shots + storyboard + sound done. Next: p04.
 - 2026-11-29 [claude-zain] — bunker p04: 30 shots + storyboard + sound done. Next: p05.
+- 2026-11-29 [claude-bhai] — bunker p05: 31 shots + storyboard + sound done (mixcheck: 4 window flags, all in true silence). Next: p06.

@@ -1,0 +1,546 @@
+{
+ "slug": "bunker-p05",
+ "title": "",
+ "fps": 30,
+ "total": 1398,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 69,
+   "t0": 0,
+   "t1": 69,
+   "line": "Four: the thirsty week."
+  },
+  {
+   "shot": "S2",
+   "a": 69,
+   "b": 99,
+   "t0": 0,
+   "t1": 30,
+   "line": "Day nine."
+  },
+  {
+   "shot": "S3",
+   "a": 99,
+   "b": 135,
+   "t0": 0,
+   "t1": 36,
+   "line": "You count your water."
+  },
+  {
+   "shot": "S4",
+   "a": 135,
+   "b": 180,
+   "t0": 0,
+   "t1": 45,
+   "line": "Barrels line the wall."
+  },
+  {
+   "shot": "S5",
+   "a": 180,
+   "b": 220,
+   "t0": 0,
+   "t1": 40,
+   "line": "Almost seven of them."
+  },
+  {
+   "shot": "S6",
+   "a": 220,
+   "b": 255,
+   "t0": 0,
+   "t1": 35,
+   "line": "Why so many?"
+  },
+  {
+   "shot": "S7",
+   "a": 255,
+   "b": 330,
+   "t0": 0,
+   "t1": 75,
+   "line": "Because the plan is one gallon a day."
+  },
+  {
+   "shot": "S8",
+   "a": 330,
+   "b": 372,
+   "t0": 0,
+   "t1": 42,
+   "line": "Ready dot gov says that's"
+  },
+  {
+   "shot": "S9",
+   "a": 372,
+   "b": 422,
+   "t0": 0,
+   "t1": 50,
+   "line": "the least a person needs, for"
+  },
+  {
+   "shot": "S10",
+   "a": 422,
+   "b": 441,
+   "t0": 0,
+   "t1": 19,
+   "line": "drinking and"
+  },
+  {
+   "shot": "S11",
+   "a": 441,
+   "b": 460,
+   "t0": 0,
+   "t1": 19,
+   "line": "washing."
+  },
+  {
+   "shot": "S12",
+   "a": 460,
+   "b": 513,
+   "t0": 0,
+   "t1": 53,
+   "line": "A full year is three"
+  },
+  {
+   "shot": "S13",
+   "a": 513,
+   "b": 567,
+   "t0": 0,
+   "t1": 54,
+   "line": "hundred sixty- five gallons."
+  },
+  {
+   "shot": "S14",
+   "a": 567,
+   "b": 615,
+   "t0": 0,
+   "t1": 48,
+   "line": "Each gallon weighs about eight pounds."
+  },
+  {
+   "shot": "S15",
+   "a": 615,
+   "b": 687,
+   "t0": 0,
+   "t1": 72,
+   "line": "A full fifty- five gallon barrel weighs about"
+  },
+  {
+   "shot": "S16",
+   "a": 687,
+   "b": 723,
+   "t0": 0,
+   "t1": 36,
+   "line": "four hundred eighty."
+  },
+  {
+   "shot": "S17",
+   "a": 723,
+   "b": 750,
+   "t0": 0,
+   "t1": 27,
+   "line": "That's real."
+  },
+  {
+   "shot": "S18",
+   "a": 750,
+   "b": 798,
+   "t0": 0,
+   "t1": 48,
+   "line": "So now you ration."
+  },
+  {
+   "shot": "S19",
+   "a": 798,
+   "b": 828,
+   "t0": 0,
+   "t1": 30,
+   "line": "No showers."
+  },
+  {
+   "shot": "S20",
+   "a": 828,
+   "b": 858,
+   "t0": 0,
+   "t1": 30,
+   "line": "No laundry."
+  },
+  {
+   "shot": "S21",
+   "a": 858,
+   "b": 898,
+   "t0": 0,
+   "t1": 40,
+   "line": "A splash for your teeth."
+  },
+  {
+   "shot": "S22",
+   "a": 898,
+   "b": 942,
+   "t0": 0,
+   "t1": 44,
+   "line": "A splash for your face."
+  },
+  {
+   "shot": "S23",
+   "a": 942,
+   "b": 996,
+   "t0": 0,
+   "t1": 54,
+   "line": "By day nine, you smell like a"
+  },
+  {
+   "shot": "S24",
+   "a": 996,
+   "b": 1048,
+   "t0": 0,
+   "t1": 52,
+   "line": "wet dog wearing a gym sock."
+  },
+  {
+   "shot": "S25",
+   "a": 1048,
+   "b": 1106,
+   "t0": 0,
+   "t1": 58,
+   "line": "Even the canned corn looks away."
+  },
+  {
+   "shot": "S26",
+   "a": 1106,
+   "b": 1143,
+   "t0": 0,
+   "t1": 37,
+   "line": "You sniff your armpit."
+  },
+  {
+   "shot": "S27",
+   "a": 1143,
+   "b": 1173,
+   "t0": 0,
+   "t1": 30,
+   "line": "You regret it."
+  },
+  {
+   "shot": "S28",
+   "a": 1173,
+   "b": 1226,
+   "t0": 0,
+   "t1": 53,
+   "line": "It's fine,\" you whisper."
+  },
+  {
+   "shot": "S29",
+   "a": 1226,
+   "b": 1296,
+   "t0": 0,
+   "t1": 70,
+   "line": "You'd trade the whole snack wall for one"
+  },
+  {
+   "shot": "S30",
+   "a": 1296,
+   "b": 1324,
+   "t0": 0,
+   "t1": 28,
+   "line": "hot shower."
+  },
+  {
+   "shot": "S31",
+   "a": 1324,
+   "b": 1398,
+   "t0": 0,
+   "t1": 74,
+   "line": "The barrels creak under their own weight."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "key": 34,
+   "len": 69,
+   "first": 0,
+   "line": "Four: the thirsty week.",
+   "note": "4 / THE THIRSTY WEEK"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 15,
+   "len": 30,
+   "first": 69,
+   "line": "Day nine.",
+   "note": "DAY 9 on the tally wall"
+  },
+  {
+   "id": "S3",
+   "size": "medium",
+   "key": 30,
+   "len": 36,
+   "first": 99,
+   "line": "You count your water.",
+   "note": "you count your water, finger along the barrels"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 22,
+   "len": 45,
+   "first": 135,
+   "line": "Barrels line the wall.",
+   "note": "barrels line the wall"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 36,
+   "len": 40,
+   "first": 180,
+   "line": "Almost seven of them.",
+   "note": "almost seven: six full barrels and a seventh at 60%"
+  },
+  {
+   "id": "S6",
+   "size": "close-up",
+   "key": 17,
+   "len": 35,
+   "first": 220,
+   "line": "Why so many?",
+   "note": "why so many? (?)"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 70,
+   "len": 75,
+   "first": 255,
+   "line": "Because the plan is one gallon a day.",
+   "note": "one gallon a day: jug, 1, sun"
+  },
+  {
+   "id": "S8",
+   "size": "schematic",
+   "key": 21,
+   "len": 42,
+   "first": 330,
+   "line": "Ready dot gov says that's",
+   "note": "READY.GOV"
+  },
+  {
+   "id": "S9",
+   "size": "schematic",
+   "key": 25,
+   "len": 50,
+   "first": 372,
+   "line": "the least a person needs, for",
+   "note": "the least a person needs: person + jug"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 9,
+   "len": 19,
+   "first": 422,
+   "line": "drinking and",
+   "note": "DRINKING: water into the mug"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 9,
+   "len": 19,
+   "first": 441,
+   "line": "washing.",
+   "note": "WASHING: tap over a basin, bubbles"
+  },
+  {
+   "id": "S12",
+   "size": "schematic",
+   "key": 26,
+   "len": 53,
+   "first": 460,
+   "line": "A full year is three",
+   "note": "A FULL YEAR: 365 day squares fill"
+  },
+  {
+   "id": "S13",
+   "size": "schematic",
+   "key": 44,
+   "len": 54,
+   "first": 513,
+   "line": "hundred sixty- five gallons.",
+   "note": "365 GALLONS counts up"
+  },
+  {
+   "id": "S14",
+   "size": "schematic",
+   "key": 40,
+   "len": 48,
+   "first": 567,
+   "line": "Each gallon weighs about eight pounds.",
+   "note": "a gallon on the floor scale: 8 lb"
+  },
+  {
+   "id": "S15",
+   "size": "schematic",
+   "key": 60,
+   "len": 72,
+   "first": 615,
+   "line": "A full fifty- five gallon barrel weighs about",
+   "note": "a 55-gallon barrel on the scale"
+  },
+  {
+   "id": "S16",
+   "size": "schematic",
+   "key": 30,
+   "len": 36,
+   "first": 687,
+   "line": "four hundred eighty.",
+   "note": "ABOUT 480 LB"
+  },
+  {
+   "id": "S17",
+   "size": "schematic",
+   "key": 24,
+   "len": 27,
+   "first": 723,
+   "line": "That's real.",
+   "note": "THAT'S REAL (check)"
+  },
+  {
+   "id": "S18",
+   "size": "medium",
+   "key": 24,
+   "len": 48,
+   "first": 750,
+   "line": "So now you ration.",
+   "note": "so now you ration: hand on the barrel"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 28,
+   "len": 30,
+   "first": 798,
+   "line": "No showers.",
+   "note": "no showers: shower crossed out"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "key": 28,
+   "len": 30,
+   "first": 828,
+   "line": "No laundry.",
+   "note": "no laundry: dirty shirt crossed out"
+  },
+  {
+   "id": "S21",
+   "size": "macro",
+   "key": 38,
+   "len": 40,
+   "first": 858,
+   "line": "A splash for your teeth.",
+   "note": "a splash for your teeth: toothbrush + drop"
+  },
+  {
+   "id": "S22",
+   "size": "close-up",
+   "key": 12,
+   "len": 44,
+   "first": 898,
+   "line": "A splash for your face.",
+   "note": "a splash for your face"
+  },
+  {
+   "id": "S23",
+   "size": "medium",
+   "key": 27,
+   "len": 54,
+   "first": 942,
+   "line": "By day nine, you smell like a",
+   "note": "you smell: stink lines and flies"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "key": 26,
+   "len": 52,
+   "first": 996,
+   "line": "wet dog wearing a gym sock.",
+   "note": "a wet dog wearing a gym sock"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 52,
+   "len": 58,
+   "first": 1048,
+   "line": "Even the canned corn looks away.",
+   "note": "the canned corn looks away"
+  },
+  {
+   "id": "S26",
+   "size": "medium",
+   "key": 30,
+   "len": 37,
+   "first": 1106,
+   "line": "You sniff your armpit.",
+   "note": "you sniff your armpit"
+  },
+  {
+   "id": "S27",
+   "size": "close-up",
+   "key": 15,
+   "len": 30,
+   "first": 1143,
+   "line": "You regret it.",
+   "note": "you regret it (dizzy, green)"
+  },
+  {
+   "id": "S28",
+   "size": "close-up",
+   "key": 26,
+   "len": 53,
+   "first": 1173,
+   "line": "It's fine,\" you whisper.",
+   "note": "\"It's fine,\" you whisper (forced smile)"
+  },
+  {
+   "id": "S29",
+   "size": "wide",
+   "key": 35,
+   "len": 70,
+   "first": 1226,
+   "line": "You'd trade the whole snack wall for one",
+   "note": "trade the snack wall for one hot shower (thought bubble)"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 14,
+   "len": 28,
+   "first": 1296,
+   "line": "hot shower.",
+   "note": "one hot shower: steam, warm glow"
+  },
+  {
+   "id": "S31",
+   "size": "wide",
+   "key": 60,
+   "len": 74,
+   "first": 1324,
+   "line": "The barrels creak under their own weight.",
+   "note": "the barrels creak under their own weight (push in, drip)"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.4499,
+  "musicVol": 0.0973,
+  "voice": "bunker-p05/voice.wav",
+  "sfx": "bunker-p05/sfx.wav",
+  "music": "bunker-p05/music.wav"
+ }
+}

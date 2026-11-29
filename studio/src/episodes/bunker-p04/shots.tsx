@@ -19,8 +19,8 @@ const LILY = LOOKS.sis;
 const GUY = LOOKS.jake;
 const R = BASEMENT;
 
-type Who = { look: typeof YOU; pose: Partial<Pose>; face: [number, Expr][] };
-const Room: React.FC<{ t: number; len: number; id: string; stage: BasementStage; cx: number; cy: number; z: [number, number]; who?: Who[]; stampT?: number; children?: React.ReactNode; over?: React.ReactNode; dark?: number }> = ({ t, len, id, stage, cx, cy, z, who = [], stampT = 999, children, over, dark = 0 }) => (
+export type Who = { look: typeof YOU; pose: Partial<Pose>; face: [number, Expr][] };
+export const Room: React.FC<{ t: number; len: number; id: string; stage: BasementStage; cx: number; cy: number; z: [number, number]; who?: Who[]; stampT?: number; children?: React.ReactNode; over?: React.ReactNode; dark?: number }> = ({ t, len, id, stage, cx, cy, z, who = [], stampT = 999, children, over, dark = 0 }) => (
   <g transform={shk(t, stampT, 6, 6)}>
     <g transform={camT(cx, cy, kf(t, [[0, z[0]], [len, z[1]]]))}>
       <Basement t={t + 1200} id={id} stage={stage} />
@@ -40,7 +40,7 @@ const DOOR_C = R.P(0.155, 0.65, 0);
 const DOORWAY = stand(R, 0.155, 0.06);
 
 /** A grey steel slab drawn flat (for carrying / lying on the floor). */
-const Slab: React.FC<{ x: number; y: number; w: number; h: number; rot?: number }> = ({ x, y, w, h, rot = 0 }) => (
+export const Slab: React.FC<{ x: number; y: number; w: number; h: number; rot?: number }> = ({ x, y, w, h, rot = 0 }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot})`}>
     <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={6} fill="#7A808C" stroke="#1A1622" strokeWidth={5} />
     <rect x={-w / 2 + 10} y={-h / 2 + 6} width={w - 20} height={h * 0.25} fill="#9AA0AA" opacity={0.6} />
@@ -49,7 +49,7 @@ const Slab: React.FC<{ x: number; y: number; w: number; h: number; rot?: number 
 );
 
 /** A deadbolt close-up: `bolt` 0..1 slides home. */
-const Lock: React.FC<{ t: number; len: number; bolt: number; children?: React.ReactNode }> = ({ t, len, bolt, children }) => (
+export const Lock: React.FC<{ t: number; len: number; bolt: number; children?: React.ReactNode }> = ({ t, len, bolt, children }) => (
   <g transform={camT(960, 540, kf(t, [[0, 1.0], [len, 1.06]]))}>
     <rect x={-400} y={-400} width={2720} height={1880} fill="#5A606C" />
     {Array.from({ length: 6 }).map((_, i) => <circle key={i} cx={260 + (i % 3) * 700} cy={i < 3 ? 140 : 940} r={18} fill="#4A505C" stroke="#2A2E36" strokeWidth={4} />)}
@@ -65,8 +65,8 @@ const Lock: React.FC<{ t: number; len: number; bolt: number; children?: React.Re
 );
 
 /** Close-up of you with optional overlay (tags in screen space). */
-const YOUSPOT = stand(R, 0.5, 0.5);
-const YouClose: React.FC<{ t: number; len: number; id: string; stage: BasementStage; z: [number, number]; face: [number, Expr][]; pose?: Partial<Pose>; over?: React.ReactNode; dark?: number; children?: React.ReactNode; dx?: number }> = ({ t, len, id, stage, z, face, pose = {}, over, dark, children, dx = 0 }) => {
+export const YOUSPOT = stand(R, 0.5, 0.5);
+export const YouClose: React.FC<{ t: number; len: number; id: string; stage: BasementStage; z: [number, number]; face: [number, Expr][]; pose?: Partial<Pose>; over?: React.ReactNode; dark?: number; children?: React.ReactNode; dx?: number }> = ({ t, len, id, stage, z, face, pose = {}, over, dark, children, dx = 0 }) => {
   const p = standAt(YOUSPOT, { yaw: 0, look: 0, ...pose });
   const h = headOf(p as { x: number; y: number; scale: number; yaw?: number });
   return (
