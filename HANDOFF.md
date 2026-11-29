@@ -29,7 +29,7 @@
 | bunker-p03 | 48.6 s | Two: the snack wall | done | done | done | pc | claude-zain |
 | bunker-p04 | 51.2 s | Three: the one-person door (sirens, you close the door) | done | done | done | pc | claude-zain |
 | bunker-p05 | 48.5 s | Four: the thirsty week (water) | done | done | done | pc | claude-bhai |
-| bunker-p06 | 50.4 s | Five: the stuffy air (CO2) | todo | todo | todo | pc | |
+| bunker-p06 | 50.4 s | Five: the stuffy air (CO2) | done | done | done | pc | claude-sis |
 | bunker-p07 | 49.9 s | Six: the sore gums (scurvy) | todo | todo | todo | pc | |
 | bunker-p08 | 49.8 s | Seven: the long quiet (Gary, Mars-500) | todo | todo | todo | pc | |
 | bunker-p09 | 45.9 s | Eight: the tap (Mr. Grant on the monitor) | todo | todo | todo | pc | |
@@ -41,17 +41,18 @@
 Status words: `todo` · `doing` · `done` · `pc` (= owner renders on his PC)
 
 ## Next action
-Now: **bunker-p06** ("Five: the stuffy air (CO2)"; read inbox/bunker.txt): shot list + edit in `bunker-p06/episode.json` (cues `s:<sec>`
-from `bunker-p06/words.json`; `python3 scripts/bunker_mk.py` helper `build(slug, shots, events)` writes shots/edit/sound; p05's shot list is the
-model), plan.py, shots.tsx, index.tsx, register in `src/episodes/index.ts`, stills + board (LOOK at every shot, fix, re-render), sound
-(library clips only: reuse prompts from existing episode.json; `build` asserts that), mixcheck. Set `tail` 0.5.
-Cast: YOU=pip, Max=`mo`, Mom=`mom`, Lily=`sis` (kid scale `stand(BASEMENT, u, w, 0.45)`). Stage: `STAGE.sealed` (+ `tally: n`), later `STAGE.lived`.
-Vent pipe + little fan are in the back right corner of `Basement` (CO2 part: the vent pipe, "crank the little fan").
+Now: **bunker-p07** ("Six: the sore gums (scurvy)"; read inbox/bunker.txt): shot list + edit in `bunker-p07/episode.json` (cues `s:<sec>`
+from `bunker-p07/words.json`; helper `build(slug, shots, events, tail=0.5)` in `scripts/bunker_mk.py` writes shots/edit/sound; p06's shot list is the
+model: write a small script like `/tmp/p06.py` that calls build, then run plan.py from `studio/`), shots.tsx, index.tsx, register in
+`src/episodes/index.ts`, stills + board (LOOK at every shot, fix, re-render), sound (library clips only; `build` asserts that), mixcheck. Set `tail` 0.5.
+Cast: YOU=pip, Mom=`mom` (only in the voice: "Mom would have shoved an orange in your hand"). Stage: day 60/61 so `{ ...STAGE.sealed, tally: 60 }` (61 for day sixty-one).
+Run everything from `studio/` (plan.py, stills.mjs, board.py, sfx.py, mixcheck.py all need that folder); export REMOTION_BROWSER first.
 Shared helpers (import, don't copy):
 - `bunker-p01/shots`: `YOU`, `MOM`, `RED`, `STAGE`, `SPOT`, `standAt`, `WheelShot`, `DayCard`.
 - `bunker-p03/shots`: `ItemPop`. `bunker-p04/shots`: `Room` (set + camera + people + stamp), `YouClose` (head close-up), `Slab`, `Lock`, `YOUSPOT`.
 - `bunker-p05/shots`: `Card` (flat coloured insert), `FloorCard` (concrete wall+floor insert), `SchFrame` (schematic ground), `Jug`, `LbScale`,
-  `ShowerHead`, `Cross` (red X drawing on), `Stink` (green wavy lines). `wake-p01/shots`: `shk`, `headOf`, `ChapterCard`. `wake-p02/shots`: `Stamp`, `full`.
+  `ShowerHead`, `Cross` (red X drawing on), `Stink` (green wavy lines). `bunker-p06/shots`: `Person`-style schematic icons are local; reuse `PpmBar` idea for gauges. `wake-p01/shots`: `shk`, `headOf`, `ChapterCard`. `wake-p02/shots`: `Stamp`, `full`.
+Lessons from p06: an eye-pair drawn on a can reads as Gary, so keep eyes off cans (Gary only from p08); tags (`Tag`) must sit beside the person, not on the head; `Room` wrapped in `<g transform=rotate>` is fine for a tilt if the zoom is >= 1.6; heartbeat hits go in the pause after the word (cue = next word start - 0.15); mixcheck was 0 flags with gains 0.03-0.05.
 Lessons from p05: put `key` (4th tuple item in the shot list) on shots whose end state matters (crosses, tags, counters) so the board shows it;
 keep 3+ schematic cards in a row to a minimum (alternate with `Card`/`FloorCard`/room shots); a close-up next to a close-up needs a different zoom;
 droplets/tags appearing late are invisible at the default key frame; sfx hits go in the 0.3 s pauses (cue = next word start - 0.22).
@@ -94,3 +95,4 @@ No ElevenLabs API: never run voice.py --force. The push token is in `~/.git-cred
 - 2026-11-29 [claude-zain] — bunker p03: 33 shots + storyboard + sound done. Next: p04.
 - 2026-11-29 [claude-zain] — bunker p04: 30 shots + storyboard + sound done. Next: p05.
 - 2026-11-29 [claude-bhai] — bunker p05: 31 shots + storyboard + sound done (mixcheck: 4 window flags, all in true silence). Next: p06.
+- 2026-11-29 [claude-sis] — bunker p06: 31 shots + storyboard + sound done (mixcheck: 0 flags). Next: p07.

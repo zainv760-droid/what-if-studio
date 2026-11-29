@@ -11,5 +11,6 @@ import { bunkerP02 } from './bunker-p02';
 import { bunkerP03 } from './bunker-p03';
 import { bunkerP04 } from './bunker-p04';
 import { bunkerP05 } from './bunker-p05';
+import { bunkerP06 } from './bunker-p06';
 
-export const EPISODES = [rewind, copyPaste, girlForADay, wakeP01, wakeP02, wakeP03, wakeP04, bunkerP01, bunkerP02, bunkerP03, bunkerP04, bunkerP05];
+export const EPISODES = [rewind, copyPaste, girlForADay, wakeP01, wakeP02, wakeP03, wakeP04, bunkerP01, bunkerP02, bunkerP03, bunkerP04, bunkerP05, bunkerP06];

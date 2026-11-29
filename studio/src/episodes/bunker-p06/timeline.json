@@ -1,0 +1,546 @@
+{
+ "slug": "bunker-p06",
+ "title": "",
+ "fps": 30,
+ "total": 1448,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 69,
+   "t0": 0,
+   "t1": 69,
+   "line": "Five: the stuffy air."
+  },
+  {
+   "shot": "S2",
+   "a": 69,
+   "b": 99,
+   "t0": 0,
+   "t1": 30,
+   "line": "Day twenty."
+  },
+  {
+   "shot": "S3",
+   "a": 99,
+   "b": 141,
+   "t0": 0,
+   "t1": 42,
+   "line": "Your head pounds."
+  },
+  {
+   "shot": "S4",
+   "a": 141,
+   "b": 188,
+   "t0": 0,
+   "t1": 47,
+   "line": "Your hands feel sweaty."
+  },
+  {
+   "shot": "S5",
+   "a": 188,
+   "b": 231,
+   "t0": 0,
+   "t1": 43,
+   "line": "Your heart races."
+  },
+  {
+   "shot": "S6",
+   "a": 231,
+   "b": 288,
+   "t0": 0,
+   "t1": 57,
+   "line": "You're breathing the same air."
+  },
+  {
+   "shot": "S7",
+   "a": 288,
+   "b": 332,
+   "t0": 0,
+   "t1": 44,
+   "line": "Over and over."
+  },
+  {
+   "shot": "S8",
+   "a": 332,
+   "b": 426,
+   "t0": 0,
+   "t1": 94,
+   "line": "It tastes thick, like a shut car on a hot day."
+  },
+  {
+   "shot": "S9",
+   "a": 426,
+   "b": 462,
+   "t0": 0,
+   "t1": 36,
+   "line": "Every breath adds"
+  },
+  {
+   "shot": "S10",
+   "a": 462,
+   "b": 496,
+   "t0": 0,
+   "t1": 34,
+   "line": "carbon dioxide."
+  },
+  {
+   "shot": "S11",
+   "a": 496,
+   "b": 591,
+   "t0": 0,
+   "t1": 95,
+   "line": "The legal workplace limit is five thousand parts per million,"
+  },
+  {
+   "shot": "S12",
+   "a": 591,
+   "b": 638,
+   "t0": 0,
+   "t1": 47,
+   "line": "averaged over a workday."
+  },
+  {
+   "shot": "S13",
+   "a": 638,
+   "b": 672,
+   "t0": 0,
+   "t1": 34,
+   "line": "At forty thousand, it's"
+  },
+  {
+   "shot": "S14",
+   "a": 672,
+   "b": 732,
+   "t0": 0,
+   "t1": 60,
+   "line": "immediately dangerous to life."
+  },
+  {
+   "shot": "S15",
+   "a": 732,
+   "b": 760,
+   "t0": 0,
+   "t1": 28,
+   "line": "That's real."
+  },
+  {
+   "shot": "S16",
+   "a": 760,
+   "b": 796,
+   "t0": 0,
+   "t1": 36,
+   "line": "The walls tilt."
+  },
+  {
+   "shot": "S17",
+   "a": 796,
+   "b": 822,
+   "t0": 0,
+   "t1": 26,
+   "line": "Just a little."
+  },
+  {
+   "shot": "S18",
+   "a": 822,
+   "b": 890,
+   "t0": 0,
+   "t1": 68,
+   "line": "You read the same can label again."
+  },
+  {
+   "shot": "S19",
+   "a": 890,
+   "b": 920,
+   "t0": 0,
+   "t1": 30,
+   "line": "And again."
+  },
+  {
+   "shot": "S20",
+   "a": 920,
+   "b": 975,
+   "t0": 0,
+   "t1": 55,
+   "line": "Your basement has no window."
+  },
+  {
+   "shot": "S21",
+   "a": 975,
+   "b": 1030,
+   "t0": 0,
+   "t1": 55,
+   "line": "Just one thin vent pipe."
+  },
+  {
+   "shot": "S22",
+   "a": 1030,
+   "b": 1074,
+   "t0": 0,
+   "t1": 44,
+   "line": "You crank the little fan."
+  },
+  {
+   "shot": "S23",
+   "a": 1074,
+   "b": 1107,
+   "t0": 0,
+   "t1": 33,
+   "line": "It squeaks."
+  },
+  {
+   "shot": "S24",
+   "a": 1107,
+   "b": 1140,
+   "t0": 0,
+   "t1": 33,
+   "line": "You hold your breath."
+  },
+  {
+   "shot": "S25",
+   "a": 1140,
+   "b": 1168,
+   "t0": 0,
+   "t1": 28,
+   "line": "You laugh."
+  },
+  {
+   "shot": "S26",
+   "a": 1168,
+   "b": 1200,
+   "t0": 0,
+   "t1": 32,
+   "line": "Then you cough."
+  },
+  {
+   "shot": "S27",
+   "a": 1200,
+   "b": 1250,
+   "t0": 0,
+   "t1": 50,
+   "line": "Then you stop laughing."
+  },
+  {
+   "shot": "S28",
+   "a": 1250,
+   "b": 1296,
+   "t0": 0,
+   "t1": 46,
+   "line": "The headache isn't boredom."
+  },
+  {
+   "shot": "S29",
+   "a": 1296,
+   "b": 1353,
+   "t0": 0,
+   "t1": 57,
+   "line": "The room is talking to you."
+  },
+  {
+   "shot": "S30",
+   "a": 1353,
+   "b": 1416,
+   "t0": 0,
+   "t1": 63,
+   "line": "And it says, open a door."
+  },
+  {
+   "shot": "S31",
+   "a": 1416,
+   "b": 1448,
+   "t0": 0,
+   "t1": 32,
+   "line": "You don't."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "key": 34,
+   "len": 69,
+   "first": 0,
+   "line": "Five: the stuffy air.",
+   "note": "5 / THE STUFFY AIR"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 15,
+   "len": 30,
+   "first": 69,
+   "line": "Day twenty.",
+   "note": "DAY 20 on the tally wall"
+  },
+  {
+   "id": "S3",
+   "size": "close-up",
+   "key": 18,
+   "len": 42,
+   "first": 99,
+   "line": "Your head pounds.",
+   "note": "your head pounds: throb rings"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 40,
+   "len": 47,
+   "first": 141,
+   "line": "Your hands feel sweaty.",
+   "note": "your hands feel sweaty: two palms, drops"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 30,
+   "len": 43,
+   "first": 188,
+   "line": "Your heart races.",
+   "note": "your heart races: heart + ECG"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "key": 40,
+   "len": 57,
+   "first": 231,
+   "line": "You're breathing the same air.",
+   "note": "you are breathing the same air: breath loop"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 22,
+   "len": 44,
+   "first": 288,
+   "line": "Over and over.",
+   "note": "over and over: looping arrows"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 40,
+   "len": 94,
+   "first": 332,
+   "line": "It tastes thick, like a shut car on a hot day.",
+   "note": "a shut car on a hot day"
+  },
+  {
+   "id": "S9",
+   "size": "schematic",
+   "key": 24,
+   "len": 36,
+   "first": 426,
+   "line": "Every breath adds",
+   "note": "every breath adds: person exhales"
+  },
+  {
+   "id": "S10",
+   "size": "schematic",
+   "key": 30,
+   "len": 34,
+   "first": 462,
+   "line": "carbon dioxide.",
+   "note": "carbon dioxide: CO2 molecule"
+  },
+  {
+   "id": "S11",
+   "size": "schematic",
+   "key": 60,
+   "len": 95,
+   "first": 496,
+   "line": "The legal workplace limit is five thousand parts per million,",
+   "note": "legal workplace limit: 5,000 PPM bar"
+  },
+  {
+   "id": "S12",
+   "size": "schematic",
+   "key": 40,
+   "len": 47,
+   "first": 591,
+   "line": "averaged over a workday.",
+   "note": "averaged over a workday: 8 H clock"
+  },
+  {
+   "id": "S13",
+   "size": "schematic",
+   "key": 40,
+   "len": 34,
+   "first": 638,
+   "line": "At forty thousand, it's",
+   "note": "at forty thousand: bar to 40,000"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 26,
+   "len": 60,
+   "first": 672,
+   "line": "immediately dangerous to life.",
+   "note": "immediately dangerous to life: danger sign"
+  },
+  {
+   "id": "S15",
+   "size": "schematic",
+   "key": 24,
+   "len": 28,
+   "first": 732,
+   "line": "That's real.",
+   "note": "THAT'S REAL (check)"
+  },
+  {
+   "id": "S16",
+   "size": "medium",
+   "key": 28,
+   "len": 36,
+   "first": 760,
+   "line": "The walls tilt.",
+   "note": "the walls tilt: room rotates"
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "key": 13,
+   "len": 26,
+   "first": 796,
+   "line": "Just a little.",
+   "note": "just a little: dizzy"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "key": 30,
+   "len": 68,
+   "first": 822,
+   "line": "You read the same can label again.",
+   "note": "you read the same can label"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 30,
+   "len": 30,
+   "first": 890,
+   "line": "And again.",
+   "note": "and again: the label again, x2"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 40,
+   "len": 55,
+   "first": 920,
+   "line": "Your basement has no window.",
+   "note": "your basement has no window: tiny window crossed"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "key": 30,
+   "len": 55,
+   "first": 975,
+   "line": "Just one thin vent pipe.",
+   "note": "one thin vent pipe"
+  },
+  {
+   "id": "S22",
+   "size": "medium",
+   "key": 22,
+   "len": 44,
+   "first": 1030,
+   "line": "You crank the little fan.",
+   "note": "you crank the little fan"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "key": 16,
+   "len": 33,
+   "first": 1074,
+   "line": "It squeaks.",
+   "note": "it squeaks: fan close-up"
+  },
+  {
+   "id": "S24",
+   "size": "close-up",
+   "key": 40,
+   "len": 33,
+   "first": 1107,
+   "line": "You hold your breath.",
+   "note": "you hold your breath: timer"
+  },
+  {
+   "id": "S25",
+   "size": "close-up",
+   "key": 14,
+   "len": 28,
+   "first": 1140,
+   "line": "You laugh.",
+   "note": "you laugh"
+  },
+  {
+   "id": "S26",
+   "size": "close-up",
+   "key": 16,
+   "len": 32,
+   "first": 1168,
+   "line": "Then you cough.",
+   "note": "then you cough"
+  },
+  {
+   "id": "S27",
+   "size": "close-up",
+   "key": 25,
+   "len": 50,
+   "first": 1200,
+   "line": "Then you stop laughing.",
+   "note": "then you stop laughing"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "key": 30,
+   "len": 46,
+   "first": 1250,
+   "line": "The headache isn't boredom.",
+   "note": "the headache is not boredom: bolts"
+  },
+  {
+   "id": "S29",
+   "size": "wide",
+   "key": 40,
+   "len": 57,
+   "first": 1296,
+   "line": "The room is talking to you.",
+   "note": "the room is talking to you: speech bubble from the wall"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 40,
+   "len": 63,
+   "first": 1353,
+   "line": "And it says, open a door.",
+   "note": "it says open a door: door glows"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 40,
+   "len": 32,
+   "first": 1416,
+   "line": "You don't.",
+   "note": "you do not: you sit against the door"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.4346,
+  "musicVol": 0.0867,
+  "voice": "bunker-p06/voice.wav",
+  "sfx": "bunker-p06/sfx.wav",
+  "music": "bunker-p06/music.wav"
+ }
+}

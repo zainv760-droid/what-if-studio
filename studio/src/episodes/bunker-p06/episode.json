@@ -13,5 +13,471 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.5,
+ "cast": [
+  "pip"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "set": "",
+   "note": "5 / THE STUFFY AIR"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "set": "",
+   "note": "DAY 20 on the tally wall"
+  },
+  {
+   "id": "S3",
+   "size": "close-up",
+   "set": "",
+   "note": "your head pounds: throb rings",
+   "key": 18
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "",
+   "note": "your hands feel sweaty: two palms, drops",
+   "key": 40
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "",
+   "note": "your heart races: heart + ECG",
+   "key": 30
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "set": "",
+   "note": "you are breathing the same air: breath loop",
+   "key": 40
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "",
+   "note": "over and over: looping arrows"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "set": "",
+   "note": "a shut car on a hot day",
+   "key": 40
+  },
+  {
+   "id": "S9",
+   "size": "schematic",
+   "set": "",
+   "note": "every breath adds: person exhales",
+   "key": 24
+  },
+  {
+   "id": "S10",
+   "size": "schematic",
+   "set": "",
+   "note": "carbon dioxide: CO2 molecule",
+   "key": 30
+  },
+  {
+   "id": "S11",
+   "size": "schematic",
+   "set": "",
+   "note": "legal workplace limit: 5,000 PPM bar",
+   "key": 60
+  },
+  {
+   "id": "S12",
+   "size": "schematic",
+   "set": "",
+   "note": "averaged over a workday: 8 H clock",
+   "key": 40
+  },
+  {
+   "id": "S13",
+   "size": "schematic",
+   "set": "",
+   "note": "at forty thousand: bar to 40,000",
+   "key": 40
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "set": "",
+   "note": "immediately dangerous to life: danger sign",
+   "key": 26
+  },
+  {
+   "id": "S15",
+   "size": "schematic",
+   "set": "",
+   "note": "THAT'S REAL (check)",
+   "key": 24
+  },
+  {
+   "id": "S16",
+   "size": "medium",
+   "set": "",
+   "note": "the walls tilt: room rotates",
+   "key": 28
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "set": "",
+   "note": "just a little: dizzy"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "set": "",
+   "note": "you read the same can label",
+   "key": 30
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "set": "",
+   "note": "and again: the label again, x2",
+   "key": 30
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "",
+   "note": "your basement has no window: tiny window crossed",
+   "key": 40
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "set": "",
+   "note": "one thin vent pipe",
+   "key": 30
+  },
+  {
+   "id": "S22",
+   "size": "medium",
+   "set": "",
+   "note": "you crank the little fan"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "set": "",
+   "note": "it squeaks: fan close-up"
+  },
+  {
+   "id": "S24",
+   "size": "close-up",
+   "set": "",
+   "note": "you hold your breath: timer",
+   "key": 40
+  },
+  {
+   "id": "S25",
+   "size": "close-up",
+   "set": "",
+   "note": "you laugh"
+  },
+  {
+   "id": "S26",
+   "size": "close-up",
+   "set": "",
+   "note": "then you cough"
+  },
+  {
+   "id": "S27",
+   "size": "close-up",
+   "set": "",
+   "note": "then you stop laughing"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "set": "",
+   "note": "the headache is not boredom: bolts",
+   "key": 30
+  },
+  {
+   "id": "S29",
+   "size": "wide",
+   "set": "",
+   "note": "the room is talking to you: speech bubble from the wall",
+   "key": 40
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "set": "",
+   "note": "it says open a door: door glows",
+   "key": 40
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "set": "",
+   "note": "you do not: you sit against the door",
+   "key": 40
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:2.3"
+  },
+  {
+   "shot": "S3",
+   "at": "s:3.3"
+  },
+  {
+   "shot": "S4",
+   "at": "s:4.7"
+  },
+  {
+   "shot": "S5",
+   "at": "s:6.25"
+  },
+  {
+   "shot": "S6",
+   "at": "s:7.7"
+  },
+  {
+   "shot": "S7",
+   "at": "s:9.6"
+  },
+  {
+   "shot": "S8",
+   "at": "s:11.05"
+  },
+  {
+   "shot": "S9",
+   "at": "s:14.2"
+  },
+  {
+   "shot": "S10",
+   "at": "s:15.4"
+  },
+  {
+   "shot": "S11",
+   "at": "s:16.55"
+  },
+  {
+   "shot": "S12",
+   "at": "s:19.7"
+  },
+  {
+   "shot": "S13",
+   "at": "s:21.25"
+  },
+  {
+   "shot": "S14",
+   "at": "s:22.4"
+  },
+  {
+   "shot": "S15",
+   "at": "s:24.4"
+  },
+  {
+   "shot": "S16",
+   "at": "s:25.35"
+  },
+  {
+   "shot": "S17",
+   "at": "s:26.55"
+  },
+  {
+   "shot": "S18",
+   "at": "s:27.4"
+  },
+  {
+   "shot": "S19",
+   "at": "s:29.65"
+  },
+  {
+   "shot": "S20",
+   "at": "s:30.65"
+  },
+  {
+   "shot": "S21",
+   "at": "s:32.5"
+  },
+  {
+   "shot": "S22",
+   "at": "s:34.35"
+  },
+  {
+   "shot": "S23",
+   "at": "s:35.8"
+  },
+  {
+   "shot": "S24",
+   "at": "s:36.9"
+  },
+  {
+   "shot": "S25",
+   "at": "s:38.0"
+  },
+  {
+   "shot": "S26",
+   "at": "s:38.95"
+  },
+  {
+   "shot": "S27",
+   "at": "s:40.0"
+  },
+  {
+   "shot": "S28",
+   "at": "s:41.65"
+  },
+  {
+   "shot": "S29",
+   "at": "s:43.2"
+  },
+  {
+   "shot": "S30",
+   "at": "s:45.1"
+  },
+  {
+   "shot": "S31",
+   "at": "s:47.2"
+  }
+ ],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "blip": [
+    "a small handheld game console bleeping one short electronic note, cartoon, soft, short",
+    0.6
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "dread_drone": [
+    "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+    2.5
+   ],
+   "switch_off": [
+    "a heavy electrical breaker switching off with a dull clunk",
+    0.5
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "s:0.0",
+    "pop",
+    0.08
+   ],
+   [
+    "s:2.13",
+    "pop",
+    0.05
+   ],
+   [
+    "s:6.17",
+    "heartbeat",
+    0.04
+   ],
+   [
+    "s:7.52",
+    "heartbeat",
+    0.04
+   ],
+   [
+    "s:16.45",
+    "select_draw",
+    0.03
+   ],
+   [
+    "s:21.05",
+    "counter_tick",
+    0.03,
+    "onset",
+    "s:22.0"
+   ],
+   [
+    "s:24.28",
+    "buzzer",
+    0.015
+   ],
+   [
+    "s:25.15",
+    "ding",
+    0.05,
+    "onset",
+    "s:25.3"
+   ],
+   [
+    "s:36.55",
+    "blip",
+    0.03
+   ],
+   [
+    "s:36.72",
+    "gulp",
+    0.05
+   ],
+   [
+    "s:41.54",
+    "heartbeat",
+    0.035
+   ],
+   [
+    "s:44.95",
+    "dread_drone",
+    0.012
+   ],
+   [
+    "s:47.95",
+    "switch_off",
+    0.1
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -9,
+   "music_lu": -14
+  }
+ }
 }
