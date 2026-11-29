@@ -34,7 +34,7 @@ const CLUB = STAGE.club;
 const FULL = { ...STAGE.club, snacks: 1 };
 
 /** A flat coloured insert: an item pops in with a label. */
-const ItemPop: React.FC<{ t: number; len: number; bg: string; label: string; children: React.ReactNode }> = ({ t, len, bg, label, children }) => (
+export const ItemPop: React.FC<{ t: number; len: number; bg: string; label: string; children: React.ReactNode }> = ({ t, len, bg, label, children }) => (
   <g transform={camT(960, 540, kf(t, [[0, 1.0], [len, 1.08]]))}>
     <rect x={-400} y={-400} width={2720} height={1880} fill={bg} />
     <circle cx={960} cy={520} r={420} fill="#FFFFFF" opacity={0.08} />

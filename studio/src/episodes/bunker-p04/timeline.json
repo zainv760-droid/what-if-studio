@@ -1,0 +1,529 @@
+{
+ "slug": "bunker-p04",
+ "title": "",
+ "fps": 30,
+ "total": 1444,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 66,
+   "t0": 0,
+   "t1": 66,
+   "line": "Three: the one- person door."
+  },
+  {
+   "shot": "S2",
+   "a": 66,
+   "b": 144,
+   "t0": 0,
+   "t1": 78,
+   "line": "Day five. A steel door arrives."
+  },
+  {
+   "shot": "S3",
+   "a": 144,
+   "b": 292,
+   "t0": 0,
+   "t1": 148,
+   "line": "It's so heavy, it takes you, Max, and one very brave delivery guy to carry it."
+  },
+  {
+   "shot": "S4",
+   "a": 292,
+   "b": 345,
+   "t0": 0,
+   "t1": 53,
+   "line": "Max tries to lift it alone."
+  },
+  {
+   "shot": "S5",
+   "a": 345,
+   "b": 393,
+   "t0": 0,
+   "t1": 48,
+   "line": "He lies on the floor for a while."
+  },
+  {
+   "shot": "S6",
+   "a": 393,
+   "b": 423,
+   "t0": 0,
+   "t1": 30,
+   "line": "You bolt it in."
+  },
+  {
+   "shot": "S7",
+   "a": 423,
+   "b": 447,
+   "t0": 0,
+   "t1": 24,
+   "line": "Sealed."
+  },
+  {
+   "shot": "S8",
+   "a": 447,
+   "b": 516,
+   "t0": 0,
+   "t1": 69,
+   "line": "The lock works from the inside only."
+  },
+  {
+   "shot": "S9",
+   "a": 516,
+   "b": 582,
+   "t0": 0,
+   "t1": 66,
+   "line": "Day six. You build a bed."
+  },
+  {
+   "shot": "S10",
+   "a": 582,
+   "b": 609,
+   "t0": 0,
+   "t1": 27,
+   "line": "One bed."
+  },
+  {
+   "shot": "S11",
+   "a": 609,
+   "b": 638,
+   "t0": 0,
+   "t1": 29,
+   "line": "One chair."
+  },
+  {
+   "shot": "S12",
+   "a": 638,
+   "b": 664,
+   "t0": 0,
+   "t1": 26,
+   "line": "One mug."
+  },
+  {
+   "shot": "S13",
+   "a": 664,
+   "b": 716,
+   "t0": 0,
+   "t1": 52,
+   "line": "You step back and look at it."
+  },
+  {
+   "shot": "S14",
+   "a": 716,
+   "b": 735,
+   "t0": 0,
+   "t1": 19,
+   "line": "One."
+  },
+  {
+   "shot": "S15",
+   "a": 735,
+   "b": 780,
+   "t0": 0,
+   "t1": 45,
+   "line": "You didn't plan it like that."
+  },
+  {
+   "shot": "S16",
+   "a": 780,
+   "b": 822,
+   "t0": 0,
+   "t1": 42,
+   "line": "Or did you?"
+  },
+  {
+   "shot": "S17",
+   "a": 822,
+   "b": 906,
+   "t0": 0,
+   "t1": 84,
+   "line": "Day seven. Mom takes Lily to the store."
+  },
+  {
+   "shot": "S18",
+   "a": 906,
+   "b": 961,
+   "t0": 0,
+   "t1": 55,
+   "line": "You stand alone in the basement."
+  },
+  {
+   "shot": "S19",
+   "a": 961,
+   "b": 1021,
+   "t0": 0,
+   "t1": 60,
+   "line": "Then the sirens scream."
+  },
+  {
+   "shot": "S20",
+   "a": 1021,
+   "b": 1074,
+   "t0": 0,
+   "t1": 53,
+   "line": "Your phone has no signal."
+  },
+  {
+   "shot": "S21",
+   "a": 1074,
+   "b": 1119,
+   "t0": 0,
+   "t1": 45,
+   "line": "You could run up the stairs."
+  },
+  {
+   "shot": "S22",
+   "a": 1119,
+   "b": 1162,
+   "t0": 0,
+   "t1": 43,
+   "line": "You could go find them."
+  },
+  {
+   "shot": "S23",
+   "a": 1162,
+   "b": 1197,
+   "t0": 0,
+   "t1": 35,
+   "line": "You look at the door."
+  },
+  {
+   "shot": "S24",
+   "a": 1197,
+   "b": 1236,
+   "t0": 0,
+   "t1": 39,
+   "line": "You look at the stairs."
+  },
+  {
+   "shot": "S25",
+   "a": 1236,
+   "b": 1274,
+   "t0": 0,
+   "t1": 38,
+   "line": "You make a choice."
+  },
+  {
+   "shot": "S26",
+   "a": 1274,
+   "b": 1308,
+   "t0": 0,
+   "t1": 34,
+   "line": "You close the door."
+  },
+  {
+   "shot": "S27",
+   "a": 1308,
+   "b": 1328,
+   "t0": 0,
+   "t1": 20,
+   "line": "Click."
+  },
+  {
+   "shot": "S28",
+   "a": 1328,
+   "b": 1353,
+   "t0": 0,
+   "t1": 25,
+   "line": "Sealed."
+  },
+  {
+   "shot": "S29",
+   "a": 1353,
+   "b": 1398,
+   "t0": 0,
+   "t1": 45,
+   "line": "And somewhere across town,"
+  },
+  {
+   "shot": "S30",
+   "a": 1398,
+   "b": 1444,
+   "t0": 0,
+   "t1": 46,
+   "line": "Lily is humming."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "key": 33,
+   "len": 66,
+   "first": 0,
+   "line": "Three: the one- person door.",
+   "note": "3 / THE ONE-PERSON DOOR"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 39,
+   "len": 78,
+   "first": 66,
+   "line": "Day five. A steel door arrives.",
+   "note": "DAY 5: the steel door arrives"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 74,
+   "len": 148,
+   "first": 144,
+   "line": "It's so heavy, it takes you, Max, and one very brave delivery guy to carry it.",
+   "note": "you, Max and the brave delivery guy carry it"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 26,
+   "len": 53,
+   "first": 292,
+   "line": "Max tries to lift it alone.",
+   "note": "Max tries alone: ALONE"
+  },
+  {
+   "id": "S5",
+   "size": "medium",
+   "key": 24,
+   "len": 48,
+   "first": 345,
+   "line": "He lies on the floor for a while.",
+   "note": "Max flat on the floor: FOR A WHILE"
+  },
+  {
+   "id": "S6",
+   "size": "macro",
+   "key": 15,
+   "len": 30,
+   "first": 393,
+   "line": "You bolt it in.",
+   "note": "you bolt it in (wheel)"
+  },
+  {
+   "id": "S7",
+   "size": "macro",
+   "key": 12,
+   "len": 24,
+   "first": 423,
+   "line": "Sealed.",
+   "note": "SEALED"
+  },
+  {
+   "id": "S8",
+   "size": "macro",
+   "key": 34,
+   "len": 69,
+   "first": 447,
+   "line": "The lock works from the inside only.",
+   "note": "the lock: INSIDE ONLY"
+  },
+  {
+   "id": "S9",
+   "size": "medium",
+   "key": 33,
+   "len": 66,
+   "first": 516,
+   "line": "Day six. You build a bed.",
+   "note": "DAY 6: you build the bed"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 13,
+   "len": 27,
+   "first": 582,
+   "line": "One bed.",
+   "note": "ONE BED"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 14,
+   "len": 29,
+   "first": 609,
+   "line": "One chair.",
+   "note": "ONE CHAIR"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 13,
+   "len": 26,
+   "first": 638,
+   "line": "One mug.",
+   "note": "ONE MUG"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 26,
+   "len": 52,
+   "first": 664,
+   "line": "You step back and look at it.",
+   "note": "you step back and look"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 9,
+   "len": 19,
+   "first": 716,
+   "line": "One.",
+   "note": "1"
+  },
+  {
+   "id": "S15",
+   "size": "close-up",
+   "key": 22,
+   "len": 45,
+   "first": 735,
+   "line": "You didn't plan it like that.",
+   "note": "you: didn't plan it"
+  },
+  {
+   "id": "S16",
+   "size": "close-up",
+   "key": 21,
+   "len": 42,
+   "first": 780,
+   "line": "Or did you?",
+   "note": "you, smug: OR DID YOU?"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 42,
+   "len": 84,
+   "first": 822,
+   "line": "Day seven. Mom takes Lily to the store.",
+   "note": "DAY 7: Mom takes Lily to the store"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 27,
+   "len": 55,
+   "first": 906,
+   "line": "You stand alone in the basement.",
+   "note": "you alone in the basement"
+  },
+  {
+   "id": "S19",
+   "size": "medium",
+   "key": 30,
+   "len": 60,
+   "first": 961,
+   "line": "Then the sirens scream.",
+   "note": "the sirens: WEEOOO"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "key": 26,
+   "len": 53,
+   "first": 1021,
+   "line": "Your phone has no signal.",
+   "note": "phone: NO SIGNAL"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 22,
+   "len": 45,
+   "first": 1074,
+   "line": "You could run up the stairs.",
+   "note": "the stairs: RUN UP?"
+  },
+  {
+   "id": "S22",
+   "size": "close-up",
+   "key": 21,
+   "len": 43,
+   "first": 1119,
+   "line": "You could go find them.",
+   "note": "thought bubble: GO FIND THEM?"
+  },
+  {
+   "id": "S23",
+   "size": "close-up",
+   "key": 17,
+   "len": 35,
+   "first": 1162,
+   "line": "You look at the door.",
+   "note": "you look at the door"
+  },
+  {
+   "id": "S24",
+   "size": "close-up",
+   "key": 19,
+   "len": 39,
+   "first": 1197,
+   "line": "You look at the stairs.",
+   "note": "you look at the stairs"
+  },
+  {
+   "id": "S25",
+   "size": "close-up",
+   "key": 19,
+   "len": 38,
+   "first": 1236,
+   "line": "You make a choice.",
+   "note": "you make a choice"
+  },
+  {
+   "id": "S26",
+   "size": "medium",
+   "key": 17,
+   "len": 34,
+   "first": 1274,
+   "line": "You close the door.",
+   "note": "you close the door"
+  },
+  {
+   "id": "S27",
+   "size": "macro",
+   "key": 10,
+   "len": 20,
+   "first": 1308,
+   "line": "Click.",
+   "note": "CLICK"
+  },
+  {
+   "id": "S28",
+   "size": "macro",
+   "key": 12,
+   "len": 25,
+   "first": 1328,
+   "line": "Sealed.",
+   "note": "SEALED"
+  },
+  {
+   "id": "S29",
+   "size": "schematic",
+   "key": 22,
+   "len": 45,
+   "first": 1353,
+   "line": "And somewhere across town,",
+   "note": "across town map"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 23,
+   "len": 46,
+   "first": 1398,
+   "line": "Lily is humming.",
+   "note": "Lily humming in the store"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "bunker-p04/voice.wav",
+  "sfx": "bunker-p04/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.3964,
+  "music": "bunker-p04/music.wav",
+  "musicVol": 0.1043
+ }
+}

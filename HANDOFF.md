@@ -27,7 +27,7 @@
 | bunker-p01 | 54.5 s | cold open (sirens, day 60, day 170 knock), premise, rules | done | done | done | pc | claude-zain |
 | bunker-p02 | 49.7 s | One: the secret room | done | done | done | pc | claude-zain |
 | bunker-p03 | 48.6 s | Two: the snack wall | done | done | done | pc | claude-zain |
-| bunker-p04 | 51.2 s | Three: the one-person door (sirens, you close the door) | todo | todo | todo | pc | |
+| bunker-p04 | 51.2 s | Three: the one-person door (sirens, you close the door) | done | done | done | pc | claude-zain |
 | bunker-p05 | 48.5 s | Four: the thirsty week (water) | todo | todo | todo | pc | |
 | bunker-p06 | 50.4 s | Five: the stuffy air (CO2) | todo | todo | todo | pc | |
 | bunker-p07 | 49.9 s | Six: the sore gums (scurvy) | todo | todo | todo | pc | |
@@ -48,11 +48,12 @@ storyboard, sound). Shared bunker helpers are exported from `bunker-p01/shots.ts
 p02 done too (32 shots; it has a reusable `Room` shot wrapper: set + camera + people + SEALED stamp; copy it).
 p03 done too (33 shots, storyboard, sound). The Tag pill now auto-widens to fit its text (engine ui.tsx).
 The basement mug is now `BaseMug` (the old props `Mug` name clashed).
-Now: bunker-p04 ("Three: the one-person door"): shot list + edit in `bunker-p04/episode.json` (cues `s:<sec>`
-from `bunker-p04/words.json`), plan.py, shots.tsx, index.tsx, register in `src/episodes/index.ts`, stills+board,
+p04 done too (30 shots, storyboard, sound; sfx_lu -13 because of the siren). p03 now exports `ItemPop` (flat insert).
+Now: bunker-p05 ("Four: ..."; read inbox/bunker.txt): shot list + edit in `bunker-p05/episode.json` (cues `s:<sec>`
+from `bunker-p05/words.json`), plan.py, shots.tsx, index.tsx, register in `src/episodes/index.ts`, stills+board,
 sound (copy the p03 `sound` block style; clip prompts must come from existing episode.json files. `switch_click`
 has NO known prompt, so use `copy_click`). Cast: YOU=pip, Max=`mo`, Mom=`mom`, Lily=`sis` (kid scale:
-`stand(BASEMENT, u, w, 0.45)`). Stage: stocked -> steel door (`door:'steel'`, open/cut flags).
+`stand(BASEMENT, u, w, 0.45)`). Stage: STAGE.sealed (steel door, ONE bed) from here on; check p04's ending (door shut, Mom+Lily out at the store).
 Clunk for "Sealed": `switch_off` 0.15 in the pause before the word.
 No siren clip in the library: p01 uses `drone_hit` for the sirens. If the owner adds a siren sfx on his PC, put it at s:0.0.
 Sound tip: hits on `s:` cues inside pauses (read `words.json`), few events, `sfx_lu` around -9.
@@ -90,3 +91,4 @@ Trap: a `Hero` pose needs a full pose — wrap partial poses with `poseAt(t, [{ 
 - 2026-11-28 — [claude-zain] Basement set + bunker-p01 shots/storyboard/sound done. Next: p02.
 - 2026-11-28 — [claude-zain] bunker-p02 shots/storyboard/sound done. Next: p03.
 - 2026-11-29 [claude-zain] — bunker p03: 33 shots + storyboard + sound done. Next: p04.
+- 2026-11-29 [claude-zain] — bunker p04: 30 shots + storyboard + sound done. Next: p05.
