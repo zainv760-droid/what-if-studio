@@ -1,0 +1,733 @@
+{
+ "slug": "bunker-p13",
+ "title": "",
+ "fps": 30,
+ "total": 1618,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 34,
+   "t0": 0,
+   "t1": 34,
+   "line": "Mr. Grant steps"
+  },
+  {
+   "shot": "S2",
+   "a": 34,
+   "b": 57,
+   "t0": 0,
+   "t1": 23,
+   "line": "inside."
+  },
+  {
+   "shot": "S3",
+   "a": 57,
+   "b": 92,
+   "t0": 0,
+   "t1": 35,
+   "line": "His men follow."
+  },
+  {
+   "shot": "S4",
+   "a": 92,
+   "b": 136,
+   "t0": 0,
+   "t1": 44,
+   "line": "They tear open the rice."
+  },
+  {
+   "shot": "S5",
+   "a": 136,
+   "b": 168,
+   "t0": 0,
+   "t1": 32,
+   "line": "They stack the cans"
+  },
+  {
+   "shot": "S6",
+   "a": 168,
+   "b": 195,
+   "t0": 0,
+   "t1": 27,
+   "line": "onto carts."
+  },
+  {
+   "shot": "S7",
+   "a": 195,
+   "b": 249,
+   "t0": 0,
+   "t1": 54,
+   "line": "Mom pulls Lily close."
+  },
+  {
+   "shot": "S8",
+   "a": 249,
+   "b": 297,
+   "t0": 0,
+   "t1": 48,
+   "line": "You can't,\" you say."
+  },
+  {
+   "shot": "S9",
+   "a": 297,
+   "b": 333,
+   "t0": 0,
+   "t1": 36,
+   "line": "Of course I can,\""
+  },
+  {
+   "shot": "S10",
+   "a": 333,
+   "b": 364,
+   "t0": 0,
+   "t1": 31,
+   "line": "he says gently."
+  },
+  {
+   "shot": "S11",
+   "a": 364,
+   "b": 404,
+   "t0": 0,
+   "t1": 40,
+   "line": "You opened the door.\""
+  },
+  {
+   "shot": "S12",
+   "a": 404,
+   "b": 448,
+   "t0": 0,
+   "t1": 44,
+   "line": "Your stomach drops."
+  },
+  {
+   "shot": "S13",
+   "a": 448,
+   "b": 501,
+   "t0": 0,
+   "t1": 53,
+   "line": "You didn't just open a door."
+  },
+  {
+   "shot": "S14",
+   "a": 501,
+   "b": 549,
+   "t0": 0,
+   "t1": 48,
+   "line": "You opened everything."
+  },
+  {
+   "shot": "S15",
+   "a": 549,
+   "b": 598,
+   "t0": 0,
+   "t1": 49,
+   "line": "Lily squeezes your hand."
+  },
+  {
+   "shot": "S16",
+   "a": 598,
+   "b": 630,
+   "t0": 0,
+   "t1": 32,
+   "line": "She looks sorry."
+  },
+  {
+   "shot": "S17",
+   "a": 630,
+   "b": 672,
+   "t0": 0,
+   "t1": 42,
+   "line": "Mom looks angry."
+  },
+  {
+   "shot": "S18",
+   "a": 672,
+   "b": 699,
+   "t0": 0,
+   "t1": 27,
+   "line": "Not at you."
+  },
+  {
+   "shot": "S19",
+   "a": 699,
+   "b": 723,
+   "t0": 0,
+   "t1": 24,
+   "line": "At him."
+  },
+  {
+   "shot": "S20",
+   "a": 723,
+   "b": 759,
+   "t0": 0,
+   "t1": 36,
+   "line": "He picks up Gary."
+  },
+  {
+   "shot": "S21",
+   "a": 759,
+   "b": 796,
+   "t0": 0,
+   "t1": 37,
+   "line": "He studies the label."
+  },
+  {
+   "shot": "S22",
+   "a": 796,
+   "b": 830,
+   "t0": 0,
+   "t1": 34,
+   "line": "He sets him down."
+  },
+  {
+   "shot": "S23",
+   "a": 830,
+   "b": 870,
+   "t0": 0,
+   "t1": 40,
+   "line": "Cute,\" he says."
+  },
+  {
+   "shot": "S24",
+   "a": 870,
+   "b": 918,
+   "t0": 0,
+   "t1": 48,
+   "line": "He walks to the steel door."
+  },
+  {
+   "shot": "S25",
+   "a": 918,
+   "b": 954,
+   "t0": 0,
+   "t1": 36,
+   "line": "He pulls it shut."
+  },
+  {
+   "shot": "S26",
+   "a": 954,
+   "b": 975,
+   "t0": 0,
+   "t1": 21,
+   "line": "Click."
+  },
+  {
+   "shot": "S27",
+   "a": 975,
+   "b": 1044,
+   "t0": 0,
+   "t1": 69,
+   "line": "The lock works from the inside only."
+  },
+  {
+   "shot": "S28",
+   "a": 1044,
+   "b": 1092,
+   "t0": 0,
+   "t1": 48,
+   "line": "And he's on the inside."
+  },
+  {
+   "shot": "S29",
+   "a": 1092,
+   "b": 1138,
+   "t0": 0,
+   "t1": 46,
+   "line": "Mr. Grant smiles."
+  },
+  {
+   "shot": "S30",
+   "a": 1138,
+   "b": 1165,
+   "t0": 0,
+   "t1": 27,
+   "line": "Sealed.\""
+  },
+  {
+   "shot": "S31",
+   "a": 1165,
+   "b": 1191,
+   "t0": 0,
+   "t1": 26,
+   "line": "So tell me in the comments. Would you have"
+  },
+  {
+   "shot": "S32",
+   "a": 1191,
+   "b": 1214,
+   "t0": 0,
+   "t1": 23,
+   "line": "opened the door?"
+  },
+  {
+   "shot": "S33",
+   "a": 1214,
+   "b": 1251,
+   "t0": 0,
+   "t1": 37,
+   "line": "Or stayed sealed?"
+  },
+  {
+   "shot": "S34",
+   "a": 1251,
+   "b": 1285,
+   "t0": 0,
+   "t1": 34,
+   "line": "Tell me why."
+  },
+  {
+   "shot": "S35",
+   "a": 1285,
+   "b": 1332,
+   "t0": 0,
+   "t1": 47,
+   "line": "And subscribe, so you find"
+  },
+  {
+   "shot": "S36",
+   "a": 1332,
+   "b": 1386,
+   "t0": 0,
+   "t1": 54,
+   "line": "out what happens next."
+  },
+  {
+   "shot": "S37",
+   "a": 1386,
+   "b": 1441,
+   "t0": 0,
+   "t1": 55,
+   "line": "Because the lock still works."
+  },
+  {
+   "shot": "S38",
+   "a": 1441,
+   "b": 1498,
+   "t0": 0,
+   "t1": 57,
+   "line": "And you're not holding the key anymore."
+  },
+  {
+   "shot": "S39",
+   "a": 1498,
+   "b": 1534,
+   "t0": 0,
+   "t1": 36,
+   "line": "So how long can"
+  },
+  {
+   "shot": "S40",
+   "a": 1534,
+   "b": 1563,
+   "t0": 0,
+   "t1": 29,
+   "line": "this much food"
+  },
+  {
+   "shot": "S41",
+   "a": 1563,
+   "b": 1594,
+   "t0": 0,
+   "t1": 31,
+   "line": "feed this many"
+  },
+  {
+   "shot": "S42",
+   "a": 1594,
+   "b": 1618,
+   "t0": 0,
+   "t1": 24,
+   "line": "mouths?"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 17,
+   "len": 34,
+   "first": 0,
+   "line": "Mr. Grant steps",
+   "note": "Mr. Grant in the doorway, steps inside"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 11,
+   "len": 23,
+   "first": 34,
+   "line": "inside.",
+   "note": "his clean shoes step onto the floor"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 17,
+   "len": 35,
+   "first": 57,
+   "line": "His men follow.",
+   "note": "his men follow with carts"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 22,
+   "len": 44,
+   "first": 92,
+   "line": "They tear open the rice.",
+   "note": "they tear open the rice"
+  },
+  {
+   "id": "S5",
+   "size": "medium",
+   "key": 16,
+   "len": 32,
+   "first": 136,
+   "line": "They stack the cans",
+   "note": "men stack cans from the wall"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 26,
+   "len": 27,
+   "first": 168,
+   "line": "onto carts.",
+   "note": "cans drop into the cart"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 27,
+   "len": 54,
+   "first": 195,
+   "line": "Mom pulls Lily close.",
+   "note": "Mom pulls Lily close"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "key": 24,
+   "len": 48,
+   "first": 249,
+   "line": "You can't,\" you say.",
+   "note": "you can't"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "key": 16,
+   "len": 36,
+   "first": 297,
+   "line": "Of course I can,\"",
+   "note": "of course I can: Grant"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 15,
+   "len": 31,
+   "first": 333,
+   "line": "he says gently.",
+   "note": "he says gently: you and Grant"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "key": 20,
+   "len": 40,
+   "first": 364,
+   "line": "You opened the door.\"",
+   "note": "you opened the door"
+  },
+  {
+   "id": "S12",
+   "size": "medium",
+   "key": 24,
+   "len": 44,
+   "first": 404,
+   "line": "Your stomach drops.",
+   "note": "your stomach drops"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "key": 26,
+   "len": 53,
+   "first": 448,
+   "line": "You didn't just open a door.",
+   "note": "the open door, light"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 30,
+   "len": 48,
+   "first": 501,
+   "line": "You opened everything.",
+   "note": "you opened everything: the room emptied"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 24,
+   "len": 49,
+   "first": 549,
+   "line": "Lily squeezes your hand.",
+   "note": "Lily squeezes your hand"
+  },
+  {
+   "id": "S16",
+   "size": "close-up",
+   "key": 16,
+   "len": 32,
+   "first": 598,
+   "line": "She looks sorry.",
+   "note": "Lily looks sorry"
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "key": 21,
+   "len": 42,
+   "first": 630,
+   "line": "Mom looks angry.",
+   "note": "Mom looks angry"
+  },
+  {
+   "id": "S18",
+   "size": "close-up",
+   "key": 13,
+   "len": 27,
+   "first": 672,
+   "line": "Not at you.",
+   "note": "not at you"
+  },
+  {
+   "id": "S19",
+   "size": "close-up",
+   "key": 12,
+   "len": 24,
+   "first": 699,
+   "line": "At him.",
+   "note": "at him: Mom glares"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "key": 20,
+   "len": 36,
+   "first": 723,
+   "line": "He picks up Gary.",
+   "note": "he picks up Gary"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "key": 18,
+   "len": 37,
+   "first": 759,
+   "line": "He studies the label.",
+   "note": "he studies the label"
+  },
+  {
+   "id": "S22",
+   "size": "insert",
+   "key": 14,
+   "len": 34,
+   "first": 796,
+   "line": "He sets him down.",
+   "note": "he sets him down"
+  },
+  {
+   "id": "S23",
+   "size": "close-up",
+   "key": 24,
+   "len": 40,
+   "first": 830,
+   "line": "Cute,\" he says.",
+   "note": "Cute"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 24,
+   "len": 48,
+   "first": 870,
+   "line": "He walks to the steel door.",
+   "note": "he walks to the steel door"
+  },
+  {
+   "id": "S25",
+   "size": "medium",
+   "key": 34,
+   "len": 36,
+   "first": 918,
+   "line": "He pulls it shut.",
+   "note": "he pulls it shut"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 14,
+   "len": 21,
+   "first": 954,
+   "line": "Click.",
+   "note": "click: the lock"
+  },
+  {
+   "id": "S27",
+   "size": "schematic",
+   "key": 30,
+   "len": 69,
+   "first": 975,
+   "line": "The lock works from the inside only.",
+   "note": "lock works from the inside only"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 30,
+   "len": 48,
+   "first": 1044,
+   "line": "And he's on the inside.",
+   "note": "and he is on the inside"
+  },
+  {
+   "id": "S29",
+   "size": "close-up",
+   "key": 20,
+   "len": 46,
+   "first": 1092,
+   "line": "Mr. Grant smiles.",
+   "note": "Mr. Grant smiles"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 24,
+   "len": 27,
+   "first": 1138,
+   "line": "Sealed.\"",
+   "note": "SEALED"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "key": 13,
+   "len": 26,
+   "first": 1165,
+   "line": "So tell me in the comments. Would you have",
+   "note": "comments"
+  },
+  {
+   "id": "S32",
+   "size": "insert",
+   "key": 11,
+   "len": 23,
+   "first": 1191,
+   "line": "opened the door?",
+   "note": "would you have opened the door"
+  },
+  {
+   "id": "S33",
+   "size": "insert",
+   "key": 18,
+   "len": 37,
+   "first": 1214,
+   "line": "Or stayed sealed?",
+   "note": "or stayed sealed"
+  },
+  {
+   "id": "S34",
+   "size": "insert",
+   "key": 17,
+   "len": 34,
+   "first": 1251,
+   "line": "Tell me why.",
+   "note": "tell me why"
+  },
+  {
+   "id": "S35",
+   "size": "insert",
+   "key": 23,
+   "len": 47,
+   "first": 1285,
+   "line": "And subscribe, so you find",
+   "note": "subscribe"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 27,
+   "len": 54,
+   "first": 1332,
+   "line": "out what happens next.",
+   "note": "bell: find out what happens next"
+  },
+  {
+   "id": "S37",
+   "size": "close-up",
+   "key": 27,
+   "len": 55,
+   "first": 1386,
+   "line": "Because the lock still works.",
+   "note": "the lock still works"
+  },
+  {
+   "id": "S38",
+   "size": "insert",
+   "key": 28,
+   "len": 57,
+   "first": 1441,
+   "line": "And you're not holding the key anymore.",
+   "note": "not holding the key anymore"
+  },
+  {
+   "id": "S39",
+   "size": "wide",
+   "key": 18,
+   "len": 36,
+   "first": 1498,
+   "line": "So how long can",
+   "note": "how long: the room, in the dark"
+  },
+  {
+   "id": "S40",
+   "size": "insert",
+   "key": 14,
+   "len": 29,
+   "first": 1534,
+   "line": "this much food",
+   "note": "this much food"
+  },
+  {
+   "id": "S41",
+   "size": "wide",
+   "key": 15,
+   "len": 31,
+   "first": 1563,
+   "line": "feed this many",
+   "note": "this many mouths: all of them, sealed"
+  },
+  {
+   "id": "S42",
+   "size": "wide",
+   "key": 20,
+   "len": 24,
+   "first": 1594,
+   "line": "mouths?",
+   "note": "the closed door, dark"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.4296,
+  "musicVol": 0.08,
+  "voice": "bunker-p13/voice.wav",
+  "sfx": "bunker-p13/sfx.wav",
+  "music": "bunker-p13/music.wav"
+ }
+}

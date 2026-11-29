@@ -19,19 +19,19 @@ import { Fig, headAt, Wave, Hand } from '../bunker-p11/shots';
 // now), the hug, the first smile in months. Then Mr. Grant over their shoulders, two men with carts. "Thank you. We needed that
 // door open." Ends on that line (p13 starts with Grant stepping inside). Stage: LIVED, tally 170 (as p11).
 
-const ST: BasementStage = { ...LIVED, tally: 170 };
+export const ST: BasementStage = { ...LIVED, tally: 170 };
 const MOMLOOK = LOOKS.mom;
 const LILYLOOK = LOOKS.sis;
 const SUITLOOK = LOOKS.suit;
 const PINKW = '#FFC4D8';
-const DOOR_TL = R.P(0.06, 0.3, 0);
-const DOOR_BR = R.P(0.25, 1, 0);
-const DOOR_C = R.P(0.155, 0.65, 0);
-const LIGHT = '#FFF3D2';
+export const DOOR_TL = R.P(0.06, 0.3, 0);
+export const DOOR_BR = R.P(0.25, 1, 0);
+export const DOOR_C = R.P(0.155, 0.65, 0);
+export const LIGHT = '#FFF3D2';
 
 // ---------------------------------------------------------------- bits
 /** The light pouring through the open door (drawn behind the people, over the set). `k` 0..1, `open` the door's swing. */
-const DoorLight: React.FC<{ k: number; open: number }> = ({ k, open }) => {
+export const DoorLight: React.FC<{ k: number; open: number }> = ({ k, open }) => {
   const w = DOOR_BR.x - DOOR_TL.x;
   const leaf = w * (1 - open * 0.85);
   return (
@@ -45,9 +45,9 @@ const DoorLight: React.FC<{ k: number; open: number }> = ({ k, open }) => {
 };
 
 /** A person walking / running into the room along the floor from the door: u, w are floor coordinates. */
-const pathPos = (k: number, u1: number, w1: number) => ({ u: lerp(0.165, u1, k), w: lerp(0.03, w1, k) });
+export const pathPos = (k: number, u1: number, w1: number) => ({ u: lerp(0.165, u1, k), w: lerp(0.03, w1, k) });
 
-const Cart: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+export const Cart: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`} stroke="#0A0810" strokeWidth={8} strokeLinejoin="round" strokeLinecap="round">
     <path d="M -90 -150 L -150 -230 L -120 -240" fill="none" />
     <rect x={-100} y={-170} width={200} height={110} rx={8} fill="#1C1A24" />
@@ -58,14 +58,14 @@ const Cart: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) =
 );
 
 /** A dark suited man (silhouette) at hip x, feet y, scale s. */
-const Silhouette: React.FC<{ t: number; x: number; feet: number; s: number; yaw?: number; dim?: number }> = ({ t, x, feet, s, yaw = 0, dim = 0.14 }) => (
+export const Silhouette: React.FC<{ t: number; x: number; feet: number; s: number; yaw?: number; dim?: number }> = ({ t, x, feet, s, yaw = 0, dim = 0.14 }) => (
   <g style={{ filter: `brightness(${dim})` }}>
     <Hero look={SUITLOOK} pose={{ ...full(t, { x, y: feet - LEG_LEN * s, scale: s, yaw, look: 0, armL: { a: 6, b: -3 }, armR: { a: 6, b: -3 } }), ...faceAt(t, [[0, 'neutral']]) } as Pose} rimId="rimR" shadow={0} />
   </g>
 );
 
-const GPOS = stand(R, 0.18, 0.07, 0.62);
-const GFEET = GPOS.y + LEG_LEN * GPOS.scale;
+export const GPOS = stand(R, 0.18, 0.07, 0.62);
+export const GFEET = GPOS.y + LEG_LEN * GPOS.scale;
 const GHEAD = { x: GPOS.x, y: GPOS.y - 176 * GPOS.scale };
 
 /** Mr. Grant in the doorway, teeth only. */

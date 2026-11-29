@@ -13,5 +13,522 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 1.0
+ "tail": 0.5,
+ "cast": [
+  "pip",
+  "mom",
+  "sis",
+  "suit"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "set": "",
+   "note": "Mr. Grant in the doorway, steps inside"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "set": "",
+   "note": "his clean shoes step onto the floor"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "set": "",
+   "note": "his men follow with carts"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "",
+   "note": "they tear open the rice"
+  },
+  {
+   "id": "S5",
+   "size": "medium",
+   "set": "",
+   "note": "men stack cans from the wall"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "",
+   "note": "cans drop into the cart",
+   "key": 26
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "set": "",
+   "note": "Mom pulls Lily close"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "set": "",
+   "note": "you can't"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "set": "",
+   "note": "of course I can: Grant",
+   "key": 16
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "set": "",
+   "note": "he says gently: you and Grant"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "set": "",
+   "note": "you opened the door"
+  },
+  {
+   "id": "S12",
+   "size": "medium",
+   "set": "",
+   "note": "your stomach drops",
+   "key": 24
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "set": "",
+   "note": "the open door, light"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "you opened everything: the room emptied",
+   "key": 30
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "set": "",
+   "note": "Lily squeezes your hand"
+  },
+  {
+   "id": "S16",
+   "size": "close-up",
+   "set": "",
+   "note": "Lily looks sorry"
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "set": "",
+   "note": "Mom looks angry"
+  },
+  {
+   "id": "S18",
+   "size": "close-up",
+   "set": "",
+   "note": "not at you"
+  },
+  {
+   "id": "S19",
+   "size": "close-up",
+   "set": "",
+   "note": "at him: Mom glares"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "set": "",
+   "note": "he picks up Gary",
+   "key": 20
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "set": "",
+   "note": "he studies the label"
+  },
+  {
+   "id": "S22",
+   "size": "insert",
+   "set": "",
+   "note": "he sets him down",
+   "key": 14
+  },
+  {
+   "id": "S23",
+   "size": "close-up",
+   "set": "",
+   "note": "Cute",
+   "key": 24
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "set": "",
+   "note": "he walks to the steel door"
+  },
+  {
+   "id": "S25",
+   "size": "medium",
+   "set": "",
+   "note": "he pulls it shut",
+   "key": 34
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "set": "",
+   "note": "click: the lock",
+   "key": 14
+  },
+  {
+   "id": "S27",
+   "size": "schematic",
+   "set": "",
+   "note": "lock works from the inside only",
+   "key": 30
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "set": "",
+   "note": "and he is on the inside",
+   "key": 30
+  },
+  {
+   "id": "S29",
+   "size": "close-up",
+   "set": "",
+   "note": "Mr. Grant smiles",
+   "key": 20
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "set": "",
+   "note": "SEALED",
+   "key": 24
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "set": "",
+   "note": "comments"
+  },
+  {
+   "id": "S32",
+   "size": "insert",
+   "set": "",
+   "note": "would you have opened the door"
+  },
+  {
+   "id": "S33",
+   "size": "insert",
+   "set": "",
+   "note": "or stayed sealed"
+  },
+  {
+   "id": "S34",
+   "size": "insert",
+   "set": "",
+   "note": "tell me why"
+  },
+  {
+   "id": "S35",
+   "size": "insert",
+   "set": "",
+   "note": "subscribe"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "set": "",
+   "note": "bell: find out what happens next"
+  },
+  {
+   "id": "S37",
+   "size": "close-up",
+   "set": "",
+   "note": "the lock still works"
+  },
+  {
+   "id": "S38",
+   "size": "insert",
+   "set": "",
+   "note": "not holding the key anymore"
+  },
+  {
+   "id": "S39",
+   "size": "wide",
+   "set": "",
+   "note": "how long: the room, in the dark"
+  },
+  {
+   "id": "S40",
+   "size": "insert",
+   "set": "",
+   "note": "this much food"
+  },
+  {
+   "id": "S41",
+   "size": "wide",
+   "set": "",
+   "note": "this many mouths: all of them, sealed"
+  },
+  {
+   "id": "S42",
+   "size": "wide",
+   "set": "",
+   "note": "the closed door, dark",
+   "key": 20
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.15"
+  },
+  {
+   "shot": "S3",
+   "at": "s:1.9"
+  },
+  {
+   "shot": "S4",
+   "at": "s:3.05"
+  },
+  {
+   "shot": "S5",
+   "at": "s:4.55"
+  },
+  {
+   "shot": "S6",
+   "at": "s:5.6"
+  },
+  {
+   "shot": "S7",
+   "at": "s:6.5"
+  },
+  {
+   "shot": "S8",
+   "at": "s:8.3"
+  },
+  {
+   "shot": "S9",
+   "at": "s:9.9"
+  },
+  {
+   "shot": "S10",
+   "at": "s:11.1"
+  },
+  {
+   "shot": "S11",
+   "at": "s:12.15"
+  },
+  {
+   "shot": "S12",
+   "at": "s:13.45"
+  },
+  {
+   "shot": "S13",
+   "at": "s:14.95"
+  },
+  {
+   "shot": "S14",
+   "at": "s:16.7"
+  },
+  {
+   "shot": "S15",
+   "at": "s:18.3"
+  },
+  {
+   "shot": "S16",
+   "at": "s:19.95"
+  },
+  {
+   "shot": "S17",
+   "at": "s:21.0"
+  },
+  {
+   "shot": "S18",
+   "at": "s:22.4"
+  },
+  {
+   "shot": "S19",
+   "at": "s:23.3"
+  },
+  {
+   "shot": "S20",
+   "at": "s:24.1"
+  },
+  {
+   "shot": "S21",
+   "at": "s:25.3"
+  },
+  {
+   "shot": "S22",
+   "at": "s:26.55"
+  },
+  {
+   "shot": "S23",
+   "at": "s:27.65"
+  },
+  {
+   "shot": "S24",
+   "at": "s:29.0"
+  },
+  {
+   "shot": "S25",
+   "at": "s:30.6"
+  },
+  {
+   "shot": "S26",
+   "at": "s:31.8"
+  },
+  {
+   "shot": "S27",
+   "at": "s:32.5"
+  },
+  {
+   "shot": "S28",
+   "at": "s:34.8"
+  },
+  {
+   "shot": "S29",
+   "at": "s:36.4"
+  },
+  {
+   "shot": "S30",
+   "at": "s:37.95"
+  },
+  {
+   "shot": "S31",
+   "at": "s:38.84"
+  },
+  {
+   "shot": "S32",
+   "at": "s:39.69"
+  },
+  {
+   "shot": "S33",
+   "at": "s:40.45"
+  },
+  {
+   "shot": "S34",
+   "at": "s:41.7"
+  },
+  {
+   "shot": "S35",
+   "at": "s:42.83"
+  },
+  {
+   "shot": "S36",
+   "at": "s:44.4"
+  },
+  {
+   "shot": "S37",
+   "at": "s:46.19"
+  },
+  {
+   "shot": "S38",
+   "at": "s:48.02"
+  },
+  {
+   "shot": "S39",
+   "at": "s:49.95"
+  },
+  {
+   "shot": "S40",
+   "at": "s:51.15"
+  },
+  {
+   "shot": "S41",
+   "at": "s:52.1"
+  },
+  {
+   "shot": "S42",
+   "at": "s:53.15"
+  }
+ ],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "clink": [
+    "a ceramic coffee mug knocked by a hand on a wooden desk, short clink and scrape",
+    0.7
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "copy_click": [
+    "a crisp satisfying computer copy click with a tiny soft digital chime, short",
+    0.5
+   ],
+   "switch_off": [
+    "a heavy electrical breaker switching off with a dull clunk",
+    0.5
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "s:4.39",
+    "clink",
+    0.05
+   ],
+   [
+    "s:6.3",
+    "land",
+    0.04
+   ],
+   [
+    "s:14.75",
+    "heartbeat",
+    0.03
+   ],
+   [
+    "s:27.45",
+    "clink",
+    0.06
+   ],
+   [
+    "s:32.3",
+    "copy_click",
+    0.03
+   ],
+   [
+    "s:37.75",
+    "switch_off",
+    0.045
+   ],
+   [
+    "s:49.75",
+    "heartbeat",
+    0.04
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -9,
+   "music_lu": -15.5
+  }
+ }
 }
