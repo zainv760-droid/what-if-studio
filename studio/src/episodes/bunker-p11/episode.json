@@ -13,5 +13,539 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.5,
+ "cast": [
+  "pip",
+  "mom",
+  "sis",
+  "suit"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "set": "",
+   "note": "10 / MOM'S VOICE"
+  },
+  {
+   "id": "S2",
+   "size": "medium",
+   "set": "",
+   "note": "a crackle in the pipe: you freeze, vent glows"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "",
+   "note": "the pipe crackles: static rings"
+  },
+  {
+   "id": "S4",
+   "size": "close-up",
+   "set": "",
+   "note": "then a voice you know: you turn"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "",
+   "note": "warm waves out of the pipe: Honey?"
+  },
+  {
+   "id": "S6",
+   "size": "close-up",
+   "set": "",
+   "note": "it is Mom: eyes wide",
+   "key": 20
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "set": "",
+   "note": "your knees buckle"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "set": "",
+   "note": "you dreamed of this voice: eyes wet",
+   "key": 30
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "set": "",
+   "note": "months: the tally wall, a dream of Mom"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "",
+   "note": "the school shelter: cots"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "",
+   "note": "shelter: a school building at night"
+  },
+  {
+   "id": "S12",
+   "size": "monitor medium",
+   "set": "",
+   "note": "Mr. Grant brought us here: Mom and Lily in the hall, Grant behind"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "set": "",
+   "note": "Lily voice, tiny: a tiny wave"
+  },
+  {
+   "id": "S14",
+   "size": "monitor close-up",
+   "set": "",
+   "note": "Lily on the feed, shivering",
+   "key": 30
+  },
+  {
+   "id": "S15",
+   "size": "monitor close-up",
+   "set": "",
+   "note": "I am cold: her breath puffs",
+   "key": 20
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "set": "",
+   "note": "Mom voice cracks: a broken wave"
+  },
+  {
+   "id": "S17",
+   "size": "monitor close-up",
+   "set": "",
+   "note": "we miss you: Mom, tears",
+   "key": 30
+  },
+  {
+   "id": "S18",
+   "size": "monitor medium",
+   "set": "",
+   "note": "Mom and Lily hold each other, face the camera"
+  },
+  {
+   "id": "S19",
+   "size": "close-up",
+   "set": "",
+   "note": "you press your forehead on the steel",
+   "key": 30
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "set": "",
+   "note": "your hand flat on the cold steel"
+  },
+  {
+   "id": "S21",
+   "size": "monitor medium",
+   "set": "",
+   "note": "Mr. Grant returns, steps in front of them"
+  },
+  {
+   "id": "S22",
+   "size": "monitor close-up",
+   "set": "",
+   "note": "open up: Grant, soft"
+  },
+  {
+   "id": "S23",
+   "size": "monitor close-up",
+   "set": "",
+   "note": "they will be fed: teeth smile",
+   "key": 20
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "set": "",
+   "note": "I promise: his hand on his chest",
+   "key": 20
+  },
+  {
+   "id": "S25",
+   "size": "close-up",
+   "set": "",
+   "note": "you do the math: numbers swirl",
+   "key": 30
+  },
+  {
+   "id": "S26",
+   "size": "schematic",
+   "set": "",
+   "note": "one gallon a day: a jug"
+  },
+  {
+   "id": "S27",
+   "size": "schematic",
+   "set": "",
+   "note": "three people: three jugs"
+  },
+  {
+   "id": "S28",
+   "size": "schematic",
+   "set": "",
+   "note": "your water lasts a third as long: the bar drains",
+   "key": 35
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "set": "",
+   "note": "a third: the barrels shrink",
+   "key": 20
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "set": "",
+   "note": "day seven: the tally card"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "set": "",
+   "note": "you closed the door: the wheel spins shut"
+  },
+  {
+   "id": "S32",
+   "size": "close-up",
+   "set": "",
+   "note": "you chose the bunker: guilt",
+   "key": 30
+  },
+  {
+   "id": "S33",
+   "size": "schematic",
+   "set": "",
+   "note": "radiation fades fast: the trefoil dims"
+  },
+  {
+   "id": "S34",
+   "size": "monitor close-up",
+   "set": "",
+   "note": "Mr. Grant says: calm"
+  },
+  {
+   "id": "S35",
+   "size": "schematic",
+   "set": "",
+   "note": "seven hours: ten times weaker"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "set": "",
+   "note": "two days: a hundred times weaker"
+  },
+  {
+   "id": "S37",
+   "size": "schematic",
+   "set": "",
+   "note": "two weeks: a thousand times weaker"
+  },
+  {
+   "id": "S38",
+   "size": "schematic",
+   "set": "",
+   "note": "that is real: stamp"
+  },
+  {
+   "id": "S39",
+   "size": "close-up",
+   "set": "",
+   "note": "the scary part: you, dread"
+  },
+  {
+   "id": "S40",
+   "size": "monitor close-up",
+   "set": "",
+   "note": "he is telling the truth: teeth smile",
+   "key": 30
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.75"
+  },
+  {
+   "shot": "S3",
+   "at": "s:2.7"
+  },
+  {
+   "shot": "S4",
+   "at": "s:3.4"
+  },
+  {
+   "shot": "S5",
+   "at": "s:4.5"
+  },
+  {
+   "shot": "S6",
+   "at": "s:5.55"
+  },
+  {
+   "shot": "S7",
+   "at": "s:6.6"
+  },
+  {
+   "shot": "S8",
+   "at": "s:7.65"
+  },
+  {
+   "shot": "S9",
+   "at": "s:8.8"
+  },
+  {
+   "shot": "S10",
+   "at": "s:9.95"
+  },
+  {
+   "shot": "S11",
+   "at": "s:11.2"
+  },
+  {
+   "shot": "S12",
+   "at": "s:12.05"
+  },
+  {
+   "shot": "S13",
+   "at": "s:13.45"
+  },
+  {
+   "shot": "S14",
+   "at": "s:14.55"
+  },
+  {
+   "shot": "S15",
+   "at": "s:15.4"
+  },
+  {
+   "shot": "S16",
+   "at": "s:16.5"
+  },
+  {
+   "shot": "S17",
+   "at": "s:17.95"
+  },
+  {
+   "shot": "S18",
+   "at": "s:19.55"
+  },
+  {
+   "shot": "S19",
+   "at": "s:20.3"
+  },
+  {
+   "shot": "S20",
+   "at": "s:21.35"
+  },
+  {
+   "shot": "S21",
+   "at": "s:22.0"
+  },
+  {
+   "shot": "S22",
+   "at": "s:23.4"
+  },
+  {
+   "shot": "S23",
+   "at": "s:24.2"
+  },
+  {
+   "shot": "S24",
+   "at": "s:25.1"
+  },
+  {
+   "shot": "S25",
+   "at": "s:26.3"
+  },
+  {
+   "shot": "S26",
+   "at": "s:27.15"
+  },
+  {
+   "shot": "S27",
+   "at": "s:28.4"
+  },
+  {
+   "shot": "S28",
+   "at": "s:29.35"
+  },
+  {
+   "shot": "S29",
+   "at": "s:30.55"
+  },
+  {
+   "shot": "S30",
+   "at": "s:31.55"
+  },
+  {
+   "shot": "S31",
+   "at": "s:33.55"
+  },
+  {
+   "shot": "S32",
+   "at": "s:34.95"
+  },
+  {
+   "shot": "S33",
+   "at": "s:36.5"
+  },
+  {
+   "shot": "S34",
+   "at": "s:38.4"
+  },
+  {
+   "shot": "S35",
+   "at": "s:39.4"
+  },
+  {
+   "shot": "S36",
+   "at": "s:41.6"
+  },
+  {
+   "shot": "S37",
+   "at": "s:43.8"
+  },
+  {
+   "shot": "S38",
+   "at": "s:46.15"
+  },
+  {
+   "shot": "S39",
+   "at": "s:47.3"
+  },
+  {
+   "shot": "S40",
+   "at": "s:48.4"
+  }
+ ],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "bulb_pop": [
+    "a small light bulb popping out, a tiny glass tink and fizz",
+    0.5
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "clink": [
+    "a ceramic coffee mug knocked by a hand on a wooden desk, short clink and scrape",
+    0.7
+   ],
+   "switch_off": [
+    "a heavy electrical breaker switching off with a dull clunk",
+    0.5
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "s:2.1",
+    "bulb_pop",
+    0.04
+   ],
+   [
+    "s:3.3",
+    "bulb_pop",
+    0.04
+   ],
+   [
+    "s:5.0",
+    "bulb_pop",
+    0.04
+   ],
+   [
+    "s:6.5",
+    "land",
+    0.05
+   ],
+   [
+    "s:9.9",
+    "heartbeat",
+    0.05
+   ],
+   [
+    "s:17.9",
+    "heartbeat",
+    0.04
+   ],
+   [
+    "s:21.3",
+    "clink",
+    0.07
+   ],
+   [
+    "s:22.2",
+    "clink",
+    0.05
+   ],
+   [
+    "s:34.9",
+    "switch_off",
+    0.035
+   ],
+   [
+    "s:36.45",
+    "heartbeat",
+    0.03
+   ],
+   [
+    "s:39.5",
+    "scan_beep",
+    0.04
+   ],
+   [
+    "s:46.05",
+    "pop",
+    0.05
+   ],
+   [
+    "s:48.4",
+    "heartbeat",
+    0.05
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -9,
+   "music_lu": -14
+  }
+ }
 }

@@ -1,0 +1,699 @@
+{
+ "slug": "bunker-p11",
+ "title": "",
+ "fps": 30,
+ "total": 1504,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 52,
+   "t0": 0,
+   "t1": 52,
+   "line": "Ten: Mom's voice."
+  },
+  {
+   "shot": "S2",
+   "a": 52,
+   "b": 81,
+   "t0": 0,
+   "t1": 29,
+   "line": "A crackle in"
+  },
+  {
+   "shot": "S3",
+   "a": 81,
+   "b": 102,
+   "t0": 0,
+   "t1": 21,
+   "line": "the pipe."
+  },
+  {
+   "shot": "S4",
+   "a": 102,
+   "b": 135,
+   "t0": 0,
+   "t1": 33,
+   "line": "Then a voice you"
+  },
+  {
+   "shot": "S5",
+   "a": 135,
+   "b": 166,
+   "t0": 0,
+   "t1": 31,
+   "line": "know. Honey?"
+  },
+  {
+   "shot": "S6",
+   "a": 166,
+   "b": 198,
+   "t0": 0,
+   "t1": 32,
+   "line": "It's Mom.\""
+  },
+  {
+   "shot": "S7",
+   "a": 198,
+   "b": 230,
+   "t0": 0,
+   "t1": 32,
+   "line": "Your knees buckle."
+  },
+  {
+   "shot": "S8",
+   "a": 230,
+   "b": 264,
+   "t0": 0,
+   "t1": 34,
+   "line": "You've dreamed of"
+  },
+  {
+   "shot": "S9",
+   "a": 264,
+   "b": 298,
+   "t0": 0,
+   "t1": 34,
+   "line": "this voice for months."
+  },
+  {
+   "shot": "S10",
+   "a": 298,
+   "b": 336,
+   "t0": 0,
+   "t1": 38,
+   "line": "Lily and I were at"
+  },
+  {
+   "shot": "S11",
+   "a": 336,
+   "b": 362,
+   "t0": 0,
+   "t1": 26,
+   "line": "the school shelter."
+  },
+  {
+   "shot": "S12",
+   "a": 362,
+   "b": 404,
+   "t0": 0,
+   "t1": 42,
+   "line": "Mr. Grant brought us here.\""
+  },
+  {
+   "shot": "S13",
+   "a": 404,
+   "b": 436,
+   "t0": 0,
+   "t1": 32,
+   "line": "Lily's voice,"
+  },
+  {
+   "shot": "S14",
+   "a": 436,
+   "b": 462,
+   "t0": 0,
+   "t1": 26,
+   "line": "tiny."
+  },
+  {
+   "shot": "S15",
+   "a": 462,
+   "b": 495,
+   "t0": 0,
+   "t1": 33,
+   "line": "I'm cold.\""
+  },
+  {
+   "shot": "S16",
+   "a": 495,
+   "b": 538,
+   "t0": 0,
+   "t1": 43,
+   "line": "Mom's voice cracks."
+  },
+  {
+   "shot": "S17",
+   "a": 538,
+   "b": 586,
+   "t0": 0,
+   "t1": 48,
+   "line": "We miss you so much.\""
+  },
+  {
+   "shot": "S18",
+   "a": 586,
+   "b": 609,
+   "t0": 0,
+   "t1": 23,
+   "line": "You press"
+  },
+  {
+   "shot": "S19",
+   "a": 609,
+   "b": 640,
+   "t0": 0,
+   "t1": 31,
+   "line": "your forehead against"
+  },
+  {
+   "shot": "S20",
+   "a": 640,
+   "b": 660,
+   "t0": 0,
+   "t1": 20,
+   "line": "the steel."
+  },
+  {
+   "shot": "S21",
+   "a": 660,
+   "b": 702,
+   "t0": 0,
+   "t1": 42,
+   "line": "Mr. Grant returns."
+  },
+  {
+   "shot": "S22",
+   "a": 702,
+   "b": 726,
+   "t0": 0,
+   "t1": 24,
+   "line": "Open up."
+  },
+  {
+   "shot": "S23",
+   "a": 726,
+   "b": 753,
+   "t0": 0,
+   "t1": 27,
+   "line": "They'll be fed."
+  },
+  {
+   "shot": "S24",
+   "a": 753,
+   "b": 789,
+   "t0": 0,
+   "t1": 36,
+   "line": "I promise.\""
+  },
+  {
+   "shot": "S25",
+   "a": 789,
+   "b": 814,
+   "t0": 0,
+   "t1": 25,
+   "line": "You do the math."
+  },
+  {
+   "shot": "S26",
+   "a": 814,
+   "b": 852,
+   "t0": 0,
+   "t1": 38,
+   "line": "One gallon a day."
+  },
+  {
+   "shot": "S27",
+   "a": 852,
+   "b": 880,
+   "t0": 0,
+   "t1": 28,
+   "line": "Three people."
+  },
+  {
+   "shot": "S28",
+   "a": 880,
+   "b": 916,
+   "t0": 0,
+   "t1": 36,
+   "line": "Your water lasts"
+  },
+  {
+   "shot": "S29",
+   "a": 916,
+   "b": 946,
+   "t0": 0,
+   "t1": 30,
+   "line": "a third as long."
+  },
+  {
+   "shot": "S30",
+   "a": 946,
+   "b": 1006,
+   "t0": 0,
+   "t1": 60,
+   "line": "Then you remember day seven."
+  },
+  {
+   "shot": "S31",
+   "a": 1006,
+   "b": 1048,
+   "t0": 0,
+   "t1": 42,
+   "line": "You closed the door."
+  },
+  {
+   "shot": "S32",
+   "a": 1048,
+   "b": 1095,
+   "t0": 0,
+   "t1": 47,
+   "line": "You chose the bunker."
+  },
+  {
+   "shot": "S33",
+   "a": 1095,
+   "b": 1152,
+   "t0": 0,
+   "t1": 57,
+   "line": "Radiation fades fast,\""
+  },
+  {
+   "shot": "S34",
+   "a": 1152,
+   "b": 1182,
+   "t0": 0,
+   "t1": 30,
+   "line": "Mr. Grant says."
+  },
+  {
+   "shot": "S35",
+   "a": 1182,
+   "b": 1248,
+   "t0": 0,
+   "t1": 66,
+   "line": "Seven hours, ten times weaker."
+  },
+  {
+   "shot": "S36",
+   "a": 1248,
+   "b": 1314,
+   "t0": 0,
+   "t1": 66,
+   "line": "Two days, a hundred times weaker."
+  },
+  {
+   "shot": "S37",
+   "a": 1314,
+   "b": 1384,
+   "t0": 0,
+   "t1": 70,
+   "line": "Two weeks, a thousand times weaker.\""
+  },
+  {
+   "shot": "S38",
+   "a": 1384,
+   "b": 1419,
+   "t0": 0,
+   "t1": 35,
+   "line": "That's real."
+  },
+  {
+   "shot": "S39",
+   "a": 1419,
+   "b": 1452,
+   "t0": 0,
+   "t1": 33,
+   "line": "The scary part?"
+  },
+  {
+   "shot": "S40",
+   "a": 1452,
+   "b": 1504,
+   "t0": 0,
+   "t1": 52,
+   "line": "He's telling the truth."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "key": 26,
+   "len": 52,
+   "first": 0,
+   "line": "Ten: Mom's voice.",
+   "note": "10 / MOM'S VOICE"
+  },
+  {
+   "id": "S2",
+   "size": "medium",
+   "key": 14,
+   "len": 29,
+   "first": 52,
+   "line": "A crackle in",
+   "note": "a crackle in the pipe: you freeze, vent glows"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 10,
+   "len": 21,
+   "first": 81,
+   "line": "the pipe.",
+   "note": "the pipe crackles: static rings"
+  },
+  {
+   "id": "S4",
+   "size": "close-up",
+   "key": 16,
+   "len": 33,
+   "first": 102,
+   "line": "Then a voice you",
+   "note": "then a voice you know: you turn"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 15,
+   "len": 31,
+   "first": 135,
+   "line": "know. Honey?",
+   "note": "warm waves out of the pipe: Honey?"
+  },
+  {
+   "id": "S6",
+   "size": "close-up",
+   "key": 20,
+   "len": 32,
+   "first": 166,
+   "line": "It's Mom.\"",
+   "note": "it is Mom: eyes wide"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 16,
+   "len": 32,
+   "first": 198,
+   "line": "Your knees buckle.",
+   "note": "your knees buckle"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "key": 30,
+   "len": 34,
+   "first": 230,
+   "line": "You've dreamed of",
+   "note": "you dreamed of this voice: eyes wet"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 17,
+   "len": 34,
+   "first": 264,
+   "line": "this voice for months.",
+   "note": "months: the tally wall, a dream of Mom"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 19,
+   "len": 38,
+   "first": 298,
+   "line": "Lily and I were at",
+   "note": "the school shelter: cots"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 13,
+   "len": 26,
+   "first": 336,
+   "line": "the school shelter.",
+   "note": "shelter: a school building at night"
+  },
+  {
+   "id": "S12",
+   "size": "monitor medium",
+   "key": 21,
+   "len": 42,
+   "first": 362,
+   "line": "Mr. Grant brought us here.\"",
+   "note": "Mr. Grant brought us here: Mom and Lily in the hall, Grant behind"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "key": 16,
+   "len": 32,
+   "first": 404,
+   "line": "Lily's voice,",
+   "note": "Lily voice, tiny: a tiny wave"
+  },
+  {
+   "id": "S14",
+   "size": "monitor close-up",
+   "key": 30,
+   "len": 26,
+   "first": 436,
+   "line": "tiny.",
+   "note": "Lily on the feed, shivering"
+  },
+  {
+   "id": "S15",
+   "size": "monitor close-up",
+   "key": 20,
+   "len": 33,
+   "first": 462,
+   "line": "I'm cold.\"",
+   "note": "I am cold: her breath puffs"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 21,
+   "len": 43,
+   "first": 495,
+   "line": "Mom's voice cracks.",
+   "note": "Mom voice cracks: a broken wave"
+  },
+  {
+   "id": "S17",
+   "size": "monitor close-up",
+   "key": 30,
+   "len": 48,
+   "first": 538,
+   "line": "We miss you so much.\"",
+   "note": "we miss you: Mom, tears"
+  },
+  {
+   "id": "S18",
+   "size": "monitor medium",
+   "key": 11,
+   "len": 23,
+   "first": 586,
+   "line": "You press",
+   "note": "Mom and Lily hold each other, face the camera"
+  },
+  {
+   "id": "S19",
+   "size": "close-up",
+   "key": 30,
+   "len": 31,
+   "first": 609,
+   "line": "your forehead against",
+   "note": "you press your forehead on the steel"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "key": 10,
+   "len": 20,
+   "first": 640,
+   "line": "the steel.",
+   "note": "your hand flat on the cold steel"
+  },
+  {
+   "id": "S21",
+   "size": "monitor medium",
+   "key": 21,
+   "len": 42,
+   "first": 660,
+   "line": "Mr. Grant returns.",
+   "note": "Mr. Grant returns, steps in front of them"
+  },
+  {
+   "id": "S22",
+   "size": "monitor close-up",
+   "key": 12,
+   "len": 24,
+   "first": 702,
+   "line": "Open up.",
+   "note": "open up: Grant, soft"
+  },
+  {
+   "id": "S23",
+   "size": "monitor close-up",
+   "key": 20,
+   "len": 27,
+   "first": 726,
+   "line": "They'll be fed.",
+   "note": "they will be fed: teeth smile"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "key": 20,
+   "len": 36,
+   "first": 753,
+   "line": "I promise.\"",
+   "note": "I promise: his hand on his chest"
+  },
+  {
+   "id": "S25",
+   "size": "close-up",
+   "key": 30,
+   "len": 25,
+   "first": 789,
+   "line": "You do the math.",
+   "note": "you do the math: numbers swirl"
+  },
+  {
+   "id": "S26",
+   "size": "schematic",
+   "key": 19,
+   "len": 38,
+   "first": 814,
+   "line": "One gallon a day.",
+   "note": "one gallon a day: a jug"
+  },
+  {
+   "id": "S27",
+   "size": "schematic",
+   "key": 14,
+   "len": 28,
+   "first": 852,
+   "line": "Three people.",
+   "note": "three people: three jugs"
+  },
+  {
+   "id": "S28",
+   "size": "schematic",
+   "key": 35,
+   "len": 36,
+   "first": 880,
+   "line": "Your water lasts",
+   "note": "your water lasts a third as long: the bar drains"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 20,
+   "len": 30,
+   "first": 916,
+   "line": "a third as long.",
+   "note": "a third: the barrels shrink"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 30,
+   "len": 60,
+   "first": 946,
+   "line": "Then you remember day seven.",
+   "note": "day seven: the tally card"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "key": 21,
+   "len": 42,
+   "first": 1006,
+   "line": "You closed the door.",
+   "note": "you closed the door: the wheel spins shut"
+  },
+  {
+   "id": "S32",
+   "size": "close-up",
+   "key": 30,
+   "len": 47,
+   "first": 1048,
+   "line": "You chose the bunker.",
+   "note": "you chose the bunker: guilt"
+  },
+  {
+   "id": "S33",
+   "size": "schematic",
+   "key": 28,
+   "len": 57,
+   "first": 1095,
+   "line": "Radiation fades fast,\"",
+   "note": "radiation fades fast: the trefoil dims"
+  },
+  {
+   "id": "S34",
+   "size": "monitor close-up",
+   "key": 15,
+   "len": 30,
+   "first": 1152,
+   "line": "Mr. Grant says.",
+   "note": "Mr. Grant says: calm"
+  },
+  {
+   "id": "S35",
+   "size": "schematic",
+   "key": 33,
+   "len": 66,
+   "first": 1182,
+   "line": "Seven hours, ten times weaker.",
+   "note": "seven hours: ten times weaker"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 33,
+   "len": 66,
+   "first": 1248,
+   "line": "Two days, a hundred times weaker.",
+   "note": "two days: a hundred times weaker"
+  },
+  {
+   "id": "S37",
+   "size": "schematic",
+   "key": 35,
+   "len": 70,
+   "first": 1314,
+   "line": "Two weeks, a thousand times weaker.\"",
+   "note": "two weeks: a thousand times weaker"
+  },
+  {
+   "id": "S38",
+   "size": "schematic",
+   "key": 17,
+   "len": 35,
+   "first": 1384,
+   "line": "That's real.",
+   "note": "that is real: stamp"
+  },
+  {
+   "id": "S39",
+   "size": "close-up",
+   "key": 16,
+   "len": 33,
+   "first": 1419,
+   "line": "The scary part?",
+   "note": "the scary part: you, dread"
+  },
+  {
+   "id": "S40",
+   "size": "monitor close-up",
+   "key": 30,
+   "len": 52,
+   "first": 1452,
+   "line": "He's telling the truth.",
+   "note": "he is telling the truth: teeth smile"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.3007,
+  "musicVol": 0.0973,
+  "voice": "bunker-p11/voice.wav",
+  "sfx": "bunker-p11/sfx.wav",
+  "music": "bunker-p11/music.wav"
+ }
+}
