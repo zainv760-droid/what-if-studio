@@ -1,0 +1,597 @@
+{
+ "slug": "bunker-p09",
+ "title": "",
+ "fps": 30,
+ "total": 1334,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 44,
+   "t0": 0,
+   "t1": 44,
+   "line": "Eight: the tap."
+  },
+  {
+   "shot": "S2",
+   "a": 44,
+   "b": 96,
+   "t0": 0,
+   "t1": 52,
+   "line": "Tap. Tap. Tap."
+  },
+  {
+   "shot": "S3",
+   "a": 96,
+   "b": 123,
+   "t0": 0,
+   "t1": 27,
+   "line": "It's coming from the"
+  },
+  {
+   "shot": "S4",
+   "a": 123,
+   "b": 150,
+   "t0": 0,
+   "t1": 27,
+   "line": "vent pipe. You"
+  },
+  {
+   "shot": "S5",
+   "a": 150,
+   "b": 186,
+   "t0": 0,
+   "t1": 36,
+   "line": "freeze. For months, nobody"
+  },
+  {
+   "shot": "S6",
+   "a": 186,
+   "b": 224,
+   "t0": 0,
+   "t1": 38,
+   "line": "has talked to you"
+  },
+  {
+   "shot": "S7",
+   "a": 224,
+   "b": 255,
+   "t0": 0,
+   "t1": 31,
+   "line": "but Gary."
+  },
+  {
+   "shot": "S8",
+   "a": 255,
+   "b": 297,
+   "t0": 0,
+   "t1": 42,
+   "line": "Then a voice."
+  },
+  {
+   "shot": "S9",
+   "a": 297,
+   "b": 318,
+   "t0": 0,
+   "t1": 21,
+   "line": "Calm."
+  },
+  {
+   "shot": "S10",
+   "a": 318,
+   "b": 342,
+   "t0": 0,
+   "t1": 24,
+   "line": "Smooth."
+  },
+  {
+   "shot": "S11",
+   "a": 342,
+   "b": 390,
+   "t0": 0,
+   "t1": 48,
+   "line": "Hello? Anyone home?\""
+  },
+  {
+   "shot": "S12",
+   "a": 390,
+   "b": 422,
+   "t0": 0,
+   "t1": 32,
+   "line": "You glance at the baby"
+  },
+  {
+   "shot": "S13",
+   "a": 422,
+   "b": 459,
+   "t0": 0,
+   "t1": 37,
+   "line": "monitor by the door."
+  },
+  {
+   "shot": "S14",
+   "a": 459,
+   "b": 510,
+   "t0": 0,
+   "t1": 51,
+   "line": "Its camera sees the hallway."
+  },
+  {
+   "shot": "S15",
+   "a": 510,
+   "b": 558,
+   "t0": 0,
+   "t1": 48,
+   "line": "A man in a gray suit."
+  },
+  {
+   "shot": "S16",
+   "a": 558,
+   "b": 592,
+   "t0": 0,
+   "t1": 34,
+   "line": "Clean shoes."
+  },
+  {
+   "shot": "S17",
+   "a": 592,
+   "b": 645,
+   "t0": 0,
+   "t1": 53,
+   "line": "Who has clean shoes now?"
+  },
+  {
+   "shot": "S18",
+   "a": 645,
+   "b": 690,
+   "t0": 0,
+   "t1": 45,
+   "line": "My name is Mr. Grant,\""
+  },
+  {
+   "shot": "S19",
+   "a": 690,
+   "b": 735,
+   "t0": 0,
+   "t1": 45,
+   "line": "he says. I work for"
+  },
+  {
+   "shot": "S20",
+   "a": 735,
+   "b": 780,
+   "t0": 0,
+   "t1": 45,
+   "line": "the city's emergency office.\""
+  },
+  {
+   "shot": "S21",
+   "a": 780,
+   "b": 819,
+   "t0": 0,
+   "t1": 39,
+   "line": "He smiles with only"
+  },
+  {
+   "shot": "S22",
+   "a": 819,
+   "b": 842,
+   "t0": 0,
+   "t1": 23,
+   "line": "his teeth."
+  },
+  {
+   "shot": "S23",
+   "a": 842,
+   "b": 885,
+   "t0": 0,
+   "t1": 43,
+   "line": "We know about your bunker."
+  },
+  {
+   "shot": "S24",
+   "a": 885,
+   "b": 944,
+   "t0": 0,
+   "t1": 59,
+   "line": "Your friend Max told half the street.\""
+  },
+  {
+   "shot": "S25",
+   "a": 944,
+   "b": 994,
+   "t0": 0,
+   "t1": 50,
+   "line": "Max can't keep a secret."
+  },
+  {
+   "shot": "S26",
+   "a": 994,
+   "b": 1035,
+   "t0": 0,
+   "t1": 41,
+   "line": "Our people are hungry,\""
+  },
+  {
+   "shot": "S27",
+   "a": 1035,
+   "b": 1068,
+   "t0": 0,
+   "t1": 33,
+   "line": "says Mr. Grant."
+  },
+  {
+   "shot": "S28",
+   "a": 1068,
+   "b": 1107,
+   "t0": 0,
+   "t1": 39,
+   "line": "Your pantry is the biggest"
+  },
+  {
+   "shot": "S29",
+   "a": 1107,
+   "b": 1136,
+   "t0": 0,
+   "t1": 29,
+   "line": "on the block.\""
+  },
+  {
+   "shot": "S30",
+   "a": 1136,
+   "b": 1167,
+   "t0": 0,
+   "t1": 31,
+   "line": "You say nothing."
+  },
+  {
+   "shot": "S31",
+   "a": 1167,
+   "b": 1212,
+   "t0": 0,
+   "t1": 45,
+   "line": "Open the door,\" he says."
+  },
+  {
+   "shot": "S32",
+   "a": 1212,
+   "b": 1239,
+   "t0": 0,
+   "t1": 27,
+   "line": "Share.\""
+  },
+  {
+   "shot": "S33",
+   "a": 1239,
+   "b": 1290,
+   "t0": 0,
+   "t1": 51,
+   "line": "You stare at the steel door."
+  },
+  {
+   "shot": "S34",
+   "a": 1290,
+   "b": 1334,
+   "t0": 0,
+   "t1": 44,
+   "line": "It stares back."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "key": 22,
+   "len": 44,
+   "first": 0,
+   "line": "Eight: the tap.",
+   "note": "8 / THE TAP"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "key": 40,
+   "len": 52,
+   "first": 44,
+   "line": "Tap. Tap. Tap.",
+   "note": "you flinch at each tap, rings from off-screen right"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 13,
+   "len": 27,
+   "first": 96,
+   "line": "It's coming from the",
+   "note": "it comes from the corner: you turn toward the vent, rings"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 13,
+   "len": 27,
+   "first": 123,
+   "line": "vent pipe. You",
+   "note": "the vent pipe and its fan, a ring of sound"
+  },
+  {
+   "id": "S5",
+   "size": "medium",
+   "key": 18,
+   "len": 36,
+   "first": 150,
+   "line": "freeze. For months, nobody",
+   "note": "you freeze, shock, frost tint"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 19,
+   "len": 38,
+   "first": 186,
+   "line": "has talked to you",
+   "note": "tally wall day 170, nobody has talked to you"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 20,
+   "len": 31,
+   "first": 224,
+   "line": "but Gary.",
+   "note": "Gary the can says nothing (dots)"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "key": 21,
+   "len": 42,
+   "first": 255,
+   "line": "Then a voice.",
+   "note": "then a voice: you jerk toward the vent"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 10,
+   "len": 21,
+   "first": 297,
+   "line": "Calm.",
+   "note": "calm: a slow soft teal waveform"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 12,
+   "len": 24,
+   "first": 318,
+   "line": "Smooth.",
+   "note": "smooth: a perfect glossy golden wave"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 24,
+   "len": 48,
+   "first": 342,
+   "line": "Hello? Anyone home?\"",
+   "note": "Hello? Anyone home? the pipe speaks, arcs"
+  },
+  {
+   "id": "S12",
+   "size": "medium",
+   "key": 16,
+   "len": 32,
+   "first": 390,
+   "line": "You glance at the baby",
+   "note": "you glance toward the door (monitor side)"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "key": 18,
+   "len": 37,
+   "first": 422,
+   "line": "monitor by the door.",
+   "note": "the baby monitor on the wall, glowing"
+  },
+  {
+   "id": "S14",
+   "size": "monitor",
+   "key": 25,
+   "len": 51,
+   "first": 459,
+   "line": "Its camera sees the hallway.",
+   "note": "its camera sees the hallway (empty)"
+  },
+  {
+   "id": "S15",
+   "size": "monitor",
+   "key": 40,
+   "len": 48,
+   "first": 510,
+   "line": "A man in a gray suit.",
+   "note": "the light flickers: a man in a gray suit"
+  },
+  {
+   "id": "S16",
+   "size": "monitor insert",
+   "key": 17,
+   "len": 34,
+   "first": 558,
+   "line": "Clean shoes.",
+   "note": "clean shoes on the ash floor"
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "key": 26,
+   "len": 53,
+   "first": 592,
+   "line": "Who has clean shoes now?",
+   "note": "who has clean shoes now? you, doubtful"
+  },
+  {
+   "id": "S18",
+   "size": "monitor medium",
+   "key": 40,
+   "len": 45,
+   "first": 645,
+   "line": "My name is Mr. Grant,\"",
+   "note": "My name is Mr. Grant (name tag)"
+  },
+  {
+   "id": "S19",
+   "size": "monitor close-up",
+   "key": 22,
+   "len": 45,
+   "first": 690,
+   "line": "he says. I work for",
+   "note": "he talks, arcs from his mouth"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "key": 24,
+   "len": 45,
+   "first": 735,
+   "line": "the city's emergency office.\"",
+   "note": "city emergency office ID badge"
+  },
+  {
+   "id": "S21",
+   "size": "monitor medium",
+   "key": 30,
+   "len": 39,
+   "first": 780,
+   "line": "He smiles with only",
+   "note": "he smiles, teeth only"
+  },
+  {
+   "id": "S22",
+   "size": "monitor extreme close-up",
+   "key": 11,
+   "len": 23,
+   "first": 819,
+   "line": "his teeth.",
+   "note": "only his teeth"
+  },
+  {
+   "id": "S23",
+   "size": "schematic",
+   "key": 40,
+   "len": 43,
+   "first": 842,
+   "line": "We know about your bunker.",
+   "note": "we know about your bunker: crosshair locks on one house"
+  },
+  {
+   "id": "S24",
+   "size": "schematic",
+   "key": 40,
+   "len": 59,
+   "first": 885,
+   "line": "Your friend Max told half the street.\"",
+   "note": "Max told half the street: houses light up"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 50,
+   "len": 50,
+   "first": 944,
+   "line": "Max can't keep a secret.",
+   "note": "Max cannot keep a secret: the padlock pops open"
+  },
+  {
+   "id": "S26",
+   "size": "monitor wide",
+   "key": 30,
+   "len": 41,
+   "first": 994,
+   "line": "Our people are hungry,\"",
+   "note": "our people are hungry: silhouettes behind him"
+  },
+  {
+   "id": "S27",
+   "size": "monitor medium",
+   "key": 16,
+   "len": 33,
+   "first": 1035,
+   "line": "says Mr. Grant.",
+   "note": "says Mr. Grant: he leans in"
+  },
+  {
+   "id": "S28",
+   "size": "medium",
+   "key": 19,
+   "len": 39,
+   "first": 1068,
+   "line": "Your pantry is the biggest",
+   "note": "your pantry: the snack wall, slow pan"
+  },
+  {
+   "id": "S29",
+   "size": "schematic",
+   "key": 24,
+   "len": 29,
+   "first": 1107,
+   "line": "on the block.\"",
+   "note": "the biggest on the block: pantry bars"
+  },
+  {
+   "id": "S30",
+   "size": "close-up",
+   "key": 15,
+   "len": 31,
+   "first": 1136,
+   "line": "You say nothing.",
+   "note": "you say nothing"
+  },
+  {
+   "id": "S31",
+   "size": "monitor close-up",
+   "key": 40,
+   "len": 45,
+   "first": 1167,
+   "line": "Open the door,\" he says.",
+   "note": "Open the door, he says (teeth again at the end)"
+  },
+  {
+   "id": "S32",
+   "size": "close-up",
+   "key": 13,
+   "len": 27,
+   "first": 1212,
+   "line": "Share.\"",
+   "note": "Share. you, dread, heartbeat"
+  },
+  {
+   "id": "S33",
+   "size": "medium",
+   "key": 25,
+   "len": 51,
+   "first": 1239,
+   "line": "You stare at the steel door.",
+   "note": "you stare at the steel door, push toward it"
+  },
+  {
+   "id": "S34",
+   "size": "insert",
+   "key": 30,
+   "len": 44,
+   "first": 1290,
+   "line": "It stares back.",
+   "note": "it stares back: the steel door, dark"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "bunker-p09/voice.wav",
+  "sfx": "bunker-p09/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.2444,
+  "music": "bunker-p09/music.wav",
+  "musicVol": 0.0877
+ }
+}

@@ -1,0 +1,50 @@
+import sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from bunker_mk import build
+# (size, note, start_sec[, key_frame])
+shots = [
+ ('chapter card', '8 / THE TAP', 0.0),
+ ('close-up', 'you flinch at each tap, rings from off-screen right', 1.45, 40),
+ ('wide', 'it comes from the corner: you turn toward the vent, rings', 3.2),
+ ('insert', 'the vent pipe and its fan, a ring of sound', 4.1),
+ ('medium', 'you freeze, shock, frost tint', 5.0),
+ ('insert', 'tally wall day 170, nobody has talked to you', 6.2),
+ ('insert', 'Gary the can says nothing (dots)', 7.45, 20),
+ ('close-up', 'then a voice: you jerk toward the vent', 8.5),
+ ('insert', 'calm: a slow soft teal waveform', 9.9),
+ ('insert', 'smooth: a perfect glossy golden wave', 10.6),
+ ('insert', 'Hello? Anyone home? the pipe speaks, arcs', 11.4),
+ ('medium', 'you glance toward the door (monitor side)', 13.0),
+ ('insert', 'the baby monitor on the wall, glowing', 14.05),
+ ('monitor', 'its camera sees the hallway (empty)', 15.3),
+ ('monitor', 'the light flickers: a man in a gray suit', 17.0, 40),
+ ('monitor insert', 'clean shoes on the ash floor', 18.6),
+ ('close-up', 'who has clean shoes now? you, doubtful', 19.75),
+ ('monitor medium', 'My name is Mr. Grant (name tag)', 21.5, 40),
+ ('monitor close-up', 'he talks, arcs from his mouth', 23.0),
+ ('insert', 'city emergency office ID badge', 24.5, 24),
+ ('monitor medium', 'he smiles, teeth only', 26.0, 30),
+ ('monitor extreme close-up', 'only his teeth', 27.3),
+ ('schematic', 'we know about your bunker: crosshair locks on one house', 28.05, 40),
+ ('schematic', 'Max told half the street: houses light up', 29.5, 40),
+ ('insert', 'Max cannot keep a secret: the padlock pops open', 31.45, 50),
+ ('monitor wide', 'our people are hungry: silhouettes behind him', 33.15, 30),
+ ('monitor medium', 'says Mr. Grant: he leans in', 34.5),
+ ('medium', 'your pantry: the snack wall, slow pan', 35.6),
+ ('schematic', 'the biggest on the block: pantry bars', 36.9, 24),
+ ('close-up', 'you say nothing', 37.85),
+ ('monitor close-up', 'Open the door, he says (teeth again at the end)', 38.9, 40),
+ ('close-up', 'Share. you, dread, heartbeat', 40.4),
+ ('medium', 'you stare at the steel door, push toward it', 41.3),
+ ('insert', 'it stares back: the steel door, dark', 43.0, 30),
+]
+events = [
+ (1.43, 'clink', 0.07), (1.95, 'clink', 0.07), (2.49, 'clink', 0.07), (3.03, 'clink', 0.07),
+ (16.85, 'bulb_pop', 0.05),
+ (29.35, 'scan_beep', 0.04),
+ (33.05, 'pop', 0.05),
+ (40.36, 'heartbeat', 0.05),
+ (41.12, 'heartbeat', 0.05),
+ (42.9, 'heartbeat', 0.06),
+]
+build('bunker-p09', shots, events, tail=0.5, cast=('pip', 'suit', 'mo'))

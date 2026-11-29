@@ -18,21 +18,21 @@ import { Card, SchFrame, Cross } from '../bunker-p05/shots';
 // Cast: YOU = pip; Lily only as a ghost (look sis, kid scale 0.45). Gary = a can of beans with a face (first seen here).
 // Stage: STAGE.lived (gary drawn by us so he can change faces) with tally 150..168.
 
-const R = BASEMENT;
-const LIVED: BasementStage = { ...STAGE.lived, gary: false, tally: 150 };
-const LATE: BasementStage = { ...STAGE.lived, gary: false, tally: 168 };
-const LILY = LOOKS.sis;
-const INK = '#1A1622';
-const SKIN = '#F2C9A5';
-const BULB_COL = '#FFE3A0';
+export const R = BASEMENT;
+export const LIVED: BasementStage = { ...STAGE.lived, gary: false, tally: 150 };
+export const LATE: BasementStage = { ...STAGE.lived, gary: false, tally: 168 };
+export const LILY = LOOKS.sis;
+export const INK = '#1A1622';
+export const SKIN = '#F2C9A5';
+export const BULB_COL = '#FFE3A0';
 
 // where Gary stands on the crate (same maths as the set)
-const GP = (() => {
+export const GP = (() => {
   const m = R.P(0.585, 0.86, 0.41);
   const s = R.s(0.41);
   return { x: m.x - 32 * s, y: m.y, s: 0.5 * s };
 })();
-const GaryAt: React.FC<{ face?: 'calm' | 'smile' | 'side'; plain?: boolean }> = ({ face = 'calm', plain }) => (
+export const GaryAt: React.FC<{ face?: 'calm' | 'smile' | 'side'; plain?: boolean }> = ({ face = 'calm', plain }) => (
   plain
     ? (
       <g>
@@ -43,9 +43,9 @@ const GaryAt: React.FC<{ face?: 'calm' | 'smile' | 'side'; plain?: boolean }> = 
     : <Gary x={GP.x} y={GP.y} s={GP.s} face={face} />
 );
 
-type Who = { look: typeof YOU; pose: Partial<Pose>; face: [number, Expr][]; o?: number };
+export type Who = { look: typeof YOU; pose: Partial<Pose>; face: [number, Expr][]; o?: number };
 /** The basement with a camera, people, a flickering bulb and an optional shake. */
-const Rm: React.FC<{ t: number; len: number; id: string; stage: BasementStage; cx: number; cy: number; z: [number, number]; who?: Who[]; bulb?: number; shakeT?: number; dark?: number; children?: React.ReactNode; over?: React.ReactNode; back?: React.ReactNode }> = ({
+export const Rm: React.FC<{ t: number; len: number; id: string; stage: BasementStage; cx: number; cy: number; z: [number, number]; who?: Who[]; bulb?: number; shakeT?: number; dark?: number; children?: React.ReactNode; over?: React.ReactNode; back?: React.ReactNode }> = ({
   t, len, id, stage, cx, cy, z, who = [], bulb = 1, shakeT = 999, dark = 0, children, over, back,
 }) => (
   <g transform={shk(t, shakeT, 7, 6)}>
@@ -65,7 +65,7 @@ const Rm: React.FC<{ t: number; len: number; id: string; stage: BasementStage; c
 );
 
 /** A head close-up of you (same framing as the earlier parts), with our own shake / bulb / ghosts. */
-const YC: React.FC<{ t: number; len: number; id: string; stage?: BasementStage; z: [number, number]; face: [number, Expr][]; pose?: Partial<Pose>; dx?: number; bulb?: number; shakeT?: number; dark?: number; children?: React.ReactNode; over?: React.ReactNode }> = ({
+export const YC: React.FC<{ t: number; len: number; id: string; stage?: BasementStage; z: [number, number]; face: [number, Expr][]; pose?: Partial<Pose>; dx?: number; bulb?: number; shakeT?: number; dark?: number; children?: React.ReactNode; over?: React.ReactNode }> = ({
   t, len, id, stage = LIVED, z, face, pose = {}, dx = 0, bulb, shakeT, dark, children, over,
 }) => {
   const p = standAt(YOUSPOT, { yaw: 0, look: 0, ...pose });
@@ -78,19 +78,19 @@ const YC: React.FC<{ t: number; len: number; id: string; stage?: BasementStage; 
 };
 
 /** A little round-headed person icon for the schematic (feet at y). */
-const Man: React.FC<{ x: number; y: number; s?: number; color?: string; o?: number }> = ({ x, y, s = 1, color = SCH.line, o = 1 }) => (
+export const Man: React.FC<{ x: number; y: number; s?: number; color?: string; o?: number }> = ({ x, y, s = 1, color = SCH.line, o = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`} opacity={o} stroke={color} strokeWidth={9} strokeLinecap="round" strokeLinejoin="round" fill="none">
     <circle cx={0} cy={-150} r={34} />
     <path d="M -50 -40 Q -52 -100 0 -104 Q 52 -100 50 -40" />
     <path d="M -24 -40 L -24 0 M 24 -40 L 24 0" />
   </g>
 );
-const Moon: React.FC<{ x: number; y: number; s?: number; color?: string }> = ({ x, y, s = 1, color = '#BFD0FF' }) => (
+export const Moon: React.FC<{ x: number; y: number; s?: number; color?: string }> = ({ x, y, s = 1, color = '#BFD0FF' }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <path d="M 0 -50 A 50 50 0 1 0 50 0 A 38 38 0 1 1 0 -50 Z" fill={color} stroke={INK} strokeWidth={5} />
   </g>
 );
-const pulse = (t: number, at: number, dur = 10) => (t < at ? 0 : Math.exp(-(t - at) / (dur / 3)));
+export const pulse = (t: number, at: number, dur = 10) => (t < at ? 0 : Math.exp(-(t - at) / (dur / 3)));
 
 // ---------------------------------------------------------------- S1 - S2: chapter card, DAY 150
 export const S1: React.FC<ShotProps> = ({ t }) => (
@@ -116,7 +116,7 @@ export const S3: React.FC<ShotProps> = ({ t, len }) => {
 };
 
 // ---------------------------------------------------------------- S4: a low hum (the bare bulb, rings)
-const BigBulb: React.FC<{ x: number; y: number; s?: number; t: number }> = ({ x, y, s = 1, t }) => (
+export const BigBulb: React.FC<{ x: number; y: number; s?: number; t: number }> = ({ x, y, s = 1, t }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`} stroke={INK} strokeWidth={9} strokeLinejoin="round" strokeLinecap="round">
     <path d="M 0 -700 L 0 -170" stroke="#1A1622" strokeWidth={12} />
     <rect x={-46} y={-190} width={92} height={80} rx={14} fill="#7A808C" />
@@ -138,7 +138,7 @@ export const S4: React.FC<ShotProps> = ({ t, len }) => (
 );
 
 // ---------------------------------------------------------------- S5: your own heartbeat
-const HEART = 'M 0 20 C -40 -10 -34 -42 -10 -42 C 0 -42 0 -30 0 -30 C 0 -30 0 -42 10 -42 C 34 -42 40 -10 0 20 Z';
+export const HEART = 'M 0 20 C -40 -10 -34 -42 -10 -42 C 0 -42 0 -30 0 -30 C 0 -30 0 -42 10 -42 C 34 -42 40 -10 0 20 Z';
 export const S5: React.FC<ShotProps> = ({ t, len }) => {
   const beats = [6, 18, 30];
   const pp = beats.reduce((m, b) => Math.max(m, pulse(t, b)), 0);
@@ -179,13 +179,13 @@ export const S6: React.FC<ShotProps> = ({ t, len }) => {
 };
 
 // ---------------------------------------------------------------- S7 - S8: a can of beans; you name him Gary
-const BigCan: React.FC<{ x: number; y: number; s: number; face?: 'calm' | 'smile' | 'side' }> = ({ x, y, s, face }) => (
+export const BigCan: React.FC<{ x: number; y: number; s: number; face?: 'calm' | 'smile' | 'side' }> = ({ x, y, s, face }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <Can x={0} y={0} s={1} label="#B5642E" face={face} />
     <text y={-14} textAnchor="middle" fontFamily={FONT.ui} fontSize={8} fill="#F6EFE3" letterSpacing={1}>BEANS</text>
   </g>
 );
-const Table: React.FC<{ y?: number }> = ({ y = 820 }) => (
+export const Table: React.FC<{ y?: number }> = ({ y = 820 }) => (
   <g>
     <rect x={-400} y={y} width={2720} height={40} fill="#8A6A4A" />
     <rect x={-400} y={y + 40} width={2720} height={640} fill="#2A2026" />
@@ -210,7 +210,7 @@ export const S8: React.FC<ShotProps> = ({ t, len }) => (
 );
 
 // ---------------------------------------------------------------- S9: Gary never answers
-const Dots: React.FC<{ x: number; y: number; t: number; s?: number }> = ({ x, y, t, s = 1 }) => {
+export const Dots: React.FC<{ x: number; y: number; t: number; s?: number }> = ({ x, y, t, s = 1 }) => {
   const k = backOut(clamp(t / 6));
   return (
     <g transform={`translate(${x} ${y}) scale(${k * s})`} opacity={clamp(t / 3)}>
@@ -337,7 +337,7 @@ export const S17: React.FC<ShotProps> = ({ t, len }) => {
 };
 
 // ---------------------------------------------------------------- S18: body clock out of sync
-const Clock: React.FC<{ x: number; y: number; s?: number; hand: number; color?: string; label?: string }> = ({ x, y, s = 1, hand, color = SCH.line }) => (
+export const Clock: React.FC<{ x: number; y: number; s?: number; hand: number; color?: string; label?: string }> = ({ x, y, s = 1, hand, color = SCH.line }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`} stroke={color} strokeWidth={9} strokeLinecap="round" fill="none">
     <circle r={200} fill="#13182A" />
     {Array.from({ length: 12 }).map((_, i) => <path key={i} d={`M 0 -176 L 0 -${i % 3 ? 160 : 148}`} transform={`rotate(${i * 30})`} strokeWidth={i % 3 ? 5 : 9} />)}
@@ -362,7 +362,7 @@ export const S18: React.FC<ShotProps> = ({ t, len }) => {
 };
 
 // ---------------------------------------------------------------- S19: you have no crew
-const Ghost: React.FC<{ u: number; w: number; o: number }> = ({ u, w, o }) => {
+export const Ghost: React.FC<{ u: number; w: number; o: number }> = ({ u, w, o }) => {
   const sp = stand(R, u, w);
   const sc = sp.scale;
   const hy = sp.y - 176 * sc;
@@ -451,7 +451,7 @@ export const S22: React.FC<ShotProps> = ({ t, len }) => {
 };
 
 // ---------------------------------------------------------------- S23: you hear Lily's voice
-const LilyGhost: React.FC<{ t: number; u: number; w: number; o: number; expr?: Expr }> = ({ t, u, w, o, expr = 'happy' }) => {
+export const LilyGhost: React.FC<{ t: number; u: number; w: number; o: number; expr?: Expr }> = ({ t, u, w, o, expr = 'happy' }) => {
   const sp = stand(R, u, w, 0.45);
   const h = headOf({ x: sp.x, y: sp.y, scale: sp.scale, yaw: 0.6 });
   return (

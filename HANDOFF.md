@@ -32,7 +32,7 @@
 | bunker-p06 | 50.4 s | Five: the stuffy air (CO2) | done | done | done | pc | claude-sis |
 | bunker-p07 | 49.9 s | Six: the sore gums (scurvy) | done | done | done | pc | claude-sis |
 | bunker-p08 | 47.7 s | Seven: the long quiet (Gary, Mars-500) | done | done | done | pc | claude-sis |
-| bunker-p09 | 45.9 s | Eight: the tap (Mr. Grant on the monitor) | todo | todo | todo | pc | |
+| bunker-p09 | 45.9 s | Eight: the tap (Mr. Grant on the monitor) | done | done | done | pc | claude-sis |
 | bunker-p10 | 49.3 s | Nine: the torch | todo | todo | todo | pc | |
 | bunker-p11 | 52.1 s | Ten: Mom's voice (7-10 rule) | todo | todo | todo | pc | |
 | bunker-p12 | 52.7 s | Eleven: the choice (door opens) | todo | todo | todo | pc | |
@@ -41,17 +41,8 @@
 Status words: `todo` · `doing` · `done` · `pc` (= owner renders on his PC)
 
 ## Next action
-Now: **bunker-p09** ("Eight: the tap (Mr. Grant on the monitor)"; read inbox/bunker.txt): shot list + edit in `bunker-p09/episode.json` (cues `s:<sec>`
-from `bunker-p09/words.json`; helper `build(slug, shots, events, tail=0.5)` in `scripts/bunker_mk.py`: write a small script that calls build with the shot list
-`(size, note, start_sec[, key_frame])` and the events `(sec, clip, gain[, 'onset', 'until cue'])`, then run `python3 ../scripts/plan.py bunker-p09` from `studio/`), shots.tsx, index.tsx,
-register in `src/episodes/index.ts`, stills + board (LOOK at every shot, fix, re-render), sound (library clips only; `build` asserts that), mixcheck. Set `tail` 0.5.
-Story: p08 ended on "Then you hear a tap" (steel door, rings). p09 opens with the tap coming from the VENT PIPE (not the door) ("Tap. Tap. Tap."), you freeze, Gary is the only one
-who has talked to you for months, then a calm smooth voice ("Hello? Anyone home?"), you glance at the baby monitor by the door (hallway camera), MR. GRANT = look `suit`
-(gray suit, clean shoes, teeth-only smile) seen ON THE MONITOR SCREEN (draw a small screen with the hallway + him; the engine's monitor prop is only 34 px, so build a big
-monitor/insert yourself), "My name is Mr. Grant", "city's emergency office", "We know about your bunker, your friend Max told half the street", "Max can't keep a secret",
-"our people are hungry", "your pantry is the biggest on the block", you say nothing, "Open the door ... Share.", you stare at the steel door, it stares back (end: door close-up, same
-`SteelDoorFace` as p08 S31). Stage: `STAGE.lived` + `tally: 170` (p08 used `{ ...STAGE.lived, gary: false, tally: 170 }` and drew Gary itself with `GaryAt`, see below).
-Voice is 44.0 s, so ~ 28 shots at 1.5 s. Mr. Grant must not appear face-to-face in the basement here; he is only voice + monitor (the door opens in p12).
+Now: **bunker-p10** ("Nine: the torch"; read inbox/bunker.txt, words in `bunker-p10/words.json`): same workflow as before. Build script pattern: `scripts/mk/p09.py` (copy to `scripts/mk/p10.py`, change the shot list/events, run it from `studio/`... it uses paths relative to the script, so run `python3 ../scripts/mk/p10.py` from `studio/`), then `python3 ../scripts/plan.py bunker-p10`, shots.tsx, index.tsx (copy p09's, change ids length), register in `src/episodes/index.ts`, stills + board, `sfx.py`, `mixcheck.py`. Set `tail` 0.5.
+Story: p09 ended on the steel door staring back. p10: Mr. Grant: "You have until sunrise ... Then we cut." A hiss, sparks fly under the door, a white-hot line crawls across the steel (stage `cut: 0..1` on the steel door, `SteelDoorFace cut`), burning smell, "It will take hours, but I'm patient.", you look for a plan (hand-crank radio, mini fridge with no power, banana flashlight), you drag the ONE chair in front of the door and sit, Gary watches from the shelf, sparks/silence/sparks, line grows, eyes sting, hands tremble, then the hissing stops: real silence; Mr. Grant leans close to the pipe, soft voice: "I think you'll want to hear this. I brought someone who wants to say hello." Mr. Grant is still only a voice / on the monitor (the monitor feed `MonFeed` + `GrantFig` from `bunker-p09/shots` can show him with a torch / welding glow in the hallway).
 Run everything from `studio/` (plan.py, stills.mjs, board.py, sfx.py, mixcheck.py all need that folder); `export REMOTION_BROWSER=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome` first.
 Shared helpers (import, don't copy):
 - `bunker-p01/shots`: `YOU`, `MOM`, `RED`, `STAGE`, `SPOT`, `standAt`, `WheelShot`, `DayCard`.
@@ -59,6 +50,7 @@ Shared helpers (import, don't copy):
 - `bunker-p05/shots`: `Card` (flat coloured insert), `FloorCard`, `SchFrame` (schematic ground), `Jug`, `LbScale`, `ShowerHead`, `Cross`, `Stink`. `wake-p01/shots`: `shk`, `headOf`, `ChapterCard`, `Waves`. `wake-p02/shots`: `Stamp`, `full`.
 - `bunker-p08/shots` (NEW, local helpers: copy what you need, they are not exported except the shots): `Rm` (like `Room` but with `bulb` flicker, `shakeT`, `back`), `YC` (head close-up with `Rm`),
   `GaryAt` (Gary on the crate: `GP` = his world position/scale; `plain` = no face), `LilyGhost`, `Man` (schematic person icon), `Dots` (the "..." bubble), `pulse(t, at)`, `BigBulb`, `Clock`.
+Lessons from p09: `bunker-p09/shots` exports `MonFeed` (big baby-monitor screen with scanlines/REC/clock: props `fz` zoom pair, `fc` feed centre, `hall`, `lamp`, `glitch`, `over` = UI drawn on the monitor frame, not zoomed), `Hall` (the hallway), `GrantFig` (Mr. Grant at feet y 830 scale 1.25, `grin` 0..1 = teeth-only smile over a flat face), `SCR`. `bunker-p08/shots` helpers are now exported (`Rm`, `YC`, `GaryAt`, `GP`, `Man`, `Dots`, `pulse`, `Table`, `BigCan`, `HEART`...). The monitor feed hallway has the lamp at the ceiling far end (y 205): keep heads below it or it reads as a halo (dim `lamp`). `Tag` is centred on x and ~35 px per char wide: inside a zoomed feed it clips, put it in `over`. Sound: `clink` taps in the pauses (cue = next word start - 0.22) at gain 0.07, `bulb_pop` for the light flicker, `scan_beep` for the crosshair, `pop` for the padlock, 3 heartbeats: mixcheck 0 flags.
 Lessons from p08: Gary's face only from p08 on; stage `gary: true` always draws `calm`, so use `gary: false` + `GaryAt face=` when he must smile / be plain. In medium shots Gary is small:
 frame the talk shots with the camera centre between head and Gary at zoom 2.3-2.8 (`cy = mid - 20..-40` so the head is not cut). `shk()` + `Room` shake is only for stamps: use `Rm shakeT`. `kf(t, pairs, easeOut)` takes the easing as the 3rd argument.
 Heartbeat clip is the best "dread" hit (`dread_drone` runs 2.5 s and covers words: mixcheck flagged 4 moments; replaced by one `heartbeat` in the pause, 0 flags). Gains 0.04-0.08, `sfx_lu` -9, `music_lu` -14.
@@ -108,3 +100,4 @@ No ElevenLabs API: never run voice.py --force.
 - 2026-11-29 [claude-sis] — bunker p06: 31 shots + storyboard + sound done (mixcheck: 0 flags). Next: p07.
 - 2026-11-29 [claude-sis] — bunker p07: 34 shots + storyboard + sound done (mixcheck: 1 flag, music in a pause). Next: p08.
 - 2026-11-29 [claude-sis] — bunker p08: 31 shots + storyboard + sound done (mixcheck: 0 flags, 5 library clips). Next: p09.
+- 2026-11-29 [claude-sis] — bunker p09: 34 shots + storyboard + sound done (mixcheck: 0 flags, 6 library clips). Next: p10.

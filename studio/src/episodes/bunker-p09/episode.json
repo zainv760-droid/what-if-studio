@@ -13,5 +13,455 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.5,
+ "cast": [
+  "pip",
+  "suit",
+  "mo"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "chapter card",
+   "set": "",
+   "note": "8 / THE TAP"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "set": "",
+   "note": "you flinch at each tap, rings from off-screen right",
+   "key": 40
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "set": "",
+   "note": "it comes from the corner: you turn toward the vent, rings"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "",
+   "note": "the vent pipe and its fan, a ring of sound"
+  },
+  {
+   "id": "S5",
+   "size": "medium",
+   "set": "",
+   "note": "you freeze, shock, frost tint"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "",
+   "note": "tally wall day 170, nobody has talked to you"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "",
+   "note": "Gary the can says nothing (dots)",
+   "key": 20
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "set": "",
+   "note": "then a voice: you jerk toward the vent"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "set": "",
+   "note": "calm: a slow soft teal waveform"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "",
+   "note": "smooth: a perfect glossy golden wave"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "",
+   "note": "Hello? Anyone home? the pipe speaks, arcs"
+  },
+  {
+   "id": "S12",
+   "size": "medium",
+   "set": "",
+   "note": "you glance toward the door (monitor side)"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "set": "",
+   "note": "the baby monitor on the wall, glowing"
+  },
+  {
+   "id": "S14",
+   "size": "monitor",
+   "set": "",
+   "note": "its camera sees the hallway (empty)"
+  },
+  {
+   "id": "S15",
+   "size": "monitor",
+   "set": "",
+   "note": "the light flickers: a man in a gray suit",
+   "key": 40
+  },
+  {
+   "id": "S16",
+   "size": "monitor insert",
+   "set": "",
+   "note": "clean shoes on the ash floor"
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "set": "",
+   "note": "who has clean shoes now? you, doubtful"
+  },
+  {
+   "id": "S18",
+   "size": "monitor medium",
+   "set": "",
+   "note": "My name is Mr. Grant (name tag)",
+   "key": 40
+  },
+  {
+   "id": "S19",
+   "size": "monitor close-up",
+   "set": "",
+   "note": "he talks, arcs from his mouth"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "set": "",
+   "note": "city emergency office ID badge",
+   "key": 24
+  },
+  {
+   "id": "S21",
+   "size": "monitor medium",
+   "set": "",
+   "note": "he smiles, teeth only",
+   "key": 30
+  },
+  {
+   "id": "S22",
+   "size": "monitor extreme close-up",
+   "set": "",
+   "note": "only his teeth"
+  },
+  {
+   "id": "S23",
+   "size": "schematic",
+   "set": "",
+   "note": "we know about your bunker: crosshair locks on one house",
+   "key": 40
+  },
+  {
+   "id": "S24",
+   "size": "schematic",
+   "set": "",
+   "note": "Max told half the street: houses light up",
+   "key": 40
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "set": "",
+   "note": "Max cannot keep a secret: the padlock pops open",
+   "key": 50
+  },
+  {
+   "id": "S26",
+   "size": "monitor wide",
+   "set": "",
+   "note": "our people are hungry: silhouettes behind him",
+   "key": 30
+  },
+  {
+   "id": "S27",
+   "size": "monitor medium",
+   "set": "",
+   "note": "says Mr. Grant: he leans in"
+  },
+  {
+   "id": "S28",
+   "size": "medium",
+   "set": "",
+   "note": "your pantry: the snack wall, slow pan"
+  },
+  {
+   "id": "S29",
+   "size": "schematic",
+   "set": "",
+   "note": "the biggest on the block: pantry bars",
+   "key": 24
+  },
+  {
+   "id": "S30",
+   "size": "close-up",
+   "set": "",
+   "note": "you say nothing"
+  },
+  {
+   "id": "S31",
+   "size": "monitor close-up",
+   "set": "",
+   "note": "Open the door, he says (teeth again at the end)",
+   "key": 40
+  },
+  {
+   "id": "S32",
+   "size": "close-up",
+   "set": "",
+   "note": "Share. you, dread, heartbeat"
+  },
+  {
+   "id": "S33",
+   "size": "medium",
+   "set": "",
+   "note": "you stare at the steel door, push toward it"
+  },
+  {
+   "id": "S34",
+   "size": "insert",
+   "set": "",
+   "note": "it stares back: the steel door, dark",
+   "key": 30
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.45"
+  },
+  {
+   "shot": "S3",
+   "at": "s:3.2"
+  },
+  {
+   "shot": "S4",
+   "at": "s:4.1"
+  },
+  {
+   "shot": "S5",
+   "at": "s:5.0"
+  },
+  {
+   "shot": "S6",
+   "at": "s:6.2"
+  },
+  {
+   "shot": "S7",
+   "at": "s:7.45"
+  },
+  {
+   "shot": "S8",
+   "at": "s:8.5"
+  },
+  {
+   "shot": "S9",
+   "at": "s:9.9"
+  },
+  {
+   "shot": "S10",
+   "at": "s:10.6"
+  },
+  {
+   "shot": "S11",
+   "at": "s:11.4"
+  },
+  {
+   "shot": "S12",
+   "at": "s:13.0"
+  },
+  {
+   "shot": "S13",
+   "at": "s:14.05"
+  },
+  {
+   "shot": "S14",
+   "at": "s:15.3"
+  },
+  {
+   "shot": "S15",
+   "at": "s:17.0"
+  },
+  {
+   "shot": "S16",
+   "at": "s:18.6"
+  },
+  {
+   "shot": "S17",
+   "at": "s:19.75"
+  },
+  {
+   "shot": "S18",
+   "at": "s:21.5"
+  },
+  {
+   "shot": "S19",
+   "at": "s:23.0"
+  },
+  {
+   "shot": "S20",
+   "at": "s:24.5"
+  },
+  {
+   "shot": "S21",
+   "at": "s:26.0"
+  },
+  {
+   "shot": "S22",
+   "at": "s:27.3"
+  },
+  {
+   "shot": "S23",
+   "at": "s:28.05"
+  },
+  {
+   "shot": "S24",
+   "at": "s:29.5"
+  },
+  {
+   "shot": "S25",
+   "at": "s:31.45"
+  },
+  {
+   "shot": "S26",
+   "at": "s:33.15"
+  },
+  {
+   "shot": "S27",
+   "at": "s:34.5"
+  },
+  {
+   "shot": "S28",
+   "at": "s:35.6"
+  },
+  {
+   "shot": "S29",
+   "at": "s:36.9"
+  },
+  {
+   "shot": "S30",
+   "at": "s:37.85"
+  },
+  {
+   "shot": "S31",
+   "at": "s:38.9"
+  },
+  {
+   "shot": "S32",
+   "at": "s:40.4"
+  },
+  {
+   "shot": "S33",
+   "at": "s:41.3"
+  },
+  {
+   "shot": "S34",
+   "at": "s:43.0"
+  }
+ ],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "clink": [
+    "a ceramic coffee mug knocked by a hand on a wooden desk, short clink and scrape",
+    0.7
+   ],
+   "bulb_pop": [
+    "a small light bulb popping out, a tiny glass tink and fizz",
+    0.5
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "s:1.43",
+    "clink",
+    0.07
+   ],
+   [
+    "s:1.95",
+    "clink",
+    0.07
+   ],
+   [
+    "s:2.49",
+    "clink",
+    0.07
+   ],
+   [
+    "s:3.03",
+    "clink",
+    0.07
+   ],
+   [
+    "s:16.85",
+    "bulb_pop",
+    0.05
+   ],
+   [
+    "s:29.35",
+    "scan_beep",
+    0.04
+   ],
+   [
+    "s:33.05",
+    "pop",
+    0.05
+   ],
+   [
+    "s:40.36",
+    "heartbeat",
+    0.05
+   ],
+   [
+    "s:41.12",
+    "heartbeat",
+    0.05
+   ],
+   [
+    "s:42.9",
+    "heartbeat",
+    0.06
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -9,
+   "music_lu": -14
+  }
+ }
 }
