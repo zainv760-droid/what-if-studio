@@ -4,6 +4,7 @@ import './engine/fonts';
 import { STUDIO } from './studio.config';
 import { EPISODES } from './episodes';
 import { CastSheet } from './CastSheet';
+import { BunkerThumbs, THUMB_COUNT } from './Thumbs';
 
 // Every episode gets two compositions: <Id> (the film) and <Id>Board (one frame per shot, at its key frame, for the
 // storyboard). Cast renders the cast sheet.
@@ -19,6 +20,7 @@ export const Root: React.FC = () => {
           <Composition id={`${e.id}Board`} component={e.Board} durationInFrames={Math.max(1, e.shotCount)} {...common} />
         </React.Fragment>
       ))}
+      <Composition id="BunkerThumbs" component={BunkerThumbs} durationInFrames={THUMB_COUNT} {...common} />
       <Composition id="Cast" component={CastSheet} durationInFrames={1} {...common} />
     </>
   );
