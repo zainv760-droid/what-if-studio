@@ -1,0 +1,269 @@
+{
+ "slug": "jungle-p01",
+ "title": "",
+ "fps": 30,
+ "total": 1010,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 81,
+   "t0": 0,
+   "t1": 81,
+   "line": "Let's imagine you're stranded in the"
+  },
+  {
+   "shot": "S2",
+   "a": 81,
+   "b": 126,
+   "t0": 0,
+   "t1": 45,
+   "line": "Congo rainforest."
+  },
+  {
+   "shot": "S3",
+   "a": 126,
+   "b": 219,
+   "t0": 0,
+   "t1": 93,
+   "line": "You know exactly what you're supposed to be terrified of."
+  },
+  {
+   "shot": "S4",
+   "a": 219,
+   "b": 236,
+   "t0": 0,
+   "t1": 17,
+   "line": "Leopards,"
+  },
+  {
+   "shot": "S5",
+   "a": 236,
+   "b": 252,
+   "t0": 0,
+   "t1": 16,
+   "line": "hippos,"
+  },
+  {
+   "shot": "S6",
+   "a": 252,
+   "b": 309,
+   "t0": 0,
+   "t1": 57,
+   "line": "silverback gorillas."
+  },
+  {
+   "shot": "S7",
+   "a": 309,
+   "b": 460,
+   "t0": 0,
+   "t1": 151,
+   "line": "It is widely considered the most brutal, unforgiving jungle on the entire planet."
+  },
+  {
+   "shot": "S8",
+   "a": 460,
+   "b": 542,
+   "t0": 0,
+   "t1": 82,
+   "line": "But across the world, there is another jungle."
+  },
+  {
+   "shot": "S9",
+   "a": 542,
+   "b": 594,
+   "t0": 0,
+   "t1": 52,
+   "line": "One that doesn't have leopards."
+  },
+  {
+   "shot": "S10",
+   "a": 594,
+   "b": 633,
+   "t0": 0,
+   "t1": 39,
+   "line": "It doesn't have hippos."
+  },
+  {
+   "shot": "S11",
+   "a": 633,
+   "b": 687,
+   "t0": 0,
+   "t1": 54,
+   "line": "And it doesn't even have monkeys."
+  },
+  {
+   "shot": "S12",
+   "a": 687,
+   "b": 774,
+   "t0": 0,
+   "t1": 87,
+   "line": "In fact, it barely has any mammals at all."
+  },
+  {
+   "shot": "S13",
+   "a": 774,
+   "b": 860,
+   "t0": 0,
+   "t1": 86,
+   "line": "But despite lacking every single apex predator"
+  },
+  {
+   "shot": "S14",
+   "a": 860,
+   "b": 933,
+   "t0": 0,
+   "t1": 73,
+   "line": "you'd normally expect to find, it is"
+  },
+  {
+   "shot": "S15",
+   "a": 933,
+   "b": 1010,
+   "t0": 0,
+   "t1": 77,
+   "line": "infinitely more terrifying."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 40,
+   "len": 81,
+   "first": 0,
+   "line": "Let's imagine you're stranded in the",
+   "note": "real footage: Congo canopy"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "key": 22,
+   "len": 45,
+   "first": 81,
+   "line": "Congo rainforest.",
+   "note": "Congo rainforest + explorer"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 46,
+   "len": 93,
+   "first": 126,
+   "line": "You know exactly what you're supposed to be terrified of.",
+   "note": "eyes in the leaves"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 8,
+   "len": 17,
+   "first": 219,
+   "line": "Leopards,",
+   "note": "LEOPARDS"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 8,
+   "len": 16,
+   "first": 236,
+   "line": "hippos,",
+   "note": "HIPPOS"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "key": 28,
+   "len": 57,
+   "first": 252,
+   "line": "silverback gorillas.",
+   "note": "SILVERBACK GORILLAS"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "key": 75,
+   "len": 151,
+   "first": 309,
+   "line": "It is widely considered the most brutal, unforgiving jungle on the entire planet.",
+   "note": "map: the most brutal jungle (Congo red)"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 41,
+   "len": 82,
+   "first": 460,
+   "line": "But across the world, there is another jungle.",
+   "note": "map: across the world -> ?"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "key": 26,
+   "len": 52,
+   "first": 542,
+   "line": "One that doesn't have leopards.",
+   "note": "no leopards"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 19,
+   "len": 39,
+   "first": 594,
+   "line": "It doesn't have hippos.",
+   "note": "no hippos"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 27,
+   "len": 54,
+   "first": 633,
+   "line": "And it doesn't even have monkeys.",
+   "note": "not even monkeys"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 43,
+   "len": 87,
+   "first": 687,
+   "line": "In fact, it barely has any mammals at all.",
+   "note": "barely any mammals: row blinks out"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 43,
+   "len": 86,
+   "first": 774,
+   "line": "But despite lacking every single apex predator",
+   "note": "no apex predators: leopard vanishes"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 36,
+   "len": 73,
+   "first": 860,
+   "line": "you'd normally expect to find, it is",
+   "note": "you alone in the empty jungle"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 38,
+   "len": 77,
+   "first": 933,
+   "line": "infinitely more terrifying.",
+   "note": "infinitely more terrifying"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "jungle-p01/voice.wav"
+ }
+}

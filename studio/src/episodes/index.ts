@@ -9,6 +9,7 @@ import { wakeP04 } from './wake-p04';
 import { bunkerP01 } from './bunker-p01';
 import { bunkerP02 } from './bunker-p02';
 import { bunkerP03 } from './bunker-p03';
+import { jungleP01 } from './jungle-p01';
 import { bunkerP04 } from './bunker-p04';
 import { bunkerP05 } from './bunker-p05';
 import { bunkerP06 } from './bunker-p06';
@@ -20,4 +21,4 @@ import { bunkerP11 } from './bunker-p11';
 import { bunkerP12 } from './bunker-p12';
 import { bunkerP13 } from './bunker-p13';
 
-export const EPISODES = [rewind, copyPaste, girlForADay, wakeP01, wakeP02, wakeP03, wakeP04, bunkerP01, bunkerP02, bunkerP03, bunkerP04, bunkerP05, bunkerP06, bunkerP07, bunkerP08, bunkerP09, bunkerP10, bunkerP11, bunkerP12, bunkerP13];
+export const EPISODES = [rewind, copyPaste, girlForADay, wakeP01, wakeP02, wakeP03, wakeP04, bunkerP01, bunkerP02, bunkerP03, bunkerP04, bunkerP05, bunkerP06, bunkerP07, bunkerP08, bunkerP09, bunkerP10, bunkerP11, bunkerP12, bunkerP13, jungleP01];

@@ -87,3 +87,11 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 - 2026-11-29 [claude-sis] — bunker p11: 40 shots + storyboard + sound done (mixcheck: 0 flags, 8 library clips). Next: p12.
 - 2026-11-30 [claude-sis] — bunker p12: 45 shots + storyboard + sound done (mixcheck: 0 flags, 5 library clips, 0 credits). Next: p13.
 - 2026-11-30 [claude-sis] — bunker p13: 42 shots + storyboard + sound done (mixcheck: 0 flags, 5 library clips + music, 0 credits). ALL 13 PARTS READY for the owner to render on his PC.
+
+## NEW VIDEO: "jungle" (documentary-illustration look, NOT stick figures)
+- Voice: inbox/jungle.mp3, script: inbox/jungle.txt (only a 33 s hook so far; owner will send the rest). Slug jungle-p01.
+- Look: studio/src/engine/sets/jungle.tsx (Jungle, Leopard, Hippo, Gorilla, Monkey, Explorer, WorldMap, Caption, AnimalIcon, Cross).
+  Two tones: congo (warm) and other (cold teal). The other jungle is NOT named yet: show it only as "?" on the map.
+- Real footage: <Footage/> slots + inbox/jungle-p01-MUSE.md (owner gives it to Muse). See references/footage.md.
+- Status: jungle-p01 shots + storyboard done (15 shots), sound NOT done, waiting for owner to approve the look. [claude-zain]
+- Next action: after approval: sound for jungle-p01 (sfx.py, library clips only), then next parts when the script arrives.
