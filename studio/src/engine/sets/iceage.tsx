@@ -429,3 +429,42 @@ export const SpearPoint: React.FC<{ x: number; y: number; s?: number; rot?: numb
     {[-150, -85, -15, 55, 125, 195].map((yy, i) => <path key={i} d={`M ${-100 + (i === 0 ? 40 : 0)} ${yy} l 42 ${22} M ${100 - (i === 0 ? 40 : 0)} ${yy} l -42 ${22}`} stroke="#5E5248" strokeWidth={7} strokeLinecap="round" />)}
   </g>
 );
+
+const SIB: [number, number][] = [[140, 74], [160, 71], [180, 69], [190, 66], [188, 64.5], [179, 62], [163, 59], [158, 52], [150, 59], [140, 56], [130, 50], [120, 60], [120, 72]];
+const ALA: [number, number][] = [[192, 66], [197, 68.5], [204, 71.3], [220, 69.5], [235, 69], [240, 62], [228, 57], [220, 60], [208, 60], [198, 55], [202, 59], [195, 60], [194, 63.5]];
+const BRIDGE: [number, number][] = [[176, 70], [190, 72], [204, 71], [196, 66], [198, 58], [188, 56], [176, 61], [184, 65]];
+/** Longitude runs 120..240 here (Alaska = 360 - west longitude). */
+export const berPt = (lon: number, lat: number) => ({ x: 960 + (lon - 188) * 16, y: 560 - (lat - 64) * 30 });
+const bpoly = (p: [number, number][]) => 'M ' + p.map(([lo, la]) => { const q = berPt(lo, la); return `${q.x} ${q.y}`; }).join(' L ') + ' Z';
+
+/** Siberia and Alaska. `land` 0..1 shows Beringia, the land exposed by the low sea. */
+export const BeringMap: React.FC<{ t: number; land?: number; children?: React.ReactNode }> = ({ t, land = 1, children }) => (
+  <g>
+    <rect x={-1000} y={-600} width={3900} height={2300} fill="#123A58" />
+    {Array.from({ length: 30 }).map((_, i) => <path key={i} d={`M ${rnd(95, i) * 1920 + Math.sin(t / 20 + i) * 10} ${rnd(96, i) * 1080} q 20 -12 40 0 t 40 0`} stroke="#2B6B8E" strokeWidth={6} fill="none" strokeLinecap="round" />)}
+    <path d={bpoly(BRIDGE)} fill="#C9B070" stroke="#FFE27A" strokeWidth={7} strokeDasharray="24 16" opacity={land} strokeLinejoin="round" />
+    <path d={bpoly(SIB)} fill="#A58E5C" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+    <path d={bpoly(ALA)} fill="#A58E5C" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+    {children}
+  </g>
+);
+
+/** A stylised DNA double helix, centred at (x, y), running horizontally. */
+export const Helix: React.FC<{ x: number; y: number; w?: number; a?: number; t: number }> = ({ x, y, w = 1200, a = 120, t }) => {
+  const N = 26;
+  return (
+    <g transform={`translate(${x - w / 2} ${y})`}>
+      {Array.from({ length: N }).map((_, i) => {
+        const px = (i / (N - 1)) * w, ph = i * 0.55 + t / 11;
+        const y1 = Math.sin(ph) * a, y2 = -y1;
+        return (
+          <g key={i}>
+            <path d={`M ${px} ${y1} L ${px} ${y2}`} stroke="#F6EFE3" strokeWidth={8} opacity={0.6} />
+            <circle cx={px} cy={y1} r={20 + Math.cos(ph) * 6} fill="#8DF5E4" stroke={INK} strokeWidth={6} />
+            <circle cx={px} cy={y2} r={20 - Math.cos(ph) * 6} fill="#FFB347" stroke={INK} strokeWidth={6} />
+          </g>
+        );
+      })}
+    </g>
+  );
+};

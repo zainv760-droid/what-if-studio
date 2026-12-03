@@ -13,5 +13,375 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "set": "iceage",
+   "note": "whenever it happened"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "set": "iceage",
+   "note": "someone first"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "set": "iceage",
+   "note": "walk into a continent"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "set": "iceage",
+   "note": "never seen"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "set": "iceage",
+   "note": "test 1"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "set": "iceage",
+   "note": "the road in"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "set": "iceage",
+   "note": "band in the dark"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "set": "iceage",
+   "note": "most dangerous"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "set": "iceage",
+   "note": "the story"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "set": "iceage",
+   "note": "map: Asia"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "iceage",
+   "note": "east to Beringia"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "set": "iceage",
+   "note": "zoom: Beringia"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "iceage",
+   "note": "Siberia and Alaska"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "iceage",
+   "note": "low sea, dry land"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "iceage",
+   "note": "DNA"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "iceage",
+   "note": "ancestors"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "iceage",
+   "note": "thousands of years"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "iceage",
+   "note": "cut off"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "iceage",
+   "note": "moving south"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "iceage",
+   "note": "Beringian standstill"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "set": "iceage",
+   "note": "standstill on map"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "iceage",
+   "note": "still debated"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "iceage",
+   "note": "small tough group"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "set": "iceage",
+   "note": "top of the world"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.5"
+  },
+  {
+   "shot": "S3",
+   "at": "s:3.2"
+  },
+  {
+   "shot": "S4",
+   "at": "s:6.1"
+  },
+  {
+   "shot": "S5",
+   "at": "s:7.55"
+  },
+  {
+   "shot": "S6",
+   "at": "s:10.25"
+  },
+  {
+   "shot": "S7",
+   "at": "s:11.8"
+  },
+  {
+   "shot": "S22",
+   "at": "s:13.95"
+  },
+  {
+   "shot": "S8",
+   "at": "s:16.1"
+  },
+  {
+   "shot": "S9",
+   "at": "s:18.7"
+  },
+  {
+   "shot": "S10",
+   "at": "s:20.0"
+  },
+  {
+   "shot": "S23",
+   "at": "s:22.1"
+  },
+  {
+   "shot": "S11",
+   "at": "s:24.25"
+  },
+  {
+   "shot": "S12",
+   "at": "s:27.85"
+  },
+  {
+   "shot": "S13",
+   "at": "s:30.9"
+  },
+  {
+   "shot": "S14",
+   "at": "s:33.85"
+  },
+  {
+   "shot": "S15",
+   "at": "s:37.0"
+  },
+  {
+   "shot": "S16",
+   "at": "s:38.85"
+  },
+  {
+   "shot": "S17",
+   "at": "s:40.4"
+  },
+  {
+   "shot": "S18",
+   "at": "s:41.9"
+  },
+  {
+   "shot": "S24",
+   "at": "s:43.85"
+  },
+  {
+   "shot": "S19",
+   "at": "s:46.0"
+  },
+  {
+   "shot": "S20",
+   "at": "s:47.15"
+  },
+  {
+   "shot": "S21",
+   "at": "s:50.15"
+  }
+ ],
+ "cast": [],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "dread_drone": [
+    "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+    2.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "s:0.0",
+    "roof_wind",
+    0.03
+   ],
+   [
+    "s:3.4",
+    "step",
+    0.025
+   ],
+   [
+    "s:7.2",
+    "drone_hit",
+    0.017
+   ],
+   [
+    "s:10.25",
+    "select_draw",
+    0.025
+   ],
+   [
+    "s:11.8",
+    "dread_drone",
+    0.025
+   ],
+   [
+    "s:18.7",
+    "scan_beep",
+    0.025
+   ],
+   [
+    "s:20.2",
+    "select_draw",
+    0.025
+   ],
+   [
+    "s:23.9",
+    "pop",
+    0.025
+   ],
+   [
+    "s:27.85",
+    "roof_wind",
+    0.025
+   ],
+   [
+    "s:30.9",
+    "scan_beep",
+    0.025
+   ],
+   [
+    "s:37.0",
+    "roof_wind",
+    0.02
+   ],
+   [
+    "s:39.0",
+    "select_draw",
+    0.02
+   ],
+   [
+    "s:43.2",
+    "point_chime",
+    0.02
+   ],
+   [
+    "s:46.0",
+    "drone_hit",
+    0.015
+   ],
+   [
+    "s:50.15",
+    "roof_wind",
+    0.03
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -13.5,
+   "music_lu": -15
+  },
+  "music": {
+   "clip": "music"
+  }
+ }
 }

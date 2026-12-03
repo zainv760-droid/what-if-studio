@@ -1,0 +1,427 @@
+{
+ "slug": "iceage-p04",
+ "title": "",
+ "fps": 30,
+ "total": 1577,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 45,
+   "t0": 0,
+   "t1": 45,
+   "line": "But whenever it happened,"
+  },
+  {
+   "shot": "S2",
+   "a": 45,
+   "b": 96,
+   "t0": 0,
+   "t1": 51,
+   "line": "someone had to be first."
+  },
+  {
+   "shot": "S3",
+   "a": 96,
+   "b": 183,
+   "t0": 0,
+   "t1": 87,
+   "line": "Someone had to walk into a continent that no"
+  },
+  {
+   "shot": "S4",
+   "a": 183,
+   "b": 226,
+   "t0": 0,
+   "t1": 43,
+   "line": "human had ever seen."
+  },
+  {
+   "shot": "S5",
+   "a": 226,
+   "b": 308,
+   "t0": 0,
+   "t1": 82,
+   "line": "And just getting here was the first test."
+  },
+  {
+   "shot": "S6",
+   "a": 308,
+   "b": 354,
+   "t0": 0,
+   "t1": 46,
+   "line": "Let's start with the road in,"
+  },
+  {
+   "shot": "S7",
+   "a": 354,
+   "b": 418,
+   "t0": 0,
+   "t1": 64,
+   "line": "because for the first people, it may have"
+  },
+  {
+   "shot": "S22",
+   "a": 418,
+   "b": 483,
+   "t0": 0,
+   "t1": 65,
+   "line": "been the most dangerous part of all."
+  },
+  {
+   "shot": "S8",
+   "a": 483,
+   "b": 561,
+   "t0": 0,
+   "t1": 78,
+   "line": "The story, as scientists understand it,"
+  },
+  {
+   "shot": "S9",
+   "a": 561,
+   "b": 600,
+   "t0": 0,
+   "t1": 39,
+   "line": "begins in Asia."
+  },
+  {
+   "shot": "S10",
+   "a": 600,
+   "b": 663,
+   "t0": 0,
+   "t1": 63,
+   "line": "Groups of people moved east into"
+  },
+  {
+   "shot": "S23",
+   "a": 663,
+   "b": 728,
+   "t0": 0,
+   "t1": 65,
+   "line": "a region called Beringia."
+  },
+  {
+   "shot": "S11",
+   "a": 728,
+   "b": 836,
+   "t0": 0,
+   "t1": 108,
+   "line": "That's the land that once connected Siberia and Alaska,"
+  },
+  {
+   "shot": "S12",
+   "a": 836,
+   "b": 927,
+   "t0": 0,
+   "t1": 91,
+   "line": "back when the sea was low enough to leave it exposed."
+  },
+  {
+   "shot": "S13",
+   "a": 927,
+   "b": 1016,
+   "t0": 0,
+   "t1": 89,
+   "line": "And genetic studies suggest something interesting here."
+  },
+  {
+   "shot": "S14",
+   "a": 1016,
+   "b": 1110,
+   "t0": 0,
+   "t1": 94,
+   "line": "The ancestors of Native Americans may have spent thousands"
+  },
+  {
+   "shot": "S15",
+   "a": 1110,
+   "b": 1166,
+   "t0": 0,
+   "t1": 56,
+   "line": "of years living in that region,"
+  },
+  {
+   "shot": "S16",
+   "a": 1166,
+   "b": 1212,
+   "t0": 0,
+   "t1": 46,
+   "line": "cut off from everyone else,"
+  },
+  {
+   "shot": "S17",
+   "a": 1212,
+   "b": 1257,
+   "t0": 0,
+   "t1": 45,
+   "line": "before moving south."
+  },
+  {
+   "shot": "S18",
+   "a": 1257,
+   "b": 1316,
+   "t0": 0,
+   "t1": 59,
+   "line": "Scientists call this idea the"
+  },
+  {
+   "shot": "S24",
+   "a": 1316,
+   "b": 1380,
+   "t0": 0,
+   "t1": 64,
+   "line": "Beringian standstill."
+  },
+  {
+   "shot": "S19",
+   "a": 1380,
+   "b": 1414,
+   "t0": 0,
+   "t1": 34,
+   "line": "It's still debated,"
+  },
+  {
+   "shot": "S20",
+   "a": 1414,
+   "b": 1504,
+   "t0": 0,
+   "t1": 90,
+   "line": "but it paints a picture of a small, tough group,"
+  },
+  {
+   "shot": "S21",
+   "a": 1504,
+   "b": 1577,
+   "t0": 0,
+   "t1": 73,
+   "line": "waiting out the ice age at the top of the world."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 22,
+   "len": 45,
+   "first": 0,
+   "line": "But whenever it happened,",
+   "note": "whenever it happened"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "key": 25,
+   "len": 51,
+   "first": 45,
+   "line": "someone had to be first.",
+   "note": "someone first"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 43,
+   "len": 87,
+   "first": 96,
+   "line": "Someone had to walk into a continent that no",
+   "note": "walk into a continent"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 21,
+   "len": 43,
+   "first": 183,
+   "line": "human had ever seen.",
+   "note": "never seen"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 41,
+   "len": 82,
+   "first": 226,
+   "line": "And just getting here was the first test.",
+   "note": "test 1"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "key": 23,
+   "len": 46,
+   "first": 308,
+   "line": "Let's start with the road in,",
+   "note": "the road in"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "key": 32,
+   "len": 64,
+   "first": 354,
+   "line": "because for the first people, it may have",
+   "note": "band in the dark"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 32,
+   "len": 65,
+   "first": 418,
+   "line": "been the most dangerous part of all.",
+   "note": "most dangerous"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 39,
+   "len": 78,
+   "first": 483,
+   "line": "The story, as scientists understand it,",
+   "note": "the story"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "key": 19,
+   "len": 39,
+   "first": 561,
+   "line": "begins in Asia.",
+   "note": "map: Asia"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 31,
+   "len": 63,
+   "first": 600,
+   "line": "Groups of people moved east into",
+   "note": "east to Beringia"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 32,
+   "len": 65,
+   "first": 663,
+   "line": "a region called Beringia.",
+   "note": "zoom: Beringia"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 54,
+   "len": 108,
+   "first": 728,
+   "line": "That's the land that once connected Siberia and Alaska,",
+   "note": "Siberia and Alaska"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 45,
+   "len": 91,
+   "first": 836,
+   "line": "back when the sea was low enough to leave it exposed.",
+   "note": "low sea, dry land"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 44,
+   "len": 89,
+   "first": 927,
+   "line": "And genetic studies suggest something interesting here.",
+   "note": "DNA"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 47,
+   "len": 94,
+   "first": 1016,
+   "line": "The ancestors of Native Americans may have spent thousands",
+   "note": "ancestors"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 28,
+   "len": 56,
+   "first": 1110,
+   "line": "of years living in that region,",
+   "note": "thousands of years"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 23,
+   "len": 46,
+   "first": 1166,
+   "line": "cut off from everyone else,",
+   "note": "cut off"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 22,
+   "len": 45,
+   "first": 1212,
+   "line": "before moving south.",
+   "note": "moving south"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 29,
+   "len": 59,
+   "first": 1257,
+   "line": "Scientists call this idea the",
+   "note": "Beringian standstill"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 32,
+   "len": 64,
+   "first": 1316,
+   "line": "Beringian standstill.",
+   "note": "standstill on map"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 17,
+   "len": 34,
+   "first": 1380,
+   "line": "It's still debated,",
+   "note": "still debated"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 45,
+   "len": 90,
+   "first": 1414,
+   "line": "but it paints a picture of a small, tough group,",
+   "note": "small tough group"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 36,
+   "len": 73,
+   "first": 1504,
+   "line": "waiting out the ice age at the top of the world.",
+   "note": "top of the world"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.2839,
+  "musicVol": 0.2033,
+  "voice": "iceage-p04/voice.wav",
+  "sfx": "iceage-p04/sfx.wav",
+  "music": "iceage-p04/music.wav"
+ }
+}
