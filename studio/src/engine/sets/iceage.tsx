@@ -1,0 +1,314 @@
+import React from 'react';
+import { rnd, clamp } from '../anim';
+import { FONT } from '../fonts';
+
+// DOCUMENTARY-ILLUSTRATION look for the "iceage" video (same family as sets/jungle.tsx): flat shapes with dark
+// outlines, a mile-high ice wall, tan steppe grass, spruce, drifting snow, wind streaks, warm fire. No faces needed in
+// wide shots. Everything is a pure function of t (frames). Captions and Cross come from sets/jungle.tsx.
+
+export type IceTone = 'day' | 'dusk' | 'night' | 'storm';
+export const IT = {
+  day: { skyTop: '#3E78B0', skyBot: '#CFE8F4', ice: '#CDEBF7', ice2: '#8FC3E0', ice3: '#5A93BC', ground: '#B59A62', ground2: '#97804E', grass: '#D9BE7C', spruce: '#2C5247', light: '#FFF4D0', ink: '#0F1A26', mist: '#E8F6FF' },
+  dusk: { skyTop: '#2C2F5E', skyBot: '#F0A877', ice: '#E8C9CE', ice2: '#A58DB0', ice3: '#655F8C', ground: '#8A6A4C', ground2: '#6C5240', grass: '#C89A62', spruce: '#233A3C', light: '#FFD08A', ink: '#120F20', mist: '#F6C9B0' },
+  night: { skyTop: '#050B1C', skyBot: '#1E3B63', ice: '#6C93BC', ice2: '#41648F', ice3: '#28446A', ground: '#27324A', ground2: '#1B2438', grass: '#475672', spruce: '#0E2028', light: '#A8D0FF', ink: '#040813', mist: '#5E82AE' },
+  storm: { skyTop: '#47586B', skyBot: '#B4C4D0', ice: '#C3D8E4', ice2: '#8BA8BC', ice3: '#617C94', ground: '#8B8168', ground2: '#6E6654', grass: '#B0A47E', spruce: '#2A433F', light: '#E4EEF4', ink: '#111A22', mist: '#DCE8F0' },
+} as const;
+const INK = '#0A0812';
+
+/** Falling / blown snow. wind > 0 blows it to the left. */
+export const Snow: React.FC<{ t: number; n?: number; wind?: number; o?: number; seed?: number }> = ({ t, n = 90, wind = 1, o = 0.85, seed = 31 }) => (
+  <g>
+    {Array.from({ length: n }).map((_, i) => {
+      const r = 2 + rnd(seed, i) * 5;
+      const sp = 1.5 + rnd(seed + 1, i) * 3;
+      const x = (((rnd(seed + 2, i) * 2400 - t * wind * sp * 4) % 2400) + 2400) % 2400 - 240;
+      const y = (((rnd(seed + 3, i) * 1200 + t * sp * 1.6 + Math.sin(t / 11 + i) * 14) % 1200) + 1200) % 1200 - 60;
+      return <circle key={i} cx={x} cy={y} r={r} fill="#FFFFFF" opacity={o * (0.45 + rnd(seed + 4, i) * 0.55)} />;
+    })}
+  </g>
+);
+
+/** Long white wind streaks racing right to left. */
+export const Wind: React.FC<{ t: number; a?: number; y0?: number; y1?: number }> = ({ t, a = 1, y0 = 200, y1 = 960 }) => (
+  <g>
+    {Array.from({ length: 14 }).map((_, i) => {
+      const x = (((rnd(41, i) * 2800 - t * (34 + rnd(42, i) * 30)) % 2800) + 2800) % 2800 - 500;
+      const y = y0 + rnd(43, i) * (y1 - y0);
+      const l = 180 + rnd(44, i) * 320;
+      return <path key={i} d={`M ${x} ${y} q ${l * 0.3} -18 ${l * 0.6} 0 t ${l * 0.4} -6`} stroke="#FFFFFF" strokeWidth={4 + rnd(45, i) * 5} fill="none" strokeLinecap="round" opacity={a * (0.22 + rnd(46, i) * 0.3)} />;
+    })}
+  </g>
+);
+
+export const Spruce: React.FC<{ x: number; y: number; s?: number; fill?: string; ink?: string; t?: number }> = ({ x, y, s = 1, fill = '#2C5247', ink = INK, t = 0 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s}) skewX(${Math.sin(t / 13 + x) * 1.4})`}>
+    <rect x={-14} y={-40} width={28} height={46} fill="#4A3526" stroke={ink} strokeWidth={6} />
+    <path d="M 0 -330 L 52 -232 L 28 -236 L 84 -142 L 52 -148 L 112 -36 L -112 -36 L -52 -148 L -84 -142 L -28 -236 L -52 -232 Z" fill={fill} stroke={ink} strokeWidth={7} strokeLinejoin="round" />
+    <path d="M 0 -330 L 34 -266 L 0 -276 L -34 -266 Z" fill="#EAF6FF" />
+  </g>
+);
+
+/** The ice wall: a cliff whose top is at `top` and foot at y = base. */
+export const IceWall: React.FC<{ tone?: IceTone; base?: number; top?: number; x0?: number; x1?: number }> = ({ tone = 'day', base = 760, top = 300, x0 = -400, x1 = 2320 }) => {
+  const C = IT[tone];
+  const n = Math.ceil((x1 - x0) / 150);
+  const pts = Array.from({ length: n + 1 }).map((_, i) => [x0 + ((x1 - x0) * i) / n, top + (rnd(51, i) - 0.5) * 90]);
+  const edge = pts.map(([x, y]) => `L ${x} ${y}`).join(' ');
+  return (
+    <g>
+      <path d={`M ${x0} ${base} ${edge} L ${x1} ${base} Z`} fill={C.ice2} stroke={C.ink} strokeWidth={7} strokeLinejoin="round" />
+      {pts.slice(0, -1).map(([x, y], i) => {
+        const w = (x1 - x0) / n;
+        return (
+          <g key={i}>
+            <path d={`M ${x} ${y} L ${x + w * 0.55} ${(y + pts[i + 1][1]) / 2} L ${x + w * (0.35 + rnd(52, i) * 0.3)} ${base} L ${x + w * 0.05} ${base} Z`} fill={C.ice} opacity={0.9} />
+            <path d={`M ${x + w * 0.72} ${y + 70 + rnd(53, i) * 80} l ${-18 + rnd(54, i) * 36} ${110 + rnd(55, i) * 120} l 14 ${60}`} stroke={C.ice3} strokeWidth={9} fill="none" strokeLinecap="round" />
+          </g>
+        );
+      })}
+      <path d={`M ${pts[0][0]} ${pts[0][1]} ${edge}`} stroke="#FFFFFF" strokeWidth={20} fill="none" strokeLinejoin="round" />
+    </g>
+  );
+};
+
+/** The ice-age land. World is 1920x1080 plus margins; `children` sit on the ground, in front of the far spruce. */
+export const IceScene: React.FC<{ t: number; id: string; tone?: IceTone; wall?: boolean; wallTop?: number; trees?: boolean; snow?: number; wind?: number; grass?: boolean; dim?: number; children?: React.ReactNode }> = ({ t, id, tone = 'day', wall = true, wallTop = 330, trees = true, snow = 0.6, wind = 0, grass = true, dim = 0, children }) => {
+  const C = IT[tone];
+  return (
+    <g>
+      <defs>
+        <linearGradient id={`${id}sky`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={C.skyTop} /><stop offset="0.75" stopColor={C.skyBot} /></linearGradient>
+        <linearGradient id={`${id}sh`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={C.light} stopOpacity={0.6} /><stop offset="1" stopColor={C.light} stopOpacity={0} /></linearGradient>
+        <radialGradient id={`${id}mi`}><stop offset="0" stopColor={C.mist} stopOpacity={0.9} /><stop offset="1" stopColor={C.mist} stopOpacity={0} /></radialGradient>
+      </defs>
+      <rect x={-400} y={-400} width={2720} height={1880} fill={`url(#${id}sky)`} />
+      {tone === 'night' ? Array.from({ length: 70 }).map((_, i) => <circle key={i} cx={rnd(61, i) * 1920} cy={rnd(62, i) * 520} r={1.5 + rnd(63, i) * 2.5} fill="#fff" opacity={0.4 + 0.5 * Math.abs(Math.sin(t / 22 + i))} />) : null}
+      {Array.from({ length: 5 }).map((_, i) => {
+        const x0 = 100 + i * 400 + rnd(64, i) * 90;
+        return <path key={i} d={`M ${x0} -60 L ${x0 + 120} -60 L ${x0 + 430} 900 L ${x0 + 160} 900 Z`} fill={`url(#${id}sh)`} opacity={0.35 + 0.15 * Math.sin(t / 50 + i * 2)} style={{ mixBlendMode: 'screen' }} />;
+      })}
+      {wall ? <IceWall tone={tone} base={780} top={wallTop} /> : (
+        <path d="M -400 780 L -400 640 L -120 520 L 180 650 L 460 480 L 800 660 L 1120 540 L 1400 665 L 1720 500 L 2050 640 L 2320 560 L 2320 780 Z" fill={C.ice3} stroke={C.ink} strokeWidth={7} strokeLinejoin="round" />
+      )}
+      <ellipse cx={500 + Math.sin(t / 70) * 80} cy={760} rx={760} ry={80} fill={`url(#${id}mi)`} opacity={0.55} />
+      <ellipse cx={1500 - Math.sin(t / 60) * 80} cy={790} rx={700} ry={70} fill={`url(#${id}mi)`} opacity={0.5} />
+      <path d="M -400 1500 L -400 790 Q 300 755 760 782 T 1500 770 T 2320 790 L 2320 1500 Z" fill={C.ground} stroke={C.ink} strokeWidth={7} />
+      <path d="M -400 1500 L -400 960 Q 400 905 1000 950 T 2320 930 L 2320 1500 Z" fill={C.ground2} />
+      {trees ? [[40, 810, 0.55], [150, 830, 0.75], [330, 800, 0.42], [1620, 805, 0.5], [1780, 835, 0.8], [1900, 810, 0.6]].map(([x, y, s], i) => <Spruce key={i} x={x} y={y} s={s} fill={C.spruce} ink={C.ink} t={t} />) : null}
+      {children}
+      {grass ? Array.from({ length: 60 }).map((_, i) => {
+        const x = -250 + i * 40 + rnd(65, i) * 40;
+        const y = 950 + rnd(66, i) * 190;
+        const h = 50 + rnd(67, i) * 60;
+        const b = -wind * (34 + 16 * Math.sin(t / 5 + i * 0.7)) + Math.sin(t / 17 + i) * 7;
+        return <path key={i} d={`M ${x - 12} ${y} Q ${x - 14} ${y - h * 0.6} ${x - 26 + b} ${y - h} M ${x} ${y} Q ${x} ${y - h * 0.7} ${x + 4 + b} ${y - h * 1.18} M ${x + 12} ${y} Q ${x + 16} ${y - h * 0.5} ${x + 32 + b} ${y - h * 0.85}`} stroke={C.grass} strokeWidth={7} fill="none" strokeLinecap="round" />;
+      }) : null}
+      {wind > 0 ? <Wind t={t} a={wind} /> : null}
+      {snow > 0 ? <Snow t={t} n={Math.round(90 * Math.min(2, snow))} wind={0.4 + wind} o={Math.min(1, snow + 0.2)} /> : null}
+      {dim > 0 ? <rect x={-400} y={-400} width={2720} height={1880} fill="#03060F" opacity={dim} /> : null}
+    </g>
+  );
+};
+
+// ---------------------------------------------------------------- animals (side view, facing right; origin = feet, middle)
+
+const Leg: React.FC<{ x: number; y: number; a: number; len: number; w: number; fill: string }> = ({ x, y, a, len, w, fill }) => (
+  <g transform={`translate(${x} ${y}) rotate(${a})`}>
+    <path d={`M 0 0 L 0 ${len}`} stroke={INK} strokeWidth={w + 14} strokeLinecap="round" />
+    <path d={`M 0 0 L 0 ${len}`} stroke={fill} strokeWidth={w} strokeLinecap="round" />
+  </g>
+);
+
+export const Mammoth: React.FC<{ x: number; y: number; s?: number; t?: number; walk?: number; flip?: boolean; sil?: string }> = ({ x, y, s = 1, t = 0, walk = 0, flip, sil }) => {
+  const f = sil ?? '#7A4A2E', d = sil ?? '#5E3722', iv = sil ?? '#F4EAD2';
+  const a = Math.sin(t / 8) * 13 * walk;
+  const tr = Math.sin(t / 16) * 10;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
+      <Leg x={-150} y={-190} a={-a} len={165} w={82} fill={d} /><Leg x={110} y={-190} a={a} len={165} w={82} fill={d} />
+      <path d="M -270 -250 C -300 -420 -140 -440 -40 -420 C 0 -520 200 -520 240 -400 C 300 -330 290 -220 230 -180 C 100 -120 -150 -120 -230 -150 C -265 -175 -270 -210 -270 -250 Z" fill={f} stroke={INK} strokeWidth={9} />
+      {!sil ? Array.from({ length: 12 }).map((_, i) => <path key={i} d={`M ${-235 + i * 40} ${-150 + (i % 2) * 8} q 6 34 -8 ${52 + (i % 3) * 12}`} stroke={d} strokeWidth={12} fill="none" strokeLinecap="round" />) : null}
+      <path d="M -265 -300 q -50 30 -40 110" stroke={INK} strokeWidth={26} fill="none" strokeLinecap="round" /><path d="M -265 -300 q -50 30 -40 110" stroke={d} strokeWidth={13} fill="none" strokeLinecap="round" />
+      <Leg x={-200} y={-185} a={a} len={160} w={86} fill={f} /><Leg x={60} y={-185} a={-a} len={160} w={86} fill={f} />
+      <path d="M 190 -420 C 240 -500 380 -470 380 -360 C 380 -280 330 -240 270 -250 C 200 -260 170 -350 190 -420 Z" fill={f} stroke={INK} strokeWidth={9} />
+      <path d={`M 340 -330 C 420 -250 390 -140 ${400 + tr} -70 C ${405 + tr} -34 ${450 + tr} -30 ${462 + tr} -62`} stroke={INK} strokeWidth={76} fill="none" strokeLinecap="round" />
+      <path d={`M 340 -330 C 420 -250 390 -140 ${400 + tr} -70 C ${405 + tr} -34 ${450 + tr} -30 ${462 + tr} -62`} stroke={f} strokeWidth={58} fill="none" strokeLinecap="round" />
+      <path d="M 300 -265 C 320 -90 480 -70 560 -160 C 600 -205 590 -270 545 -285" stroke={INK} strokeWidth={46} fill="none" strokeLinecap="round" />
+      <path d="M 300 -265 C 320 -90 480 -70 560 -160 C 600 -205 590 -270 545 -285" stroke={iv} strokeWidth={30} fill="none" strokeLinecap="round" />
+      <path d="M 225 -400 C 170 -390 160 -290 215 -265 C 250 -290 260 -360 225 -400 Z" fill={d} stroke={INK} strokeWidth={7} />
+      {!sil ? <circle cx={312} cy={-375} r={11} fill={INK} /> : null}
+    </g>
+  );
+};
+
+/** Ice-age lion: big, no heavy mane. */
+export const IceLion: React.FC<{ x: number; y: number; s?: number; t?: number; walk?: number; flip?: boolean; sil?: string; color?: string }> = ({ x, y, s = 1, t = 0, walk = 0, flip, sil, color = '#C99A5C' }) => {
+  const f = sil ?? color;
+  const a = Math.sin(t / 7) * 16 * walk;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
+      <path d={`M -200 -210 C -300 -230 -330 -130 ${-370 + Math.sin(t / 18) * 14} -100`} stroke={INK} strokeWidth={40} fill="none" strokeLinecap="round" />
+      <path d={`M -200 -210 C -300 -230 -330 -130 ${-370 + Math.sin(t / 18) * 14} -100`} stroke={f} strokeWidth={26} fill="none" strokeLinecap="round" />
+      <Leg x={-130} y={-170} a={-a} len={150} w={44} fill={f} /><Leg x={130} y={-180} a={a} len={158} w={44} fill={f} />
+      <path d="M -220 -200 C -225 -290 -90 -280 20 -262 C 100 -320 210 -300 225 -230 C 235 -150 130 -130 30 -140 C -80 -120 -215 -125 -220 -200 Z" fill={f} stroke={INK} strokeWidth={9} />
+      <Leg x={-180} y={-165} a={a} len={145} w={48} fill={f} /><Leg x={170} y={-175} a={-a} len={154} w={48} fill={f} />
+      <path d="M 150 -270 C 190 -380 330 -390 350 -300 L 400 -270 C 415 -235 385 -200 340 -198 C 270 -170 180 -190 150 -270 Z" fill={f} stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+      <circle cx={218} cy={-358} r={27} fill={f} stroke={INK} strokeWidth={8} />
+      {!sil ? (
+        <g>
+          <path d="M 330 -262 C 360 -282 405 -270 398 -238 C 390 -208 345 -205 322 -228 Z" fill="#EBD3A8" stroke={INK} strokeWidth={6} />
+          <ellipse cx={398} cy={-258} rx={14} ry={10} fill={INK} />
+          <circle cx={305} cy={-305} r={11} fill="#FFE27A" stroke={INK} strokeWidth={4} /><ellipse cx={307} cy={-305} rx={3} ry={8} fill={INK} />
+          <path d="M 346 -214 l 8 22 l 9 -20" fill="#F6EFE3" stroke={INK} strokeWidth={4} />
+        </g>
+      ) : null}
+    </g>
+  );
+};
+
+/** Short-faced bear standing upright, front view. Origin = feet. About 620 units tall. */
+export const BearUp: React.FC<{ x: number; y: number; s?: number; t?: number; sil?: string }> = ({ x, y, s = 1, t = 0, sil }) => {
+  const f = sil ?? '#5A3A28', d = sil ?? '#46291B';
+  const br = Math.sin(t / 15) * 5;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      <Leg x={-70} y={-200} a={5} len={180} w={92} fill={d} /><Leg x={70} y={-200} a={-5} len={180} w={92} fill={d} />
+      <path d={`M -130 -190 C -190 -330 -140 -${480 + br} 0 -${480 + br} C 140 -${480 + br} 190 -330 130 -190 C 90 -130 -90 -130 -130 -190 Z`} fill={f} stroke={INK} strokeWidth={9} />
+      <path d="M -125 -420 C -230 -380 -235 -290 -205 -230" stroke={INK} strokeWidth={82} fill="none" strokeLinecap="round" /><path d="M -125 -420 C -230 -380 -235 -290 -205 -230" stroke={f} strokeWidth={66} fill="none" strokeLinecap="round" />
+      <path d="M 125 -420 C 230 -380 235 -290 205 -230" stroke={INK} strokeWidth={82} fill="none" strokeLinecap="round" /><path d="M 125 -420 C 230 -380 235 -290 205 -230" stroke={f} strokeWidth={66} fill="none" strokeLinecap="round" />
+      {!sil ? [-205, 205].map((px) => <path key={px} d={`M ${px - 22} -196 l -4 26 M ${px} -190 l 0 28 M ${px + 22} -196 l 4 26`} stroke="#F4EAD2" strokeWidth={9} strokeLinecap="round" />) : null}
+      <circle cx={-70} cy={-590 - br} r={32} fill={f} stroke={INK} strokeWidth={8} /><circle cx={70} cy={-590 - br} r={32} fill={f} stroke={INK} strokeWidth={8} />
+      <ellipse cx={0} cy={-530 - br} rx={94} ry={82} fill={f} stroke={INK} strokeWidth={9} />
+      {!sil ? (
+        <g transform={`translate(0 ${-br})`}>
+          <ellipse cx={0} cy={-505} rx={55} ry={44} fill="#9A7050" stroke={INK} strokeWidth={6} />
+          <ellipse cx={0} cy={-527} rx={19} ry={13} fill={INK} />
+          <path d="M -26 -490 Q 0 -470 26 -490" stroke={INK} strokeWidth={7} fill="none" strokeLinecap="round" />
+          <circle cx={-38} cy={-562} r={9} fill={INK} /><circle cx={38} cy={-562} r={9} fill={INK} />
+        </g>
+      ) : null}
+    </g>
+  );
+};
+
+// ---------------------------------------------------------------- people
+
+/** A person in a fur coat with a fur-trimmed hood. Origin = feet, about 400 units tall. */
+export const FurPerson: React.FC<{ x: number; y: number; s?: number; t?: number; walk?: number; spear?: boolean; flip?: boolean; coat?: string; scared?: number; sil?: string }> = ({ x, y, s = 1, t = 0, walk = 0, spear, flip, coat = '#8A5E3C', scared = 0, sil }) => {
+  const a = Math.sin(t / 6) * 20 * walk;
+  const c = sil ?? coat, fur = sil ?? '#D8C6A6', leg = sil ?? '#5A4030', skin = sil ?? '#C98E68';
+  return (
+    <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s}) rotate(${Math.sin(t / 19 + x) * 1.2})`}>
+      <ellipse cx={0} cy={4} rx={95} ry={15} fill="#000" opacity={0.28} />
+      <Leg x={-26} y={-150} a={a} len={140} w={36} fill={leg} /><Leg x={26} y={-150} a={-a} len={140} w={36} fill={leg} />
+      <path d="M -58 -300 C -92 -220 -96 -150 -92 -120 L 92 -120 C 96 -150 92 -220 58 -300 C 30 -318 -30 -318 -58 -300 Z" fill={c} stroke={INK} strokeWidth={8} />
+      <path d="M -92 -128 q 23 22 46 0 q 23 22 46 0 q 23 22 46 0 q 23 22 46 0" stroke={fur} strokeWidth={15} fill="none" strokeLinecap="round" />
+      <path d="M -52 -285 C -90 -240 -96 -200 -90 -170" stroke={INK} strokeWidth={40} fill="none" strokeLinecap="round" /><path d="M -52 -285 C -90 -240 -96 -200 -90 -170" stroke={c} strokeWidth={27} fill="none" strokeLinecap="round" />
+      {spear ? (
+        <g>
+          <path d="M 108 30 L 108 -470" stroke={INK} strokeWidth={18} strokeLinecap="round" /><path d="M 108 30 L 108 -470" stroke={sil ?? '#B08450'} strokeWidth={9} strokeLinecap="round" />
+          <path d="M 108 -535 L 132 -475 L 108 -462 L 84 -475 Z" fill={sil ?? '#B9C2CC'} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        </g>
+      ) : null}
+      <path d={spear ? 'M 52 -285 C 100 -270 112 -240 106 -222' : 'M 52 -285 C 90 -240 96 -200 90 -170'} stroke={INK} strokeWidth={40} fill="none" strokeLinecap="round" />
+      <path d={spear ? 'M 52 -285 C 100 -270 112 -240 106 -222' : 'M 52 -285 C 90 -240 96 -200 90 -170'} stroke={c} strokeWidth={27} fill="none" strokeLinecap="round" />
+      <circle cx={0} cy={-352} r={68} fill={c} stroke={INK} strokeWidth={8} />
+      <circle cx={0} cy={-346} r={47} fill={fur} stroke={INK} strokeWidth={6} />
+      <circle cx={0} cy={-343} r={31} fill={skin} />
+      {!sil ? (
+        <g>
+          <circle cx={-12} cy={-348} r={5 + scared * 4} fill={INK} /><circle cx={12} cy={-348} r={5 + scared * 4} fill={INK} />
+          <ellipse cx={0} cy={-328} rx={7} ry={2.5 + scared * 7} fill={INK} />
+        </g>
+      ) : null}
+    </g>
+  );
+};
+
+/** Campfire with flames and a warm glow. Origin = ground under the fire. */
+export const Campfire: React.FC<{ x: number; y: number; s?: number; t: number; id: string }> = ({ x, y, s = 1, t, id }) => {
+  const fl = (i: number) => 1 + 0.14 * Math.sin(t / 3 + i * 2) + 0.09 * Math.sin(t / 1.7 + i);
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      <defs><radialGradient id={`${id}fg`}><stop offset="0" stopColor="#FFB347" stopOpacity={0.85} /><stop offset="1" stopColor="#FF6A1F" stopOpacity={0} /></radialGradient></defs>
+      <ellipse cx={0} cy={-60} rx={420 * (0.96 + 0.04 * fl(0))} ry={280} fill={`url(#${id}fg)`} style={{ mixBlendMode: 'screen' }} />
+      <path d="M -100 6 L 90 -34 M 100 6 L -90 -34" stroke={INK} strokeWidth={36} strokeLinecap="round" /><path d="M -100 6 L 90 -34 M 100 6 L -90 -34" stroke="#6A4428" strokeWidth={22} strokeLinecap="round" />
+      {[['#FF5A1F', 1, 0], ['#FF9A2A', 0.72, 1], ['#FFE27A', 0.44, 2]].map(([c, k, i]) => (
+        <path key={i as number} transform={`scale(${k} ${(k as number) * fl(i as number)})`} d="M -75 -20 C -90 -90 -30 -100 -32 -175 C 0 -140 5 -125 8 -110 C 20 -140 40 -150 36 -190 C 90 -130 95 -70 70 -20 C 40 15 -45 15 -75 -20 Z" fill={c as string} stroke={i === 0 ? INK : 'none'} strokeWidth={7} strokeLinejoin="round" />
+      ))}
+      {Array.from({ length: 8 }).map((_, i) => {
+        const u = ((t / (24 + i * 3) + rnd(71, i)) % 1);
+        return <circle key={i} cx={(rnd(72, i) - 0.5) * 120 + Math.sin(t / 9 + i) * 18} cy={-120 - u * 260} r={5 * (1 - u)} fill="#FFD27A" />;
+      })}
+    </g>
+  );
+};
+
+// ---------------------------------------------------------------- maps and icons
+
+type LL = [number, number];
+const NA: LL[] = [[-168, 66], [-156, 71], [-130, 70], [-110, 68], [-95, 69], [-82, 70], [-78, 62], [-64, 60], [-56, 52], [-66, 45], [-70, 42], [-75, 36], [-81, 31], [-80, 25], [-84, 30], [-90, 29], [-97, 27], [-97, 22], [-94, 18], [-88, 21], [-87, 16], [-83, 9], [-92, 15], [-105, 20], [-110, 24], [-115, 30], [-122, 37], [-124, 47], [-132, 55], [-140, 60], [-152, 59], [-165, 55], [-158, 59], [-166, 62]];
+const ICE: LL[] = [[-152, 60], [-142, 63], [-128, 68], [-112, 70], [-95, 71], [-80, 71], [-72, 64], [-60, 60], [-53, 50], [-62, 43], [-72, 40], [-80, 40], [-86, 39], [-92, 41], [-97, 43], [-104, 47], [-114, 48], [-124, 47], [-133, 54], [-141, 59]];
+const NAP = (lon: number, lat: number) => ({ x: 960 + (lon + 108) * 12.6, y: 560 - (lat - 43) * 15.4 });
+export const naPt = NAP;
+const poly = (p: LL[]) => 'M ' + p.map(([lo, la]) => { const q = NAP(lo, la); return `${q.x} ${q.y}`; }).join(' L ') + ' Z';
+
+/** North America with the ice sheets. `ice` 0..1 spreads the ice from the north. Alaska's interior stays ice free. */
+export const NAMap: React.FC<{ t: number; id: string; ice?: number; children?: React.ReactNode }> = ({ t, id, ice = 1, children }) => (
+  <g>
+    <rect x={-1000} y={-600} width={3900} height={2300} fill="#0B2236" />
+    {Array.from({ length: 21 }).map((_, i) => <path key={`v${i}`} d={`M ${-600 + i * 160} -600 L ${-600 + i * 160} 1700`} stroke="#17384F" strokeWidth={2} />)}
+    {Array.from({ length: 13 }).map((_, i) => <path key={`h${i}`} d={`M -1000 ${-400 + i * 160} L 2900 ${-400 + i * 160}`} stroke="#17384F" strokeWidth={2} />)}
+    <path d={poly(NA)} fill="#A58E5C" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+    <defs><clipPath id={`${id}ic`}><rect x={-1000} y={-600} width={3900} height={600 + NAP(0, 72).y + ice * (NAP(0, 37).y - NAP(0, 72).y)} /></clipPath></defs>
+    <g clipPath={`url(#${id}ic)`}>
+      <path d={poly(ICE)} fill="#DDF3FC" stroke="#4D8DB5" strokeWidth={9} strokeLinejoin="round" />
+      {Array.from({ length: 34 }).map((_, i) => {
+        const p = NAP(-132 + rnd(81, i) * 66, 47 + rnd(82, i) * 18);
+        return <path key={i} d={`M ${p.x - 18} ${p.y} l 18 -14 l 20 12`} stroke="#8FC3E0" strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.7 + 0.3 * Math.sin(t / 20 + i)} />;
+      })}
+    </g>
+    {children}
+  </g>
+);
+
+export type IceIconKind = 'lion' | 'bear' | 'mammoth' | 'person';
+/** Round badge for lists and comparisons. */
+export const IceIcon: React.FC<{ kind: IceIconKind; x: number; y: number; r?: number }> = ({ kind, x, y, r = 100 }) => (
+  <g transform={`translate(${x} ${y}) scale(${r / 100})`}>
+    <circle r={118} fill="#0E2438" opacity={0.9} stroke="#F6EFE3" strokeWidth={5} />
+    {kind === 'lion' && <IceLion x={-14} y={66} s={0.25} />}
+    {kind === 'bear' && <BearUp x={0} y={88} s={0.28} />}
+    {kind === 'mammoth' && <Mammoth x={-34} y={68} s={0.22} />}
+    {kind === 'person' && <FurPerson x={0} y={85} s={0.4} />}
+  </g>
+);
+
+/** A big title word with an ink outline, centred. */
+export const BigWord: React.FC<{ x: number; y: number; text: string; size?: number; color?: string }> = ({ x, y, text, size = 200, color = '#F6EFE3' }) => (
+  <text x={x} y={y} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={size} fill={color} stroke={INK} strokeWidth={size * 0.12} strokeLinejoin="round" paintOrder="stroke">{text}</text>
+);
+
+/** A measuring bar between two points with end ticks; draws itself over a = 0..1. */
+export const Measure: React.FC<{ x1: number; y1: number; x2: number; y2: number; a?: number; color?: string }> = ({ x1, y1, x2, y2, a = 1, color = '#FFE27A' }) => {
+  const u = clamp(a);
+  if (u <= 0) return null;
+  const ex = x1 + (x2 - x1) * u, ey = y1 + (y2 - y1) * u;
+  const len = Math.hypot(x2 - x1, y2 - y1) || 1;
+  const nx = (-(y2 - y1) / len) * 34, ny = ((x2 - x1) / len) * 34;
+  const d = `M ${x1} ${y1} L ${ex} ${ey} M ${x1 - nx} ${y1 - ny} L ${x1 + nx} ${y1 + ny} M ${ex - nx} ${ey - ny} L ${ex + nx} ${ey + ny}`;
+  return (
+    <g>
+      <path d={d} stroke={INK} strokeWidth={22} strokeLinecap="round" />
+      <path d={d} stroke={color} strokeWidth={10} strokeLinecap="round" />
+    </g>
+  );
+};
+
+/** Soft dark band behind a caption so it stays readable on bright ice or tan grass. y = centre of the band. */
+export const Shade: React.FC<{ y: number; h?: number; o?: number; w?: number; x?: number }> = ({ y, h = 190, o = 0.55, w = 1500, x = 960 }) => (
+  <g>
+    <defs><radialGradient id={`shd${x}_${y}_${w}`}><stop offset="0" stopColor="#050B16" stopOpacity={1} /><stop offset="0.65" stopColor="#050B16" stopOpacity={0.85} /><stop offset="1" stopColor="#050B16" stopOpacity={0} /></radialGradient></defs>
+    <ellipse cx={x} cy={y} rx={w / 2} ry={h / 2 + 30} fill={`url(#shd${x}_${y}_${w})`} opacity={o} />
+  </g>
+);

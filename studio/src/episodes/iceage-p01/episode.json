@@ -12,9 +12,351 @@
  "voice": {
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
- "title": [
-  "TITLE LINE 1",
-  "TITLE LINE 2"
+ "title": [],
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "set": "iceage",
+   "note": "time machine in your hands"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "set": "iceage",
+   "note": "pick any moment: dial spins"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "set": "iceage",
+   "note": "not this one"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "set": "iceage",
+   "note": "20,000 years ago"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "set": "iceage",
+   "note": "ice wall, a mile thick"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "set": "iceage",
+   "note": "map: ice on Canada + north US"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "set": "iceage",
+   "note": "dry grassland"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "set": "iceage",
+   "note": "wind never stops"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "set": "iceage",
+   "note": "shapes in the grass"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "iceage",
+   "note": "bigger lions"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "iceage",
+   "note": "bear vs basketball hoop"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "iceage",
+   "note": "elephants (mammoth)"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "iceage",
+   "note": "one tusk = two men"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "iceage",
+   "note": "animals the worst part?"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "iceage",
+   "note": "human alone, eyes"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "iceage",
+   "note": "they weren't"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "iceage",
+   "note": "so what was?"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "iceage",
+   "note": "walking into the snow"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "iceage",
+   "note": "the real killer ?"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "iceage",
+   "note": "? > bear, lion"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "set": "iceage",
+   "note": "people at the fire"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "set": "iceage",
+   "note": "not helpless"
+  }
  ],
- "tail": 0.0
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:2.6"
+  },
+  {
+   "shot": "S3",
+   "at": "s:6.0"
+  },
+  {
+   "shot": "S4",
+   "at": "s:7.55"
+  },
+  {
+   "shot": "S5",
+   "at": "s:9.6"
+  },
+  {
+   "shot": "S6",
+   "at": "s:12.9"
+  },
+  {
+   "shot": "S7",
+   "at": "s:16.65"
+  },
+  {
+   "shot": "S8",
+   "at": "s:20.5"
+  },
+  {
+   "shot": "S9",
+   "at": "s:22.55"
+  },
+  {
+   "shot": "S10",
+   "at": "s:24.2"
+  },
+  {
+   "shot": "S11",
+   "at": "s:26.8"
+  },
+  {
+   "shot": "S12",
+   "at": "s:30.0"
+  },
+  {
+   "shot": "S13",
+   "at": "s:31.15"
+  },
+  {
+   "shot": "S14",
+   "at": "s:34.05"
+  },
+  {
+   "shot": "S15",
+   "at": "s:36.1"
+  },
+  {
+   "shot": "S16",
+   "at": "s:38.25"
+  },
+  {
+   "shot": "S17",
+   "at": "s:39.1"
+  },
+  {
+   "shot": "S18",
+   "at": "s:40.45"
+  },
+  {
+   "shot": "S19",
+   "at": "s:41.9"
+  },
+  {
+   "shot": "S20",
+   "at": "s:44.9"
+  },
+  {
+   "shot": "S21",
+   "at": "s:46.5"
+  },
+  {
+   "shot": "S22",
+   "at": "s:48.8"
+  }
+ ],
+ "cast": [],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "dread_drone": [
+    "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+    2.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "s:0.0",
+    "roof_wind",
+    0.03
+   ],
+   [
+    "s:2.6",
+    "select_draw",
+    0.03
+   ],
+   [
+    "s:6.4",
+    "drone_hit",
+    0.018
+   ],
+   [
+    "s:7.6",
+    "title_boom",
+    0.025
+   ],
+   [
+    "s:12.9",
+    "scan_beep",
+    0.03
+   ],
+   [
+    "s:20.5",
+    "roof_wind",
+    0.05
+   ],
+   [
+    "s:22.6",
+    "dread_drone",
+    0.03
+   ],
+   [
+    "s:24.2",
+    "pop",
+    0.03
+   ],
+   [
+    "s:34.1",
+    "pop",
+    0.03
+   ],
+   [
+    "s:36.2",
+    "heartbeat",
+    0.045
+   ],
+   [
+    "s:38.3",
+    "drone_hit",
+    0.025
+   ],
+   [
+    "s:39.9",
+    "heartbeat",
+    0.05
+   ],
+   [
+    "s:41.9",
+    "dread_drone",
+    0.035
+   ],
+   [
+    "s:46.5",
+    "roof_wind",
+    0.03
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -13.5,
+   "music_lu": -15
+  },
+  "music": {
+   "clip": "music"
+  }
+ }
 }

@@ -1,0 +1,393 @@
+{
+ "slug": "iceage-p01",
+ "title": "",
+ "fps": 30,
+ "total": 1519,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 78,
+   "t0": 0,
+   "t1": 78,
+   "line": "If someone handed you a time machine"
+  },
+  {
+   "shot": "S2",
+   "a": 78,
+   "b": 180,
+   "t0": 0,
+   "t1": 102,
+   "line": "and said, Pick any moment in North America's past,\" you"
+  },
+  {
+   "shot": "S3",
+   "a": 180,
+   "b": 226,
+   "t0": 0,
+   "t1": 46,
+   "line": "would not pick this one."
+  },
+  {
+   "shot": "S4",
+   "a": 226,
+   "b": 288,
+   "t0": 0,
+   "t1": 62,
+   "line": "About twenty thousand years ago,"
+  },
+  {
+   "shot": "S5",
+   "a": 288,
+   "b": 387,
+   "t0": 0,
+   "t1": 99,
+   "line": "a wall of ice, more than a mile thick in places,"
+  },
+  {
+   "shot": "S6",
+   "a": 387,
+   "b": 499,
+   "t0": 0,
+   "t1": 112,
+   "line": "sat on top of Canada and the northern United States."
+  },
+  {
+   "shot": "S7",
+   "a": 499,
+   "b": 615,
+   "t0": 0,
+   "t1": 116,
+   "line": "South of that ice, the ground was dry grassland, and"
+  },
+  {
+   "shot": "S8",
+   "a": 615,
+   "b": 676,
+   "t0": 0,
+   "t1": 61,
+   "line": "the wind almost never stopped."
+  },
+  {
+   "shot": "S9",
+   "a": 676,
+   "b": 726,
+   "t0": 0,
+   "t1": 50,
+   "line": "And walking through that grass were"
+  },
+  {
+   "shot": "S10",
+   "a": 726,
+   "b": 804,
+   "t0": 0,
+   "t1": 78,
+   "line": "lions bigger than any lion alive today,"
+  },
+  {
+   "shot": "S11",
+   "a": 804,
+   "b": 900,
+   "t0": 0,
+   "t1": 96,
+   "line": "bears that may have stood taller than a basketball hoop, and"
+  },
+  {
+   "shot": "S12",
+   "a": 900,
+   "b": 934,
+   "t0": 0,
+   "t1": 34,
+   "line": "elephants with tusks"
+  },
+  {
+   "shot": "S13",
+   "a": 934,
+   "b": 1021,
+   "t0": 0,
+   "t1": 87,
+   "line": "as long as two grown men lying head to toe."
+  },
+  {
+   "shot": "S14",
+   "a": 1021,
+   "b": 1083,
+   "t0": 0,
+   "t1": 62,
+   "line": "Most people think the animals were the"
+  },
+  {
+   "shot": "S15",
+   "a": 1083,
+   "b": 1148,
+   "t0": 0,
+   "t1": 65,
+   "line": "worst part of being human back then."
+  },
+  {
+   "shot": "S16",
+   "a": 1148,
+   "b": 1173,
+   "t0": 0,
+   "t1": 25,
+   "line": "They weren't."
+  },
+  {
+   "shot": "S17",
+   "a": 1173,
+   "b": 1214,
+   "t0": 0,
+   "t1": 41,
+   "line": "So what was?"
+  },
+  {
+   "shot": "S18",
+   "a": 1214,
+   "b": 1257,
+   "t0": 0,
+   "t1": 43,
+   "line": "By the end of this video,"
+  },
+  {
+   "shot": "S19",
+   "a": 1257,
+   "b": 1347,
+   "t0": 0,
+   "t1": 90,
+   "line": "you'll know what probably killed more people than any"
+  },
+  {
+   "shot": "S20",
+   "a": 1347,
+   "b": 1395,
+   "t0": 0,
+   "t1": 48,
+   "line": "bear or lion ever did."
+  },
+  {
+   "shot": "S21",
+   "a": 1395,
+   "b": 1464,
+   "t0": 0,
+   "t1": 69,
+   "line": "You'll know why the people who lived here were"
+  },
+  {
+   "shot": "S22",
+   "a": 1464,
+   "b": 1519,
+   "t0": 0,
+   "t1": 55,
+   "line": "not helpless, not even close."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 39,
+   "len": 78,
+   "first": 0,
+   "line": "If someone handed you a time machine",
+   "note": "time machine in your hands"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "key": 51,
+   "len": 102,
+   "first": 78,
+   "line": "and said, Pick any moment in North America's past,\" you",
+   "note": "pick any moment: dial spins"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 23,
+   "len": 46,
+   "first": 180,
+   "line": "would not pick this one.",
+   "note": "not this one"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 31,
+   "len": 62,
+   "first": 226,
+   "line": "About twenty thousand years ago,",
+   "note": "20,000 years ago"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 49,
+   "len": 99,
+   "first": 288,
+   "line": "a wall of ice, more than a mile thick in places,",
+   "note": "ice wall, a mile thick"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "key": 56,
+   "len": 112,
+   "first": 387,
+   "line": "sat on top of Canada and the northern United States.",
+   "note": "map: ice on Canada + north US"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "key": 58,
+   "len": 116,
+   "first": 499,
+   "line": "South of that ice, the ground was dry grassland, and",
+   "note": "dry grassland"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 30,
+   "len": 61,
+   "first": 615,
+   "line": "the wind almost never stopped.",
+   "note": "wind never stops"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "key": 25,
+   "len": 50,
+   "first": 676,
+   "line": "And walking through that grass were",
+   "note": "shapes in the grass"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 39,
+   "len": 78,
+   "first": 726,
+   "line": "lions bigger than any lion alive today,",
+   "note": "bigger lions"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 48,
+   "len": 96,
+   "first": 804,
+   "line": "bears that may have stood taller than a basketball hoop, and",
+   "note": "bear vs basketball hoop"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 17,
+   "len": 34,
+   "first": 900,
+   "line": "elephants with tusks",
+   "note": "elephants (mammoth)"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 43,
+   "len": 87,
+   "first": 934,
+   "line": "as long as two grown men lying head to toe.",
+   "note": "one tusk = two men"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 31,
+   "len": 62,
+   "first": 1021,
+   "line": "Most people think the animals were the",
+   "note": "animals the worst part?"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 32,
+   "len": 65,
+   "first": 1083,
+   "line": "worst part of being human back then.",
+   "note": "human alone, eyes"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 12,
+   "len": 25,
+   "first": 1148,
+   "line": "They weren't.",
+   "note": "they weren't"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 20,
+   "len": 41,
+   "first": 1173,
+   "line": "So what was?",
+   "note": "so what was?"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 21,
+   "len": 43,
+   "first": 1214,
+   "line": "By the end of this video,",
+   "note": "walking into the snow"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 45,
+   "len": 90,
+   "first": 1257,
+   "line": "you'll know what probably killed more people than any",
+   "note": "the real killer ?"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 24,
+   "len": 48,
+   "first": 1347,
+   "line": "bear or lion ever did.",
+   "note": "? > bear, lion"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 34,
+   "len": 69,
+   "first": 1395,
+   "line": "You'll know why the people who lived here were",
+   "note": "people at the fire"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 27,
+   "len": 55,
+   "first": 1464,
+   "line": "not helpless, not even close.",
+   "note": "not helpless"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.3492,
+  "musicVol": 0.1964,
+  "voice": "iceage-p01/voice.wav",
+  "sfx": "iceage-p01/sfx.wav",
+  "music": "iceage-p01/music.wav"
+ }
+}

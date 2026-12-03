@@ -21,3 +21,4 @@ export * from './sets/lounge';
 export * from './sets/basement';
 export * from './footage';
 export * from './sets/jungle';
+export * from './sets/iceage';
