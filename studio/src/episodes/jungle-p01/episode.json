@@ -169,5 +169,194 @@
   }
  ],
  "cast": [],
- "fx": []
+ "fx": [],
+ "sound": {
+  "clips": {
+   "blip": [
+    "a small handheld game console bleeping one short electronic note, cartoon, soft, short",
+    0.6
+   ],
+   "cat_yowl": [
+    "an angry cat yowl and hiss, short and startled",
+    0.9
+   ],
+   "dread_drone": [
+    "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+    2.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "gasp": [
+    "two young people gasping in surprise at the same moment, cartoon, short",
+    0.8
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "s:0.0",
+    "roof_wind",
+    0.05
+   ],
+   [
+    "s:4.4",
+    "gasp",
+    0.04
+   ],
+   [
+    "s:5.0",
+    "heartbeat",
+    0.05
+   ],
+   [
+    "s:7.3",
+    "cat_yowl",
+    0.035
+   ],
+   [
+    "s:8.4",
+    "drone_hit",
+    0.03
+   ],
+   [
+    "s:10.3",
+    "scan_beep",
+    0.04
+   ],
+   [
+    "s:16.4",
+    "select_draw",
+    0.04
+   ],
+   [
+    "s:17.25",
+    "point_chime",
+    0.04
+   ],
+   [
+    "s:18.05",
+    "dread_drone",
+    0.04
+   ],
+   [
+    "s:18.3",
+    "pop",
+    0.05
+   ],
+   [
+    "s:19.2",
+    "select_draw",
+    0.022
+   ],
+   [
+    "s:19.8",
+    "pop",
+    0.05
+   ],
+   [
+    "s:20.5",
+    "select_draw",
+    0.04
+   ],
+   [
+    "s:21.1",
+    "pop",
+    0.05
+   ],
+   [
+    "s:22.1",
+    "select_draw",
+    0.04
+   ],
+   [
+    "s:22.9",
+    "pop",
+    0.05
+   ],
+   [
+    "s:23.77",
+    "blip",
+    0.04
+   ],
+   [
+    "s:24.1",
+    "blip",
+    0.04
+   ],
+   [
+    "s:24.43",
+    "blip",
+    0.04
+   ],
+   [
+    "s:24.77",
+    "blip",
+    0.04
+   ],
+   [
+    "s:28.7",
+    "step",
+    0.04
+   ],
+   [
+    "s:29.4",
+    "step",
+    0.04
+   ],
+   [
+    "s:31.1",
+    "heartbeat",
+    0.07
+   ],
+   [
+    "s:31.9",
+    "title_boom",
+    0.05
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -12,
+   "music_lu": -14
+  }
+ }
 }

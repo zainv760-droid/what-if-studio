@@ -264,6 +264,11 @@
  ],
  "fx": [],
  "audio": {
-  "voice": "jungle-p01/voice.wav"
+  "voice": "jungle-p01/voice.wav",
+  "sfx": "jungle-p01/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.2711,
+  "music": "jungle-p01/music.wav",
+  "musicVol": 0.1833
  }
 }
