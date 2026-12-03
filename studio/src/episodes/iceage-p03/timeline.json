@@ -1,0 +1,427 @@
+{
+ "slug": "iceage-p03",
+ "title": "",
+ "fps": 30,
+ "total": 1685,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 90,
+   "t0": 0,
+   "t1": 90,
+   "line": "If a city had stood where New York is today,"
+  },
+  {
+   "shot": "S2",
+   "a": 90,
+   "b": 132,
+   "t0": 0,
+   "t1": 42,
+   "line": "it would have been buried."
+  },
+  {
+   "shot": "S3",
+   "a": 132,
+   "b": 207,
+   "t0": 0,
+   "t1": 75,
+   "line": "But here's the part that surprises people."
+  },
+  {
+   "shot": "S4",
+   "a": 207,
+   "b": 288,
+   "t0": 0,
+   "t1": 81,
+   "line": "Most of America was not covered in ice."
+  },
+  {
+   "shot": "S5",
+   "a": 288,
+   "b": 388,
+   "t0": 0,
+   "t1": 100,
+   "line": "South of the ice, the land was cold and dry,"
+  },
+  {
+   "shot": "S6",
+   "a": 388,
+   "b": 426,
+   "t0": 0,
+   "t1": 38,
+   "line": "covered in grass,"
+  },
+  {
+   "shot": "S7",
+   "a": 426,
+   "b": 496,
+   "t0": 0,
+   "t1": 70,
+   "line": "with patches of spruce and pine."
+  },
+  {
+   "shot": "S8",
+   "a": 496,
+   "b": 555,
+   "t0": 0,
+   "t1": 59,
+   "line": "And it was packed with giants."
+  },
+  {
+   "shot": "S9",
+   "a": 555,
+   "b": 648,
+   "t0": 0,
+   "t1": 93,
+   "line": "Scientists have a word for them: megafauna,"
+  },
+  {
+   "shot": "S10",
+   "a": 648,
+   "b": 734,
+   "t0": 0,
+   "t1": 86,
+   "line": "which simply means giant animals.\""
+  },
+  {
+   "shot": "S11",
+   "a": 734,
+   "b": 764,
+   "t0": 0,
+   "t1": 30,
+   "line": "Mammoths."
+  },
+  {
+   "shot": "S12",
+   "a": 764,
+   "b": 807,
+   "t0": 0,
+   "t1": 43,
+   "line": "Giant sloths."
+  },
+  {
+   "shot": "S13",
+   "a": 807,
+   "b": 848,
+   "t0": 0,
+   "t1": 41,
+   "line": "Huge bison."
+  },
+  {
+   "shot": "S14",
+   "a": 848,
+   "b": 908,
+   "t0": 0,
+   "t1": 60,
+   "line": "And the predators that hunted them."
+  },
+  {
+   "shot": "S15",
+   "a": 908,
+   "b": 996,
+   "t0": 0,
+   "t1": 88,
+   "line": "So where do the humans come in?"
+  },
+  {
+   "shot": "S16",
+   "a": 996,
+   "b": 1092,
+   "t0": 0,
+   "t1": 96,
+   "line": "Honestly, nobody fully agrees."
+  },
+  {
+   "shot": "S17",
+   "a": 1092,
+   "b": 1182,
+   "t0": 0,
+   "t1": 90,
+   "line": "Some scientists think footprints found in New Mexico are"
+  },
+  {
+   "shot": "S18",
+   "a": 1182,
+   "b": 1258,
+   "t0": 0,
+   "t1": 76,
+   "line": "twenty- one to twenty- three thousand years old."
+  },
+  {
+   "shot": "S19",
+   "a": 1258,
+   "b": 1330,
+   "t0": 0,
+   "t1": 72,
+   "line": "Stone tools in Idaho show people there by about"
+  },
+  {
+   "shot": "S20",
+   "a": 1330,
+   "b": 1377,
+   "t0": 0,
+   "t1": 47,
+   "line": "sixteen thousand years ago."
+  },
+  {
+   "shot": "S21",
+   "a": 1377,
+   "b": 1452,
+   "t0": 0,
+   "t1": 75,
+   "line": "And by around thirteen thousand years ago,"
+  },
+  {
+   "shot": "S22",
+   "a": 1452,
+   "b": 1554,
+   "t0": 0,
+   "t1": 102,
+   "line": "a culture called Clovis had spread across the continent,"
+  },
+  {
+   "shot": "S23",
+   "a": 1554,
+   "b": 1634,
+   "t0": 0,
+   "t1": 80,
+   "line": "known for its sharp stone spear points."
+  },
+  {
+   "shot": "S24",
+   "a": 1634,
+   "b": 1685,
+   "t0": 0,
+   "t1": 51,
+   "line": "So the exact date is a fight."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 45,
+   "len": 90,
+   "first": 0,
+   "line": "If a city had stood where New York is today,",
+   "note": "city where New York is"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "key": 21,
+   "len": 42,
+   "first": 90,
+   "line": "it would have been buried.",
+   "note": "buried by ice"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 37,
+   "len": 75,
+   "first": 132,
+   "line": "But here's the part that surprises people.",
+   "note": "the surprise"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 40,
+   "len": 81,
+   "first": 207,
+   "line": "Most of America was not covered in ice.",
+   "note": "map: not covered"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 50,
+   "len": 100,
+   "first": 288,
+   "line": "South of the ice, the land was cold and dry,",
+   "note": "cold and dry"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "key": 19,
+   "len": 38,
+   "first": 388,
+   "line": "covered in grass,",
+   "note": "grass"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "key": 35,
+   "len": 70,
+   "first": 426,
+   "line": "with patches of spruce and pine.",
+   "note": "spruce and pine"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 29,
+   "len": 59,
+   "first": 496,
+   "line": "And it was packed with giants.",
+   "note": "packed with giants"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "key": 46,
+   "len": 93,
+   "first": 555,
+   "line": "Scientists have a word for them: megafauna,",
+   "note": "megafauna"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 43,
+   "len": 86,
+   "first": 648,
+   "line": "which simply means giant animals.\"",
+   "note": "giant animals"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 15,
+   "len": 30,
+   "first": 734,
+   "line": "Mammoths.",
+   "note": "mammoths"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 21,
+   "len": 43,
+   "first": 764,
+   "line": "Giant sloths.",
+   "note": "giant sloths"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 20,
+   "len": 41,
+   "first": 807,
+   "line": "Huge bison.",
+   "note": "huge bison"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 30,
+   "len": 60,
+   "first": 848,
+   "line": "And the predators that hunted them.",
+   "note": "predators"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 44,
+   "len": 88,
+   "first": 908,
+   "line": "So where do the humans come in?",
+   "note": "where do humans come in"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 48,
+   "len": 96,
+   "first": 996,
+   "line": "Honestly, nobody fully agrees.",
+   "note": "nobody agrees"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 45,
+   "len": 90,
+   "first": 1092,
+   "line": "Some scientists think footprints found in New Mexico are",
+   "note": "map: New Mexico"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 38,
+   "len": 76,
+   "first": 1182,
+   "line": "twenty- one to twenty- three thousand years old.",
+   "note": "photo: footprints"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 36,
+   "len": 72,
+   "first": 1258,
+   "line": "Stone tools in Idaho show people there by about",
+   "note": "map: Idaho"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 23,
+   "len": 47,
+   "first": 1330,
+   "line": "sixteen thousand years ago.",
+   "note": "16,000"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 37,
+   "len": 75,
+   "first": 1377,
+   "line": "And by around thirteen thousand years ago,",
+   "note": "13,000"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 51,
+   "len": 102,
+   "first": 1452,
+   "line": "a culture called Clovis had spread across the continent,",
+   "note": "Clovis spreads"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 40,
+   "len": 80,
+   "first": 1554,
+   "line": "known for its sharp stone spear points.",
+   "note": "photo: Clovis point"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 25,
+   "len": 51,
+   "first": 1634,
+   "line": "So the exact date is a fight.",
+   "note": "the date is a fight"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.2334,
+  "musicVol": 0.1987,
+  "voice": "iceage-p03/voice.wav",
+  "sfx": "iceage-p03/sfx.wav",
+  "music": "iceage-p03/music.wav"
+ }
+}

@@ -251,6 +251,8 @@ const NA: LL[] = [[-168, 66], [-156, 71], [-130, 70], [-110, 68], [-95, 69], [-8
 const ICE: LL[] = [[-152, 60], [-142, 63], [-128, 68], [-112, 70], [-95, 71], [-80, 71], [-72, 64], [-60, 60], [-53, 50], [-62, 43], [-72, 40], [-80, 40], [-86, 39], [-92, 41], [-97, 43], [-104, 47], [-114, 48], [-124, 47], [-133, 54], [-141, 59]];
 const NAP = (lon: number, lat: number) => ({ x: 960 + (lon + 108) * 12.6, y: 560 - (lat - 43) * 15.4 });
 export const naPt = NAP;
+/** The ice outline at spread k (0 = only the far north, 1 = full glacial maximum). */
+const spread = (k: number): LL[] => ICE.map(([lo, la]) => [lo, la >= 70 ? la : 70 - (70 - la) * clamp(k)]);
 const poly = (p: LL[]) => 'M ' + p.map(([lo, la]) => { const q = NAP(lo, la); return `${q.x} ${q.y}`; }).join(' L ') + ' Z';
 
 /** North America with the ice sheets. `ice` 0..1 spreads the ice from the north. Alaska's interior stays ice free. */
@@ -260,14 +262,18 @@ export const NAMap: React.FC<{ t: number; id: string; ice?: number; children?: R
     {Array.from({ length: 21 }).map((_, i) => <path key={`v${i}`} d={`M ${-600 + i * 160} -600 L ${-600 + i * 160} 1700`} stroke="#17384F" strokeWidth={2} />)}
     {Array.from({ length: 13 }).map((_, i) => <path key={`h${i}`} d={`M -1000 ${-400 + i * 160} L 2900 ${-400 + i * 160}`} stroke="#17384F" strokeWidth={2} />)}
     <path d={poly(NA)} fill="#A58E5C" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
-    <defs><clipPath id={`${id}ic`}><rect x={-1000} y={-600} width={3900} height={600 + NAP(0, 72).y + ice * (NAP(0, 37).y - NAP(0, 72).y)} /></clipPath></defs>
-    <g clipPath={`url(#${id}ic)`}>
-      <path d={poly(ICE)} fill="#DDF3FC" stroke="#4D8DB5" strokeWidth={9} strokeLinejoin="round" />
-      {Array.from({ length: 34 }).map((_, i) => {
-        const p = NAP(-132 + rnd(81, i) * 66, 47 + rnd(82, i) * 18);
-        return <path key={i} d={`M ${p.x - 18} ${p.y} l 18 -14 l 20 12`} stroke="#8FC3E0" strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.7 + 0.3 * Math.sin(t / 20 + i)} />;
-      })}
-    </g>
+    {ice > 0.02 ? (
+      <g>
+        <defs><clipPath id={`${id}ic`}><path d={poly(spread(ice))} /></clipPath></defs>
+        <path d={poly(spread(ice))} fill="#DDF3FC" stroke="#4D8DB5" strokeWidth={9} strokeLinejoin="round" />
+        <g clipPath={`url(#${id}ic)`}>
+          {Array.from({ length: 34 }).map((_, i) => {
+            const p = NAP(-132 + rnd(81, i) * 66, 47 + rnd(82, i) * 18);
+            return <path key={i} d={`M ${p.x - 18} ${p.y} l 18 -14 l 20 12`} stroke="#8FC3E0" strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.7 + 0.3 * Math.sin(t / 20 + i)} />;
+          })}
+        </g>
+      </g>
+    ) : null}
     {children}
   </g>
 );
@@ -376,5 +382,50 @@ export const Pin: React.FC<{ x: number; y: number; t: number; s?: number; color?
     <ellipse rx={40 + (t % 24) * 3} ry={15 + (t % 24) * 1.1} fill="none" stroke={color} strokeWidth={6} opacity={1 - (t % 24) / 24} />
     <path d="M 0 0 C -20 -45 -56 -66 -56 -112 C -56 -186 56 -186 56 -112 C 56 -66 20 -45 0 0 Z" fill={color} stroke={INK} strokeWidth={9} />
     <circle cy={-114} r={20} fill="#F6EFE3" />
+  </g>
+);
+
+/** Giant ground sloth rearing up on its hind legs, side view facing right. Origin = feet. */
+export const Sloth: React.FC<{ x: number; y: number; s?: number; t?: number; flip?: boolean; sil?: string }> = ({ x, y, s = 1, t = 0, flip, sil }) => {
+  const f = sil ?? '#8A7556', d = sil ?? '#6C5A42';
+  const br = Math.sin(t / 16) * 5;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
+      <path d="M -90 -90 C -200 -60 -290 -20 -340 -6" stroke={INK} strokeWidth={88} fill="none" strokeLinecap="round" /><path d="M -90 -90 C -200 -60 -290 -20 -340 -6" stroke={d} strokeWidth={70} fill="none" strokeLinecap="round" />
+      <Leg x={20} y={-150} a={-8} len={130} w={96} fill={d} />
+      <path d={`M -150 -120 C -190 -300 -40 -${470 + br} 90 -${450 + br} C 180 -${420 + br} 170 -250 120 -160 C 60 -70 -90 -60 -150 -120 Z`} fill={f} stroke={INK} strokeWidth={9} />
+      <Leg x={-60} y={-140} a={6} len={122} w={102} fill={f} />
+      <path d={`M 60 -${470 + br} C 90 -${560 + br} 200 -${560 + br} 215 -${490 + br} L 260 -${465 + br} C 265 -${420 + br} 210 -400 160 -405 C 100 -400 55 -430 60 -${470 + br} Z`} fill={f} stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+      {!sil ? <g><circle cx={160} cy={-495 - br} r={10} fill={INK} /><ellipse cx={252} cy={-452 - br} rx={14} ry={12} fill={INK} /></g> : null}
+      <path d="M 70 -350 C 190 -330 220 -280 270 -300" stroke={INK} strokeWidth={70} fill="none" strokeLinecap="round" /><path d="M 70 -350 C 190 -330 220 -280 270 -300" stroke={f} strokeWidth={54} fill="none" strokeLinecap="round" />
+      <path d="M 280 -310 q 45 5 40 50 M 270 -290 q 35 18 22 55" stroke="#F4EAD2" strokeWidth={11} fill="none" strokeLinecap="round" />
+    </g>
+  );
+};
+
+/** Huge ice-age bison, side view facing right. Origin = feet, middle. */
+export const Bison: React.FC<{ x: number; y: number; s?: number; t?: number; walk?: number; flip?: boolean; sil?: string }> = ({ x, y, s = 1, t = 0, walk = 0, flip, sil }) => {
+  const f = sil ?? '#6B4026', d = sil ?? '#432818', iv = sil ?? '#E8DCC0';
+  const a = Math.sin(t / 6) * 17 * walk;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
+      <Leg x={-170} y={-170} a={-a} len={150} w={40} fill={d} /><Leg x={110} y={-170} a={a} len={150} w={46} fill={d} />
+      <path d="M -250 -230 C -240 -300 -90 -290 -20 -330 C 40 -450 220 -430 250 -300 C 280 -180 170 -130 60 -130 C -80 -150 -250 -110 -250 -230 Z" fill={f} stroke={INK} strokeWidth={9} />
+      <Leg x={-210} y={-160} a={a} len={140} w={44} fill={f} /><Leg x={160} y={-165} a={-a} len={145} w={52} fill={f} />
+      <path d="M -245 -240 q -45 20 -40 100" stroke={INK} strokeWidth={22} fill="none" strokeLinecap="round" />
+      <path d="M 190 -330 C 260 -380 360 -330 370 -240 C 380 -160 340 -110 290 -120 C 230 -110 170 -190 190 -330 Z" fill={d} stroke={INK} strokeWidth={9} />
+      <path d="M 255 -320 C 230 -400 300 -440 390 -420 C 345 -405 305 -380 320 -315 Z" fill={iv} stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+      <path d="M 285 -120 q 5 50 -30 70 q 55 -5 70 -62" fill={d} stroke={INK} strokeWidth={7} />
+      {!sil ? <g><circle cx={318} cy={-255} r={10} fill="#F6EFE3" /><circle cx={320} cy={-255} r={5} fill={INK} /><ellipse cx={355} cy={-160} rx={15} ry={20} fill={INK} /></g> : null}
+    </g>
+  );
+};
+
+/** A fluted stone spear point (Clovis style). Origin = centre, about 560 units tall. */
+export const SpearPoint: React.FC<{ x: number; y: number; s?: number; rot?: number }> = ({ x, y, s = 1, rot = 0 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s}) rotate(${rot})`}>
+    <path d="M 0 -290 C 90 -180 130 -40 115 120 L 105 270 C 60 235 -60 235 -105 270 L -115 120 C -130 -40 -90 -180 0 -290 Z" fill="#9A8C7C" stroke={INK} strokeWidth={12} strokeLinejoin="round" />
+    <path d="M -22 252 C -50 140 -42 20 0 -40 C 42 20 50 140 22 252 Z" fill="#B6A794" stroke="#5E5248" strokeWidth={6} />
+    {[-150, -85, -15, 55, 125, 195].map((yy, i) => <path key={i} d={`M ${-100 + (i === 0 ? 40 : 0)} ${yy} l 42 ${22} M ${100 - (i === 0 ? 40 : 0)} ${yy} l -42 ${22}`} stroke="#5E5248" strokeWidth={7} strokeLinecap="round" />)}
   </g>
 );
