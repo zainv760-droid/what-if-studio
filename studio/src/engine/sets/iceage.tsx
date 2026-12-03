@@ -312,3 +312,69 @@ export const Shade: React.FC<{ y: number; h?: number; o?: number; w?: number; x?
     <ellipse cx={x} cy={y} rx={w / 2} ry={h / 2 + 30} fill={`url(#shd${x}_${y}_${w})`} opacity={o} />
   </g>
 );
+
+/** Plain deep-blue explainer backdrop with a faint grid (for diagrams, timelines, comparisons). */
+export const IceBoard: React.FC<{ t: number; snow?: number }> = ({ t, snow = 0.25 }) => (
+  <g>
+    <rect x={-400} y={-400} width={2720} height={1880} fill="#0E2A44" />
+    {Array.from({ length: 18 }).map((_, i) => <path key={`v${i}`} d={`M ${-300 + i * 150} -400 L ${-300 + i * 150} 1480`} stroke="#1A3E5E" strokeWidth={2} />)}
+    {Array.from({ length: 12 }).map((_, i) => <path key={`h${i}`} d={`M -400 ${-300 + i * 150} L 2320 ${-300 + i * 150}`} stroke="#1A3E5E" strokeWidth={2} />)}
+    {snow > 0 ? <Snow t={t} n={50} o={snow} /> : null}
+  </g>
+);
+
+/** Thermometer; level 0..1. Origin = centre of the bulb. */
+export const Thermo: React.FC<{ x: number; y: number; s?: number; level: number; color?: string }> = ({ x, y, s = 1, level, color = '#FF5A3D' }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <path d="M -46 -50 L -46 -500 C -46 -560 46 -560 46 -500 L 46 -50 C 130 0 100 130 0 130 C -100 130 -130 0 -46 -50 Z" fill="#F6EFE3" stroke={INK} strokeWidth={12} />
+    <circle cx={0} cy={40} r={62} fill={color} />
+    <rect x={-17} y={20 - 500 * clamp(level, 0.03, 1)} width={34} height={500 * clamp(level, 0.03, 1)} rx={17} fill={color} />
+    {Array.from({ length: 9 }).map((_, i) => <path key={i} d={`M 22 ${-90 - i * 48} l 20 0`} stroke={INK} strokeWidth={6} />)}
+  </g>
+);
+
+/** Side cut of a coast: land on the left sloping into the sea. `drop` 0..1 lowers the water level. */
+export const SeaCut: React.FC<{ t: number; drop: number; ghost?: boolean }> = ({ t, drop, ghost = true }) => {
+  const sea = 430 + drop * 330;
+  const wave = (y: number) => `M -400 ${y} ` + Array.from({ length: 28 }).map((_, i) => `q 50 ${Math.sin(t / 9 + i) * 12 - 12} 100 0`).join(' ');
+  return (
+    <g>
+      <rect x={-400} y={-400} width={2720} height={1880} fill="#16385A" />
+      <path d={`${wave(sea)} L 2400 1500 L -400 1500 Z`} fill="#2E7DA6" stroke={INK} strokeWidth={7} />
+      <path d="M -400 1500 L -400 300 L 380 320 C 520 350 600 420 720 480 C 960 580 1200 700 1420 780 C 1600 850 1700 960 2320 990 L 2320 1500 Z" fill="#A58E5C" stroke={INK} strokeWidth={9} />
+      <path d="M -400 300 L 380 320 C 520 350 600 420 720 480" stroke="#D9BE7C" strokeWidth={22} fill="none" />
+      <path d="M -400 1500 L -400 640 C 300 660 900 820 1300 900 C 1700 990 2000 1060 2320 1070 L 2320 1500 Z" fill="#7C6844" />
+      {ghost && drop > 0.05 ? <path d={wave(430)} stroke="#BFE6FF" strokeWidth={7} strokeDasharray="24 20" fill="none" /> : null}
+    </g>
+  );
+};
+
+/** A simple spinning globe with an ice cap. cold 0..1 tints it. */
+export const Globe: React.FC<{ x: number; y: number; r?: number; t: number; cold?: number }> = ({ x, y, r = 320, t, cold = 0 }) => (
+  <g transform={`translate(${x} ${y})`}>
+    <defs><clipPath id={`gl${x}_${r}`}><circle r={r} /></clipPath></defs>
+    <circle r={r + 40} fill="#8DF5E4" opacity={0.12} />
+    <circle r={r} fill="#2E7DA6" stroke={INK} strokeWidth={12} />
+    <g clipPath={`url(#gl${x}_${r})`}>
+      {[0, 1].map((k) => (
+        <g key={k} transform={`translate(${((t * 2) % (r * 3)) - k * r * 3} 0) scale(${r / 320})`}>
+          <path d="M -240 -120 C -150 -210 -40 -160 -60 -80 C -80 -20 -10 20 -60 90 C -100 170 -150 230 -160 130 C -170 60 -260 40 -240 -120 Z" fill="#5E9A62" stroke={INK} strokeWidth={7} />
+          <path d="M 60 -160 C 160 -220 300 -140 260 -60 C 220 -10 180 -50 150 10 C 190 80 150 180 100 150 C 60 90 40 40 80 -10 C 40 -40 20 -120 60 -160 Z" fill="#5E9A62" stroke={INK} strokeWidth={7} />
+        </g>
+      ))}
+      <ellipse cx={0} cy={-r} rx={r} ry={r * (0.28 + 0.3 * cold)} fill="#EAF7FF" />
+      <ellipse cx={0} cy={r} rx={r * 0.9} ry={r * (0.18 + 0.18 * cold)} fill="#EAF7FF" />
+      <circle r={r} fill="#3E78B0" opacity={0.25 * cold} />
+    </g>
+    <circle r={r} fill="none" stroke={INK} strokeWidth={12} />
+  </g>
+);
+
+/** Map pin with a pulsing ring. Origin = the tip. */
+export const Pin: React.FC<{ x: number; y: number; t: number; s?: number; color?: string }> = ({ x, y, t, s = 1, color = '#FF3B30' }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <ellipse rx={40 + (t % 24) * 3} ry={15 + (t % 24) * 1.1} fill="none" stroke={color} strokeWidth={6} opacity={1 - (t % 24) / 24} />
+    <path d="M 0 0 C -20 -45 -56 -66 -56 -112 C -56 -186 56 -186 56 -112 C 56 -66 20 -45 0 0 Z" fill={color} stroke={INK} strokeWidth={9} />
+    <circle cy={-114} r={20} fill="#F6EFE3" />
+  </g>
+);

@@ -12,13 +12,20 @@ for slug in ['jungle-p01']:
 
 
 def build(part, shots, events, music=True, title=None):
-    """shots: [(second, note)] in order -> S1..Sn. events: [(second, clip, gain)]."""
+    """shots: [(second, note) or (second, note, id)] in time order; without id they number S1..Sn. events: [(second, clip, gain)]."""
     slug = f'iceage-p{part:02d}'
     p = os.path.join(EPS, slug, 'episode.json')
     ep = json.load(open(p))
     ep['title'] = title or []
-    ep['shots'] = [{'id': f'S{i+1}', 'size': 'wide', 'set': 'iceage', 'note': n} for i, (_, n) in enumerate(shots)]
-    ep['edit'] = [{'shot': f'S{i+1}', 'at': f's:{s}'} for i, (s, _) in enumerate(shots)]
+    full, k = [], 0
+    for sh in shots:
+        if len(sh) > 2:
+            full.append(sh)
+        else:
+            k += 1
+            full.append((sh[0], sh[1], f'S{k}'))
+    ep['shots'] = [{'id': i, 'size': 'wide', 'set': 'iceage', 'note': n} for _, n, i in full]
+    ep['edit'] = [{'shot': i, 'at': f's:{s}'} for s, _, i in full]
     ep['cast'], ep['fx'] = [], []
     used = {c for _, c, _ in events} | ({'music'} if music else set())
     ep['sound'] = {

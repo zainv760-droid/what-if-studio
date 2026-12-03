@@ -1,0 +1,461 @@
+{
+ "slug": "iceage-p02",
+ "title": "",
+ "fps": 30,
+ "total": 1755,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 63,
+   "t0": 0,
+   "t1": 63,
+   "line": "And you'll know why the worst moment to"
+  },
+  {
+   "shot": "S25",
+   "a": 63,
+   "b": 116,
+   "t0": 0,
+   "t1": 53,
+   "line": "be human in Ice Age America"
+  },
+  {
+   "shot": "S2",
+   "a": 116,
+   "b": 206,
+   "t0": 0,
+   "t1": 90,
+   "line": "might not have been a moment of danger at all,"
+  },
+  {
+   "shot": "S3",
+   "a": 206,
+   "b": 249,
+   "t0": 0,
+   "t1": 43,
+   "line": "but the moment the very"
+  },
+  {
+   "shot": "S26",
+   "a": 249,
+   "b": 312,
+   "t0": 0,
+   "t1": 63,
+   "line": "first person stepped onto this land."
+  },
+  {
+   "shot": "S4",
+   "a": 312,
+   "b": 374,
+   "t0": 0,
+   "t1": 62,
+   "line": "There's also a small grave in Montana"
+  },
+  {
+   "shot": "S5",
+   "a": 374,
+   "b": 452,
+   "t0": 0,
+   "t1": 78,
+   "line": "that explains all of it. We'll get there."
+  },
+  {
+   "shot": "S6",
+   "a": 452,
+   "b": 537,
+   "t0": 0,
+   "t1": 85,
+   "line": "But first, let's drop you into this world."
+  },
+  {
+   "shot": "S7",
+   "a": 537,
+   "b": 610,
+   "t0": 0,
+   "t1": 73,
+   "line": "Imagine you're standing on open ground,"
+  },
+  {
+   "shot": "S8",
+   "a": 610,
+   "b": 666,
+   "t0": 0,
+   "t1": 56,
+   "line": "somewhere south of the ice."
+  },
+  {
+   "shot": "S9",
+   "a": 666,
+   "b": 742,
+   "t0": 0,
+   "t1": 76,
+   "line": "It's about twenty- two thousand years ago."
+  },
+  {
+   "shot": "S10",
+   "a": 742,
+   "b": 824,
+   "t0": 0,
+   "t1": 82,
+   "line": "Scientists call this stretch of time the"
+  },
+  {
+   "shot": "S11",
+   "a": 824,
+   "b": 874,
+   "t0": 0,
+   "t1": 50,
+   "line": "Last Glacial Maximum,"
+  },
+  {
+   "shot": "S12",
+   "a": 874,
+   "b": 963,
+   "t0": 0,
+   "t1": 89,
+   "line": "which is just a fancy way of saying the coldest"
+  },
+  {
+   "shot": "S13",
+   "a": 963,
+   "b": 1012,
+   "t0": 0,
+   "t1": 49,
+   "line": "part of the last ice age."
+  },
+  {
+   "shot": "S14",
+   "a": 1012,
+   "b": 1070,
+   "t0": 0,
+   "t1": 58,
+   "line": "The ice age at its peak."
+  },
+  {
+   "shot": "S15",
+   "a": 1070,
+   "b": 1134,
+   "t0": 0,
+   "t1": 64,
+   "line": "On average, the whole planet was"
+  },
+  {
+   "shot": "S16",
+   "a": 1134,
+   "b": 1234,
+   "t0": 0,
+   "t1": 100,
+   "line": "about ten degrees Fahrenheit colder than it is today."
+  },
+  {
+   "shot": "S17",
+   "a": 1234,
+   "b": 1288,
+   "t0": 0,
+   "t1": 54,
+   "line": "That might not sound like much."
+  },
+  {
+   "shot": "S18",
+   "a": 1288,
+   "b": 1392,
+   "t0": 0,
+   "t1": 104,
+   "line": "But it was enough to lock up so much water in ice"
+  },
+  {
+   "shot": "S19",
+   "a": 1392,
+   "b": 1444,
+   "t0": 0,
+   "t1": 52,
+   "line": "that the oceans dropped by around"
+  },
+  {
+   "shot": "S20",
+   "a": 1444,
+   "b": 1479,
+   "t0": 0,
+   "t1": 35,
+   "line": "four hundred feet."
+  },
+  {
+   "shot": "S21",
+   "a": 1479,
+   "b": 1539,
+   "t0": 0,
+   "t1": 60,
+   "line": "Coastlines sat miles farther"
+  },
+  {
+   "shot": "S22",
+   "a": 1539,
+   "b": 1590,
+   "t0": 0,
+   "t1": 51,
+   "line": "out than they do now."
+  },
+  {
+   "shot": "S23",
+   "a": 1590,
+   "b": 1683,
+   "t0": 0,
+   "t1": 93,
+   "line": "And the ice sheets pushed south across Canada and"
+  },
+  {
+   "shot": "S24",
+   "a": 1683,
+   "b": 1755,
+   "t0": 0,
+   "t1": 72,
+   "line": "into parts of the northern United States."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 31,
+   "len": 63,
+   "first": 0,
+   "line": "And you'll know why the worst moment to",
+   "note": "the worst moment"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "key": 26,
+   "len": 53,
+   "first": 63,
+   "line": "be human in Ice Age America",
+   "note": "Ice Age America map"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "key": 45,
+   "len": 90,
+   "first": 116,
+   "line": "might not have been a moment of danger at all,",
+   "note": "not a moment of danger"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 21,
+   "len": 43,
+   "first": 206,
+   "line": "but the moment the very",
+   "note": "the first step"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "key": 31,
+   "len": 63,
+   "first": 249,
+   "line": "first person stepped onto this land.",
+   "note": "the very first person"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 31,
+   "len": 62,
+   "first": 312,
+   "line": "There's also a small grave in Montana",
+   "note": "map: Montana"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 39,
+   "len": 78,
+   "first": 374,
+   "line": "that explains all of it. We'll get there.",
+   "note": "a small grave"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "key": 42,
+   "len": 85,
+   "first": 452,
+   "line": "But first, let's drop you into this world.",
+   "note": "drop into this world"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "key": 36,
+   "len": 73,
+   "first": 537,
+   "line": "Imagine you're standing on open ground,",
+   "note": "standing on open ground"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 28,
+   "len": 56,
+   "first": 610,
+   "line": "somewhere south of the ice.",
+   "note": "south of the ice"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "key": 38,
+   "len": 76,
+   "first": 666,
+   "line": "It's about twenty- two thousand years ago.",
+   "note": "22,000"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 41,
+   "len": 82,
+   "first": 742,
+   "line": "Scientists call this stretch of time the",
+   "note": "timeline"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 25,
+   "len": 50,
+   "first": 824,
+   "line": "Last Glacial Maximum,",
+   "note": "Last Glacial Maximum"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 44,
+   "len": 89,
+   "first": 874,
+   "line": "which is just a fancy way of saying the coldest",
+   "note": "coldest part"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 24,
+   "len": 49,
+   "first": 963,
+   "line": "part of the last ice age.",
+   "note": "ice age curve"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 29,
+   "len": 58,
+   "first": 1012,
+   "line": "The ice age at its peak.",
+   "note": "peak"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 32,
+   "len": 64,
+   "first": 1070,
+   "line": "On average, the whole planet was",
+   "note": "whole planet"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 50,
+   "len": 100,
+   "first": 1134,
+   "line": "about ten degrees Fahrenheit colder than it is today.",
+   "note": "10 F colder"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 27,
+   "len": 54,
+   "first": 1234,
+   "line": "That might not sound like much.",
+   "note": "only 10 degrees?"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 52,
+   "len": 104,
+   "first": 1288,
+   "line": "But it was enough to lock up so much water in ice",
+   "note": "water locked in ice"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 26,
+   "len": 52,
+   "first": 1392,
+   "line": "that the oceans dropped by around",
+   "note": "oceans dropped"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 17,
+   "len": 35,
+   "first": 1444,
+   "line": "four hundred feet.",
+   "note": "400 feet"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 30,
+   "len": 60,
+   "first": 1479,
+   "line": "Coastlines sat miles farther",
+   "note": "coastlines out"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 25,
+   "len": 51,
+   "first": 1539,
+   "line": "out than they do now.",
+   "note": "coast then and now"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 46,
+   "len": 93,
+   "first": 1590,
+   "line": "And the ice sheets pushed south across Canada and",
+   "note": "ice pushed south"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 36,
+   "len": 72,
+   "first": 1683,
+   "line": "into parts of the northern United States.",
+   "note": "northern US"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "iceage-p02/voice.wav",
+  "sfx": "iceage-p02/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.2472,
+  "music": "iceage-p02/music.wav",
+  "musicVol": 0.2033
+ }
+}

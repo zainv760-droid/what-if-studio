@@ -114,7 +114,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | part | length | starts with | shots | storyboard | sound | mastered | who |
 |---|---|---|---|---|---|---|---|
 | iceage-p01 | 50.6 s | If someone handed you a time machine and said, Pick any mome... | done (22) | done | done | pc | claude-doc |
-| iceage-p02 | 58.5 s | And you'll know why the worst moment to be human in Ice Age ... | todo | todo | todo | pc | |
+| iceage-p02 | 58.5 s | And you'll know why the worst moment to be human in Ice Age ... | done (26) | done | done | pc | claude-doc |
 | iceage-p03 | 56.2 s | If a city had stood where New York is today, it would have b... | todo | todo | todo | pc | |
 | iceage-p04 | 52.6 s | But whenever it happened, someone had to be first. Someone h... | todo | todo | todo | pc | |
 | iceage-p05 | 53.2 s | Then comes the real problem. To go south, you have to get pa... | todo | todo | todo | pc | |
@@ -134,6 +134,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | iceage-p19 | 55.1 s | It happened within decades, fast enough for someone's grandc... | todo | todo | todo | pc | |
 | iceage-p20 | 70.5 s | You'd last about a week. You wouldn't know which plants to e... | todo | todo | todo | pc | |
 
-- Next action: iceage-p02 shots (engine: studio/src/engine/sets/iceage.tsx; builder: scripts/mk/iceage.py + scripts/mk/iceage_pNN.py; copy iceage-p01/shots.tsx patterns). Then p03 ... p20.
+- Next action: iceage-p03 shots (copy p02 patterns; helpers in sets/iceage.tsx: IceScene, NAMap, IceBoard, Thermo, SeaCut, Globe, Pin; builder scripts/mk/iceage.py). Then p04 ... p20.
 - 2026-12-04 [claude-zain] iceage: voice split into 20 parts, voice.py offline done. Next: engine + p01.
 - 2026-12-04 [claude-doc] iceage-p01: 22 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.
+- 2026-12-04 [claude-doc] iceage-p02: 26 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.
