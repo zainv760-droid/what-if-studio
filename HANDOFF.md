@@ -93,5 +93,5 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 - Look: studio/src/engine/sets/jungle.tsx (Jungle, Leopard, Hippo, Gorilla, Monkey, Explorer, WorldMap, Caption, AnimalIcon, Cross).
   Two tones: congo (warm) and other (cold teal). The other jungle is NOT named yet: show it only as "?" on the map.
 - Real footage: <Footage/> slots + inbox/jungle-p01-MUSE.md (owner gives it to Muse). See references/footage.md.
-- Status: jungle-p01 shots + storyboard done (15 shots), sound NOT done, waiting for owner to approve the look. [claude-zain]
-- Next action: after approval: sound for jungle-p01 (sfx.py, library clips only), then next parts when the script arrives.
+- Status: jungle-p01 shots + storyboard + sound DONE (15 shots, mixcheck 0 flags). mastered = pc: owner gives inbox/jungle-MUSE.md to Muse, which fills the footage and renders. [claude-zain]
+- Next action: when the owner sends the rest of the jungle script/voice: split_long.py jungle ... (parts p02+), same look; name the other jungle only when the script does.
