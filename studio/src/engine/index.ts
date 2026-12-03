@@ -19,3 +19,4 @@ export * from './sets/bedroom';
 export * from './sets/apartments';
 export * from './sets/lounge';
 export * from './sets/basement';
+export * from './footage';

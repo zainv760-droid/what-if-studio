@@ -38,3 +38,6 @@ different accounts, take turns on the same video. **The repo is the only shared 
 
 ## Commit messages
 Short, Roman Urdu or English, saying the part and step, e.g. `p03: shots S1-S18 likhe, S19+ baqi`.
+
+## Real footage / photos
+Never try to download stock footage in the sandbox. Use `<Footage .../>` slots + `references/footage.md`; Muse (owner's PC agent) fills them.
