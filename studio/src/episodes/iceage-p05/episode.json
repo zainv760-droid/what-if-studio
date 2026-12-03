@@ -13,5 +13,424 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "set": "iceage",
+   "note": "the real problem"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "set": "iceage",
+   "note": "map: get past the ice"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "set": "iceage",
+   "note": "two ideas"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "set": "iceage",
+   "note": "how?"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "set": "iceage",
+   "note": "map: coast road"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "set": "iceage",
+   "note": "the coast road"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "set": "iceage",
+   "note": "boats"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "set": "iceage",
+   "note": "hugging the shore"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "set": "iceage",
+   "note": "patch to patch"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "set": "iceage",
+   "note": "kelp highway"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "set": "iceage",
+   "note": "footage: kelp forest"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "iceage",
+   "note": "fish"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "iceage",
+   "note": "seals and birds"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "iceage",
+   "note": "sounds pleasant"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "iceage",
+   "note": "the water"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "iceage",
+   "note": "freezing water"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "iceage",
+   "note": "strength gone"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "iceage",
+   "note": "skin boat"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "iceage",
+   "note": "children and elders"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "iceage",
+   "note": "no map"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "iceage",
+   "note": "no lifeboats"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "iceage",
+   "note": "boat flips"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "set": "iceage",
+   "note": "map: through the middle"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "set": "iceage",
+   "note": "ice sheets pull apart"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "set": "iceage",
+   "note": "pulled apart"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "set": "iceage",
+   "note": "a gap"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "set": "iceage",
+   "note": "ice-free corridor"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:2.15"
+  },
+  {
+   "shot": "S3",
+   "at": "s:4.95"
+  },
+  {
+   "shot": "S25",
+   "at": "s:6.1"
+  },
+  {
+   "shot": "S4",
+   "at": "s:7.8"
+  },
+  {
+   "shot": "S27",
+   "at": "s:9.0"
+  },
+  {
+   "shot": "S5",
+   "at": "s:10.15"
+  },
+  {
+   "shot": "S6",
+   "at": "s:12.0"
+  },
+  {
+   "shot": "S7",
+   "at": "s:13.15"
+  },
+  {
+   "shot": "S8",
+   "at": "s:15.95"
+  },
+  {
+   "shot": "S9",
+   "at": "s:18.65"
+  },
+  {
+   "shot": "S10",
+   "at": "s:21.65"
+  },
+  {
+   "shot": "S11",
+   "at": "s:22.5"
+  },
+  {
+   "shot": "S12",
+   "at": "s:24.1"
+  },
+  {
+   "shot": "S13",
+   "at": "s:25.7"
+  },
+  {
+   "shot": "S14",
+   "at": "s:27.5"
+  },
+  {
+   "shot": "S15",
+   "at": "s:30.0"
+  },
+  {
+   "shot": "S16",
+   "at": "s:32.2"
+  },
+  {
+   "shot": "S17",
+   "at": "s:35.35"
+  },
+  {
+   "shot": "S18",
+   "at": "s:37.4"
+  },
+  {
+   "shot": "S19",
+   "at": "s:38.45"
+  },
+  {
+   "shot": "S20",
+   "at": "s:39.95"
+  },
+  {
+   "shot": "S21",
+   "at": "s:42.2"
+  },
+  {
+   "shot": "S22",
+   "at": "s:45.5"
+  },
+  {
+   "shot": "S26",
+   "at": "s:47.9"
+  },
+  {
+   "shot": "S23",
+   "at": "s:49.7"
+  },
+  {
+   "shot": "S24",
+   "at": "s:50.75"
+  }
+ ],
+ "cast": [],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "dread_drone": [
+    "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+    2.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "s:0.0",
+    "roof_wind",
+    0.03
+   ],
+   [
+    "s:1.85",
+    "drone_hit",
+    0.015
+   ],
+   [
+    "s:5.2",
+    "pop",
+    0.025
+   ],
+   [
+    "s:5.7",
+    "pop",
+    0.025
+   ],
+   [
+    "s:7.8",
+    "select_draw",
+    0.025
+   ],
+   [
+    "s:10.15",
+    "roof_wind",
+    0.025
+   ],
+   [
+    "s:15.7",
+    "point_chime",
+    0.02
+   ],
+   [
+    "s:22.55",
+    "pop",
+    0.02
+   ],
+   [
+    "s:25.45",
+    "dread_drone",
+    0.025
+   ],
+   [
+    "s:27.5",
+    "roof_wind",
+    0.025
+   ],
+   [
+    "s:31.0",
+    "heartbeat",
+    0.035
+   ],
+   [
+    "s:31.8",
+    "heartbeat",
+    0.03
+   ],
+   [
+    "s:37.65",
+    "pop",
+    0.02
+   ],
+   [
+    "s:38.7",
+    "pop",
+    0.02
+   ],
+   [
+    "s:41.0",
+    "drone_hit",
+    0.025
+   ],
+   [
+    "s:42.2",
+    "select_draw",
+    0.025
+   ],
+   [
+    "s:46.2",
+    "scan_beep",
+    0.02
+   ],
+   [
+    "s:49.45",
+    "title_boom",
+    0.015
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -13.5,
+   "music_lu": -15
+  },
+  "music": {
+   "clip": "music"
+  }
+ }
 }

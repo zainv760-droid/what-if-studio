@@ -468,3 +468,134 @@ export const Helix: React.FC<{ x: number; y: number; w?: number; a?: number; t: 
     </g>
   );
 };
+
+// ---------------------------------------------------------------- coast and corridor
+
+/** Seal lying on a floe, facing right. Origin = belly. */
+export const Seal: React.FC<{ x: number; y: number; s?: number; t?: number; flip?: boolean }> = ({ x, y, s = 1, t = 0, flip }) => (
+  <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
+    <path d={`M -190 -10 L -240 -50 L -225 0 L -250 30 L -170 12 C -80 20 60 20 100 -20 C 120 -50 110 -90 ${140} ${-110 + Math.sin(t / 12) * 5} C 190 -120 200 -70 170 -55 C 150 20 20 40 -190 -10 Z`} fill="#6C7686" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+    <circle cx={158} cy={-92} r={8} fill={INK} /><circle cx={185} cy={-74} r={7} fill={INK} />
+  </g>
+);
+
+export const Fish: React.FC<{ x: number; y: number; s?: number; t?: number; flip?: boolean; c?: string }> = ({ x, y, s = 1, t = 0, flip, c = '#C9D8E4' }) => (
+  <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
+    <path d={`M -50 0 L -95 ${-32 + Math.sin(t / 4 + x) * 8} L -95 ${32 + Math.sin(t / 4 + x) * 8} Z`} fill={c} stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+    <path d="M -60 0 C -25 -46 50 -42 80 0 C 50 42 -25 46 -60 0 Z" fill={c} stroke={INK} strokeWidth={7} />
+    <circle cx={45} cy={-8} r={7} fill={INK} />
+  </g>
+);
+
+export const Bird: React.FC<{ x: number; y: number; s?: number; t: number }> = ({ x, y, s = 1, t }) => {
+  const w = Math.sin(t / 4 + x) * 30;
+  const d = `M -80 ${-w} Q -40 ${-30 - w * 0.4} 0 0 Q 40 ${-30 - w * 0.4} 80 ${-w}`;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      <path d={d} stroke={INK} strokeWidth={24} fill="none" strokeLinecap="round" /><path d={d} stroke="#F6EFE3" strokeWidth={12} fill="none" strokeLinecap="round" />
+    </g>
+  );
+};
+
+/** Skin boat with a few paddlers. Origin = waterline, middle. tip = degrees of roll. */
+export const SkinBoat: React.FC<{ x: number; y: number; s?: number; t: number; tip?: number; crew?: boolean }> = ({ x, y, s = 1, t, tip = 0, crew = true }) => (
+  <g transform={`translate(${x} ${y + Math.sin(t / 10) * 9}) scale(${s}) rotate(${tip + Math.sin(t / 14) * 2.5})`}>
+    {crew ? [[-210, 0.42, '#5E7A8A'], [-60, 0.3, '#9A6A50'], [80, 0.34, '#6E6A4A'], [215, 0.45, '#8A5E3C']].map(([px, k, c], i) => (
+      <g key={i}>
+        <FurPerson x={px as number} y={45} s={k as number} t={t + i * 8} coat={c as string} />
+        {i === 0 || i === 3 ? <g transform={`rotate(${Math.sin(t / 7 + i) * 22} ${px} -60)`}><path d={`M ${(px as number) + 20} -110 L ${(px as number) + 75} 100`} stroke={INK} strokeWidth={20} strokeLinecap="round" /><path d={`M ${(px as number) + 20} -110 L ${(px as number) + 75} 100`} stroke="#B08450" strokeWidth={10} strokeLinecap="round" /></g> : null}
+      </g>
+    )) : null}
+    <path d="M -400 -45 C -300 -20 300 -20 400 -45 C 340 70 220 95 0 95 C -220 95 -340 70 -400 -45 Z" fill="#8A6A48" stroke={INK} strokeWidth={10} strokeLinejoin="round" />
+    <path d="M -340 10 C -200 40 200 40 340 10" stroke="#5A4030" strokeWidth={8} fill="none" strokeDasharray="22 18" />
+  </g>
+);
+
+/** Ice coast: ice cliffs, cold sea. `children` float on the water (surface about y = 720). */
+export const CoastScene: React.FC<{ t: number; id: string; tone?: IceTone; snow?: number; dim?: number; children?: React.ReactNode; front?: boolean }> = ({ t, id, tone = 'storm', snow = 0.4, dim = 0, children, front = true }) => {
+  const C = IT[tone];
+  const wave = (y: number, ph: number) => `M -400 ${y} ` + Array.from({ length: 28 }).map((_, i) => `q 50 ${Math.sin(t / 9 + i + ph) * 14 - 14} 100 0`).join(' ') + ` L 2400 1500 L -400 1500 Z`;
+  return (
+    <g>
+      <defs><linearGradient id={`${id}sky`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={C.skyTop} /><stop offset="0.7" stopColor={C.skyBot} /></linearGradient></defs>
+      <rect x={-400} y={-400} width={2720} height={1880} fill={`url(#${id}sky)`} />
+      <IceWall tone={tone} base={660} top={360} x0={-400} x1={760} />
+      <IceWall tone={tone} base={660} top={470} x0={1420} x1={2320} />
+      <path d={wave(640, 0)} fill={tone === 'night' ? '#123052' : '#2E6E92'} stroke={C.ink} strokeWidth={7} />
+      <path d={wave(760, 2)} fill={tone === 'night' ? '#0E2846' : '#235A7C'} stroke={C.ink} strokeWidth={6} />
+      {children}
+      {front ? <path d={wave(965, 4)} fill={tone === 'night' ? '#0A1E36' : '#1B4A68'} stroke={C.ink} strokeWidth={6} opacity={0.95} /> : null}
+      {snow > 0 ? <Snow t={t} n={Math.round(80 * snow)} o={snow + 0.3} /> : null}
+      {dim > 0 ? <rect x={-400} y={-400} width={2720} height={1880} fill="#03060F" opacity={dim} /> : null}
+    </g>
+  );
+};
+
+/** Under the cold sea: kelp stalks swaying. */
+export const Kelp: React.FC<{ t: number; children?: React.ReactNode }> = ({ t, children }) => (
+  <g>
+    <rect x={-400} y={-400} width={2720} height={1880} fill="#14566A" />
+    {Array.from({ length: 7 }).map((_, i) => <path key={i} d={`M ${200 + i * 260} -400 L ${330 + i * 260} -400 L ${560 + i * 260} 1100 L ${300 + i * 260} 1100 Z`} fill="#8DF5E4" opacity={0.07 + 0.03 * Math.sin(t / 30 + i)} />)}
+    <path d="M -400 1500 L -400 960 Q 500 900 1000 960 T 2320 940 L 2320 1500 Z" fill="#123A3E" stroke={INK} strokeWidth={7} />
+    {Array.from({ length: 13 }).map((_, i) => {
+      const x = -60 + i * 170 + rnd(97, i) * 60, h = 520 + rnd(98, i) * 440;
+      const sw = (k: number) => Math.sin(t / 19 + i + k * 2.2) * 40 * k;
+      return (
+        <g key={i}>
+          <path d={`M ${x} 1000 C ${x + sw(0.4)} ${1000 - h * 0.35} ${x - sw(0.7)} ${1000 - h * 0.65} ${x + sw(1)} ${1000 - h}`} stroke={i % 2 ? '#4E7A32' : '#6A8E36'} strokeWidth={22} fill="none" strokeLinecap="round" />
+          {[0.25, 0.45, 0.65, 0.85].map((k, j) => <ellipse key={j} cx={x + sw(k) * 0.6 + (j % 2 ? 45 : -45)} cy={1000 - h * k} rx={54} ry={17} transform={`rotate(${j % 2 ? -28 : 28} ${x + sw(k) * 0.6 + (j % 2 ? 45 : -45)} ${1000 - h * k})`} fill={i % 2 ? '#5C8A38' : '#7AA040'} stroke={INK} strokeWidth={5} />)}
+        </g>
+      );
+    })}
+    {children}
+  </g>
+);
+
+/** North America with the two Canadian ice sheets. gap 0..1 opens the ice-free corridor between them. */
+export const CorridorMap: React.FC<{ t: number; id: string; gap: number; children?: React.ReactNode }> = ({ t, id, gap, children }) => {
+  const line: LL[] = [[-134, 70], [-128, 66], [-123, 61], [-118, 56], [-113, 51], [-110, 46]];
+  const w = clamp(gap) * 52;
+  const pts = line.map(([lo, la]) => NAP(lo, la));
+  const d = 'M ' + pts.map((p) => `${p.x} ${p.y}`).join(' L ');
+  return (
+    <NAMap t={t} id={id} ice={1}>
+      {gap > 0.01 ? (
+        <g>
+          <path d={d} stroke="#4D8DB5" strokeWidth={w + 16} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+          <path d={d} stroke="#A58E5C" strokeWidth={w} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+        </g>
+      ) : null}
+      {children}
+    </NAMap>
+  );
+};
+
+/** Ground-level view inside the corridor: ice walls on both sides. mud 0..1 turns the floor to meltwater. */
+export const CorridorScene: React.FC<{ t: number; id: string; tone?: IceTone; mud?: number; snow?: number; wind?: number; children?: React.ReactNode }> = ({ t, id, tone = 'storm', mud = 0, snow = 0.6, wind = 0.3, children }) => {
+  const C = IT[tone];
+  const side = (d: number) => {
+    const X = (v: number) => (d < 0 ? v : 1920 - v);
+    return (
+      <g>
+        <path d={`M ${X(-400)} -80 L ${X(260)} 130 L ${X(430)} 90 L ${X(640)} 330 L ${X(770)} 400 L ${X(800)} 640 L ${X(330)} 1180 L ${X(-400)} 1300 Z`} fill={C.ice2} stroke={C.ink} strokeWidth={8} strokeLinejoin="round" />
+        <path d={`M ${X(-400)} 20 L ${X(250)} 190 L ${X(180)} 1050 L ${X(-400)} 1150 Z M ${X(430)} 150 L ${X(610)} 360 L ${X(520)} 840 L ${X(380)} 980 Z`} fill={C.ice} />
+        <path d={`M ${X(320)} 260 l ${d * 30} 330 M ${X(680)} 430 l ${d * 12} 200`} stroke={C.ice3} strokeWidth={11} fill="none" strokeLinecap="round" />
+        <path d={`M ${X(-400)} -80 L ${X(260)} 130 L ${X(430)} 90 L ${X(640)} 330 L ${X(770)} 400`} stroke="#FFFFFF" strokeWidth={18} fill="none" strokeLinejoin="round" />
+      </g>
+    );
+  };
+  return (
+    <g>
+      <defs><linearGradient id={`${id}sky`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={C.skyTop} /><stop offset="0.65" stopColor={C.skyBot} /></linearGradient></defs>
+      <rect x={-400} y={-400} width={2720} height={1880} fill={`url(#${id}sky)`} />
+      <path d="M -400 1500 L -400 640 L 2320 640 L 2320 1500 Z" fill={mud > 0.5 ? '#5E5244' : C.ground} stroke={C.ink} strokeWidth={7} />
+      {mud > 0 ? [[960, 700, 120], [760, 830, 190], [1180, 900, 240], [830, 1020, 210], [1100, 760, 100]].map(([x, y, r], i) => (
+        <ellipse key={i} cx={x} cy={y} rx={r * mud} ry={r * 0.2 * mud} fill="#6F93A6" stroke={INK} strokeWidth={6} />
+      )) : null}
+      {side(-1)}{side(1)}
+      {children}
+      {wind > 0 ? <Wind t={t} a={wind} /> : null}
+      {snow > 0 ? <Snow t={t} n={Math.round(80 * snow)} wind={0.5 + wind} /> : null}
+    </g>
+  );
+};

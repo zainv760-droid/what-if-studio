@@ -1,0 +1,478 @@
+{
+ "slug": "iceage-p05",
+ "title": "",
+ "fps": 30,
+ "total": 1595,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 64,
+   "t0": 0,
+   "t1": 64,
+   "line": "Then comes the real problem."
+  },
+  {
+   "shot": "S2",
+   "a": 64,
+   "b": 148,
+   "t0": 0,
+   "t1": 84,
+   "line": "To go south, you have to get past the ice."
+  },
+  {
+   "shot": "S3",
+   "a": 148,
+   "b": 183,
+   "t0": 0,
+   "t1": 35,
+   "line": "And there are two main ideas"
+  },
+  {
+   "shot": "S25",
+   "a": 183,
+   "b": 234,
+   "t0": 0,
+   "t1": 51,
+   "line": "for how people did it."
+  },
+  {
+   "shot": "S4",
+   "a": 234,
+   "b": 270,
+   "t0": 0,
+   "t1": 36,
+   "line": "The first is a road"
+  },
+  {
+   "shot": "S27",
+   "a": 270,
+   "b": 304,
+   "t0": 0,
+   "t1": 34,
+   "line": "along the coast."
+  },
+  {
+   "shot": "S5",
+   "a": 304,
+   "b": 360,
+   "t0": 0,
+   "t1": 56,
+   "line": "People may have traveled in boats,"
+  },
+  {
+   "shot": "S6",
+   "a": 360,
+   "b": 394,
+   "t0": 0,
+   "t1": 34,
+   "line": "hugging the shore,"
+  },
+  {
+   "shot": "S7",
+   "a": 394,
+   "b": 478,
+   "t0": 0,
+   "t1": 84,
+   "line": "from one patch of ice- free land to the next."
+  },
+  {
+   "shot": "S8",
+   "a": 478,
+   "b": 560,
+   "t0": 0,
+   "t1": 82,
+   "line": "Some researchers call this the kelp highway,"
+  },
+  {
+   "shot": "S9",
+   "a": 560,
+   "b": 650,
+   "t0": 0,
+   "t1": 90,
+   "line": "because kelp forests along the coast would have been"
+  },
+  {
+   "shot": "S10",
+   "a": 650,
+   "b": 675,
+   "t0": 0,
+   "t1": 25,
+   "line": "full of fish,"
+  },
+  {
+   "shot": "S11",
+   "a": 675,
+   "b": 723,
+   "t0": 0,
+   "t1": 48,
+   "line": "seals, and birds."
+  },
+  {
+   "shot": "S12",
+   "a": 723,
+   "b": 771,
+   "t0": 0,
+   "t1": 48,
+   "line": "It sounds almost pleasant,"
+  },
+  {
+   "shot": "S13",
+   "a": 771,
+   "b": 825,
+   "t0": 0,
+   "t1": 54,
+   "line": "until you remember the water."
+  },
+  {
+   "shot": "S14",
+   "a": 825,
+   "b": 900,
+   "t0": 0,
+   "t1": 75,
+   "line": "Freezing water, right next to the ice,"
+  },
+  {
+   "shot": "S15",
+   "a": 900,
+   "b": 966,
+   "t0": 0,
+   "t1": 66,
+   "line": "can take away your strength in minutes."
+  },
+  {
+   "shot": "S16",
+   "a": 966,
+   "b": 1060,
+   "t0": 0,
+   "t1": 94,
+   "line": "Picture paddling a small boat made of animal skin,"
+  },
+  {
+   "shot": "S17",
+   "a": 1060,
+   "b": 1122,
+   "t0": 0,
+   "t1": 62,
+   "line": "with children and elders on board,"
+  },
+  {
+   "shot": "S18",
+   "a": 1122,
+   "b": 1154,
+   "t0": 0,
+   "t1": 32,
+   "line": "and no map."
+  },
+  {
+   "shot": "S19",
+   "a": 1154,
+   "b": 1198,
+   "t0": 0,
+   "t1": 44,
+   "line": "There are no lifeboats."
+  },
+  {
+   "shot": "S20",
+   "a": 1198,
+   "b": 1266,
+   "t0": 0,
+   "t1": 68,
+   "line": "If the boat flips, that's it."
+  },
+  {
+   "shot": "S21",
+   "a": 1266,
+   "b": 1365,
+   "t0": 0,
+   "t1": 99,
+   "line": "The second idea is a path through the middle."
+  },
+  {
+   "shot": "S22",
+   "a": 1365,
+   "b": 1437,
+   "t0": 0,
+   "t1": 72,
+   "line": "At some point, the two giant ice sheets in"
+  },
+  {
+   "shot": "S26",
+   "a": 1437,
+   "b": 1491,
+   "t0": 0,
+   "t1": 54,
+   "line": "Canada pulled apart,"
+  },
+  {
+   "shot": "S23",
+   "a": 1491,
+   "b": 1522,
+   "t0": 0,
+   "t1": 31,
+   "line": "leaving a gap,"
+  },
+  {
+   "shot": "S24",
+   "a": 1522,
+   "b": 1595,
+   "t0": 0,
+   "t1": 73,
+   "line": "often called the ice- free corridor."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 32,
+   "len": 64,
+   "first": 0,
+   "line": "Then comes the real problem.",
+   "note": "the real problem"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "key": 42,
+   "len": 84,
+   "first": 64,
+   "line": "To go south, you have to get past the ice.",
+   "note": "map: get past the ice"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 17,
+   "len": 35,
+   "first": 148,
+   "line": "And there are two main ideas",
+   "note": "two ideas"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "key": 25,
+   "len": 51,
+   "first": 183,
+   "line": "for how people did it.",
+   "note": "how?"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 18,
+   "len": 36,
+   "first": 234,
+   "line": "The first is a road",
+   "note": "map: coast road"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "key": 17,
+   "len": 34,
+   "first": 270,
+   "line": "along the coast.",
+   "note": "the coast road"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 28,
+   "len": 56,
+   "first": 304,
+   "line": "People may have traveled in boats,",
+   "note": "boats"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "key": 17,
+   "len": 34,
+   "first": 360,
+   "line": "hugging the shore,",
+   "note": "hugging the shore"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "key": 42,
+   "len": 84,
+   "first": 394,
+   "line": "from one patch of ice- free land to the next.",
+   "note": "patch to patch"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 41,
+   "len": 82,
+   "first": 478,
+   "line": "Some researchers call this the kelp highway,",
+   "note": "kelp highway"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "key": 45,
+   "len": 90,
+   "first": 560,
+   "line": "because kelp forests along the coast would have been",
+   "note": "footage: kelp forest"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 12,
+   "len": 25,
+   "first": 650,
+   "line": "full of fish,",
+   "note": "fish"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 24,
+   "len": 48,
+   "first": 675,
+   "line": "seals, and birds.",
+   "note": "seals and birds"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 24,
+   "len": 48,
+   "first": 723,
+   "line": "It sounds almost pleasant,",
+   "note": "sounds pleasant"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 27,
+   "len": 54,
+   "first": 771,
+   "line": "until you remember the water.",
+   "note": "the water"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 37,
+   "len": 75,
+   "first": 825,
+   "line": "Freezing water, right next to the ice,",
+   "note": "freezing water"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 33,
+   "len": 66,
+   "first": 900,
+   "line": "can take away your strength in minutes.",
+   "note": "strength gone"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 47,
+   "len": 94,
+   "first": 966,
+   "line": "Picture paddling a small boat made of animal skin,",
+   "note": "skin boat"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 31,
+   "len": 62,
+   "first": 1060,
+   "line": "with children and elders on board,",
+   "note": "children and elders"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 16,
+   "len": 32,
+   "first": 1122,
+   "line": "and no map.",
+   "note": "no map"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 22,
+   "len": 44,
+   "first": 1154,
+   "line": "There are no lifeboats.",
+   "note": "no lifeboats"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 34,
+   "len": 68,
+   "first": 1198,
+   "line": "If the boat flips, that's it.",
+   "note": "boat flips"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 49,
+   "len": 99,
+   "first": 1266,
+   "line": "The second idea is a path through the middle.",
+   "note": "map: through the middle"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 36,
+   "len": 72,
+   "first": 1365,
+   "line": "At some point, the two giant ice sheets in",
+   "note": "ice sheets pull apart"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "key": 27,
+   "len": 54,
+   "first": 1437,
+   "line": "Canada pulled apart,",
+   "note": "pulled apart"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 15,
+   "len": 31,
+   "first": 1491,
+   "line": "leaving a gap,",
+   "note": "a gap"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 36,
+   "len": 73,
+   "first": 1522,
+   "line": "often called the ice- free corridor.",
+   "note": "ice-free corridor"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.2742,
+  "musicVol": 0.1941,
+  "voice": "iceage-p05/voice.wav",
+  "sfx": "iceage-p05/sfx.wav",
+  "music": "iceage-p05/music.wav"
+ }
+}

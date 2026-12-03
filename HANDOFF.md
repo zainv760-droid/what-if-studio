@@ -117,7 +117,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | iceage-p02 | 58.5 s | And you'll know why the worst moment to be human in Ice Age ... | done (26) | done | done | pc | claude-doc |
 | iceage-p03 | 56.2 s | If a city had stood where New York is today, it would have b... | done (24) | done | done | pc | claude-doc |
 | iceage-p04 | 52.6 s | But whenever it happened, someone had to be first. Someone h... | done (24) | done | done | pc | claude-doc |
-| iceage-p05 | 53.2 s | Then comes the real problem. To go south, you have to get pa... | todo | todo | todo | pc | |
+| iceage-p05 | 53.2 s | Then comes the real problem. To go south, you have to get pa... | done (27) | done | done | pc | claude-doc |
 | iceage-p06 | 53.5 s | A strip of land running south between walls of ice. But here... | todo | todo | todo | pc | |
 | iceage-p07 | 56.1 s | And now they were about to walk into a land full of giants. ... | todo | todo | todo | pc | |
 | iceage-p08 | 53.2 s | Then there's fire. Today, you flick a lighter. Back then, fi... | todo | todo | todo | pc | |
@@ -134,7 +134,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | iceage-p19 | 55.1 s | It happened within decades, fast enough for someone's grandc... | todo | todo | todo | pc | |
 | iceage-p20 | 70.5 s | You'd last about a week. You wouldn't know which plants to e... | todo | todo | todo | pc | |
 
-- Next action: iceage-p05 shots (words: studio/src/episodes/iceage-p05/words.json; copy p04 patterns: BeringMap, Helix in sets/iceage.tsx; builder scripts/mk/iceage.py + iceage_pNN.py; run plan.py, stills.mjs, board.py, sfx.py, mixcheck.py). Then p06 ... p20. After each part with <Footage/> slots add its footage.py todo output to inbox/iceage-MUSE.md (currently p03 only).
+- Next action: iceage-p06 shots (helpers in sets/iceage.tsx: CoastScene, SkinBoat, CorridorScene, CorridorMap). Then p07 ... p20. After new <Footage/> slots rebuild inbox/iceage-MUSE.md (all slots in one file).
 - 2026-12-04 [claude-zain] iceage: voice split into 20 parts, voice.py offline done. Next: engine + p01.
 - 2026-12-04 [claude-doc] iceage-p01: 22 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.
 - 2026-12-04 [claude-doc] iceage-p02: 26 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.
@@ -142,3 +142,4 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 - 2026-12-04 [claude-doc] iceage-p04: 24 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.
 - footage: waiting for Muse (iceage-p03: nm-footprints, clovis-point; see inbox/iceage-MUSE.md).
 - 2026-12-04 [claude-doc] jungle re-check: only jungle-p01 exists and is done (storyboard ok, mixcheck 0 flags, footage congo-canopy still waiting for Muse: inbox/jungle-MUSE.md). More jungle parts need the rest of the script/voice from the owner.
+- 2026-12-04 [claude-doc] iceage-p05: 27 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.
