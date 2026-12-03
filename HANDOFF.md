@@ -95,3 +95,44 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 - Real footage: <Footage/> slots + inbox/jungle-p01-MUSE.md (owner gives it to Muse). See references/footage.md.
 - Status: jungle-p01 shots + storyboard + sound DONE (15 shots, mixcheck 0 flags). mastered = pc: owner gives inbox/jungle-MUSE.md to Muse, which fills the footage and renders. [claude-zain]
 - Next action: when the owner sends the rest of the jungle script/voice: split_long.py jungle ... (parts p02+), same look; name the other jungle only when the script does.
+
+
+## NEW VIDEO: "iceage" ("What was the worst time to be human in Ice Age America?", 20:17 of voice, 20 parts)
+- Voice: inbox/iceage.mp3, script: inbox/iceage.txt. Split with split_long.py into 20 parts of ~1 min (iceage-p01 .. p20),
+  voice.py offline already run for all parts (words.json + voice.wav exist). Parts cut at sentence ends, so a part can start mid-thought.
+- LOOK: documentary-illustration (NOT stick figures), same family as "jungle": flat shapes, dark outlines, light shafts, mist,
+  big clean captions (Caption), world/region maps, AnimalIcon-style lists. Ice-age palette: icy blue sky, white-blue ice wall, tan steppe grass,
+  spruce, drifting snow, wind streaks, warm orange fire. Engine file: studio/src/engine/sets/iceage.tsx (animals, people, scene).
+  Reuse from sets/jungle.tsx: Caption, Cross, WorldMap-style map code, Eyes. People wear fur coats (hood with fur trim), no faces needed in wide shots.
+- Real footage/photos: only where a real photo helps (e.g. Anzick or Naia site, a fossil, a real spear point): <Footage/> slots, see references/footage.md.
+  Muse fills them; collect all slots in inbox/iceage-MUSE.md at the end (copy inbox/jungle-MUSE.md format).
+- Accuracy: the script is the owner's. Do not change words. Numbers on screen must match the script (e.g. 10 F colder, 400 ft lower seas, 900 kg bear, 8 points at Naco).
+- Sound: sfx.py library clips only (see bunker/jungle episode.json for the prompts). Wind (roof_wind), heartbeat, drone_hit, etc.
+- Pipeline per part: episode.json (shots + edit cues s:<sec> from words.json) -> plan.py -> shots.tsx + index.tsx -> register in src/episodes/index.ts
+  -> stills.mjs + board.py (LOOK at the storyboard, fix) -> sound -> mixcheck.py (0 flags) -> HANDOFF + commit + push. NO final render (Muse does it).
+
+| part | length | starts with | shots | storyboard | sound | mastered | who |
+|---|---|---|---|---|---|---|---|
+| iceage-p01 | 50.6 s | If someone handed you a time machine and said, Pick any mome... | todo | todo | todo | pc | |
+| iceage-p02 | 58.5 s | And you'll know why the worst moment to be human in Ice Age ... | todo | todo | todo | pc | |
+| iceage-p03 | 56.2 s | If a city had stood where New York is today, it would have b... | todo | todo | todo | pc | |
+| iceage-p04 | 52.6 s | But whenever it happened, someone had to be first. Someone h... | todo | todo | todo | pc | |
+| iceage-p05 | 53.2 s | Then comes the real problem. To go south, you have to get pa... | todo | todo | todo | pc | |
+| iceage-p06 | 53.5 s | A strip of land running south between walls of ice. But here... | todo | todo | todo | pc | |
+| iceage-p07 | 56.1 s | And now they were about to walk into a land full of giants. ... | todo | todo | todo | pc | |
+| iceage-p08 | 53.2 s | Then there's fire. Today, you flick a lighter. Back then, fi... | todo | todo | todo | pc | |
+| iceage-p09 | 55.9 s | In some ways, the ice age made this land more generous, not ... | todo | todo | todo | pc | |
+| iceage-p10 | 51.0 s | Scientists still debate how it lived. Some think it was a hu... | todo | todo | todo | pc | |
+| iceage-p11 | 52.5 s | They must have been dinner. And you'd think the fossils woul... | todo | todo | todo | pc | |
+| iceage-p12 | 55.4 s | When you killed an animal, the smell traveled for miles. Eve... | todo | todo | todo | pc | |
+| iceage-p13 | 56.8 s | It's a stick with a hook on the end that holds the spear. Wh... | todo | todo | todo | pc | |
+| iceage-p14 | 53.8 s | Fish. Ducks. Rabbits. Plants. The mammoth was the jackpot, n... | todo | todo | todo | pc | |
+| iceage-p15 | 55.1 s | Scientists think big bears may have survived by stealing kil... | todo | todo | todo | pc | |
+| iceage-p16 | 53.4 s | We can't know exact numbers. But scientists who study ancien... | todo | todo | todo | pc | |
+| iceage-p17 | 55.3 s | His DNA shows he is related to many Native Americans alive t... | todo | todo | todo | pc | |
+| iceage-p18 | 50.2 s | So let's answer the question. What was the worst part of bei... | todo | todo | todo | pc | |
+| iceage-p19 | 55.1 s | It happened within decades, fast enough for someone's grandc... | todo | todo | todo | pc | |
+| iceage-p20 | 70.5 s | You'd last about a week. You wouldn't know which plants to e... | todo | todo | todo | pc | |
+
+- Next action: iceage engine (sets/iceage.tsx) + iceage-p01 shots. Then p02, p03, ...
+- 2026-12-04 [claude-zain] iceage: voice split into 20 parts, voice.py offline done. Next: engine + p01.

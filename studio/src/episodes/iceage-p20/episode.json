@@ -1,0 +1,17 @@
+{
+ "id": "IceageP20",
+ "slug": "iceage-p20",
+ "part": 20,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 20",
+   "text": "You'd last about a week. You wouldn't know which plants to eat, which animals to avoid, where the safe ground was, or how to keep a fire alive in the wind. The cold would find you. Or an infection. Or just one wrong step. But here's what I want you to remember. The people who lived here didn't choose this time either. They were born into it. And they didn't just survive it. They raised children, buried their dead with care, followed the herds, and passed everything they knew to the next generation. Some of their descendants are alive today. What looks like the worst time to us was simply home to them. So, was it the worst time to be human? For a visitor, maybe. For a stranger with no knowledge, definitely. But I think the real answer is this. The worst time to be human is whenever you're the first. The first to cross the ice. The first to meet the bear. The first to find out what the land can take from you. Every danger in this video was a lesson that someone paid for, so that someone else wouldn't have to. And the giants they met are only part of the story. If you want to see what else lived in this world, there's a video on screen right now. Thanks for watching."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 1.0
+}

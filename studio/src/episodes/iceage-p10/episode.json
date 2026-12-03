@@ -1,0 +1,17 @@
+{
+ "id": "IceageP10",
+ "slug": "iceage-p10",
+ "part": 10,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 10",
+   "text": "Scientists still debate how it lived. Some think it was a hunter. Others think it was more of a bully that stole kills from other predators, just by walking up and looking enormous. Either way, you do not want it near your dinner. Next, the American lion. Bigger than any lion alive today, with a skull and jaws built for taking down huge prey. Some scientists think it may have lived in groups, like modern lions. Others aren't sure. Then the saber- tooth cat, Smilodon. About as heavy as a big tiger, but built even stronger, with arms like a wrestler and two teeth as long as your hand, made to stab deep into prey. And finally, packs of dire wolves, heavier than gray wolves, with a stronger bite. So here's what you'd expect. Humans in the middle of all this?"
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

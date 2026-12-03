@@ -1,0 +1,17 @@
+{
+ "id": "IceageP19",
+ "slug": "iceage-p19",
+ "part": 19,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 19",
+   "text": "It happened within decades, fast enough for someone's grandchildren to see a different world. And around the same time, many of the giant animals disappeared. If your family had spent generations living around those animals, imagine what that meant. And what they still argue about: almost everything else. When the first people arrived. Which route they took. Whether people hunted the giants to extinction, or the climate did it, or both. Most researchers lean toward some mix, but nobody has a final answer. So here's my answer. The worst time to be human in Ice Age America wasn't a date. It was two moments. The beginning, when the first people walked in with no map. And the end, when the world they had learned to live in began to fall apart. In between, they weren't just suffering. They were living. Now let's go back to that time machine. You wouldn't choose this time. I wouldn't either."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

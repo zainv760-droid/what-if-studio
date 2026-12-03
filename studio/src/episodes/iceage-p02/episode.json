@@ -1,0 +1,17 @@
+{
+ "id": "IceageP02",
+ "slug": "iceage-p02",
+ "part": 2,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 2",
+   "text": "And you'll know why the worst moment to be human in Ice Age America might not have been a moment of danger at all, but the moment the very first person stepped onto this land. There's also a small grave in Montana that explains all of it. We'll get there. But first, let's drop you into this world. Imagine you're standing on open ground, somewhere south of the ice. It's about twenty- two thousand years ago. Scientists call this stretch of time the Last Glacial Maximum, which is just a fancy way of saying the coldest part of the last ice age. The ice age at its peak. On average, the whole planet was about ten degrees Fahrenheit colder than it is today. That might not sound like much. But it was enough to lock up so much water in ice that the oceans dropped by around four hundred feet. Coastlines sat miles farther out than they do now. And the ice sheets pushed south across Canada and into parts of the northern United States."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

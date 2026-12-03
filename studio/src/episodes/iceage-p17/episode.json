@@ -1,0 +1,17 @@
+{
+ "id": "IceageP17",
+ "slug": "iceage-p17",
+ "part": 17,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 17",
+   "text": "His DNA shows he is related to many Native Americans alive today. That grave tells you more about this era than any list of monsters. These people weren't brutes. They loved their children. They held funerals. And the grave of a one- year- old tells us what the real danger of the time was. Small, ordinary loss. Here's another one. In Mexico, in a flooded cave called Hoyo Negro, which means Black Hole,\" scientists found the skeleton of a teenage girl they named Naia. She lived somewhere around twelve to thirteen thousand years ago. Back then, the cave was dry. Researchers think she may have gone in looking for water and fell into a deep pit. That's it. No bear. No lion. Just one wrong step in the dark. That's the quiet truth about this era. The danger wasn't one giant monster. It was a world where every small mistake had no safety net."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

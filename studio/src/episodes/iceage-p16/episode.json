@@ -1,0 +1,17 @@
+{
+ "id": "IceageP16",
+ "slug": "iceage-p16",
+ "part": 16,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 16",
+   "text": "We can't know exact numbers. But scientists who study ancient skeletons around the world keep finding the same pattern. In hunter- gatherer societies like these, many babies and children didn't live to adulthood. Most deaths probably came from infection, injury, hunger, and illness. That's an educated guess, not a hard number, but it fits the evidence. And there's a grave that shows this in a way no statistic can. In Montana, at a place called Anzick, construction workers found the grave of a baby boy who died about twelve thousand six hundred years ago. He was around a year old. He was buried with more than a hundred tools made of stone and antler, and his bones were covered in red ochre, a natural red mineral used for paint. Someone stood there and covered a baby in red and laid the best tools they owned beside him."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

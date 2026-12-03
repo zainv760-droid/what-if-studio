@@ -1,0 +1,17 @@
+{
+ "id": "IceageP13",
+ "slug": "iceage-p13",
+ "part": 13,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 13",
+   "text": "It's a stick with a hook on the end that holds the spear. When you throw, it gives the spear far more speed and force, so you can hit from a distance. And distance matters a lot when the target has tusks. And we have proof they did it. In Arizona, at a place called Naco, archaeologists found eight stone spear points with the skeleton of a single mammoth. Eight points in one animal. That tells you it wasn't a quick kill. And in Washington State, there's a mastodon with a bone point stuck in one of its ribs, dated to around thirteen thousand eight hundred years ago. Some scientists argue that it shows people were hunting these giants even before Clovis. But here's something interesting. Archaeologists accept only about a dozen sites in North America as true mammoth or mastodon kills. A dozen, across thousands of years and a whole continent. So big- game hunting may have been rarer than the cartoons suggest. Most meals were probably smaller."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

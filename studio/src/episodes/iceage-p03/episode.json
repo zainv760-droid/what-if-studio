@@ -1,0 +1,17 @@
+{
+ "id": "IceageP03",
+ "slug": "iceage-p03",
+ "part": 3,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 3",
+   "text": "If a city had stood where New York is today, it would have been buried. But here's the part that surprises people. Most of America was not covered in ice. South of the ice, the land was cold and dry, covered in grass, with patches of spruce and pine. And it was packed with giants. Scientists have a word for them: megafauna, which simply means giant animals.\" Mammoths. Giant sloths. Huge bison. And the predators that hunted them. So where do the humans come in? Honestly, nobody fully agrees. Some scientists think footprints found in New Mexico are twenty- one to twenty- three thousand years old. Stone tools in Idaho show people there by about sixteen thousand years ago. And by around thirteen thousand years ago, a culture called Clovis had spread across the continent, known for its sharp stone spear points. So the exact date is a fight."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

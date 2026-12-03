@@ -1,0 +1,17 @@
+{
+ "id": "IceageP09",
+ "slug": "iceage-p09",
+ "part": 9,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 9",
+   "text": "In some ways, the ice age made this land more generous, not less. All that grass fed enormous herds. Those herds fed predators. And those animals fed people. So the cold wasn't only a killer. It was also the reason there was so much food walking around. That's the pattern of this whole world. Everything that could kill you was also something you couldn't live without. The cold. The animals. The open land. And speaking of animals, it's time to meet the ones you've been waiting for. Let's start at the top of the food chain. And I'll warn you, the first one is a monster. It's called the giant short- faced bear. Estimates for the biggest males go up to around nine hundred kilograms, nearly two thousand pounds. That's roughly twice a big grizzly. Its legs were long, which made it taller than any bear alive today, and on its back legs, some estimates say, it could reach over ten feet."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

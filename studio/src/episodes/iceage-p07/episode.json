@@ -1,0 +1,17 @@
+{
+ "id": "IceageP07",
+ "slug": "iceage-p07",
+ "part": 7,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 7",
+   "text": "And now they were about to walk into a land full of giants. But the first thing this new land tried to do was freeze them. Let's talk about the cold, because it was a lot sneakier than any bear. Here's a simple fact. In freezing wind, getting wet is more dangerous than almost any animal. Wet clothes pull heat out of your body far faster than dry ones. A person who falls through thin ice, or gets caught in sleet, can lose control of their hands within minutes. And once your hands stop working, you can't light a fire, you can't fix your clothes, you can't do anything. So clothing was life. Archaeologists have found bone needles at Ice Age sites in this part of the world, which tells us people were sewing, not just wrapping themselves in skins. And sewing matters, because every gap lets the wind in. A fitted coat of animal hide, with the fur turned inward, is basically a survival machine."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

@@ -1,0 +1,17 @@
+{
+ "id": "IceageP06",
+ "slug": "iceage-p06",
+ "part": 6,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 6",
+   "text": "A strip of land running south between walls of ice. But here's the catch. Scientists think that corridor may have opened up quite late, and for a long time it might have been a cold, muddy mess of meltwater and wind, with almost nothing to eat. A road to nowhere. Maybe people used both. Maybe neither, and the real route is something we haven't found yet. Nobody knows. But think about what this means. These travelers couldn't call anyone. They couldn't ask what was ahead. If the food ran out, or the weather turned, or somebody broke a leg, there was no rescue and no second try. Every mile was a bet with their lives. And yet they made it. Which tells you something important. These were not desperate wanderers stumbling around. They were experts. They carried fire, tools, language, and a lifetime of knowledge across the coldest edge of the planet."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

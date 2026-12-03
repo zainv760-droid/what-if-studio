@@ -1,0 +1,17 @@
+{
+ "id": "IceageP08",
+ "slug": "iceage-p08",
+ "part": 8,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 8",
+   "text": "Then there's fire. Today, you flick a lighter. Back then, fire was something you carried, protected, and rebuilt with skill. And here's the catch. On open grassland, trees can be scarce. Ice age hunters in other parts of the world burned bone, dried dung, and small shrubs when wood ran out, and it's likely people here did something similar. And if you've ever tried to light a fire in the wind with damp sticks, you already know how hard that is. Now add hunger. In deep cold, your body burns calories just to stay warm. And not just any calories. Fat. Fat was gold. A lean rabbit won't save you in winter. In fact, people who live mostly on very lean meat can get sick, even starve, while eating plenty. It even has a name: rabbit starvation. And there's one more twist about the cold that surprised me."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

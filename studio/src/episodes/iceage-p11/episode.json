@@ -1,0 +1,17 @@
+{
+ "id": "IceageP11",
+ "slug": "iceage-p11",
+ "part": 11,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 11",
+   "text": "They must have been dinner. And you'd think the fossils would be full of people killed by lions and bears. But here's the strange part. They aren't. As far as I know, we don't have a clear case of any of these animals killing a human in Ice Age America. Not one. That doesn't prove it never happened. Fossils are rare, and early people were few. But it tells us the danger may have been smaller than the movies make it seem. Why? There are a few ideas. Most predators avoid groups of people, especially people with fire and spears. A bear or a lion usually wants an easy meal, not a fight with twenty humans waving burning sticks. Another idea is that people were just smart about it. They traveled in groups, camped where they could see far, and kept fires going. But the real danger wasn't being hunted. It was something much more ordinary."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

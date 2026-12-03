@@ -1,0 +1,20 @@
+{
+ "id": "IceageP01",
+ "slug": "iceage-p01",
+ "part": 1,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 1",
+   "text": "If someone handed you a time machine and said, Pick any moment in North America's past,\" you would not pick this one. About twenty thousand years ago, a wall of ice, more than a mile thick in places, sat on top of Canada and the northern United States. South of that ice, the ground was dry grassland, and the wind almost never stopped. And walking through that grass were lions bigger than any lion alive today, bears that may have stood taller than a basketball hoop, and elephants with tusks as long as two grown men lying head to toe. Most people think the animals were the worst part of being human back then. They weren't. So what was? By the end of this video, you'll know what probably killed more people than any bear or lion ever did. You'll know why the people who lived here were not helpless, not even close."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [
+  "TITLE LINE 1",
+  "TITLE LINE 2"
+ ],
+ "tail": 0.0
+}

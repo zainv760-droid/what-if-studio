@@ -1,0 +1,17 @@
+{
+ "id": "IceageP04",
+ "slug": "iceage-p04",
+ "part": 4,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 4",
+   "text": "But whenever it happened, someone had to be first. Someone had to walk into a continent that no human had ever seen. And just getting here was the first test. Let's start with the road in, because for the first people, it may have been the most dangerous part of all. The story, as scientists understand it, begins in Asia. Groups of people moved east into a region called Beringia. That's the land that once connected Siberia and Alaska, back when the sea was low enough to leave it exposed. And genetic studies suggest something interesting here. The ancestors of Native Americans may have spent thousands of years living in that region, cut off from everyone else, before moving south. Scientists call this idea the Beringian standstill. It's still debated, but it paints a picture of a small, tough group, waiting out the ice age at the top of the world."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

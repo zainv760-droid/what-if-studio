@@ -1,0 +1,17 @@
+{
+ "id": "IceageP18",
+ "slug": "iceage-p18",
+ "part": 18,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 18",
+   "text": "So let's answer the question. What was the worst part of being human in Ice Age America? I'll give you the answer in three parts: what we know, what scientists think, and what they still argue about. What we know: it was cold. The land was full of giant animals, some of them dangerous. And people were here, making tools, caring for their children, and hunting big animals. What scientists think: that the biggest killers were ordinary ones. Infection. Injury. Hunger. And that there was one stretch that may have been the hardest of all. Around twelve thousand nine hundred years ago, after the world had started to warm, the climate suddenly slammed back into deep cold for more than a thousand years. Scientists call this the Younger Dryas, named after a small arctic flower."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

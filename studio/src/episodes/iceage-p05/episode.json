@@ -1,0 +1,17 @@
+{
+ "id": "IceageP05",
+ "slug": "iceage-p05",
+ "part": 5,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 5",
+   "text": "Then comes the real problem. To go south, you have to get past the ice. And there are two main ideas for how people did it. The first is a road along the coast. People may have traveled in boats, hugging the shore, from one patch of ice- free land to the next. Some researchers call this the kelp highway, because kelp forests along the coast would have been full of fish, seals, and birds. It sounds almost pleasant, until you remember the water. Freezing water, right next to the ice, can take away your strength in minutes. Picture paddling a small boat made of animal skin, with children and elders on board, and no map. There are no lifeboats. If the boat flips, that's it. The second idea is a path through the middle. At some point, the two giant ice sheets in Canada pulled apart, leaving a gap, often called the ice- free corridor."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

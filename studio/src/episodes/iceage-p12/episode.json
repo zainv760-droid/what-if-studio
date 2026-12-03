@@ -1,0 +1,17 @@
+{
+ "id": "IceageP12",
+ "slug": "iceage-p12",
+ "part": 12,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 12",
+   "text": "When you killed an animal, the smell traveled for miles. Every predator around knew you'd just made a big, easy meal. Imagine you've just brought down a bison, and now you have to cut it up and carry it, while a bear and a pack of wolves are walking toward you. Do you fight them for it? Or do you walk away from hundreds of pounds of food your family needs? That's how the predators shaped human life. Not by eating people, but by turning every meal into a negotiation. Which brings us to the thing that kept people alive, and also put them in the most danger. The hunt. If you wanted to eat well in Ice Age America, sometimes you had to go after animals as heavy as a school bus. A mammoth. A mastodon. So how do you kill that? Not with a stick. With teamwork and clever tools. One of the best was the atlatl, a spear- thrower. Think of it as an extra- long arm."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

@@ -1,0 +1,17 @@
+{
+ "id": "IceageP14",
+ "slug": "iceage-p14",
+ "part": 14,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 14",
+   "text": "Fish. Ducks. Rabbits. Plants. The mammoth was the jackpot, not the daily special. And every hunt was dangerous. A mastodon could trample you. A giant bison, even bigger than the ones today, could toss you like a doll. Giant ground sloths were slow, but the biggest had claws about a foot long. One injury, far from camp, could be the end. So let's test you. Your group has just brought down a bison. Everyone's busy cutting up the meat. Then, a hundred yards away, you see a giant short- faced bear walking toward you. It's smelled the meat. Nobody has a spear in their hand. What do you do? Do you charge and try to scare it off? Do you stand and fight? Or do you back away slowly and leave the meat? Pick one. If you picked fight, I'm sorry, you're in trouble. If you backed away, you're probably right."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

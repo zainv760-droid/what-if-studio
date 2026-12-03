@@ -1,0 +1,17 @@
+{
+ "id": "IceageP15",
+ "slug": "iceage-p15",
+ "part": 15,
+ "parts": 20,
+ "script": [
+  {
+   "beat": "part 15",
+   "text": "Scientists think big bears may have survived by stealing kills. Whether or not that's true, the math is simple. One meal isn't worth a life. Hunters who survived probably learned to give up food rather than gamble with their bodies. Meat can be replaced. A person with a broken arm can't. But if the bear didn't get you that day, there was something far more common that might. So what was the real killer? Not a bear. Not a lion. Something much smaller. Think about a cut. Today, you rinse it and put on a bandage. In Ice Age America, a scrape from a stone, or a slip while skinning an animal, could get infected. There was dirt, no soap, and no antibiotics. A small infection could spread into the blood. And a broken leg wasn't just painful. For a group that had to keep moving, it could be a death sentence for the person, or an unbearable choice for the whole family."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}
