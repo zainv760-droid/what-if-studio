@@ -7,8 +7,16 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 EPS = os.path.join(ROOT, 'studio', 'src', 'episodes')
 
 CLIPS = {}
-for slug in ['jungle-p01']:
+for slug in ['bunker-p13', 'bunker-p12', 'jungle-p01']:
     CLIPS.update(json.load(open(os.path.join(EPS, slug, 'episode.json')))['sound']['clips'])
+
+
+# any other library clip: take its exact prompt from whichever episode used it (jungle prompts win)
+for other in sorted(os.listdir(EPS)):
+    q = os.path.join(EPS, other, 'episode.json')
+    if os.path.isfile(q):
+        for k, v in json.load(open(q)).get('sound', {}).get('clips', {}).items():
+            CLIPS.setdefault(k, v)
 
 
 def build(part, shots, events, music=True, title=None):

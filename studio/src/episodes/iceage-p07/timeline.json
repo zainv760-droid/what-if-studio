@@ -1,0 +1,478 @@
+{
+ "slug": "iceage-p07",
+ "title": "",
+ "fps": 30,
+ "total": 1682,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 82,
+   "t0": 0,
+   "t1": 82,
+   "line": "And now they were about to walk into a"
+  },
+  {
+   "shot": "S2",
+   "a": 82,
+   "b": 162,
+   "t0": 0,
+   "t1": 80,
+   "line": "land full of giants. But the first thing"
+  },
+  {
+   "shot": "S3",
+   "a": 162,
+   "b": 253,
+   "t0": 0,
+   "t1": 91,
+   "line": "this new land tried to do was freeze them."
+  },
+  {
+   "shot": "S4",
+   "a": 253,
+   "b": 303,
+   "t0": 0,
+   "t1": 50,
+   "line": "Let's talk about the cold,"
+  },
+  {
+   "shot": "S5",
+   "a": 303,
+   "b": 386,
+   "t0": 0,
+   "t1": 83,
+   "line": "because it was a lot sneakier than any bear."
+  },
+  {
+   "shot": "S6",
+   "a": 386,
+   "b": 428,
+   "t0": 0,
+   "t1": 42,
+   "line": "Here's a simple fact."
+  },
+  {
+   "shot": "S7",
+   "a": 428,
+   "b": 464,
+   "t0": 0,
+   "t1": 36,
+   "line": "In freezing wind,"
+  },
+  {
+   "shot": "S8",
+   "a": 464,
+   "b": 567,
+   "t0": 0,
+   "t1": 103,
+   "line": "getting wet is more dangerous than almost any animal."
+  },
+  {
+   "shot": "S9",
+   "a": 567,
+   "b": 651,
+   "t0": 0,
+   "t1": 84,
+   "line": "Wet clothes pull heat out of your body"
+  },
+  {
+   "shot": "S10",
+   "a": 651,
+   "b": 708,
+   "t0": 0,
+   "t1": 57,
+   "line": "far faster than dry ones."
+  },
+  {
+   "shot": "S11",
+   "a": 708,
+   "b": 772,
+   "t0": 0,
+   "t1": 64,
+   "line": "A person who falls through thin ice,"
+  },
+  {
+   "shot": "S12",
+   "a": 772,
+   "b": 814,
+   "t0": 0,
+   "t1": 42,
+   "line": "or gets caught in sleet,"
+  },
+  {
+   "shot": "S13",
+   "a": 814,
+   "b": 896,
+   "t0": 0,
+   "t1": 82,
+   "line": "can lose control of their hands within minutes."
+  },
+  {
+   "shot": "S14",
+   "a": 896,
+   "b": 951,
+   "t0": 0,
+   "t1": 55,
+   "line": "And once your hands stop working,"
+  },
+  {
+   "shot": "S15",
+   "a": 951,
+   "b": 990,
+   "t0": 0,
+   "t1": 39,
+   "line": "you can't light a fire,"
+  },
+  {
+   "shot": "S16",
+   "a": 990,
+   "b": 1038,
+   "t0": 0,
+   "t1": 48,
+   "line": "you can't fix your clothes,"
+  },
+  {
+   "shot": "S17",
+   "a": 1038,
+   "b": 1084,
+   "t0": 0,
+   "t1": 46,
+   "line": "you can't do anything."
+  },
+  {
+   "shot": "S18",
+   "a": 1084,
+   "b": 1136,
+   "t0": 0,
+   "t1": 52,
+   "line": "So clothing was life."
+  },
+  {
+   "shot": "S19",
+   "a": 1136,
+   "b": 1228,
+   "t0": 0,
+   "t1": 92,
+   "line": "Archaeologists have found bone needles at Ice Age sites"
+  },
+  {
+   "shot": "S20",
+   "a": 1228,
+   "b": 1281,
+   "t0": 0,
+   "t1": 53,
+   "line": "in this part of the world,"
+  },
+  {
+   "shot": "S21",
+   "a": 1281,
+   "b": 1338,
+   "t0": 0,
+   "t1": 57,
+   "line": "which tells us people were sewing,"
+  },
+  {
+   "shot": "S22",
+   "a": 1338,
+   "b": 1412,
+   "t0": 0,
+   "t1": 74,
+   "line": "not just wrapping themselves in skins."
+  },
+  {
+   "shot": "S23",
+   "a": 1412,
+   "b": 1450,
+   "t0": 0,
+   "t1": 38,
+   "line": "And sewing matters,"
+  },
+  {
+   "shot": "S24",
+   "a": 1450,
+   "b": 1522,
+   "t0": 0,
+   "t1": 72,
+   "line": "because every gap lets the wind in."
+  },
+  {
+   "shot": "S25",
+   "a": 1522,
+   "b": 1576,
+   "t0": 0,
+   "t1": 54,
+   "line": "A fitted coat of animal hide,"
+  },
+  {
+   "shot": "S26",
+   "a": 1576,
+   "b": 1626,
+   "t0": 0,
+   "t1": 50,
+   "line": "with the fur turned inward,"
+  },
+  {
+   "shot": "S27",
+   "a": 1626,
+   "b": 1682,
+   "t0": 0,
+   "t1": 56,
+   "line": "is basically a survival machine."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 41,
+   "len": 82,
+   "first": 0,
+   "line": "And now they were about to walk into a",
+   "note": "land of giants"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "key": 40,
+   "len": 80,
+   "first": 82,
+   "line": "land full of giants. But the first thing",
+   "note": "first thing"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 45,
+   "len": 91,
+   "first": 162,
+   "line": "this new land tried to do was freeze them.",
+   "note": "freeze them"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 25,
+   "len": 50,
+   "first": 253,
+   "line": "Let's talk about the cold,",
+   "note": "the cold"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 41,
+   "len": 83,
+   "first": 303,
+   "line": "because it was a lot sneakier than any bear.",
+   "note": "sneakier than a bear"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "key": 21,
+   "len": 42,
+   "first": 386,
+   "line": "Here's a simple fact.",
+   "note": "simple fact"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "key": 18,
+   "len": 36,
+   "first": 428,
+   "line": "In freezing wind,",
+   "note": "freezing wind"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 51,
+   "len": 103,
+   "first": 464,
+   "line": "getting wet is more dangerous than almost any animal.",
+   "note": "wet vs animal"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "key": 42,
+   "len": 84,
+   "first": 567,
+   "line": "Wet clothes pull heat out of your body",
+   "note": "wet clothes pull heat"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 28,
+   "len": 57,
+   "first": 651,
+   "line": "far faster than dry ones.",
+   "note": "wet vs dry"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 32,
+   "len": 64,
+   "first": 708,
+   "line": "A person who falls through thin ice,",
+   "note": "thin ice"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 21,
+   "len": 42,
+   "first": 772,
+   "line": "or gets caught in sleet,",
+   "note": "sleet"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 41,
+   "len": 82,
+   "first": 814,
+   "line": "can lose control of their hands within minutes.",
+   "note": "hands fail"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 27,
+   "len": 55,
+   "first": 896,
+   "line": "And once your hands stop working,",
+   "note": "hands stop"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 19,
+   "len": 39,
+   "first": 951,
+   "line": "you can't light a fire,",
+   "note": "no fire"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 24,
+   "len": 48,
+   "first": 990,
+   "line": "you can't fix your clothes,",
+   "note": "no repairs"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 23,
+   "len": 46,
+   "first": 1038,
+   "line": "you can't do anything.",
+   "note": "nothing"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 26,
+   "len": 52,
+   "first": 1084,
+   "line": "So clothing was life.",
+   "note": "clothing was life"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 46,
+   "len": 92,
+   "first": 1136,
+   "line": "Archaeologists have found bone needles at Ice Age sites",
+   "note": "photo: bone needle"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 26,
+   "len": 53,
+   "first": 1228,
+   "line": "in this part of the world,",
+   "note": "needle"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 28,
+   "len": 57,
+   "first": 1281,
+   "line": "which tells us people were sewing,",
+   "note": "sewing"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 37,
+   "len": 74,
+   "first": 1338,
+   "line": "not just wrapping themselves in skins.",
+   "note": "not just skins"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 19,
+   "len": 38,
+   "first": 1412,
+   "line": "And sewing matters,",
+   "note": "sewing matters"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 36,
+   "len": 72,
+   "first": 1450,
+   "line": "because every gap lets the wind in.",
+   "note": "gaps let wind in"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "key": 27,
+   "len": 54,
+   "first": 1522,
+   "line": "A fitted coat of animal hide,",
+   "note": "fitted coat"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "key": 25,
+   "len": 50,
+   "first": 1576,
+   "line": "with the fur turned inward,",
+   "note": "fur inward"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "key": 28,
+   "len": 56,
+   "first": 1626,
+   "line": "is basically a survival machine.",
+   "note": "survival machine"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "iceage-p07/voice.wav",
+  "sfx": "iceage-p07/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.3297,
+  "music": "iceage-p07/music.wav",
+  "musicVol": 0.1987
+ }
+}

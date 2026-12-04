@@ -13,5 +13,415 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "set": "iceage",
+   "note": "land of giants"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "set": "iceage",
+   "note": "first thing"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "set": "iceage",
+   "note": "freeze them"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "set": "iceage",
+   "note": "the cold"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "set": "iceage",
+   "note": "sneakier than a bear"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "set": "iceage",
+   "note": "simple fact"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "set": "iceage",
+   "note": "freezing wind"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "set": "iceage",
+   "note": "wet vs animal"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "set": "iceage",
+   "note": "wet clothes pull heat"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "iceage",
+   "note": "wet vs dry"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "iceage",
+   "note": "thin ice"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "iceage",
+   "note": "sleet"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "iceage",
+   "note": "hands fail"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "iceage",
+   "note": "hands stop"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "iceage",
+   "note": "no fire"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "iceage",
+   "note": "no repairs"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "iceage",
+   "note": "nothing"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "iceage",
+   "note": "clothing was life"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "iceage",
+   "note": "photo: bone needle"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "iceage",
+   "note": "needle"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "set": "iceage",
+   "note": "sewing"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "set": "iceage",
+   "note": "not just skins"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "set": "iceage",
+   "note": "sewing matters"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "set": "iceage",
+   "note": "gaps let wind in"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "set": "iceage",
+   "note": "fitted coat"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "set": "iceage",
+   "note": "fur inward"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "set": "iceage",
+   "note": "survival machine"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:2.75"
+  },
+  {
+   "shot": "S3",
+   "at": "s:5.4"
+  },
+  {
+   "shot": "S4",
+   "at": "s:8.45"
+  },
+  {
+   "shot": "S5",
+   "at": "s:10.1"
+  },
+  {
+   "shot": "S6",
+   "at": "s:12.85"
+  },
+  {
+   "shot": "S7",
+   "at": "s:14.25"
+  },
+  {
+   "shot": "S8",
+   "at": "s:15.45"
+  },
+  {
+   "shot": "S9",
+   "at": "s:18.9"
+  },
+  {
+   "shot": "S10",
+   "at": "s:21.7"
+  },
+  {
+   "shot": "S11",
+   "at": "s:23.6"
+  },
+  {
+   "shot": "S12",
+   "at": "s:25.75"
+  },
+  {
+   "shot": "S13",
+   "at": "s:27.15"
+  },
+  {
+   "shot": "S14",
+   "at": "s:29.85"
+  },
+  {
+   "shot": "S15",
+   "at": "s:31.7"
+  },
+  {
+   "shot": "S16",
+   "at": "s:33.0"
+  },
+  {
+   "shot": "S17",
+   "at": "s:34.6"
+  },
+  {
+   "shot": "S18",
+   "at": "s:36.15"
+  },
+  {
+   "shot": "S19",
+   "at": "s:37.85"
+  },
+  {
+   "shot": "S20",
+   "at": "s:40.95"
+  },
+  {
+   "shot": "S21",
+   "at": "s:42.7"
+  },
+  {
+   "shot": "S22",
+   "at": "s:44.6"
+  },
+  {
+   "shot": "S23",
+   "at": "s:47.05"
+  },
+  {
+   "shot": "S24",
+   "at": "s:48.35"
+  },
+  {
+   "shot": "S25",
+   "at": "s:50.75"
+  },
+  {
+   "shot": "S26",
+   "at": "s:52.55"
+  },
+  {
+   "shot": "S27",
+   "at": "s:54.2"
+  }
+ ],
+ "cast": [],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "crack": [
+    "glass cracking sharply, the crack spreading across a pane",
+    1.1
+   ]
+  },
+  "events": [
+   [
+    "s:0.0",
+    "roof_wind",
+    0.03
+   ],
+   [
+    "s:5.15",
+    "drone_hit",
+    0.016
+   ],
+   [
+    "s:8.45",
+    "select_draw",
+    0.02
+   ],
+   [
+    "s:12.5",
+    "point_chime",
+    0.02
+   ],
+   [
+    "s:14.25",
+    "roof_wind",
+    0.035
+   ],
+   [
+    "s:18.65",
+    "pop",
+    0.02
+   ],
+   [
+    "s:23.9",
+    "crack",
+    0.03
+   ],
+   [
+    "s:25.75",
+    "roof_wind",
+    0.025
+   ],
+   [
+    "s:27.4",
+    "heartbeat",
+    0.035
+   ],
+   [
+    "s:31.7",
+    "pop",
+    0.02
+   ],
+   [
+    "s:33.0",
+    "pop",
+    0.02
+   ],
+   [
+    "s:34.35",
+    "drone_hit",
+    0.016
+   ],
+   [
+    "s:36.15",
+    "select_draw",
+    0.02
+   ],
+   [
+    "s:40.95",
+    "point_chime",
+    0.015
+   ],
+   [
+    "s:47.05",
+    "select_draw",
+    0.015
+   ],
+   [
+    "s:48.35",
+    "roof_wind",
+    0.03
+   ],
+   [
+    "s:54.0",
+    "title_boom",
+    0.012
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -13.5,
+   "music_lu": -15
+  },
+  "music": {
+   "clip": "music"
+  }
+ }
 }

@@ -1,6 +1,6 @@
-# MUSE: iceage video, footage (abhi tayyar parts: iceage-p01 se iceage-p05 tak)
+# MUSE: iceage video, footage (abhi tayyar parts: iceage-p01 se iceage-p07 tak)
 
-Tum (Muse) PC par ho: internet aur files tumhare paas hain. Neeche ke 3 files download karo.
+Tum (Muse) PC par ho: internet aur files tumhare paas hain. Neeche ke 4 files download karo.
 Baqi parts abhi bane NAHI, is liye poori video join mat karo.
 
 Rules: sirf free sources (Pexels, Pixabay, Wikimedia Commons, NASA, Unsplash). 1920x1080 ya bari, landscape, bina watermark.
@@ -27,11 +27,18 @@ Video clip kam se kam 4 second, h264 mp4, audio ki zaroorat nahi. Photos jpg/png
 - Credit text to show: Footage: <author> / Pexels
 - Then put the real author/source into credit="..." in studio/src/episodes/iceage-p05/shots.tsx
 
+## 4. iceage-p07 / bone-needle  (image, about 3s)
+- Need: Museum photo of an Ice Age bone sewing needle with an eye (North America)
+- Search: paleoindian bone needle ice age archaeology   (preferred source: Wikimedia Commons)
+- Save as: studio/public/footage/iceage-p07/bone-needle.jpg
+- Credit text to show: Photo: <author> / Wikimedia Commons
+- Then put the real author/source into credit="..." in studio/src/episodes/iceage-p07/shots.tsx
+
 ## Aakhri step
 ```
 cd what-if-studio
 python scripts/footage.py scan
-python scripts/footage.py status iceage-p03 && python scripts/footage.py status iceage-p05
+python scripts/footage.py status iceage-p03 && python scripts/footage.py status iceage-p05 && python scripts/footage.py status iceage-p07
 git add -A && git commit -m "[muse] iceage: footage added" && git push
 ```
 Jo slot MISSING ho woh owner ko batao.

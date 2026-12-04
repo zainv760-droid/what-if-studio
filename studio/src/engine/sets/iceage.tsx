@@ -599,3 +599,69 @@ export const CorridorScene: React.FC<{ t: number; id: string; tone?: IceTone; mu
     </g>
   );
 };
+
+// ---------------------------------------------------------------- survival props
+
+/** Open hand in a fur sleeve, fingers up. cold 0..1 turns it blue and stiff. Origin = wrist. */
+export const Hand: React.FC<{ x: number; y: number; s?: number; cold?: number; shake?: number; t?: number }> = ({ x, y, s = 1, cold = 0, shake = 0, t = 0 }) => {
+  const mix = (a: number[], b: number[]) => `rgb(${a.map((v, i) => Math.round(v + (b[i] - v) * clamp(cold))).join(',')})`;
+  const f = mix([201, 142, 104], [124, 158, 196]);
+  return (
+    <g transform={`translate(${x + Math.sin(t * 2.4) * shake * 8} ${y}) scale(${s})`}>
+      <path d="M 0 420 L 0 40" stroke={INK} strokeWidth={230} /><path d="M 0 420 L 0 40" stroke="#8A5E3C" strokeWidth={206} />
+      {[[-92, -230, -14], [-32, -285, -4], [32, -275, 5], [90, -215, 15]].map(([fx, fy, a], i) => (
+        <g key={i}>
+          <path d={`M ${fx * 0.7} -80 L ${fx + a * (1 - cold)} ${fy + cold * 35}`} stroke={INK} strokeWidth={70} strokeLinecap="round" />
+          <path d={`M ${fx * 0.7} -80 L ${fx + a * (1 - cold)} ${fy + cold * 35}`} stroke={f} strokeWidth={50} strokeLinecap="round" />
+        </g>
+      ))}
+      <path d="M -70 -50 L -180 -140" stroke={INK} strokeWidth={76} strokeLinecap="round" /><path d="M -70 -50 L -180 -140" stroke={f} strokeWidth={56} strokeLinecap="round" />
+      <ellipse cx={0} cy={-40} rx={106} ry={100} fill={f} stroke={INK} strokeWidth={10} />
+      <path d="M -120 40 q 30 30 60 0 q 30 30 60 0 q 30 30 60 0 q 30 30 60 0" stroke="#D8C6A6" strokeWidth={30} fill="none" strokeLinecap="round" />
+    </g>
+  );
+};
+
+/** Bone sewing needle with an eye and sinew thread. Origin = centre. */
+export const Needle: React.FC<{ x: number; y: number; s?: number; rot?: number; t?: number }> = ({ x, y, s = 1, rot = 0, t = 0 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s}) rotate(${rot})`}>
+    <path d={`M -330 0 C -450 ${60 + Math.sin(t / 8) * 20} -520 -90 -660 10`} stroke="#B08450" strokeWidth={14} fill="none" strokeLinecap="round" />
+    <path d="M 420 0 C 200 -26 -240 -46 -360 -34 C -400 -20 -400 20 -360 34 C -240 46 200 26 420 0 Z" fill="#F4EAD2" stroke={INK} strokeWidth={11} strokeLinejoin="round" />
+    <ellipse cx={-322} cy={0} rx={30} ry={13} fill="#0E2A44" stroke={INK} strokeWidth={7} />
+  </g>
+);
+
+/** A fur coat laid flat. inside 0..1 shows the fur turned inward at the open front. Origin = collar. */
+export const Coat: React.FC<{ x: number; y: number; s?: number; inside?: number; stitch?: number }> = ({ x, y, s = 1, inside = 0, stitch = 1 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <path d="M -120 0 L -380 150 L -340 280 L -200 220 L -240 600 L 240 600 L 200 220 L 340 280 L 380 150 L 120 0 C 60 50 -60 50 -120 0 Z" fill="#8A5E3C" stroke={INK} strokeWidth={12} strokeLinejoin="round" />
+    {inside > 0 ? <path d={`M 0 40 L ${-150 * inside} 600 L ${150 * inside} 600 Z`} fill="#E8D9BC" stroke={INK} strokeWidth={8} strokeLinejoin="round" /> : null}
+    {inside > 0.4 ? Array.from({ length: 18 }).map((_, i) => <path key={i} d={`M ${(rnd(101, i) - 0.5) * 140 * inside * (0.35 + rnd(102, i) * 0.5)} ${330 + rnd(102, i) * 250} q 12 14 4 34`} stroke="#A8906A" strokeWidth={7} fill="none" strokeLinecap="round" />) : null}
+    <path d="M -200 220 L -160 80 M 200 220 L 160 80" stroke="#F4EAD2" strokeWidth={9} strokeDasharray="16 18" strokeDashoffset={400 * (1 - stitch)} opacity={stitch} />
+    <path d="M -240 590 q 30 40 60 0 q 30 40 60 0 q 30 40 60 0 q 30 40 60 0 q 30 40 60 0 q 30 40 60 0 q 30 40 60 0 q 30 40 60 0" stroke="#D8C6A6" strokeWidth={34} fill="none" strokeLinecap="round" />
+    <path d="M -120 0 C -60 50 60 50 120 0" stroke="#D8C6A6" strokeWidth={44} fill="none" strokeLinecap="round" />
+  </g>
+);
+
+export const Rabbit: React.FC<{ x: number; y: number; s?: number; t?: number }> = ({ x, y, s = 1, t = 0 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <g transform={`rotate(${Math.sin(t / 9) * 4} 70 -170)`}><ellipse cx={55} cy={-250} rx={26} ry={85} fill="#C9BBA6" stroke={INK} strokeWidth={9} transform="rotate(-12 55 -250)" /></g>
+    <ellipse cx={115} cy={-250} rx={26} ry={85} fill="#B8A892" stroke={INK} strokeWidth={9} transform="rotate(14 115 -250)" />
+    <ellipse cx={-40} cy={-70} rx={140} ry={85} fill="#C9BBA6" stroke={INK} strokeWidth={10} />
+    <circle cx={-180} cy={-95} r={34} fill="#F6EFE3" stroke={INK} strokeWidth={8} />
+    <ellipse cx={-70} cy={-10} rx={80} ry={24} fill="#B8A892" stroke={INK} strokeWidth={8} /><ellipse cx={90} cy={-8} rx={45} ry={18} fill="#B8A892" stroke={INK} strokeWidth={8} />
+    <circle cx={100} cy={-150} r={72} fill="#C9BBA6" stroke={INK} strokeWidth={10} />
+    <circle cx={125} cy={-165} r={10} fill={INK} /><ellipse cx={170} cy={-140} rx={11} ry={8} fill="#B0563E" />
+  </g>
+);
+
+export type FuelKind = 'wood' | 'bone' | 'dung' | 'shrub';
+/** Fuel for a fire. Origin = centre. */
+export const Fuel: React.FC<{ kind: FuelKind; x: number; y: number; s?: number }> = ({ kind, x, y, s = 1 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    {kind === 'wood' && <g>{[-50, 40].map((dy, i) => <g key={i}><path d={`M -130 ${dy} L 130 ${dy - 30}`} stroke={INK} strokeWidth={76} strokeLinecap="round" /><path d={`M -130 ${dy} L 130 ${dy - 30}`} stroke="#7A5030" strokeWidth={54} strokeLinecap="round" /></g>)}</g>}
+    {kind === 'bone' && <g transform="rotate(-24)"><path d="M -120 0 L 120 0" stroke={INK} strokeWidth={72} /><circle cx={-130} cy={-30} r={42} fill={INK} /><circle cx={-130} cy={30} r={42} fill={INK} /><circle cx={130} cy={-30} r={42} fill={INK} /><circle cx={130} cy={30} r={42} fill={INK} /><path d="M -120 0 L 120 0" stroke="#F4EAD2" strokeWidth={52} /><circle cx={-130} cy={-30} r={32} fill="#F4EAD2" /><circle cx={-130} cy={30} r={32} fill="#F4EAD2" /><circle cx={130} cy={-30} r={32} fill="#F4EAD2" /><circle cx={130} cy={30} r={32} fill="#F4EAD2" /></g>}
+    {kind === 'dung' && <g>{[[-70, 45, 80], [75, 50, 74], [0, -35, 84]].map(([px, py, r], i) => <g key={i}><ellipse cx={px} cy={py} rx={r} ry={r * 0.6} fill="#6E5638" stroke={INK} strokeWidth={10} /><path d={`M ${px - 35} ${py - 8} q 35 -20 70 0`} stroke="#9A7E54" strokeWidth={8} fill="none" /></g>)}</g>}
+    {kind === 'shrub' && <g>{[-120, -75, -30, 20, 70, 120].map((px, i) => <g key={i}><path d={`M 0 90 Q ${px * 0.3} 0 ${px} ${-80 - (i % 2) * 45}`} stroke={INK} strokeWidth={22} fill="none" strokeLinecap="round" /><path d={`M 0 90 Q ${px * 0.3} 0 ${px} ${-80 - (i % 2) * 45}`} stroke="#8A7040" strokeWidth={10} fill="none" strokeLinecap="round" /><circle cx={px} cy={-80 - (i % 2) * 45} r={26} fill="#6A8248" stroke={INK} strokeWidth={7} /></g>)}</g>}
+  </g>
+);
