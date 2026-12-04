@@ -13,5 +13,486 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "key": 20,
+   "note": "Emma close-up, sly smile: just us"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 24,
+   "note": "Insert: calendar page DAY 10 with a kiss mark on a cheek"
+  },
+  {
+   "id": "S3",
+   "size": "medium",
+   "key": 30,
+   "note": "Emma points at her cheek, Pip floats with hearts"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 30,
+   "note": "Emma holds out a hand: Deal?"
+  },
+  {
+   "id": "S5",
+   "size": "medium",
+   "key": 36,
+   "note": "Pip thinks, thought bubble"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: the mirror from the rejection"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: a pulsing heart"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 36,
+   "note": "Insert: a scale buckling under a grocery store, needle spins"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "key": 24,
+   "note": "Pip close-up: Deal, he says"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 30,
+   "note": "Handshake, Pip realises"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "key": 30,
+   "note": "Pip shocked close-up: HUGE"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 40,
+   "note": "Fairmart front with the dare on screen"
+  },
+  {
+   "id": "S13",
+   "size": "medium",
+   "key": 30,
+   "note": "Pip in the aisle, fork raised: and you actually tried"
+  },
+  {
+   "id": "S14",
+   "size": "schematic",
+   "key": 24,
+   "note": "Schematic: THE RULES"
+  },
+  {
+   "id": "S15",
+   "size": "schematic",
+   "key": 36,
+   "note": "Rule one: thirty days"
+  },
+  {
+   "id": "S16",
+   "size": "schematic",
+   "key": 36,
+   "note": "Rule two: every item ticked off"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "key": 24,
+   "note": "Insert: empty shelf, nothing left"
+  },
+  {
+   "id": "S18",
+   "size": "schematic",
+   "key": 36,
+   "note": "Rule three: cannot quit, white flag crossed out"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 48,
+   "note": "Courtyard: Emma walks away, Pip alone: you lose her"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 30,
+   "note": "Pip hungry, fork up: sounds delicious"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 36,
+   "note": "Pip runs to Fairmart: let's eat"
+  },
+  {
+   "id": "S22",
+   "size": "schematic",
+   "key": 30,
+   "note": "Chapter card: ONE, the shopping list"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 48,
+   "note": "Day one: Pip walks into Fairmart"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 36,
+   "note": "Pip stares at the shelves in the aisle"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 36,
+   "note": "Insert: the shelves stare back, product eyes"
+  },
+  {
+   "id": "S26",
+   "size": "schematic",
+   "key": 48,
+   "note": "Schematic: products counting up to thirty thousand"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "key": 42,
+   "note": "30,000 over the store, Pip tiny"
+  },
+  {
+   "id": "S28",
+   "size": "medium",
+   "key": 36,
+   "note": "Pip with one pizza, tired"
+  },
+  {
+   "id": "S29",
+   "size": "close-up",
+   "key": 24,
+   "note": "Pip close-up: one small problem"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: empty wallet, a moth"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 42,
+   "note": "Pip sells his bike"
+  },
+  {
+   "id": "S32",
+   "size": "insert",
+   "key": 36,
+   "note": "Insert: game console with a SOLD stamp"
+  },
+  {
+   "id": "S33",
+   "size": "low",
+   "key": 36,
+   "note": "Low angle: Pip tiny under the giant Fairmart sign, the biggest store in town"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "Just"
+  },
+  {
+   "shot": "S2",
+   "at": "day"
+  },
+  {
+   "shot": "S3",
+   "at": "kiss"
+  },
+  {
+   "shot": "S4",
+   "at": "Deal"
+  },
+  {
+   "shot": "S5",
+   "at": "think"
+  },
+  {
+   "shot": "S6",
+   "at": "mirror"
+  },
+  {
+   "shot": "S7",
+   "at": "love"
+  },
+  {
+   "shot": "S8",
+   "at": "how"
+  },
+  {
+   "shot": "S9",
+   "at": "Deal"
+  },
+  {
+   "shot": "S10",
+   "at": "Big"
+  },
+  {
+   "shot": "S11",
+   "at": "Huge"
+  },
+  {
+   "shot": "S12",
+   "at": "What"
+  },
+  {
+   "shot": "S13",
+   "at": "actually"
+  },
+  {
+   "shot": "S14",
+   "at": "Here"
+  },
+  {
+   "shot": "S15",
+   "at": "Rule"
+  },
+  {
+   "shot": "S16",
+   "at": "Rule"
+  },
+  {
+   "shot": "S17",
+   "at": "nothing"
+  },
+  {
+   "shot": "S18",
+   "at": "Rule"
+  },
+  {
+   "shot": "S19",
+   "at": "because"
+  },
+  {
+   "shot": "S20",
+   "at": "Sounds"
+  },
+  {
+   "shot": "S21",
+   "at": "Let's"
+  },
+  {
+   "shot": "S22",
+   "at": "One"
+  },
+  {
+   "shot": "S23",
+   "at": "Day"
+  },
+  {
+   "shot": "S33",
+   "at": "biggest"
+  },
+  {
+   "shot": "S24",
+   "at": "stare"
+  },
+  {
+   "shot": "S25",
+   "at": "They"
+  },
+  {
+   "shot": "S26",
+   "at": "store"
+  },
+  {
+   "shot": "S27",
+   "at": "That's"
+  },
+  {
+   "shot": "S28",
+   "at": "You've"
+  },
+  {
+   "shot": "S29",
+   "at": "There's"
+  },
+  {
+   "shot": "S30",
+   "at": "Money"
+  },
+  {
+   "shot": "S31",
+   "at": "sell"
+  },
+  {
+   "shot": "S32",
+   "at": "game"
+  }
+ ],
+ "fx": [],
+ "cast": [
+  "pipHood",
+  "crush"
+ ],
+ "sound": {
+  "clips": {
+   "gasp": [
+    "two young people gasping in surprise at the same moment, cartoon, short",
+    0.8
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "crack": [
+    "glass cracking sharply, the crack spreading across a pane",
+    1.1
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "blip": [
+    "a small handheld game console bleeping one short electronic note, cartoon, soft, short",
+    0.6
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "S3+8",
+    "sparkle",
+    0.05
+   ],
+   [
+    "S8+10",
+    "crack",
+    0.08
+   ],
+   [
+    "S10+6",
+    "gulp",
+    0.08
+   ],
+   [
+    "S11+14",
+    "gasp",
+    0.08
+   ],
+   [
+    "S12+2",
+    "drone_hit",
+    0.05,
+    "peak"
+   ],
+   [
+    "S15+8",
+    "counter_tick",
+    0.05,
+    "onset",
+    "S16"
+   ],
+   [
+    "S16+10",
+    "ding",
+    0.04
+   ],
+   [
+    "S21+6",
+    "step",
+    0.06
+   ],
+   [
+    "S21+18",
+    "step",
+    0.06
+   ],
+   [
+    "S23+10",
+    "step",
+    0.06
+   ],
+   [
+    "S23+26",
+    "step",
+    0.06
+   ],
+   [
+    "S26+6",
+    "counter_tick",
+    0.05,
+    "onset",
+    "S27"
+   ],
+   [
+    "S30+6",
+    "pop",
+    0.06
+   ],
+   [
+    "S31+30",
+    "point_chime",
+    0.04
+   ],
+   [
+    "S32+22",
+    "blip",
+    0.06
+   ]
+  ],
+  "music": {
+   "clip": "music",
+   "from": "S12"
+  },
+  "levels": {
+   "sfx_lu": -11,
+   "music_lu": -14
+  }
+ }
 }

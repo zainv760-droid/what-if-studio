@@ -19,7 +19,7 @@ const seg = (t: number, a: number, b: number) => clamp((t - a) / (b - a), 0, 1);
 
 // ---------- local stage + props ----------
 
-const Courtyard: React.FC<{ t: number; dim?: number }> = ({ t, dim = 0 }) => (
+export const Courtyard: React.FC<{ t: number; dim?: number }> = ({ t, dim = 0 }) => (
   <g>
     <rect width={1920} height={1080} fill="#93A894" />
     <circle cx={1640} cy={150} r={230} fill="url(#kitBloom)" opacity={0.35} />
@@ -122,7 +122,7 @@ const HeartCrack: React.FC<{ x: number; y: number; s?: number; t: number }> = ({
   );
 };
 
-const Mirror: React.FC<{ x: number; y: number; s?: number; t: number }> = ({ x, y, s = 1, t }) => (
+export const Mirror: React.FC<{ x: number; y: number; s?: number; t: number }> = ({ x, y, s = 1, t }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <rect x={-12} y={118} width={24} height={120} rx={10} fill="#6A4E40" stroke="#1A1622" strokeWidth={5} />
     <ellipse cx={0} cy={0} rx={118} ry={150} fill="#B9C9C2" stroke="#1A1622" strokeWidth={8} />
@@ -190,7 +190,7 @@ const ClassBack: React.FC<{ t: number }> = ({ t }) => (
   </g>
 );
 
-const Storefront: React.FC<{ x: number; y: number; s?: number; t: number }> = ({ x, y, s = 1, t }) => (
+export const Storefront: React.FC<{ x: number; y: number; s?: number; t: number }> = ({ x, y, s = 1, t }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <rect x={-330} y={-210} width={660} height={420} rx={18} fill="#2B2F3A" stroke="#1A1622" strokeWidth={7} />
     <rect x={-260} y={-176} width={520} height={74} rx={10} fill="#E9C46A" stroke="#1A1622" strokeWidth={5} />

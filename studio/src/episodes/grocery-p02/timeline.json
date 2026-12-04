@@ -1,0 +1,580 @@
+{
+ "slug": "grocery-p02",
+ "title": "",
+ "fps": 30,
+ "total": 1771,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 28,
+   "t0": 0,
+   "t1": 28,
+   "line": "Just us. On"
+  },
+  {
+   "shot": "S2",
+   "a": 28,
+   "b": 84,
+   "t0": 0,
+   "t1": 56,
+   "line": "day ten, I'll give you a"
+  },
+  {
+   "shot": "S3",
+   "a": 84,
+   "b": 128,
+   "t0": 0,
+   "t1": 44,
+   "line": "kiss on the cheek."
+  },
+  {
+   "shot": "S4",
+   "a": 128,
+   "b": 156,
+   "t0": 0,
+   "t1": 28,
+   "line": "Deal?\" You"
+  },
+  {
+   "shot": "S5",
+   "a": 156,
+   "b": 179,
+   "t0": 0,
+   "t1": 23,
+   "line": "think about the"
+  },
+  {
+   "shot": "S6",
+   "a": 179,
+   "b": 234,
+   "t0": 0,
+   "t1": 55,
+   "line": "mirror comment. You think about"
+  },
+  {
+   "shot": "S7",
+   "a": 234,
+   "b": 274,
+   "t0": 0,
+   "t1": 40,
+   "line": "love. You think about"
+  },
+  {
+   "shot": "S8",
+   "a": 274,
+   "b": 332,
+   "t0": 0,
+   "t1": 58,
+   "line": "how much a grocery store weighs."
+  },
+  {
+   "shot": "S9",
+   "a": 332,
+   "b": 375,
+   "t0": 0,
+   "t1": 43,
+   "line": "Deal,\" you say."
+  },
+  {
+   "shot": "S10",
+   "a": 375,
+   "b": 410,
+   "t0": 0,
+   "t1": 35,
+   "line": "Big mistake."
+  },
+  {
+   "shot": "S11",
+   "a": 410,
+   "b": 443,
+   "t0": 0,
+   "t1": 33,
+   "line": "Huge."
+  },
+  {
+   "shot": "S12",
+   "a": 443,
+   "b": 559,
+   "t0": 0,
+   "t1": 116,
+   "line": "What if your crush told you to eat an entire grocery store? And you"
+  },
+  {
+   "shot": "S13",
+   "a": 559,
+   "b": 592,
+   "t0": 0,
+   "t1": 33,
+   "line": "actually tried?"
+  },
+  {
+   "shot": "S14",
+   "a": 592,
+   "b": 631,
+   "t0": 0,
+   "t1": 39,
+   "line": "Here are the rules."
+  },
+  {
+   "shot": "S15",
+   "a": 631,
+   "b": 711,
+   "t0": 0,
+   "t1": 80,
+   "line": "Rule one: you have thirty days."
+  },
+  {
+   "shot": "S16",
+   "a": 711,
+   "b": 787,
+   "t0": 0,
+   "t1": 76,
+   "line": "Rule two: every item in the store,"
+  },
+  {
+   "shot": "S17",
+   "a": 787,
+   "b": 844,
+   "t0": 0,
+   "t1": 57,
+   "line": "nothing left on the shelves."
+  },
+  {
+   "shot": "S18",
+   "a": 844,
+   "b": 907,
+   "t0": 0,
+   "t1": 63,
+   "line": "Rule three: you can't quit,"
+  },
+  {
+   "shot": "S19",
+   "a": 907,
+   "b": 971,
+   "t0": 0,
+   "t1": 64,
+   "line": "because if you quit, you lose her."
+  },
+  {
+   "shot": "S20",
+   "a": 971,
+   "b": 1018,
+   "t0": 0,
+   "t1": 47,
+   "line": "Sounds delicious, right?"
+  },
+  {
+   "shot": "S21",
+   "a": 1018,
+   "b": 1046,
+   "t0": 0,
+   "t1": 28,
+   "line": "Let's eat."
+  },
+  {
+   "shot": "S22",
+   "a": 1046,
+   "b": 1107,
+   "t0": 0,
+   "t1": 61,
+   "line": "One: the shopping list."
+  },
+  {
+   "shot": "S23",
+   "a": 1107,
+   "b": 1188,
+   "t0": 0,
+   "t1": 81,
+   "line": "Day one. You walk into Fairmart, the"
+  },
+  {
+   "shot": "S33",
+   "a": 1188,
+   "b": 1253,
+   "t0": 0,
+   "t1": 65,
+   "line": "biggest grocery store in town. You"
+  },
+  {
+   "shot": "S24",
+   "a": 1253,
+   "b": 1295,
+   "t0": 0,
+   "t1": 42,
+   "line": "stare at the shelves."
+  },
+  {
+   "shot": "S25",
+   "a": 1295,
+   "b": 1342,
+   "t0": 0,
+   "t1": 47,
+   "line": "They stare back. A"
+  },
+  {
+   "shot": "S26",
+   "a": 1342,
+   "b": 1453,
+   "t0": 0,
+   "t1": 111,
+   "line": "store like this carries around thirty thousand different products."
+  },
+  {
+   "shot": "S27",
+   "a": 1453,
+   "b": 1527,
+   "t0": 0,
+   "t1": 74,
+   "line": "That's real. Thirty thousand."
+  },
+  {
+   "shot": "S28",
+   "a": 1527,
+   "b": 1606,
+   "t0": 0,
+   "t1": 79,
+   "line": "You've never even finished a pizza by yourself."
+  },
+  {
+   "shot": "S29",
+   "a": 1606,
+   "b": 1664,
+   "t0": 0,
+   "t1": 58,
+   "line": "There's one small problem."
+  },
+  {
+   "shot": "S30",
+   "a": 1664,
+   "b": 1695,
+   "t0": 0,
+   "t1": 31,
+   "line": "Money. You"
+  },
+  {
+   "shot": "S31",
+   "a": 1695,
+   "b": 1747,
+   "t0": 0,
+   "t1": 52,
+   "line": "sell your bike. You sell your"
+  },
+  {
+   "shot": "S32",
+   "a": 1747,
+   "b": 1771,
+   "t0": 0,
+   "t1": 24,
+   "line": "game console."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "key": 20,
+   "len": 28,
+   "first": 0,
+   "line": "Just us. On",
+   "note": "Emma close-up, sly smile: just us"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 24,
+   "len": 56,
+   "first": 28,
+   "line": "day ten, I'll give you a",
+   "note": "Insert: calendar page DAY 10 with a kiss mark on a cheek"
+  },
+  {
+   "id": "S3",
+   "size": "medium",
+   "key": 30,
+   "len": 44,
+   "first": 84,
+   "line": "kiss on the cheek.",
+   "note": "Emma points at her cheek, Pip floats with hearts"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 30,
+   "len": 28,
+   "first": 128,
+   "line": "Deal?\" You",
+   "note": "Emma holds out a hand: Deal?"
+  },
+  {
+   "id": "S5",
+   "size": "medium",
+   "key": 36,
+   "len": 23,
+   "first": 156,
+   "line": "think about the",
+   "note": "Pip thinks, thought bubble"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 30,
+   "len": 55,
+   "first": 179,
+   "line": "mirror comment. You think about",
+   "note": "Insert: the mirror from the rejection"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 30,
+   "len": 40,
+   "first": 234,
+   "line": "love. You think about",
+   "note": "Insert: a pulsing heart"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 36,
+   "len": 58,
+   "first": 274,
+   "line": "how much a grocery store weighs.",
+   "note": "Insert: a scale buckling under a grocery store, needle spins"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "key": 24,
+   "len": 43,
+   "first": 332,
+   "line": "Deal,\" you say.",
+   "note": "Pip close-up: Deal, he says"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 30,
+   "len": 35,
+   "first": 375,
+   "line": "Big mistake.",
+   "note": "Handshake, Pip realises"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "key": 30,
+   "len": 33,
+   "first": 410,
+   "line": "Huge.",
+   "note": "Pip shocked close-up: HUGE"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 40,
+   "len": 116,
+   "first": 443,
+   "line": "What if your crush told you to eat an entire grocery store? And you",
+   "note": "Fairmart front with the dare on screen"
+  },
+  {
+   "id": "S13",
+   "size": "medium",
+   "key": 30,
+   "len": 33,
+   "first": 559,
+   "line": "actually tried?",
+   "note": "Pip in the aisle, fork raised: and you actually tried"
+  },
+  {
+   "id": "S14",
+   "size": "schematic",
+   "key": 24,
+   "len": 39,
+   "first": 592,
+   "line": "Here are the rules.",
+   "note": "Schematic: THE RULES"
+  },
+  {
+   "id": "S15",
+   "size": "schematic",
+   "key": 36,
+   "len": 80,
+   "first": 631,
+   "line": "Rule one: you have thirty days.",
+   "note": "Rule one: thirty days"
+  },
+  {
+   "id": "S16",
+   "size": "schematic",
+   "key": 36,
+   "len": 76,
+   "first": 711,
+   "line": "Rule two: every item in the store,",
+   "note": "Rule two: every item ticked off"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "key": 24,
+   "len": 57,
+   "first": 787,
+   "line": "nothing left on the shelves.",
+   "note": "Insert: empty shelf, nothing left"
+  },
+  {
+   "id": "S18",
+   "size": "schematic",
+   "key": 36,
+   "len": 63,
+   "first": 844,
+   "line": "Rule three: you can't quit,",
+   "note": "Rule three: cannot quit, white flag crossed out"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 48,
+   "len": 64,
+   "first": 907,
+   "line": "because if you quit, you lose her.",
+   "note": "Courtyard: Emma walks away, Pip alone: you lose her"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 30,
+   "len": 47,
+   "first": 971,
+   "line": "Sounds delicious, right?",
+   "note": "Pip hungry, fork up: sounds delicious"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 36,
+   "len": 28,
+   "first": 1018,
+   "line": "Let's eat.",
+   "note": "Pip runs to Fairmart: let's eat"
+  },
+  {
+   "id": "S22",
+   "size": "schematic",
+   "key": 30,
+   "len": 61,
+   "first": 1046,
+   "line": "One: the shopping list.",
+   "note": "Chapter card: ONE, the shopping list"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 48,
+   "len": 81,
+   "first": 1107,
+   "line": "Day one. You walk into Fairmart, the",
+   "note": "Day one: Pip walks into Fairmart"
+  },
+  {
+   "id": "S33",
+   "size": "low",
+   "key": 36,
+   "len": 65,
+   "first": 1188,
+   "line": "biggest grocery store in town. You",
+   "note": "Low angle: Pip tiny under the giant Fairmart sign, the biggest store in town"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 36,
+   "len": 42,
+   "first": 1253,
+   "line": "stare at the shelves.",
+   "note": "Pip stares at the shelves in the aisle"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 36,
+   "len": 47,
+   "first": 1295,
+   "line": "They stare back. A",
+   "note": "Insert: the shelves stare back, product eyes"
+  },
+  {
+   "id": "S26",
+   "size": "schematic",
+   "key": 48,
+   "len": 111,
+   "first": 1342,
+   "line": "store like this carries around thirty thousand different products.",
+   "note": "Schematic: products counting up to thirty thousand"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "key": 42,
+   "len": 74,
+   "first": 1453,
+   "line": "That's real. Thirty thousand.",
+   "note": "30,000 over the store, Pip tiny"
+  },
+  {
+   "id": "S28",
+   "size": "medium",
+   "key": 36,
+   "len": 79,
+   "first": 1527,
+   "line": "You've never even finished a pizza by yourself.",
+   "note": "Pip with one pizza, tired"
+  },
+  {
+   "id": "S29",
+   "size": "close-up",
+   "key": 24,
+   "len": 58,
+   "first": 1606,
+   "line": "There's one small problem.",
+   "note": "Pip close-up: one small problem"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 30,
+   "len": 31,
+   "first": 1664,
+   "line": "Money. You",
+   "note": "Insert: empty wallet, a moth"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 42,
+   "len": 52,
+   "first": 1695,
+   "line": "sell your bike. You sell your",
+   "note": "Pip sells his bike"
+  },
+  {
+   "id": "S32",
+   "size": "insert",
+   "key": 36,
+   "len": 24,
+   "first": 1747,
+   "line": "game console.",
+   "note": "Insert: game console with a SOLD stamp"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "grocery-p02/voice.wav",
+  "sfx": "grocery-p02/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.253,
+  "music": "grocery-p02/music.wav",
+  "musicVol": 0.1239
+ }
+}
