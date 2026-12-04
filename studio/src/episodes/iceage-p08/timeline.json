@@ -1,0 +1,512 @@
+{
+ "slug": "iceage-p08",
+ "title": "",
+ "fps": 30,
+ "total": 1597,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 50,
+   "t0": 0,
+   "t1": 50,
+   "line": "Then there's fire."
+  },
+  {
+   "shot": "S2",
+   "a": 50,
+   "b": 106,
+   "t0": 0,
+   "t1": 56,
+   "line": "Today, you flick a lighter."
+  },
+  {
+   "shot": "S3",
+   "a": 106,
+   "b": 130,
+   "t0": 0,
+   "t1": 24,
+   "line": "Back then,"
+  },
+  {
+   "shot": "S4",
+   "a": 130,
+   "b": 186,
+   "t0": 0,
+   "t1": 56,
+   "line": "fire was something you carried,"
+  },
+  {
+   "shot": "S5",
+   "a": 186,
+   "b": 212,
+   "t0": 0,
+   "t1": 26,
+   "line": "protected,"
+  },
+  {
+   "shot": "S6",
+   "a": 212,
+   "b": 264,
+   "t0": 0,
+   "t1": 52,
+   "line": "and rebuilt with skill."
+  },
+  {
+   "shot": "S7",
+   "a": 264,
+   "b": 304,
+   "t0": 0,
+   "t1": 40,
+   "line": "And here's the catch."
+  },
+  {
+   "shot": "S8",
+   "a": 304,
+   "b": 399,
+   "t0": 0,
+   "t1": 95,
+   "line": "On open grassland, trees can be scarce."
+  },
+  {
+   "shot": "S9",
+   "a": 399,
+   "b": 471,
+   "t0": 0,
+   "t1": 72,
+   "line": "Ice age hunters in other parts of the world"
+  },
+  {
+   "shot": "S10",
+   "a": 471,
+   "b": 496,
+   "t0": 0,
+   "t1": 25,
+   "line": "burned bone,"
+  },
+  {
+   "shot": "S11",
+   "a": 496,
+   "b": 514,
+   "t0": 0,
+   "t1": 18,
+   "line": "dried dung,"
+  },
+  {
+   "shot": "S12",
+   "a": 514,
+   "b": 585,
+   "t0": 0,
+   "t1": 71,
+   "line": "and small shrubs when wood ran out,"
+  },
+  {
+   "shot": "S13",
+   "a": 585,
+   "b": 666,
+   "t0": 0,
+   "t1": 81,
+   "line": "and it's likely people here did something similar."
+  },
+  {
+   "shot": "S14",
+   "a": 666,
+   "b": 735,
+   "t0": 0,
+   "t1": 69,
+   "line": "And if you've ever tried to light a fire"
+  },
+  {
+   "shot": "S15",
+   "a": 735,
+   "b": 783,
+   "t0": 0,
+   "t1": 48,
+   "line": "in the wind with damp sticks,"
+  },
+  {
+   "shot": "S16",
+   "a": 783,
+   "b": 852,
+   "t0": 0,
+   "t1": 69,
+   "line": "you already know how hard that is."
+  },
+  {
+   "shot": "S17",
+   "a": 852,
+   "b": 898,
+   "t0": 0,
+   "t1": 46,
+   "line": "Now add hunger."
+  },
+  {
+   "shot": "S18",
+   "a": 898,
+   "b": 963,
+   "t0": 0,
+   "t1": 65,
+   "line": "In deep cold, your body burns"
+  },
+  {
+   "shot": "S29",
+   "a": 963,
+   "b": 1024,
+   "t0": 0,
+   "t1": 61,
+   "line": "calories just to stay warm."
+  },
+  {
+   "shot": "S19",
+   "a": 1024,
+   "b": 1076,
+   "t0": 0,
+   "t1": 52,
+   "line": "And not just any calories."
+  },
+  {
+   "shot": "S20",
+   "a": 1076,
+   "b": 1100,
+   "t0": 0,
+   "t1": 24,
+   "line": "Fat."
+  },
+  {
+   "shot": "S21",
+   "a": 1100,
+   "b": 1143,
+   "t0": 0,
+   "t1": 43,
+   "line": "Fat was gold."
+  },
+  {
+   "shot": "S22",
+   "a": 1143,
+   "b": 1215,
+   "t0": 0,
+   "t1": 72,
+   "line": "A lean rabbit won't save you in winter."
+  },
+  {
+   "shot": "S23",
+   "a": 1215,
+   "b": 1240,
+   "t0": 0,
+   "t1": 25,
+   "line": "In fact,"
+  },
+  {
+   "shot": "S24",
+   "a": 1240,
+   "b": 1356,
+   "t0": 0,
+   "t1": 116,
+   "line": "people who live mostly on very lean meat can get sick,"
+  },
+  {
+   "shot": "S25",
+   "a": 1356,
+   "b": 1431,
+   "t0": 0,
+   "t1": 75,
+   "line": "even starve, while eating plenty."
+  },
+  {
+   "shot": "S26",
+   "a": 1431,
+   "b": 1472,
+   "t0": 0,
+   "t1": 41,
+   "line": "It even has a name:"
+  },
+  {
+   "shot": "S27",
+   "a": 1472,
+   "b": 1515,
+   "t0": 0,
+   "t1": 43,
+   "line": "rabbit starvation."
+  },
+  {
+   "shot": "S28",
+   "a": 1515,
+   "b": 1597,
+   "t0": 0,
+   "t1": 82,
+   "line": "And there's one more twist about the cold that surprised me."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 25,
+   "len": 50,
+   "first": 0,
+   "line": "Then there's fire.",
+   "note": "fire"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "key": 28,
+   "len": 56,
+   "first": 50,
+   "line": "Today, you flick a lighter.",
+   "note": "lighter"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 12,
+   "len": 24,
+   "first": 106,
+   "line": "Back then,",
+   "note": "back then"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 28,
+   "len": 56,
+   "first": 130,
+   "line": "fire was something you carried,",
+   "note": "carried"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 13,
+   "len": 26,
+   "first": 186,
+   "line": "protected,",
+   "note": "protected"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "key": 26,
+   "len": 52,
+   "first": 212,
+   "line": "and rebuilt with skill.",
+   "note": "rebuilt"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "key": 20,
+   "len": 40,
+   "first": 264,
+   "line": "And here's the catch.",
+   "note": "the catch"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 47,
+   "len": 95,
+   "first": 304,
+   "line": "On open grassland, trees can be scarce.",
+   "note": "trees scarce"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "key": 36,
+   "len": 72,
+   "first": 399,
+   "line": "Ice age hunters in other parts of the world",
+   "note": "globe: elsewhere"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 12,
+   "len": 25,
+   "first": 471,
+   "line": "burned bone,",
+   "note": "bone"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 9,
+   "len": 18,
+   "first": 496,
+   "line": "dried dung,",
+   "note": "dung"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 35,
+   "len": 71,
+   "first": 514,
+   "line": "and small shrubs when wood ran out,",
+   "note": "shrubs"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 40,
+   "len": 81,
+   "first": 585,
+   "line": "and it's likely people here did something similar.",
+   "note": "likely here too"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 34,
+   "len": 69,
+   "first": 666,
+   "line": "And if you've ever tried to light a fire",
+   "note": "tried this?"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 24,
+   "len": 48,
+   "first": 735,
+   "line": "in the wind with damp sticks,",
+   "note": "wind and damp sticks"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 34,
+   "len": 69,
+   "first": 783,
+   "line": "you already know how hard that is.",
+   "note": "hard"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 23,
+   "len": 46,
+   "first": 852,
+   "line": "Now add hunger.",
+   "note": "add hunger"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 32,
+   "len": 65,
+   "first": 898,
+   "line": "In deep cold, your body burns",
+   "note": "burning calories"
+  },
+  {
+   "id": "S29",
+   "size": "wide",
+   "key": 30,
+   "len": 61,
+   "first": 963,
+   "line": "calories just to stay warm.",
+   "note": "stay warm"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 26,
+   "len": 52,
+   "first": 1024,
+   "line": "And not just any calories.",
+   "note": "not any calories"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 12,
+   "len": 24,
+   "first": 1076,
+   "line": "Fat.",
+   "note": "fat"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 21,
+   "len": 43,
+   "first": 1100,
+   "line": "Fat was gold.",
+   "note": "fat was gold"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 36,
+   "len": 72,
+   "first": 1143,
+   "line": "A lean rabbit won't save you in winter.",
+   "note": "lean rabbit"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 12,
+   "len": 25,
+   "first": 1215,
+   "line": "In fact,",
+   "note": "in fact"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 58,
+   "len": 116,
+   "first": 1240,
+   "line": "people who live mostly on very lean meat can get sick,",
+   "note": "lean meat, sick"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "key": 37,
+   "len": 75,
+   "first": 1356,
+   "line": "even starve, while eating plenty.",
+   "note": "starve while eating"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "key": 20,
+   "len": 41,
+   "first": 1431,
+   "line": "It even has a name:",
+   "note": "it has a name"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "key": 21,
+   "len": 43,
+   "first": 1472,
+   "line": "rabbit starvation.",
+   "note": "rabbit starvation"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 41,
+   "len": 82,
+   "first": 1515,
+   "line": "And there's one more twist about the cold that surprised me.",
+   "note": "one more twist"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "iceage-p08/voice.wav",
+  "sfx": "iceage-p08/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.268,
+  "music": "iceage-p08/music.wav",
+  "musicVol": 0.1964
+ }
+}

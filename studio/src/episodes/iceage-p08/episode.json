@@ -13,5 +13,430 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "set": "iceage",
+   "note": "fire"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "set": "iceage",
+   "note": "lighter"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "set": "iceage",
+   "note": "back then"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "set": "iceage",
+   "note": "carried"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "set": "iceage",
+   "note": "protected"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "set": "iceage",
+   "note": "rebuilt"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "set": "iceage",
+   "note": "the catch"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "set": "iceage",
+   "note": "trees scarce"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "set": "iceage",
+   "note": "globe: elsewhere"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "iceage",
+   "note": "bone"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "iceage",
+   "note": "dung"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "iceage",
+   "note": "shrubs"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "iceage",
+   "note": "likely here too"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "iceage",
+   "note": "tried this?"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "iceage",
+   "note": "wind and damp sticks"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "iceage",
+   "note": "hard"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "iceage",
+   "note": "add hunger"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "iceage",
+   "note": "burning calories"
+  },
+  {
+   "id": "S29",
+   "size": "wide",
+   "set": "iceage",
+   "note": "stay warm"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "iceage",
+   "note": "not any calories"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "iceage",
+   "note": "fat"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "set": "iceage",
+   "note": "fat was gold"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "set": "iceage",
+   "note": "lean rabbit"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "set": "iceage",
+   "note": "in fact"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "set": "iceage",
+   "note": "lean meat, sick"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "set": "iceage",
+   "note": "starve while eating"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "set": "iceage",
+   "note": "it has a name"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "set": "iceage",
+   "note": "rabbit starvation"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "set": "iceage",
+   "note": "one more twist"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.65"
+  },
+  {
+   "shot": "S3",
+   "at": "s:3.55"
+  },
+  {
+   "shot": "S4",
+   "at": "s:4.35"
+  },
+  {
+   "shot": "S5",
+   "at": "s:6.2"
+  },
+  {
+   "shot": "S6",
+   "at": "s:7.05"
+  },
+  {
+   "shot": "S7",
+   "at": "s:8.8"
+  },
+  {
+   "shot": "S8",
+   "at": "s:10.15"
+  },
+  {
+   "shot": "S9",
+   "at": "s:13.3"
+  },
+  {
+   "shot": "S10",
+   "at": "s:15.7"
+  },
+  {
+   "shot": "S11",
+   "at": "s:16.55"
+  },
+  {
+   "shot": "S12",
+   "at": "s:17.15"
+  },
+  {
+   "shot": "S13",
+   "at": "s:19.5"
+  },
+  {
+   "shot": "S14",
+   "at": "s:22.2"
+  },
+  {
+   "shot": "S15",
+   "at": "s:24.5"
+  },
+  {
+   "shot": "S16",
+   "at": "s:26.1"
+  },
+  {
+   "shot": "S17",
+   "at": "s:28.4"
+  },
+  {
+   "shot": "S18",
+   "at": "s:29.95"
+  },
+  {
+   "shot": "S29",
+   "at": "s:32.1"
+  },
+  {
+   "shot": "S19",
+   "at": "s:34.15"
+  },
+  {
+   "shot": "S20",
+   "at": "s:35.85"
+  },
+  {
+   "shot": "S21",
+   "at": "s:36.65"
+  },
+  {
+   "shot": "S22",
+   "at": "s:38.1"
+  },
+  {
+   "shot": "S23",
+   "at": "s:40.5"
+  },
+  {
+   "shot": "S24",
+   "at": "s:41.35"
+  },
+  {
+   "shot": "S25",
+   "at": "s:45.2"
+  },
+  {
+   "shot": "S26",
+   "at": "s:47.7"
+  },
+  {
+   "shot": "S27",
+   "at": "s:49.05"
+  },
+  {
+   "shot": "S28",
+   "at": "s:50.5"
+  }
+ ],
+ "cast": [],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "copy_click": [
+    "a crisp satisfying computer copy click with a tiny soft digital chime, short",
+    0.5
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "dread_drone": [
+    "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+    2.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ]
+  },
+  "events": [
+   [
+    "s:0.0",
+    "roof_wind",
+    0.025
+   ],
+   [
+    "s:2.5",
+    "copy_click",
+    0.025
+   ],
+   [
+    "s:3.4",
+    "drone_hit",
+    0.012
+   ],
+   [
+    "s:8.8",
+    "drone_hit",
+    0.014
+   ],
+   [
+    "s:10.15",
+    "roof_wind",
+    0.03
+   ],
+   [
+    "s:15.7",
+    "pop",
+    0.02
+   ],
+   [
+    "s:16.55",
+    "pop",
+    0.02
+   ],
+   [
+    "s:17.15",
+    "pop",
+    0.02
+   ],
+   [
+    "s:24.5",
+    "roof_wind",
+    0.03
+   ],
+   [
+    "s:28.15",
+    "heartbeat",
+    0.035
+   ],
+   [
+    "s:35.85",
+    "pop",
+    0.02
+   ],
+   [
+    "s:36.45",
+    "point_chime",
+    0.018
+   ],
+   [
+    "s:40.45",
+    "select_draw",
+    0.015
+   ],
+   [
+    "s:45.0",
+    "heartbeat",
+    0.035
+   ],
+   [
+    "s:48.85",
+    "drone_hit",
+    0.015
+   ],
+   [
+    "s:52.6",
+    "dread_drone",
+    0.015
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -13.5,
+   "music_lu": -15
+  },
+  "music": {
+   "clip": "music"
+  }
+ }
 }

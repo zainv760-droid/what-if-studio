@@ -35,6 +35,8 @@ def build(part, shots, events, music=True, title=None):
     ep['shots'] = [{'id': i, 'size': 'wide', 'set': 'iceage', 'note': n} for _, n, i in full]
     ep['edit'] = [{'shot': i, 'at': f's:{s}'} for s, _, i in full]
     ep['cast'], ep['fx'] = [], []
+    for _, c, _ in events:
+        assert c in CLIPS, f'unknown clip {c}'
     used = {c for _, c, _ in events} | ({'music'} if music else set())
     ep['sound'] = {
         'clips': {k: CLIPS[k] for k in CLIPS if k in used},
