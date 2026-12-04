@@ -13,5 +13,479 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "set": "iceage",
+   "note": "hunters with a fresh kill"
+  },
+  {
+   "id": "S2",
+   "size": "medium",
+   "set": "iceage",
+   "note": "smell waves for miles"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "set": "iceage",
+   "note": "every predator knew: eyes"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "iceage",
+   "note": "easy meal"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "set": "iceage",
+   "note": "bison brought down"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "set": "iceage",
+   "note": "cut it up and carry"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "set": "iceage",
+   "note": "a bear walking toward you"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "set": "iceage",
+   "note": "pack of wolves"
+  },
+  {
+   "id": "S9",
+   "size": "medium",
+   "set": "iceage",
+   "note": "fight them for it?"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "iceage",
+   "note": "walk away"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "iceage",
+   "note": "hundreds of pounds of meat"
+  },
+  {
+   "id": "S12",
+   "size": "medium",
+   "set": "iceage",
+   "note": "family needs it"
+  },
+  {
+   "id": "S13",
+   "size": "medium",
+   "set": "iceage",
+   "note": "predators shaped life"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "set": "iceage",
+   "note": "not by eating people"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "set": "iceage",
+   "note": "every meal"
+  },
+  {
+   "id": "S16",
+   "size": "medium",
+   "set": "iceage",
+   "note": "a negotiation"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "set": "iceage",
+   "note": "kept people alive"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "iceage",
+   "note": "most danger"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "set": "iceage",
+   "note": "THE HUNT"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "set": "iceage",
+   "note": "eat well"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "set": "iceage",
+   "note": "go after the herd"
+  },
+  {
+   "id": "S22",
+   "size": "medium",
+   "set": "iceage",
+   "note": "heavy as a school bus"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "set": "iceage",
+   "note": "a mammoth"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "set": "iceage",
+   "note": "a mastodon"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "set": "iceage",
+   "note": "how do you kill that?"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "set": "iceage",
+   "note": "not with a stick"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "set": "iceage",
+   "note": "teamwork"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "set": "iceage",
+   "note": "clever tools"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "set": "iceage",
+   "note": "the atlatl"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "set": "iceage",
+   "note": "spear-thrower photo"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "set": "iceage",
+   "note": "an extra-long arm"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.6"
+  },
+  {
+   "shot": "S3",
+   "at": "s:3.9"
+  },
+  {
+   "shot": "S4",
+   "at": "s:6.9"
+  },
+  {
+   "shot": "S5",
+   "at": "s:8.0"
+  },
+  {
+   "shot": "S6",
+   "at": "s:10.3"
+  },
+  {
+   "shot": "S7",
+   "at": "s:12.6"
+  },
+  {
+   "shot": "S8",
+   "at": "s:14.1"
+  },
+  {
+   "shot": "S9",
+   "at": "s:15.9"
+  },
+  {
+   "shot": "S10",
+   "at": "s:17.5"
+  },
+  {
+   "shot": "S11",
+   "at": "s:19.0"
+  },
+  {
+   "shot": "S12",
+   "at": "s:20.2"
+  },
+  {
+   "shot": "S13",
+   "at": "s:21.8"
+  },
+  {
+   "shot": "S14",
+   "at": "s:24.4"
+  },
+  {
+   "shot": "S15",
+   "at": "s:25.8"
+  },
+  {
+   "shot": "S16",
+   "at": "s:27.6"
+  },
+  {
+   "shot": "S17",
+   "at": "s:29.0"
+  },
+  {
+   "shot": "S18",
+   "at": "s:31.9"
+  },
+  {
+   "shot": "S19",
+   "at": "s:34.0"
+  },
+  {
+   "shot": "S20",
+   "at": "s:34.9"
+  },
+  {
+   "shot": "S21",
+   "at": "s:37.5"
+  },
+  {
+   "shot": "S22",
+   "at": "s:39.7"
+  },
+  {
+   "shot": "S23",
+   "at": "s:41.3"
+  },
+  {
+   "shot": "S24",
+   "at": "s:42.3"
+  },
+  {
+   "shot": "S25",
+   "at": "s:43.4"
+  },
+  {
+   "shot": "S26",
+   "at": "s:45.3"
+  },
+  {
+   "shot": "S27",
+   "at": "s:46.6"
+  },
+  {
+   "shot": "S28",
+   "at": "s:47.9"
+  },
+  {
+   "shot": "S29",
+   "at": "s:49.0"
+  },
+  {
+   "shot": "S30",
+   "at": "s:51.1"
+  },
+  {
+   "shot": "S31",
+   "at": "s:52.4"
+  }
+ ],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "dread_drone": [
+    "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+    2.5
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "crack": [
+    "glass cracking sharply, the crack spreading across a pane",
+    1.1
+   ],
+   "big_step": [
+    "a cartoon exaggerated careful tiptoe step, light airy whoosh",
+    0.7
+   ]
+  },
+  "events": [
+   [
+    "s:0.0",
+    "step",
+    0.02
+   ],
+   [
+    "s:1.6",
+    "roof_wind",
+    0.02
+   ],
+   [
+    "s:3.9",
+    "dread_drone",
+    0.016
+   ],
+   [
+    "s:8.0",
+    "land",
+    0.02
+   ],
+   [
+    "s:12.6",
+    "step",
+    0.025
+   ],
+   [
+    "s:14.1",
+    "drone_hit",
+    0.012
+   ],
+   [
+    "s:21.8",
+    "select_draw",
+    0.016
+   ],
+   [
+    "s:24.4",
+    "crack",
+    0.016
+   ],
+   [
+    "s:27.6",
+    "pop",
+    0.016
+   ],
+   [
+    "s:31.9",
+    "dread_drone",
+    0.014
+   ],
+   [
+    "s:34.0",
+    "title_boom",
+    0.012
+   ],
+   [
+    "s:39.7",
+    "pop",
+    0.016
+   ],
+   [
+    "s:41.3",
+    "big_step",
+    0.02
+   ],
+   [
+    "s:42.3",
+    "big_step",
+    0.02
+   ],
+   [
+    "s:45.3",
+    "buzzer",
+    0.012
+   ],
+   [
+    "s:47.9",
+    "point_chime",
+    0.016
+   ],
+   [
+    "s:49.0",
+    "select_draw",
+    0.016
+   ],
+   [
+    "s:52.4",
+    "scan_beep",
+    0.016
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -13.5,
+   "music_lu": -15
+  },
+  "music": {
+   "clip": "music"
+  }
+ }
 }

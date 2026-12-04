@@ -1,0 +1,546 @@
+{
+ "slug": "iceage-p12",
+ "title": "",
+ "fps": 30,
+ "total": 1661,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 48,
+   "t0": 0,
+   "t1": 48,
+   "line": "When you killed an animal,"
+  },
+  {
+   "shot": "S2",
+   "a": 48,
+   "b": 117,
+   "t0": 0,
+   "t1": 69,
+   "line": "the smell traveled for miles."
+  },
+  {
+   "shot": "S3",
+   "a": 117,
+   "b": 207,
+   "t0": 0,
+   "t1": 90,
+   "line": "Every predator around knew you'd just made a big,"
+  },
+  {
+   "shot": "S4",
+   "a": 207,
+   "b": 240,
+   "t0": 0,
+   "t1": 33,
+   "line": "easy meal."
+  },
+  {
+   "shot": "S5",
+   "a": 240,
+   "b": 309,
+   "t0": 0,
+   "t1": 69,
+   "line": "Imagine you've just brought down a bison,"
+  },
+  {
+   "shot": "S6",
+   "a": 309,
+   "b": 378,
+   "t0": 0,
+   "t1": 69,
+   "line": "and now you have to cut it up and carry it,"
+  },
+  {
+   "shot": "S7",
+   "a": 378,
+   "b": 423,
+   "t0": 0,
+   "t1": 45,
+   "line": "while a bear and a pack of"
+  },
+  {
+   "shot": "S8",
+   "a": 423,
+   "b": 477,
+   "t0": 0,
+   "t1": 54,
+   "line": "wolves are walking toward you."
+  },
+  {
+   "shot": "S9",
+   "a": 477,
+   "b": 525,
+   "t0": 0,
+   "t1": 48,
+   "line": "Do you fight them for it?"
+  },
+  {
+   "shot": "S10",
+   "a": 525,
+   "b": 570,
+   "t0": 0,
+   "t1": 45,
+   "line": "Or do you walk away from"
+  },
+  {
+   "shot": "S11",
+   "a": 570,
+   "b": 606,
+   "t0": 0,
+   "t1": 36,
+   "line": "hundreds of pounds of"
+  },
+  {
+   "shot": "S12",
+   "a": 606,
+   "b": 654,
+   "t0": 0,
+   "t1": 48,
+   "line": "food your family needs?"
+  },
+  {
+   "shot": "S13",
+   "a": 654,
+   "b": 732,
+   "t0": 0,
+   "t1": 78,
+   "line": "That's how the predators shaped human life."
+  },
+  {
+   "shot": "S14",
+   "a": 732,
+   "b": 774,
+   "t0": 0,
+   "t1": 42,
+   "line": "Not by eating people,"
+  },
+  {
+   "shot": "S15",
+   "a": 774,
+   "b": 828,
+   "t0": 0,
+   "t1": 54,
+   "line": "but by turning every meal into"
+  },
+  {
+   "shot": "S16",
+   "a": 828,
+   "b": 870,
+   "t0": 0,
+   "t1": 42,
+   "line": "a negotiation."
+  },
+  {
+   "shot": "S17",
+   "a": 870,
+   "b": 957,
+   "t0": 0,
+   "t1": 87,
+   "line": "Which brings us to the thing that kept people alive,"
+  },
+  {
+   "shot": "S18",
+   "a": 957,
+   "b": 1020,
+   "t0": 0,
+   "t1": 63,
+   "line": "and also put them in the most danger."
+  },
+  {
+   "shot": "S19",
+   "a": 1020,
+   "b": 1047,
+   "t0": 0,
+   "t1": 27,
+   "line": "The hunt."
+  },
+  {
+   "shot": "S20",
+   "a": 1047,
+   "b": 1125,
+   "t0": 0,
+   "t1": 78,
+   "line": "If you wanted to eat well in Ice Age America,"
+  },
+  {
+   "shot": "S21",
+   "a": 1125,
+   "b": 1191,
+   "t0": 0,
+   "t1": 66,
+   "line": "sometimes you had to go after animals"
+  },
+  {
+   "shot": "S22",
+   "a": 1191,
+   "b": 1239,
+   "t0": 0,
+   "t1": 48,
+   "line": "as heavy as a school bus."
+  },
+  {
+   "shot": "S23",
+   "a": 1239,
+   "b": 1269,
+   "t0": 0,
+   "t1": 30,
+   "line": "A mammoth."
+  },
+  {
+   "shot": "S24",
+   "a": 1269,
+   "b": 1302,
+   "t0": 0,
+   "t1": 33,
+   "line": "A mastodon."
+  },
+  {
+   "shot": "S25",
+   "a": 1302,
+   "b": 1359,
+   "t0": 0,
+   "t1": 57,
+   "line": "So how do you kill that?"
+  },
+  {
+   "shot": "S26",
+   "a": 1359,
+   "b": 1398,
+   "t0": 0,
+   "t1": 39,
+   "line": "Not with a stick."
+  },
+  {
+   "shot": "S27",
+   "a": 1398,
+   "b": 1437,
+   "t0": 0,
+   "t1": 39,
+   "line": "With teamwork and"
+  },
+  {
+   "shot": "S28",
+   "a": 1437,
+   "b": 1470,
+   "t0": 0,
+   "t1": 33,
+   "line": "clever tools."
+  },
+  {
+   "shot": "S29",
+   "a": 1470,
+   "b": 1533,
+   "t0": 0,
+   "t1": 63,
+   "line": "One of the best was the atlatl,"
+  },
+  {
+   "shot": "S30",
+   "a": 1533,
+   "b": 1572,
+   "t0": 0,
+   "t1": 39,
+   "line": "a spear- thrower."
+  },
+  {
+   "shot": "S31",
+   "a": 1572,
+   "b": 1661,
+   "t0": 0,
+   "t1": 89,
+   "line": "Think of it as an extra- long arm."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 24,
+   "len": 48,
+   "first": 0,
+   "line": "When you killed an animal,",
+   "note": "hunters with a fresh kill"
+  },
+  {
+   "id": "S2",
+   "size": "medium",
+   "key": 34,
+   "len": 69,
+   "first": 48,
+   "line": "the smell traveled for miles.",
+   "note": "smell waves for miles"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 45,
+   "len": 90,
+   "first": 117,
+   "line": "Every predator around knew you'd just made a big,",
+   "note": "every predator knew: eyes"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 16,
+   "len": 33,
+   "first": 207,
+   "line": "easy meal.",
+   "note": "easy meal"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 34,
+   "len": 69,
+   "first": 240,
+   "line": "Imagine you've just brought down a bison,",
+   "note": "bison brought down"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "key": 34,
+   "len": 69,
+   "first": 309,
+   "line": "and now you have to cut it up and carry it,",
+   "note": "cut it up and carry"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 22,
+   "len": 45,
+   "first": 378,
+   "line": "while a bear and a pack of",
+   "note": "a bear walking toward you"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 27,
+   "len": 54,
+   "first": 423,
+   "line": "wolves are walking toward you.",
+   "note": "pack of wolves"
+  },
+  {
+   "id": "S9",
+   "size": "medium",
+   "key": 24,
+   "len": 48,
+   "first": 477,
+   "line": "Do you fight them for it?",
+   "note": "fight them for it?"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 22,
+   "len": 45,
+   "first": 525,
+   "line": "Or do you walk away from",
+   "note": "walk away"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 18,
+   "len": 36,
+   "first": 570,
+   "line": "hundreds of pounds of",
+   "note": "hundreds of pounds of meat"
+  },
+  {
+   "id": "S12",
+   "size": "medium",
+   "key": 24,
+   "len": 48,
+   "first": 606,
+   "line": "food your family needs?",
+   "note": "family needs it"
+  },
+  {
+   "id": "S13",
+   "size": "medium",
+   "key": 39,
+   "len": 78,
+   "first": 654,
+   "line": "That's how the predators shaped human life.",
+   "note": "predators shaped life"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 21,
+   "len": 42,
+   "first": 732,
+   "line": "Not by eating people,",
+   "note": "not by eating people"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 27,
+   "len": 54,
+   "first": 774,
+   "line": "but by turning every meal into",
+   "note": "every meal"
+  },
+  {
+   "id": "S16",
+   "size": "medium",
+   "key": 21,
+   "len": 42,
+   "first": 828,
+   "line": "a negotiation.",
+   "note": "a negotiation"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 43,
+   "len": 87,
+   "first": 870,
+   "line": "Which brings us to the thing that kept people alive,",
+   "note": "kept people alive"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 31,
+   "len": 63,
+   "first": 957,
+   "line": "and also put them in the most danger.",
+   "note": "most danger"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 13,
+   "len": 27,
+   "first": 1020,
+   "line": "The hunt.",
+   "note": "THE HUNT"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 39,
+   "len": 78,
+   "first": 1047,
+   "line": "If you wanted to eat well in Ice Age America,",
+   "note": "eat well"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 33,
+   "len": 66,
+   "first": 1125,
+   "line": "sometimes you had to go after animals",
+   "note": "go after the herd"
+  },
+  {
+   "id": "S22",
+   "size": "medium",
+   "key": 24,
+   "len": 48,
+   "first": 1191,
+   "line": "as heavy as a school bus.",
+   "note": "heavy as a school bus"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 15,
+   "len": 30,
+   "first": 1239,
+   "line": "A mammoth.",
+   "note": "a mammoth"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 16,
+   "len": 33,
+   "first": 1269,
+   "line": "A mastodon.",
+   "note": "a mastodon"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "key": 28,
+   "len": 57,
+   "first": 1302,
+   "line": "So how do you kill that?",
+   "note": "how do you kill that?"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "key": 19,
+   "len": 39,
+   "first": 1359,
+   "line": "Not with a stick.",
+   "note": "not with a stick"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "key": 19,
+   "len": 39,
+   "first": 1398,
+   "line": "With teamwork and",
+   "note": "teamwork"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "key": 16,
+   "len": 33,
+   "first": 1437,
+   "line": "clever tools.",
+   "note": "clever tools"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 31,
+   "len": 63,
+   "first": 1470,
+   "line": "One of the best was the atlatl,",
+   "note": "the atlatl"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 19,
+   "len": 39,
+   "first": 1533,
+   "line": "a spear- thrower.",
+   "note": "spear-thrower photo"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "key": 44,
+   "len": 89,
+   "first": 1572,
+   "line": "Think of it as an extra- long arm.",
+   "note": "an extra-long arm"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "iceage-p12/voice.wav",
+  "sfx": "iceage-p12/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.268,
+  "music": "iceage-p12/music.wav",
+  "musicVol": 0.1897
+ }
+}
