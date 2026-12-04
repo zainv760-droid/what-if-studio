@@ -13,5 +13,460 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "insert",
+   "set": "iceage",
+   "note": "so let's answer the question"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "set": "iceage",
+   "note": "what was the worst part of being human"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "iceage",
+   "note": "in Ice Age America"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "iceage",
+   "note": "I'll give you the answer"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "iceage",
+   "note": "in three parts"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "iceage",
+   "note": "what we know"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "iceage",
+   "note": "what scientists think"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "set": "iceage",
+   "note": "and what they still argue about"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "set": "iceage",
+   "note": "what we know"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "iceage",
+   "note": "it was cold"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "iceage",
+   "note": "the land was full of giant animals"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "iceage",
+   "note": "some of them dangerous"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "iceage",
+   "note": "and people were here"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "set": "iceage",
+   "note": "making tools"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "iceage",
+   "note": "caring for their children"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "iceage",
+   "note": "and hunting big animals"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "set": "iceage",
+   "note": "what scientists think"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "set": "iceage",
+   "note": "the biggest killers were ordinary ones"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "set": "iceage",
+   "note": "infection"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "set": "iceage",
+   "note": "injury"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "set": "iceage",
+   "note": "hunger"
+  },
+  {
+   "id": "S22",
+   "size": "insert",
+   "set": "iceage",
+   "note": "and that there was one stretch"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "set": "iceage",
+   "note": "that may have been the hardest of all"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "set": "iceage",
+   "note": "around twelve thousand nine hundred years ago"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "set": "iceage",
+   "note": "after the world had started to warm"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "set": "iceage",
+   "note": "the climate suddenly slammed back"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "set": "iceage",
+   "note": "into deep cold"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "set": "iceage",
+   "note": "for more than a thousand years"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "set": "iceage",
+   "note": "scientists call this"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "set": "iceage",
+   "note": "the Younger Dryas"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "set": "iceage",
+   "note": "named after a small arctic flower"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.3"
+  },
+  {
+   "shot": "S2",
+   "at": "s:2.1"
+  },
+  {
+   "shot": "S3",
+   "at": "s:4.1"
+  },
+  {
+   "shot": "S4",
+   "at": "s:5.9"
+  },
+  {
+   "shot": "S5",
+   "at": "s:7.1"
+  },
+  {
+   "shot": "S6",
+   "at": "s:8.1"
+  },
+  {
+   "shot": "S7",
+   "at": "s:8.9"
+  },
+  {
+   "shot": "S8",
+   "at": "s:10.4"
+  },
+  {
+   "shot": "S9",
+   "at": "s:12.3"
+  },
+  {
+   "shot": "S10",
+   "at": "s:13.3"
+  },
+  {
+   "shot": "S11",
+   "at": "s:14.5"
+  },
+  {
+   "shot": "S12",
+   "at": "s:17.0"
+  },
+  {
+   "shot": "S13",
+   "at": "s:18.5"
+  },
+  {
+   "shot": "S14",
+   "at": "s:19.8"
+  },
+  {
+   "shot": "S15",
+   "at": "s:20.9"
+  },
+  {
+   "shot": "S16",
+   "at": "s:22.3"
+  },
+  {
+   "shot": "S17",
+   "at": "s:24.0"
+  },
+  {
+   "shot": "S18",
+   "at": "s:25.6"
+  },
+  {
+   "shot": "S19",
+   "at": "s:28.3"
+  },
+  {
+   "shot": "S20",
+   "at": "s:29.3"
+  },
+  {
+   "shot": "S21",
+   "at": "s:30.1"
+  },
+  {
+   "shot": "S22",
+   "at": "s:30.8"
+  },
+  {
+   "shot": "S23",
+   "at": "s:32.9"
+  },
+  {
+   "shot": "S24",
+   "at": "s:35.0"
+  },
+  {
+   "shot": "S25",
+   "at": "s:37.7"
+  },
+  {
+   "shot": "S26",
+   "at": "s:39.8"
+  },
+  {
+   "shot": "S27",
+   "at": "s:41.8"
+  },
+  {
+   "shot": "S28",
+   "at": "s:43.4"
+  },
+  {
+   "shot": "S29",
+   "at": "s:45.2"
+  },
+  {
+   "shot": "S30",
+   "at": "s:46.4"
+  },
+  {
+   "shot": "S31",
+   "at": "s:48.2"
+  }
+ ],
+ "sound": {
+  "clips": {
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "dread_drone": [
+    "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+    2.5
+   ],
+   "fall_whoosh": [
+    "a small object falling fast through the air, short soft whoosh",
+    0.6
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "crack": [
+    "glass cracking sharply, the crack spreading across a pane",
+    1.1
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.02,
+    "onset",
+    "S31"
+   ],
+   [
+    "s:7.05",
+    "pop",
+    0.012
+   ],
+   [
+    "s:8.05",
+    "point_chime",
+    0.012
+   ],
+   [
+    "s:8.85",
+    "point_chime",
+    0.012
+   ],
+   [
+    "s:10.35",
+    "point_chime",
+    0.012
+   ],
+   [
+    "s:13.25",
+    "dread_drone",
+    0.012
+   ],
+   [
+    "s:25.55",
+    "drone_hit",
+    0.012
+   ],
+   [
+    "s:28.25",
+    "scan_beep",
+    0.01
+   ],
+   [
+    "s:29.25",
+    "crack",
+    0.012
+   ],
+   [
+    "s:32.85",
+    "drone_hit",
+    0.014
+   ],
+   [
+    "s:34.95",
+    "dread_drone",
+    0.014
+   ],
+   [
+    "s:39.75",
+    "crack",
+    0.014
+   ],
+   [
+    "s:41.75",
+    "drone_hit",
+    0.014
+   ],
+   [
+    "s:46.35",
+    "ding",
+    0.014
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -15,
+   "music_lu": -15
+  },
+  "music": {
+   "clip": "music"
+  }
+ }
 }

@@ -1,0 +1,546 @@
+{
+ "slug": "iceage-p18",
+ "title": "",
+ "fps": 30,
+ "total": 1507,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 63,
+   "t0": 0,
+   "t1": 63,
+   "line": "So let's answer the question."
+  },
+  {
+   "shot": "S2",
+   "a": 63,
+   "b": 123,
+   "t0": 0,
+   "t1": 60,
+   "line": "What was the worst part of being human"
+  },
+  {
+   "shot": "S3",
+   "a": 123,
+   "b": 177,
+   "t0": 0,
+   "t1": 54,
+   "line": "in Ice Age America?"
+  },
+  {
+   "shot": "S4",
+   "a": 177,
+   "b": 213,
+   "t0": 0,
+   "t1": 36,
+   "line": "I'll give you the answer"
+  },
+  {
+   "shot": "S5",
+   "a": 213,
+   "b": 243,
+   "t0": 0,
+   "t1": 30,
+   "line": "in three parts:"
+  },
+  {
+   "shot": "S6",
+   "a": 243,
+   "b": 267,
+   "t0": 0,
+   "t1": 24,
+   "line": "what we know,"
+  },
+  {
+   "shot": "S7",
+   "a": 267,
+   "b": 312,
+   "t0": 0,
+   "t1": 45,
+   "line": "what scientists think,"
+  },
+  {
+   "shot": "S8",
+   "a": 312,
+   "b": 369,
+   "t0": 0,
+   "t1": 57,
+   "line": "and what they still argue about."
+  },
+  {
+   "shot": "S9",
+   "a": 369,
+   "b": 399,
+   "t0": 0,
+   "t1": 30,
+   "line": "What we know:"
+  },
+  {
+   "shot": "S10",
+   "a": 399,
+   "b": 435,
+   "t0": 0,
+   "t1": 36,
+   "line": "it was cold."
+  },
+  {
+   "shot": "S11",
+   "a": 435,
+   "b": 510,
+   "t0": 0,
+   "t1": 75,
+   "line": "The land was full of giant animals,"
+  },
+  {
+   "shot": "S12",
+   "a": 510,
+   "b": 555,
+   "t0": 0,
+   "t1": 45,
+   "line": "some of them dangerous."
+  },
+  {
+   "shot": "S13",
+   "a": 555,
+   "b": 594,
+   "t0": 0,
+   "t1": 39,
+   "line": "And people were here,"
+  },
+  {
+   "shot": "S14",
+   "a": 594,
+   "b": 627,
+   "t0": 0,
+   "t1": 33,
+   "line": "making tools,"
+  },
+  {
+   "shot": "S15",
+   "a": 627,
+   "b": 669,
+   "t0": 0,
+   "t1": 42,
+   "line": "caring for their children,"
+  },
+  {
+   "shot": "S16",
+   "a": 669,
+   "b": 720,
+   "t0": 0,
+   "t1": 51,
+   "line": "and hunting big animals."
+  },
+  {
+   "shot": "S17",
+   "a": 720,
+   "b": 768,
+   "t0": 0,
+   "t1": 48,
+   "line": "What scientists think:"
+  },
+  {
+   "shot": "S18",
+   "a": 768,
+   "b": 849,
+   "t0": 0,
+   "t1": 81,
+   "line": "that the biggest killers were ordinary ones."
+  },
+  {
+   "shot": "S19",
+   "a": 849,
+   "b": 879,
+   "t0": 0,
+   "t1": 30,
+   "line": "Infection."
+  },
+  {
+   "shot": "S20",
+   "a": 879,
+   "b": 903,
+   "t0": 0,
+   "t1": 24,
+   "line": "Injury."
+  },
+  {
+   "shot": "S21",
+   "a": 903,
+   "b": 924,
+   "t0": 0,
+   "t1": 21,
+   "line": "Hunger."
+  },
+  {
+   "shot": "S22",
+   "a": 924,
+   "b": 987,
+   "t0": 0,
+   "t1": 63,
+   "line": "And that there was one stretch that"
+  },
+  {
+   "shot": "S23",
+   "a": 987,
+   "b": 1050,
+   "t0": 0,
+   "t1": 63,
+   "line": "may have been the hardest of all."
+  },
+  {
+   "shot": "S24",
+   "a": 1050,
+   "b": 1131,
+   "t0": 0,
+   "t1": 81,
+   "line": "Around twelve thousand nine hundred years ago,"
+  },
+  {
+   "shot": "S25",
+   "a": 1131,
+   "b": 1194,
+   "t0": 0,
+   "t1": 63,
+   "line": "after the world had started to warm,"
+  },
+  {
+   "shot": "S26",
+   "a": 1194,
+   "b": 1254,
+   "t0": 0,
+   "t1": 60,
+   "line": "the climate suddenly slammed back"
+  },
+  {
+   "shot": "S27",
+   "a": 1254,
+   "b": 1302,
+   "t0": 0,
+   "t1": 48,
+   "line": "into deep cold for"
+  },
+  {
+   "shot": "S28",
+   "a": 1302,
+   "b": 1356,
+   "t0": 0,
+   "t1": 54,
+   "line": "more than a thousand years."
+  },
+  {
+   "shot": "S29",
+   "a": 1356,
+   "b": 1392,
+   "t0": 0,
+   "t1": 36,
+   "line": "Scientists call this"
+  },
+  {
+   "shot": "S30",
+   "a": 1392,
+   "b": 1446,
+   "t0": 0,
+   "t1": 54,
+   "line": "the Younger Dryas,"
+  },
+  {
+   "shot": "S31",
+   "a": 1446,
+   "b": 1507,
+   "t0": 0,
+   "t1": 61,
+   "line": "named after a small arctic flower."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "insert",
+   "key": 31,
+   "len": 63,
+   "first": 0,
+   "line": "So let's answer the question.",
+   "note": "so let's answer the question"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "key": 30,
+   "len": 60,
+   "first": 63,
+   "line": "What was the worst part of being human",
+   "note": "what was the worst part of being human"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 27,
+   "len": 54,
+   "first": 123,
+   "line": "in Ice Age America?",
+   "note": "in Ice Age America"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 18,
+   "len": 36,
+   "first": 177,
+   "line": "I'll give you the answer",
+   "note": "I'll give you the answer"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 15,
+   "len": 30,
+   "first": 213,
+   "line": "in three parts:",
+   "note": "in three parts"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 12,
+   "len": 24,
+   "first": 243,
+   "line": "what we know,",
+   "note": "what we know"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 22,
+   "len": 45,
+   "first": 267,
+   "line": "what scientists think,",
+   "note": "what scientists think"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 28,
+   "len": 57,
+   "first": 312,
+   "line": "and what they still argue about.",
+   "note": "and what they still argue about"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 15,
+   "len": 30,
+   "first": 369,
+   "line": "What we know:",
+   "note": "what we know"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 18,
+   "len": 36,
+   "first": 399,
+   "line": "it was cold.",
+   "note": "it was cold"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 37,
+   "len": 75,
+   "first": 435,
+   "line": "The land was full of giant animals,",
+   "note": "the land was full of giant animals"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 22,
+   "len": 45,
+   "first": 510,
+   "line": "some of them dangerous.",
+   "note": "some of them dangerous"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 19,
+   "len": 39,
+   "first": 555,
+   "line": "And people were here,",
+   "note": "and people were here"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 16,
+   "len": 33,
+   "first": 594,
+   "line": "making tools,",
+   "note": "making tools"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 21,
+   "len": 42,
+   "first": 627,
+   "line": "caring for their children,",
+   "note": "caring for their children"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 25,
+   "len": 51,
+   "first": 669,
+   "line": "and hunting big animals.",
+   "note": "and hunting big animals"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "key": 24,
+   "len": 48,
+   "first": 720,
+   "line": "What scientists think:",
+   "note": "what scientists think"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "key": 40,
+   "len": 81,
+   "first": 768,
+   "line": "that the biggest killers were ordinary ones.",
+   "note": "the biggest killers were ordinary ones"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 15,
+   "len": 30,
+   "first": 849,
+   "line": "Infection.",
+   "note": "infection"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "key": 12,
+   "len": 24,
+   "first": 879,
+   "line": "Injury.",
+   "note": "injury"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "key": 10,
+   "len": 21,
+   "first": 903,
+   "line": "Hunger.",
+   "note": "hunger"
+  },
+  {
+   "id": "S22",
+   "size": "insert",
+   "key": 31,
+   "len": 63,
+   "first": 924,
+   "line": "And that there was one stretch that",
+   "note": "and that there was one stretch"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "key": 31,
+   "len": 63,
+   "first": 987,
+   "line": "may have been the hardest of all.",
+   "note": "that may have been the hardest of all"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "key": 40,
+   "len": 81,
+   "first": 1050,
+   "line": "Around twelve thousand nine hundred years ago,",
+   "note": "around twelve thousand nine hundred years ago"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 31,
+   "len": 63,
+   "first": 1131,
+   "line": "after the world had started to warm,",
+   "note": "after the world had started to warm"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 30,
+   "len": 60,
+   "first": 1194,
+   "line": "the climate suddenly slammed back",
+   "note": "the climate suddenly slammed back"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "key": 24,
+   "len": 48,
+   "first": 1254,
+   "line": "into deep cold for",
+   "note": "into deep cold"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "key": 27,
+   "len": 54,
+   "first": 1302,
+   "line": "more than a thousand years.",
+   "note": "for more than a thousand years"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 18,
+   "len": 36,
+   "first": 1356,
+   "line": "Scientists call this",
+   "note": "scientists call this"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 27,
+   "len": 54,
+   "first": 1392,
+   "line": "the Younger Dryas,",
+   "note": "the Younger Dryas"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "key": 30,
+   "len": 61,
+   "first": 1446,
+   "line": "named after a small arctic flower.",
+   "note": "named after a small arctic flower"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "iceage-p18/voice.wav",
+  "sfx": "iceage-p18/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.1897,
+  "music": "iceage-p18/music.wav",
+  "musicVol": 0.1919
+ }
+}
