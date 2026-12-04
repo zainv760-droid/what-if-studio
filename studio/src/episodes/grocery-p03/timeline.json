@@ -1,0 +1,750 @@
+{
+ "slug": "grocery-p03",
+ "title": "",
+ "fps": 30,
+ "total": 1833,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 40,
+   "t0": 0,
+   "t1": 40,
+   "line": "You sell your guitar,"
+  },
+  {
+   "shot": "S2",
+   "a": 40,
+   "b": 98,
+   "t0": 0,
+   "t1": 58,
+   "line": "which you never learned to play anyway."
+  },
+  {
+   "shot": "S3",
+   "a": 98,
+   "b": 139,
+   "t0": 0,
+   "t1": 41,
+   "line": "You walk up to the manager,"
+  },
+  {
+   "shot": "S4",
+   "a": 139,
+   "b": 178,
+   "t0": 0,
+   "t1": 39,
+   "line": "Mr. Dunkley, with a"
+  },
+  {
+   "shot": "S5",
+   "a": 178,
+   "b": 226,
+   "t0": 0,
+   "t1": 48,
+   "line": "shoebox full of cash."
+  },
+  {
+   "shot": "S6",
+   "a": 226,
+   "b": 253,
+   "t0": 0,
+   "t1": 27,
+   "line": "I want to buy"
+  },
+  {
+   "shot": "S7",
+   "a": 253,
+   "b": 295,
+   "t0": 0,
+   "t1": 42,
+   "line": "everything,\" you say."
+  },
+  {
+   "shot": "S8",
+   "a": 295,
+   "b": 321,
+   "t0": 0,
+   "t1": 26,
+   "line": "Eventually."
+  },
+  {
+   "shot": "S9",
+   "a": 321,
+   "b": 367,
+   "t0": 0,
+   "t1": 46,
+   "line": "One aisle at a time.\""
+  },
+  {
+   "shot": "S10",
+   "a": 367,
+   "b": 408,
+   "t0": 0,
+   "t1": 41,
+   "line": "Mr. Dunkley looks at you"
+  },
+  {
+   "shot": "S11",
+   "a": 408,
+   "b": 449,
+   "t0": 0,
+   "t1": 41,
+   "line": "for a long time."
+  },
+  {
+   "shot": "S12",
+   "a": 449,
+   "b": 492,
+   "t0": 0,
+   "t1": 43,
+   "line": "Is this about a girl?\""
+  },
+  {
+   "shot": "S13",
+   "a": 492,
+   "b": 517,
+   "t0": 0,
+   "t1": 25,
+   "line": "Yes.\""
+  },
+  {
+   "shot": "S14",
+   "a": 517,
+   "b": 560,
+   "t0": 0,
+   "t1": 43,
+   "line": "He nods slowly."
+  },
+  {
+   "shot": "S15",
+   "a": 560,
+   "b": 592,
+   "t0": 0,
+   "t1": 32,
+   "line": "Take a cart.\""
+  },
+  {
+   "shot": "S16",
+   "a": 592,
+   "b": 656,
+   "t0": 0,
+   "t1": 64,
+   "line": "You step on the scale by the pharmacy."
+  },
+  {
+   "shot": "S17",
+   "a": 656,
+   "b": 721,
+   "t0": 0,
+   "t1": 65,
+   "line": "One hundred sixty pounds."
+  },
+  {
+   "shot": "S18",
+   "a": 721,
+   "b": 765,
+   "t0": 0,
+   "t1": 44,
+   "line": "You take a deep breath."
+  },
+  {
+   "shot": "S19",
+   "a": 765,
+   "b": 802,
+   "t0": 0,
+   "t1": 37,
+   "line": "You grab an apple."
+  },
+  {
+   "shot": "S20",
+   "a": 802,
+   "b": 841,
+   "t0": 0,
+   "t1": 39,
+   "line": "One aisle down."
+  },
+  {
+   "shot": "S21",
+   "a": 841,
+   "b": 891,
+   "t0": 0,
+   "t1": 50,
+   "line": "Twenty- nine thousand nine hundred"
+  },
+  {
+   "shot": "S22",
+   "a": 891,
+   "b": 949,
+   "t0": 0,
+   "t1": 58,
+   "line": "ninety- nine items to go."
+  },
+  {
+   "shot": "S23",
+   "a": 949,
+   "b": 1012,
+   "t0": 0,
+   "t1": 63,
+   "line": "Two: the healthy start."
+  },
+  {
+   "shot": "S24",
+   "a": 1012,
+   "b": 1062,
+   "t0": 0,
+   "t1": 50,
+   "line": "Days one and two."
+  },
+  {
+   "shot": "S25",
+   "a": 1062,
+   "b": 1103,
+   "t0": 0,
+   "t1": 41,
+   "line": "You're a genius."
+  },
+  {
+   "shot": "S26",
+   "a": 1103,
+   "b": 1149,
+   "t0": 0,
+   "t1": 46,
+   "line": "You start with produce."
+  },
+  {
+   "shot": "S27",
+   "a": 1149,
+   "b": 1170,
+   "t0": 0,
+   "t1": 21,
+   "line": "Apples."
+  },
+  {
+   "shot": "S28",
+   "a": 1170,
+   "b": 1192,
+   "t0": 0,
+   "t1": 22,
+   "line": "Bananas."
+  },
+  {
+   "shot": "S29",
+   "a": 1192,
+   "b": 1211,
+   "t0": 0,
+   "t1": 19,
+   "line": "Grapes."
+  },
+  {
+   "shot": "S30",
+   "a": 1211,
+   "b": 1235,
+   "t0": 0,
+   "t1": 24,
+   "line": "Carrots."
+  },
+  {
+   "shot": "S31",
+   "a": 1235,
+   "b": 1315,
+   "t0": 0,
+   "t1": 80,
+   "line": "Salad in giant plastic bags."
+  },
+  {
+   "shot": "S32",
+   "a": 1315,
+   "b": 1377,
+   "t0": 0,
+   "t1": 62,
+   "line": "You tell yourself this isn't a challenge,"
+  },
+  {
+   "shot": "S33",
+   "a": 1377,
+   "b": 1419,
+   "t0": 0,
+   "t1": 42,
+   "line": "it's a lifestyle."
+  },
+  {
+   "shot": "S34",
+   "a": 1419,
+   "b": 1466,
+   "t0": 0,
+   "t1": 47,
+   "line": "You eat a whole watermelon"
+  },
+  {
+   "shot": "S35",
+   "a": 1466,
+   "b": 1509,
+   "t0": 0,
+   "t1": 43,
+   "line": "like a cartoon character."
+  },
+  {
+   "shot": "S36",
+   "a": 1509,
+   "b": 1550,
+   "t0": 0,
+   "t1": 41,
+   "line": "A lady at the register"
+  },
+  {
+   "shot": "S37",
+   "a": 1550,
+   "b": 1590,
+   "t0": 0,
+   "t1": 40,
+   "line": "says you're an inspiration."
+  },
+  {
+   "shot": "S38",
+   "a": 1590,
+   "b": 1636,
+   "t0": 0,
+   "t1": 46,
+   "line": "You feel like a champion."
+  },
+  {
+   "shot": "S39",
+   "a": 1636,
+   "b": 1683,
+   "t0": 0,
+   "t1": 47,
+   "line": "By night, you're full."
+  },
+  {
+   "shot": "S40",
+   "a": 1683,
+   "b": 1725,
+   "t0": 0,
+   "t1": 42,
+   "line": "Really full."
+  },
+  {
+   "shot": "S41",
+   "a": 1725,
+   "b": 1774,
+   "t0": 0,
+   "t1": 49,
+   "line": "You've eaten so much fiber that"
+  },
+  {
+   "shot": "S42",
+   "a": 1774,
+   "b": 1798,
+   "t0": 0,
+   "t1": 24,
+   "line": "your stomach sounds"
+  },
+  {
+   "shot": "S43",
+   "a": 1798,
+   "b": 1833,
+   "t0": 0,
+   "t1": 35,
+   "line": "like a haunted house."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 24,
+   "len": 40,
+   "first": 0,
+   "line": "You sell your guitar,",
+   "note": "Survivron in his room holds up the guitar for sale"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 40,
+   "len": 58,
+   "first": 40,
+   "line": "which you never learned to play anyway.",
+   "note": "Insert: dusty guitar with cobweb, price tag flips to SOLD"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 36,
+   "len": 41,
+   "first": 98,
+   "line": "You walk up to the manager,",
+   "note": "Store: Survivron walks up to Mr. Dunkley with the shoebox"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 20,
+   "len": 39,
+   "first": 139,
+   "line": "Mr. Dunkley, with a",
+   "note": "Mr. Dunkley turns, manager name board"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 24,
+   "len": 48,
+   "first": 178,
+   "line": "shoebox full of cash.",
+   "note": "Insert: shoebox full of cash opens"
+  },
+  {
+   "id": "S6",
+   "size": "close-up",
+   "key": 14,
+   "len": 27,
+   "first": 226,
+   "line": "I want to buy",
+   "note": "Survivron determined close-up: I want to buy"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "key": 24,
+   "len": 42,
+   "first": 253,
+   "line": "everything,\" you say.",
+   "note": "Wide: Survivron throws arms at all the shelves: everything"
+  },
+  {
+   "id": "S8",
+   "size": "medium",
+   "key": 16,
+   "len": 26,
+   "first": 295,
+   "line": "Eventually.",
+   "note": "Survivron shrugs: eventually"
+  },
+  {
+   "id": "S9",
+   "size": "schematic",
+   "key": 36,
+   "len": 46,
+   "first": 321,
+   "line": "One aisle at a time.\"",
+   "note": "Schematic store map: one aisle lights up"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "key": 18,
+   "len": 41,
+   "first": 367,
+   "line": "Mr. Dunkley looks at you",
+   "note": "Mr. Dunkley close-up, unblinking stare"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 26,
+   "len": 41,
+   "first": 408,
+   "line": "for a long time.",
+   "note": "Profile two-shot, long silence, wall clock spins"
+  },
+  {
+   "id": "S12",
+   "size": "medium",
+   "key": 22,
+   "len": 43,
+   "first": 449,
+   "line": "Is this about a girl?\"",
+   "note": "Mr. Dunkley leans in: is this about a girl, Emma thought chip"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "key": 14,
+   "len": 25,
+   "first": 492,
+   "line": "Yes.\"",
+   "note": "Survivron close-up blushless: yes"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 24,
+   "len": 43,
+   "first": 517,
+   "line": "He nods slowly.",
+   "note": "Mr. Dunkley nods slowly"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 18,
+   "len": 32,
+   "first": 560,
+   "line": "Take a cart.\"",
+   "note": "Insert: Mr. Dunkley rolls a cart over"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 44,
+   "len": 64,
+   "first": 592,
+   "line": "You step on the scale by the pharmacy.",
+   "note": "Pharmacy: Survivron steps on the scale"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "key": 40,
+   "len": 65,
+   "first": 656,
+   "line": "One hundred sixty pounds.",
+   "note": "Scale readout counts up to 160 LB"
+  },
+  {
+   "id": "S18",
+   "size": "close-up",
+   "key": 26,
+   "len": 44,
+   "first": 721,
+   "line": "You take a deep breath.",
+   "note": "Survivron takes a deep breath"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 20,
+   "len": 37,
+   "first": 765,
+   "line": "You grab an apple.",
+   "note": "Insert: hand grabs an apple from the pile"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 24,
+   "len": 39,
+   "first": 802,
+   "line": "One aisle down.",
+   "note": "Survivron bites the apple: one aisle down"
+  },
+  {
+   "id": "S21",
+   "size": "schematic",
+   "key": 30,
+   "len": 50,
+   "first": 841,
+   "line": "Twenty- nine thousand nine hundred",
+   "note": "Counter drops 30,000 to 29,999"
+  },
+  {
+   "id": "S22",
+   "size": "high",
+   "key": 30,
+   "len": 58,
+   "first": 891,
+   "line": "ninety- nine items to go.",
+   "note": "High wide: tiny Survivron, endless shelves, items to go"
+  },
+  {
+   "id": "S23",
+   "size": "schematic",
+   "key": 36,
+   "len": 63,
+   "first": 949,
+   "line": "Two: the healthy start.",
+   "note": "Chapter card TWO: THE HEALTHY START"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "key": 30,
+   "len": 50,
+   "first": 1012,
+   "line": "Days one and two.",
+   "note": "Calendar pages DAY 1 and DAY 2"
+  },
+  {
+   "id": "S25",
+   "size": "medium",
+   "key": 22,
+   "len": 41,
+   "first": 1062,
+   "line": "You're a genius.",
+   "note": "Survivron, genius, lightbulb pops"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "key": 30,
+   "len": 46,
+   "first": 1103,
+   "line": "You start with produce.",
+   "note": "Produce section: Survivron pushes in with the cart"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "key": 8,
+   "len": 21,
+   "first": 1149,
+   "line": "Apples.",
+   "note": "Apples"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "key": 8,
+   "len": 22,
+   "first": 1170,
+   "line": "Bananas.",
+   "note": "Bananas"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 8,
+   "len": 19,
+   "first": 1192,
+   "line": "Grapes.",
+   "note": "Grapes"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 10,
+   "len": 24,
+   "first": 1211,
+   "line": "Carrots.",
+   "note": "Carrots"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 36,
+   "len": 80,
+   "first": 1235,
+   "line": "Salad in giant plastic bags.",
+   "note": "Survivron hauls giant salad bags"
+  },
+  {
+   "id": "S32",
+   "size": "close-up",
+   "key": 30,
+   "len": 62,
+   "first": 1315,
+   "line": "You tell yourself this isn't a challenge,",
+   "note": "Survivron smug close-up: you tell yourself"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 28,
+   "len": 42,
+   "first": 1377,
+   "line": "it's a lifestyle.",
+   "note": "Survivron meditates on a crate among produce: a lifestyle"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 24,
+   "len": 47,
+   "first": 1419,
+   "line": "You eat a whole watermelon",
+   "note": "Survivron raises a whole watermelon"
+  },
+  {
+   "id": "S35",
+   "size": "close-up",
+   "key": 30,
+   "len": 43,
+   "first": 1466,
+   "line": "like a cartoon character.",
+   "note": "Face buried in the watermelon, seeds fly, like a cartoon"
+  },
+  {
+   "id": "S36",
+   "size": "medium",
+   "key": 26,
+   "len": 41,
+   "first": 1509,
+   "line": "A lady at the register",
+   "note": "Register: the cashier lady watches"
+  },
+  {
+   "id": "S37",
+   "size": "close-up",
+   "key": 26,
+   "len": 40,
+   "first": 1550,
+   "line": "says you're an inspiration.",
+   "note": "Cashier close-up, moved: inspiration"
+  },
+  {
+   "id": "S38",
+   "size": "low",
+   "key": 24,
+   "len": 46,
+   "first": 1590,
+   "line": "You feel like a champion.",
+   "note": "Low angle champion pose on crates, confetti"
+  },
+  {
+   "id": "S39",
+   "size": "wide",
+   "key": 30,
+   "len": 47,
+   "first": 1636,
+   "line": "By night, you're full.",
+   "note": "Night store: Survivron slumps by the cart, full"
+  },
+  {
+   "id": "S40",
+   "size": "medium",
+   "key": 20,
+   "len": 42,
+   "first": 1683,
+   "line": "Really full.",
+   "note": "Belly close: really full"
+  },
+  {
+   "id": "S41",
+   "size": "schematic",
+   "key": 36,
+   "len": 49,
+   "first": 1725,
+   "line": "You've eaten so much fiber that",
+   "note": "Schematic: fiber piling up inside the stomach"
+  },
+  {
+   "id": "S42",
+   "size": "close-up",
+   "key": 18,
+   "len": 24,
+   "first": 1774,
+   "line": "your stomach sounds",
+   "note": "Survivron and crow stare down at the rumbling belly"
+  },
+  {
+   "id": "S43",
+   "size": "insert",
+   "key": 22,
+   "len": 35,
+   "first": 1798,
+   "line": "like a haunted house.",
+   "note": "The belly as a haunted house, ghosts"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.1633,
+  "musicVol": 0.1211,
+  "voice": "grocery-p03/voice.wav",
+  "sfx": "grocery-p03/sfx.wav",
+  "music": "grocery-p03/music.wav"
+ }
+}

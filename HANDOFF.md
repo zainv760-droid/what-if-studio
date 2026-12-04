@@ -189,7 +189,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 |---|---|---|---|---|---|---|
 | grocery-p01 | 57.9 s | proposal, rejection, the challenge, day-five reward begins | done (26) | done | pc | claude-sis |
 | grocery-p02 | 59.0 s | rewards, deal, rules, One: the shopping list, money | done (33) | done | pc | claude-sis |
-| grocery-p03 | 61.1 s | guitar, Mr. Dunkley, scale 160, first apple, Two: healthy start | todo | todo | pc | claude-sis |
+| grocery-p03 | 61.1 s | guitar, Mr. Dunkley, scale 160, first apple, Two: healthy start | done (43) | done | pc | claude-bhai |
 | grocery-p04 | 57.2 s | spinach, scale 163, camera wink, Three: dairy wall, stomach fact | todo | todo | pc | claude-sis |
 | grocery-p05 | 59.4 s | scale 168, Four: day five, Emma's hour, the gut comment | todo | todo | pc | claude-sis |
 | grocery-p06 | 58.4 s | hour ends, 171 lb, Five: frozen aisle, chips salt | todo | todo | pc | claude-sis |
@@ -203,11 +203,12 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | grocery-p14 | 53.8 s | the second proposal, No, the door closes | todo | todo | pc | claude-sis |
 | grocery-p15 | 52.2 s | the price lesson, friends, CTA, Big Bite Foods | todo | todo | pc | claude-sis |
 
-- Next action: grocery-p03 (guitar, Mr. Dunkley, scale 160, first apple, Two: healthy start): shot list + cues, plan.py, shots.tsx + index.tsx + register in src/episodes/index.ts, stills + board (LOOK at it), sound (library clips only), mixcheck 0 flags, then HANDOFF + commit + push. Reuse from p01/p02: `Courtyard`, `Mirror`, `Storefront` are now exported from `grocery-p01/shots.tsx`; p02 has local `Fork`, `Heart(s)`, `Bike`, `Sold`, `Console`, `Pizza`, `Wallet`, `ShelfEyes`, `RuleCard`, `CardBig`. Hero belly ellipse starts in p03 (scale 160 lb), over the yellow coat.
+- Next action: grocery-p04 (spinach, scale 163, camera wink, Three: dairy wall, stomach fact). Use studio/src/episodes/grocery-common (Pip k = belly: p04 ~0.15, grow each part). Pipeline: shots+cues, plan.py, shots.tsx, tsc, stills+board (LOOK), sound (library clips only), mixcheck 0, HANDOFF, push.
 - 2026-12-05 [claude-sis] grocery: owner voice + script split into 15 parts, voice.py offline done for all. Next: p01 shots.
 - 2026-12-05 [claude-sis] grocery-p01: 26 shots + storyboard checked (fixed classroom seating, pigeon flight, grocery aisle visibility) + sound done (12 library clips, 0 generated; mixcheck 0 flags). mastered pc. Next: p02.
 - 2026-12-05 [claude-sis] grocery-p02: 33 shots + storyboard checked (fixed S33 sign cropped, S8/S2 too small, S13 zoom, S28 pizza bite) + sound done (12 library clips, 0 generated; mixcheck 0 flags after moving gasp to S11+14 and dropping the buzzer). mastered pc. Next: p03. Note: survivron voice/script still NOT in inbox/ (checked 2026-12-05), engine p00 waiting.
 - 2026-12-05 [claude-sis] grocery p01+p02 hero rebuild (owner: Survivron is the grocery hero): p01/p02 hero look changed to `survivron`, flat `rimSoft` rims, glow/bloom removed, courtyard detail added, crow profile placement fixed; storyboards re-checked, mixcheck 0 flags. Next: grocery-p03 with Survivron hero.
+- 2026-12-05 [claude-bhai] grocery-p03: 43 shots + storyboard checked (belly, shoebox, hand, watermelon fixed) + sound done (library clips only, 0 generated; mixcheck 0 flags). Naya shared kit: studio/src/episodes/grocery-common (Pip with belly, Pharmacy scale, Produce, Cart, fruit, StoreSoft/StoreWide, InsertStage). Cashier = mom look recoloured green apron (local). mastered pc.
 
 ## NEW VIDEO: "survivron" (next video, slug TBD; owner sends voice + script next)
 - **Hero is LOCKED by the owner:** the kid in the yellow raincoat with the crow on his left shoulder.
