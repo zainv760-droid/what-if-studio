@@ -1,6 +1,6 @@
 import React from 'react';
 import {
-  Hero, poseAt, faceAt, kf, clamp, easeOut, rnd, walkPose, Schematic, SCH, SchLabel, DrawOn,
+  Hero, HEAD, poseAt, faceAt, kf, clamp, easeOut, rnd, walkPose, Schematic, SCH, SchLabel, DrawOn,
   LightVeil, ShotProps, FONT,
 } from '../../engine';
 import {
@@ -28,8 +28,8 @@ const Crate: React.FC<{ x: number; y: number; s?: number; leaves?: number; rot?:
     {Array.from({ length: Math.round(leaves) }).map((_, i) => (
       <path key={i} d={`M ${-100 + i * 36} -138 q 14 -50 44 -40 q 12 28 -20 44 Z`} fill={i % 2 ? '#4E8A44' : '#6AA454'} stroke="#2E5A2E" strokeWidth={3} />
     ))}
-    <rect x={-52} y={-100} width={104} height={46} rx={6} fill={CREAM} stroke={INK} strokeWidth={4} />
-    <text y={-66} textAnchor="middle" fontFamily={FONT.ui} fontSize={26} fontWeight={800} letterSpacing={2} fill="#2E5A34">SPINACH</text>
+    <rect x={-70} y={-102} width={140} height={46} rx={6} fill={CREAM} stroke={INK} strokeWidth={4} />
+    <text y={-69} textAnchor="middle" fontFamily={FONT.ui} fontSize={23} fontWeight={800} letterSpacing={2} fill="#2E5A34">SPINACH</text>
   </g>
 );
 
@@ -418,10 +418,8 @@ const BakerySoft: React.FC<{ t: number; id: string; x?: number; z?: number; dim?
 
 const Frost: React.FC<{ hx: number; hy: number; s: number; amt?: number }> = ({ hx, hy, s, amt = 1 }) => (
   <g opacity={amt}>
-    <ellipse cx={hx - 34 * s} cy={hy + 22 * s} rx={16 * s} ry={9 * s} fill="#F0A0B8" stroke={INK} strokeWidth={2} />
-    <ellipse cx={hx + 40 * s} cy={hy + 36 * s} rx={20 * s} ry={11 * s} fill="#F0A0B8" stroke={INK} strokeWidth={2} />
-    <ellipse cx={hx + 4 * s} cy={hy + 56 * s} rx={30 * s} ry={13 * s} fill="#F0A0B8" stroke={INK} strokeWidth={2} />
-    <ellipse cx={hx - 8 * s} cy={hy + 50 * s} rx={7 * s} ry={4 * s} fill="#FFFFFF" opacity={0.7} />
+    <path d={`M ${hx - 30 * s} ${hy + 50 * s} Q ${hx} ${hy + 40 * s} ${hx + 34 * s} ${hy + 52 * s} Q ${hx + 40 * s} ${hy + 72 * s} ${hx + 10 * s} ${hy + 74 * s} Q ${hx - 4 * s} ${hy + 88 * s} ${hx - 14 * s} ${hy + 72 * s} Q ${hx - 40 * s} ${hy + 70 * s} ${hx - 30 * s} ${hy + 50 * s} Z`} fill="#FBE3EA" stroke={INK} strokeWidth={2.5} strokeLinejoin="round" />
+    <ellipse cx={hx - 8 * s} cy={hy + 54 * s} rx={7 * s} ry={3.4 * s} fill="#FFFFFF" opacity={0.8} />
   </g>
 );
 
@@ -518,7 +516,7 @@ const S8: React.FC<ShotProps> = ({ t }) => (
       <text textAnchor="middle" fontFamily={FONT.ui} fontSize={240} fontWeight={800} fill={SCH.live}>163</text>
     </g>
     <SchLabel x={960} y={250} t={t - 6} text="LB" size={64} />
-    <Chip x={960} y={850} t={t - 28} text="+3 LB IN 2 DAYS" size={58} bg={GOLD} />
+    <Chip x={960} y={850} t={t - 46} text="+3 LB IN 2 DAYS" size={58} bg={GOLD} />
   </g>
 );
 
@@ -567,6 +565,9 @@ const S13: React.FC<ShotProps> = ({ t, len }) => (
     <Cam z={1 + 0.06 * clamp(t / len)}>
       <Pip pose={{ ...close(920, 480, 3.5, { yaw: 0.25, look: 0.4, ...ARMS, headTilt: 5 }), ...faceAt(t, [[0, 'smug'], [6, 'happy']]), blink: t > 4 && t < 12 ? 1 : 0 }} k={K1} shadow={0} />
     </Cam>
+    <g transform={`translate(1040 330) scale(${pop(t, 6, 6)}) rotate(${t * 4})`} opacity={1 - seg(t, 12, 18)}>
+      <path d="M 0 -46 L 10 -10 L 46 0 L 10 10 L 0 46 L -10 10 L -46 0 L -10 -10 Z" fill="#FFFFFF" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+    </g>
   </g>
 );
 
@@ -600,7 +601,7 @@ const S16: React.FC<ShotProps> = ({ t }) => (
     n="3"
     title="THE DAIRY WALL"
     icons={(
-      <g>
+      <g transform="scale(1.8) translate(0 -20)">
         <Milk x={-210} y={50} s={0.62} rot={-6} />
         <Yogurt x={-96} y={50} s={0.9} />
         <Butter x={30} y={50} s={0.6} />
@@ -774,7 +775,7 @@ const S30: React.FC<ShotProps> = ({ t, len }) => (
 
 // "name on it." : face in the cake
 const S31: React.FC<ShotProps> = ({ t, len }) => {
-  const dip = easeOut(seg(t, 4, 14));
+  const dip = easeOut(seg(t, 20, 30));
   return (
     <g>
       <BakerySoft t={t} id="p4s31" x={960} z={1.7} />
@@ -913,14 +914,24 @@ const S40: React.FC<ShotProps> = ({ t, len }) => {
 };
 
 // "And right now," : clutching the belly
-const S41: React.FC<ShotProps> = ({ t, len }) => (
-  <g>
-    <StoreSoft t={t} id="p4s41" x={960} z={1.7} dim={0.36} />
-    <Cam z={1 + 0.06 * clamp(t / len)} y={560}>
-      <Pip pose={{ ...close(960, 400, 2.4, { yaw: 0, look: 0, armL: { a: 46, b: 76 }, armR: { a: 46, b: 76 }, headTilt: kf(t, [[0, 0], [20, -5]]) }), ...faceAt(t, [[0, 'worried'], [14, 'scared']]) }} k={0.62} shadow={0} wob={Math.sin(t * 1.6) * 0.05} />
-    </Cam>
-  </g>
-);
+const S41: React.FC<ShotProps> = ({ t, len }) => {
+  const pose = { ...close(960, 400, 2.4, { yaw: 0, look: 0, ...ARMS, headTilt: kf(t, [[0, 0], [20, -5]]) }), ...faceAt(t, [[0, 'worried'], [14, 'scared']]) };
+  const by = pose.y - 20 * 2.4 + 10;
+  return (
+    <g>
+      <StoreSoft t={t} id="p4s41" x={960} z={1.7} dim={0.36} />
+      <Cam z={1 + 0.06 * clamp(t / len)} y={560}>
+        <Pip pose={pose} k={0.62} shadow={0} wob={Math.sin(t * 1.6) * 0.05} />
+        {[-1, 1].map((d) => (
+          <g key={d} transform={`translate(${960 + d * 86} ${by}) rotate(${d * 22})`}>
+            <ellipse rx={30} ry={26} fill="#FFFFFF" stroke={INK} strokeWidth={6} />
+            <path d={`M ${d * -4} -12 v 22 M ${d * -16} -8 v 18`} stroke={INK} strokeWidth={4} strokeLinecap="round" opacity={0.5} />
+          </g>
+        ))}
+      </Cam>
+    </g>
+  );
+};
 
 // "those feelings are angry." : the angry stomach and a storm cloud
 const S42: React.FC<ShotProps> = ({ t }) => {
@@ -943,14 +954,14 @@ const S42: React.FC<ShotProps> = ({ t }) => {
 // "You lie on the floor of aisle six." : flat on the floor, the sign above
 const S43: React.FC<ShotProps> = ({ t, len }) => (
   <StoreWide t={t} id="p4s43" z={1.18 + 0.06 * clamp(t / len)} y={700}>
-    <g transform="translate(960 250)">
+    <g transform="translate(960 250) scale(0.8)">
       <path d="M -150 -130 L -150 -40 M 150 -130 L 150 -40" stroke="#8A8F98" strokeWidth={5} />
       <rect x={-200} y={-44} width={400} height={170} rx={16} fill="#2E6AA8" stroke={INK} strokeWidth={6} />
       <text x={-70} y={86} textAnchor="middle" fontFamily={FONT.ui} fontSize={54} fontWeight={800} letterSpacing={4} fill={CREAM}>AISLE</text>
       <text x={110} y={92} textAnchor="middle" fontFamily={FONT.ui} fontSize={110} fontWeight={800} fill={GOLD}>6</text>
     </g>
-    <Shadow x={960} y={985} rx={300} ry={26} o={0.4} />
-    <Pip pose={{ ...P(900, 930, 1.2, { yaw: 0, look: 0, spin: -86, armL: { a: 30, b: 0 }, armR: { a: 30, b: 0 } }), ...faceAt(t, [[0, 'tired']]) }} k={0.62} shadow={0} />
+    <Shadow x={940} y={1010} rx={330} ry={26} o={0.45} />
+    <Pip pose={{ ...P(940, 968, 1.4, { yaw: 0, look: 0, spin: -86, armL: { a: 30, b: 0 }, armR: { a: 30, b: 0 } }), ...faceAt(t, [[0, 'tired']]) }} k={0.62} shadow={0} />
   </StoreWide>
 );
 
@@ -958,11 +969,11 @@ const S43: React.FC<ShotProps> = ({ t, len }) => (
 const S44: React.FC<ShotProps> = ({ t, len }) => {
   const pt = easeOut(seg(t, 4, 12));
   return (
-    <StoreWide t={t} id="p4s44" z={1.5 + 0.05 * clamp(t / len)} y={700} x={1100}>
+    <StoreWide t={t} id="p4s44" z={1.4 + 0.05 * clamp(t / len)} y={700} x={1000}>
       <Hero look={MOM} pose={{ ...P(1480, groundY(1.35, 975), 1.35, { yaw: -0.4, look: -0.5, ...ARMS }), ...faceAt(t, [[0, 'worried']]) }} rimId="rimSoft" shadow={0.7} />
       <Hero look={KID} pose={{ ...P(1240, groundY(1.1, 985), 1.1, { yaw: -0.6, look: -0.8, armL: { a: 14, b: -6 }, armR: { a: 14 + 76 * pt, b: -4 } }), ...faceAt(t, [[0, 'shocked']]) }} rimId="rimSoft" shadow={0.7} />
-      <Shadow x={640} y={985} rx={300} ry={24} o={0.4} />
-      <Pip pose={{ ...P(660, 940, 1.1, { yaw: 0, look: 0, spin: -86, armL: { a: 30, b: 0 }, armR: { a: 30, b: 0 } }), ...faceAt(t, [[0, 'tired']]) }} k={0.62} shadow={0} />
+      <Shadow x={760} y={1010} rx={300} ry={24} o={0.45} />
+      <Pip pose={{ ...P(780, 968, 1.2, { yaw: 0, look: 0, spin: -86, armL: { a: 30, b: 0 }, armR: { a: 30, b: 0 } }), ...faceAt(t, [[0, 'tired']]) }} k={0.62} shadow={0} />
     </StoreWide>
   );
 };

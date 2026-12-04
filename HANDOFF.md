@@ -190,7 +190,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | grocery-p01 | 57.9 s | proposal, rejection, the challenge, day-five reward begins | done (26) | done | pc | claude-sis |
 | grocery-p02 | 59.0 s | rewards, deal, rules, One: the shopping list, money | done (33) | done | pc | claude-sis |
 | grocery-p03 | 61.1 s | guitar, Mr. Dunkley, scale 160, first apple, Two: healthy start | done (43) | done | pc | claude-bhai |
-| grocery-p04 | 57.2 s | spinach, scale 163, camera wink, Three: dairy wall, stomach fact | todo | todo | pc | claude-sis |
+| grocery-p04 | 57.2 s | spinach, scale 163, camera wink, Three: dairy wall, stomach fact | done (44) | done | pc | claude-bhai |
 | grocery-p05 | 59.4 s | scale 168, Four: day five, Emma's hour, the gut comment | todo | todo | pc | claude-sis |
 | grocery-p06 | 58.4 s | hour ends, 171 lb, Five: frozen aisle, chips salt | todo | todo | pc | claude-sis |
 | grocery-p07 | 61.0 s | water, fat math, 183 lb, Six: day-ten kiss | todo | todo | pc | claude-sis |
@@ -203,12 +203,14 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | grocery-p14 | 53.8 s | the second proposal, No, the door closes | todo | todo | pc | claude-sis |
 | grocery-p15 | 52.2 s | the price lesson, friends, CTA, Big Bite Foods | todo | todo | pc | claude-sis |
 
-- Next action: grocery-p04 (spinach, scale 163, camera wink, Three: dairy wall, stomach fact). Use studio/src/episodes/grocery-common (Pip k = belly: p04 ~0.15, grow each part). Pipeline: shots+cues, plan.py, shots.tsx, tsc, stills+board (LOOK), sound (library clips only), mixcheck 0, HANDOFF, push.
+- Next action: grocery-p05 (scale 168, Four: day five, Emma's hour, the gut comment). Shared kit: studio/src/episodes/grocery-common (Pip k = belly: p04 ends ~0.62, keep growing: p05 ~0.7). grocery-p04/shots.tsx has local DairyWall, Bakery, Ins (blurred-set insert), SecCam, Stomach, Fist, food props (Milk, Yogurt, Butter, CheeseWheel/Brick, PigCheese, Bagel, Donut, Cake) and the lying pose (spin -86); copy what you need. Emma's day-five yellow jacket must be pale lemon, not the hero's mustard. Pipeline: shots+cues, plan.py, shots.tsx, tsc, stills+board (LOOK), sound (library clips only; p04 episode.json has 15 reusable clip defs), mixcheck 0, HANDOFF, push.
 - 2026-12-05 [claude-sis] grocery: owner voice + script split into 15 parts, voice.py offline done for all. Next: p01 shots.
 - 2026-12-05 [claude-sis] grocery-p01: 26 shots + storyboard checked (fixed classroom seating, pigeon flight, grocery aisle visibility) + sound done (12 library clips, 0 generated; mixcheck 0 flags). mastered pc. Next: p02.
 - 2026-12-05 [claude-sis] grocery-p02: 33 shots + storyboard checked (fixed S33 sign cropped, S8/S2 too small, S13 zoom, S28 pizza bite) + sound done (12 library clips, 0 generated; mixcheck 0 flags after moving gasp to S11+14 and dropping the buzzer). mastered pc. Next: p03. Note: survivron voice/script still NOT in inbox/ (checked 2026-12-05), engine p00 waiting.
 - 2026-12-05 [claude-sis] grocery p01+p02 hero rebuild (owner: Survivron is the grocery hero): p01/p02 hero look changed to `survivron`, flat `rimSoft` rims, glow/bloom removed, courtyard detail added, crow profile placement fixed; storyboards re-checked, mixcheck 0 flags. Next: grocery-p03 with Survivron hero.
 - 2026-12-05 [claude-bhai] grocery-p03: 43 shots + storyboard checked (belly, shoebox, hand, watermelon fixed) + sound done (library clips only, 0 generated; mixcheck 0 flags). Naya shared kit: studio/src/episodes/grocery-common (Pip with belly, Pharmacy scale, Produce, Cart, fruit, StoreSoft/StoreWide, InsertStage). Cashier = mom look recoloured green apron (local). mastered pc.
+- 2026-12-05 [claude-bhai] grocery-p04: 44 shots + storyboard checked (crate label, frosting kept non-blushy, belly-hug mittens, lying poses fixed) + sound done (15 library clips + music from S17, 0 generated; mixcheck 0 flags). mastered pc. Next: p05.
+
 
 ## NEW VIDEO: "survivron" (next video, slug TBD; owner sends voice + script next)
 - **Hero is LOCKED by the owner:** the kid in the yellow raincoat with the crow on his left shoulder.

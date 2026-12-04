@@ -424,7 +424,7 @@
   {
    "id": "S8",
    "size": "insert",
-   "key": 34,
+   "key": 58,
    "len": 60,
    "first": 246,
    "line": "Three pounds in two days.",
@@ -496,7 +496,7 @@
   {
    "id": "S16",
    "size": "chapter",
-   "key": 14,
+   "key": 30,
    "len": 59,
    "first": 502,
    "line": "Three: the dairy wall.",
@@ -523,7 +523,7 @@
   {
    "id": "S19",
    "size": "insert",
-   "key": 22,
+   "key": 4,
    "len": 30,
    "first": 620,
    "line": "Yogurt. Butter.",
@@ -748,7 +748,7 @@
   {
    "id": "S45",
    "size": "close",
-   "key": 26,
+   "key": 10,
    "len": 44,
    "first": 1672,
    "line": "Mommy, is he dead?\"",
@@ -757,6 +757,11 @@
  ],
  "fx": [],
  "audio": {
-  "voice": "grocery-p04/voice.wav"
+  "voiceVol": 0.8,
+  "sfxVol": 0.2774,
+  "musicVol": 0.1359,
+  "voice": "grocery-p04/voice.wav",
+  "sfx": "grocery-p04/sfx.wav",
+  "music": "grocery-p04/music.wav"
  }
 }

@@ -60,7 +60,7 @@
   {
    "id": "S8",
    "size": "insert",
-   "key": 34,
+   "key": 58,
    "note": "Chip: +3 LB IN 2 DAYS, readout 160 to 163"
   },
   {
@@ -108,7 +108,7 @@
   {
    "id": "S16",
    "size": "chapter",
-   "key": 14,
+   "key": 30,
    "note": "Chapter card 3 THE DAIRY WALL"
   },
   {
@@ -126,7 +126,7 @@
   {
    "id": "S19",
    "size": "insert",
-   "key": 22,
+   "key": 4,
    "note": "Insert: yogurt cups row and butter blocks, spoon scoop and knife slice (Yogurt + Butter)"
   },
   {
@@ -276,7 +276,7 @@
   {
    "id": "S45",
    "size": "close",
-   "key": 26,
+   "key": 10,
    "note": "Kid close-up asking mommy is he dead, Survivron one eye cracked, crow poking him"
   }
  ],
@@ -465,5 +465,168 @@
   "suit",
   "mom",
   "sis"
- ]
+ ],
+ "sound": {
+  "clips": {
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "blip": [
+    "a small handheld game console bleeping one short electronic note, cartoon, soft, short",
+    0.6
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "laugh": [
+    "a small classroom of kids bursting out laughing",
+    1.6
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "cookie_crunch": [
+    "one crunchy bite into a chocolate chip cookie, close up",
+    0.6
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "gasp": [
+    "two young people gasping in surprise at the same moment, cartoon, short",
+    0.8
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ]
+  },
+  "events": [
+   [
+    "S4+6",
+    "step",
+    0.05
+   ],
+   [
+    "S4+16",
+    "step",
+    0.05
+   ],
+   [
+    "S5+10",
+    "blip",
+    0.05
+   ],
+   [
+    "S6+6",
+    "counter_tick",
+    0.04,
+    "onset",
+    "S7"
+   ],
+   [
+    "S8+54",
+    "ding",
+    0.04
+   ],
+   [
+    "S9+20",
+    "laugh",
+    0.03,
+    "onset",
+    "S10"
+   ],
+   [
+    "S13+14",
+    "sparkle",
+    0.04
+   ],
+   [
+    "S15+32",
+    "buzzer",
+    0.03,
+    "onset",
+    "S16"
+   ],
+   [
+    "S17+10",
+    "step",
+    0.05
+   ],
+   [
+    "S17+24",
+    "step",
+    0.05
+   ],
+   [
+    "S27+10",
+    "step",
+    0.05
+   ],
+   [
+    "S27+24",
+    "step",
+    0.05
+   ],
+   [
+    "S31+30",
+    "cookie_crunch",
+    0.05
+   ],
+   [
+    "S33+42",
+    "gulp",
+    0.04
+   ],
+   [
+    "S42+21",
+    "land",
+    0.04,
+    "peak"
+   ],
+   [
+    "S44+33",
+    "gasp",
+    0.04,
+    "onset",
+    "S45"
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -11,
+   "music_lu": -14
+  },
+  "music": {
+   "clip": "music",
+   "from": "S17"
+  }
+ }
 }
