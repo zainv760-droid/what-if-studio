@@ -13,5 +13,430 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "insert",
+   "set": "iceage",
+   "note": "we can't know exact numbers"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "set": "iceage",
+   "note": "scientists who study ancient skeletons"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "iceage",
+   "note": "around the world"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "iceage",
+   "note": "the same pattern"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "set": "iceage",
+   "note": "hunter-gatherer societies"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "iceage",
+   "note": "many babies and children didn't live"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "iceage",
+   "note": "most deaths probably came from"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "set": "iceage",
+   "note": "infection"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "set": "iceage",
+   "note": "injury"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "iceage",
+   "note": "hunger"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "iceage",
+   "note": "illness"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "set": "iceage",
+   "note": "an educated guess"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "set": "iceage",
+   "note": "not a hard number"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "set": "iceage",
+   "note": "fits the evidence"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "iceage",
+   "note": "a grave"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "set": "iceage",
+   "note": "no statistic can"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "set": "iceage",
+   "note": "in Montana"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "set": "iceage",
+   "note": "Anzick (photo slot)"
+  },
+  {
+   "id": "S19",
+   "size": "medium",
+   "set": "iceage",
+   "note": "construction workers found the grave"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "set": "iceage",
+   "note": "a baby boy"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "set": "iceage",
+   "note": "died about 12,600 years ago"
+  },
+  {
+   "id": "S22",
+   "size": "insert",
+   "set": "iceage",
+   "note": "around a year old"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "set": "iceage",
+   "note": "more than a hundred tools"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "set": "iceage",
+   "note": "stone and antler"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "set": "iceage",
+   "note": "covered in red ochre"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "set": "iceage",
+   "note": "a natural red mineral used for paint"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "set": "iceage",
+   "note": "someone stood there"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "set": "iceage",
+   "note": "covered a baby in red"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "set": "iceage",
+   "note": "laid the best tools beside him"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.2"
+  },
+  {
+   "shot": "S2",
+   "at": "s:2.1"
+  },
+  {
+   "shot": "S3",
+   "at": "s:4.4"
+  },
+  {
+   "shot": "S4",
+   "at": "s:5.4"
+  },
+  {
+   "shot": "S5",
+   "at": "s:7.6"
+  },
+  {
+   "shot": "S6",
+   "at": "s:10.4"
+  },
+  {
+   "shot": "S7",
+   "at": "s:13.6"
+  },
+  {
+   "shot": "S8",
+   "at": "s:15.3"
+  },
+  {
+   "shot": "S9",
+   "at": "s:16.2"
+  },
+  {
+   "shot": "S10",
+   "at": "s:16.9"
+  },
+  {
+   "shot": "S11",
+   "at": "s:17.6"
+  },
+  {
+   "shot": "S12",
+   "at": "s:18.7"
+  },
+  {
+   "shot": "S13",
+   "at": "s:20.3"
+  },
+  {
+   "shot": "S14",
+   "at": "s:21.5"
+  },
+  {
+   "shot": "S15",
+   "at": "s:23.1"
+  },
+  {
+   "shot": "S16",
+   "at": "s:24.9"
+  },
+  {
+   "shot": "S17",
+   "at": "s:27.0"
+  },
+  {
+   "shot": "S18",
+   "at": "s:28.4"
+  },
+  {
+   "shot": "S19",
+   "at": "s:29.6"
+  },
+  {
+   "shot": "S20",
+   "at": "s:31.4"
+  },
+  {
+   "shot": "S21",
+   "at": "s:33.3"
+  },
+  {
+   "shot": "S22",
+   "at": "s:36.5"
+  },
+  {
+   "shot": "S23",
+   "at": "s:38.1"
+  },
+  {
+   "shot": "S24",
+   "at": "s:41.1"
+  },
+  {
+   "shot": "S25",
+   "at": "s:42.7"
+  },
+  {
+   "shot": "S26",
+   "at": "s:45.1"
+  },
+  {
+   "shot": "S27",
+   "at": "s:47.7"
+  },
+  {
+   "shot": "S28",
+   "at": "s:49.5"
+  },
+  {
+   "shot": "S29",
+   "at": "s:51.0"
+  }
+ ],
+ "sound": {
+  "clips": {
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "dread_drone": [
+    "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+    2.5
+   ],
+   "fall_whoosh": [
+    "a small object falling fast through the air, short soft whoosh",
+    0.6
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "crack": [
+    "glass cracking sharply, the crack spreading across a pane",
+    1.1
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.02,
+    "onset",
+    "S29"
+   ],
+   [
+    "S1+6",
+    "select_draw",
+    0.012
+   ],
+   [
+    "s:4.6",
+    "pop",
+    0.012
+   ],
+   [
+    "s:15.25",
+    "drone_hit",
+    0.012
+   ],
+   [
+    "s:16.15",
+    "crack",
+    0.012
+   ],
+   [
+    "s:18.65",
+    "scan_beep",
+    0.01
+   ],
+   [
+    "s:21.45",
+    "ding",
+    0.012
+   ],
+   [
+    "s:23.05",
+    "dread_drone",
+    0.012
+   ],
+   [
+    "s:27.0",
+    "point_chime",
+    0.012
+   ],
+   [
+    "s:33.25",
+    "drone_hit",
+    0.012
+   ],
+   [
+    "s:42.65",
+    "drone_hit",
+    0.012
+   ],
+   [
+    "s:47.65",
+    "dread_drone",
+    0.012
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -13.5,
+   "music_lu": -15
+  },
+  "music": {
+   "clip": "music"
+  }
+ }
 }

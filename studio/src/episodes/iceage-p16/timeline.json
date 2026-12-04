@@ -1,0 +1,512 @@
+{
+ "slug": "iceage-p16",
+ "title": "",
+ "fps": 30,
+ "total": 1603,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 63,
+   "t0": 0,
+   "t1": 63,
+   "line": "We can't know exact numbers."
+  },
+  {
+   "shot": "S2",
+   "a": 63,
+   "b": 132,
+   "t0": 0,
+   "t1": 69,
+   "line": "But scientists who study ancient skeletons"
+  },
+  {
+   "shot": "S3",
+   "a": 132,
+   "b": 162,
+   "t0": 0,
+   "t1": 30,
+   "line": "around the world"
+  },
+  {
+   "shot": "S4",
+   "a": 162,
+   "b": 228,
+   "t0": 0,
+   "t1": 66,
+   "line": "keep finding the same pattern."
+  },
+  {
+   "shot": "S5",
+   "a": 228,
+   "b": 312,
+   "t0": 0,
+   "t1": 84,
+   "line": "In hunter- gatherer societies like these,"
+  },
+  {
+   "shot": "S6",
+   "a": 312,
+   "b": 408,
+   "t0": 0,
+   "t1": 96,
+   "line": "many babies and children didn't live to adulthood."
+  },
+  {
+   "shot": "S7",
+   "a": 408,
+   "b": 459,
+   "t0": 0,
+   "t1": 51,
+   "line": "Most deaths probably came from"
+  },
+  {
+   "shot": "S8",
+   "a": 459,
+   "b": 486,
+   "t0": 0,
+   "t1": 27,
+   "line": "infection,"
+  },
+  {
+   "shot": "S9",
+   "a": 486,
+   "b": 507,
+   "t0": 0,
+   "t1": 21,
+   "line": "injury,"
+  },
+  {
+   "shot": "S10",
+   "a": 507,
+   "b": 528,
+   "t0": 0,
+   "t1": 21,
+   "line": "hunger,"
+  },
+  {
+   "shot": "S11",
+   "a": 528,
+   "b": 561,
+   "t0": 0,
+   "t1": 33,
+   "line": "and illness."
+  },
+  {
+   "shot": "S12",
+   "a": 561,
+   "b": 609,
+   "t0": 0,
+   "t1": 48,
+   "line": "That's an educated guess,"
+  },
+  {
+   "shot": "S13",
+   "a": 609,
+   "b": 645,
+   "t0": 0,
+   "t1": 36,
+   "line": "not a hard number,"
+  },
+  {
+   "shot": "S14",
+   "a": 645,
+   "b": 693,
+   "t0": 0,
+   "t1": 48,
+   "line": "but it fits the evidence."
+  },
+  {
+   "shot": "S15",
+   "a": 693,
+   "b": 747,
+   "t0": 0,
+   "t1": 54,
+   "line": "And there's a grave that shows this"
+  },
+  {
+   "shot": "S16",
+   "a": 747,
+   "b": 810,
+   "t0": 0,
+   "t1": 63,
+   "line": "in a way no statistic can."
+  },
+  {
+   "shot": "S17",
+   "a": 810,
+   "b": 852,
+   "t0": 0,
+   "t1": 42,
+   "line": "In Montana, at a"
+  },
+  {
+   "shot": "S18",
+   "a": 852,
+   "b": 888,
+   "t0": 0,
+   "t1": 36,
+   "line": "place called Anzick,"
+  },
+  {
+   "shot": "S19",
+   "a": 888,
+   "b": 942,
+   "t0": 0,
+   "t1": 54,
+   "line": "construction workers found the grave"
+  },
+  {
+   "shot": "S20",
+   "a": 942,
+   "b": 999,
+   "t0": 0,
+   "t1": 57,
+   "line": "of a baby boy who"
+  },
+  {
+   "shot": "S21",
+   "a": 999,
+   "b": 1095,
+   "t0": 0,
+   "t1": 96,
+   "line": "died about twelve thousand six hundred years ago."
+  },
+  {
+   "shot": "S22",
+   "a": 1095,
+   "b": 1143,
+   "t0": 0,
+   "t1": 48,
+   "line": "He was around a year old."
+  },
+  {
+   "shot": "S23",
+   "a": 1143,
+   "b": 1233,
+   "t0": 0,
+   "t1": 90,
+   "line": "He was buried with more than a hundred tools"
+  },
+  {
+   "shot": "S24",
+   "a": 1233,
+   "b": 1281,
+   "t0": 0,
+   "t1": 48,
+   "line": "made of stone and antler,"
+  },
+  {
+   "shot": "S25",
+   "a": 1281,
+   "b": 1353,
+   "t0": 0,
+   "t1": 72,
+   "line": "and his bones were covered in red ochre,"
+  },
+  {
+   "shot": "S26",
+   "a": 1353,
+   "b": 1431,
+   "t0": 0,
+   "t1": 78,
+   "line": "a natural red mineral used for paint."
+  },
+  {
+   "shot": "S27",
+   "a": 1431,
+   "b": 1485,
+   "t0": 0,
+   "t1": 54,
+   "line": "Someone stood there and covered"
+  },
+  {
+   "shot": "S28",
+   "a": 1485,
+   "b": 1530,
+   "t0": 0,
+   "t1": 45,
+   "line": "a baby in red"
+  },
+  {
+   "shot": "S29",
+   "a": 1530,
+   "b": 1603,
+   "t0": 0,
+   "t1": 73,
+   "line": "and laid the best tools they owned beside him."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "insert",
+   "key": 31,
+   "len": 63,
+   "first": 0,
+   "line": "We can't know exact numbers.",
+   "note": "we can't know exact numbers"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 34,
+   "len": 69,
+   "first": 63,
+   "line": "But scientists who study ancient skeletons",
+   "note": "scientists who study ancient skeletons"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 15,
+   "len": 30,
+   "first": 132,
+   "line": "around the world",
+   "note": "around the world"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 33,
+   "len": 66,
+   "first": 162,
+   "line": "keep finding the same pattern.",
+   "note": "the same pattern"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 42,
+   "len": 84,
+   "first": 228,
+   "line": "In hunter- gatherer societies like these,",
+   "note": "hunter-gatherer societies"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 48,
+   "len": 96,
+   "first": 312,
+   "line": "many babies and children didn't live to adulthood.",
+   "note": "many babies and children didn't live"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 25,
+   "len": 51,
+   "first": 408,
+   "line": "Most deaths probably came from",
+   "note": "most deaths probably came from"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 13,
+   "len": 27,
+   "first": 459,
+   "line": "infection,",
+   "note": "infection"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 10,
+   "len": 21,
+   "first": 486,
+   "line": "injury,",
+   "note": "injury"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 10,
+   "len": 21,
+   "first": 507,
+   "line": "hunger,",
+   "note": "hunger"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 16,
+   "len": 33,
+   "first": 528,
+   "line": "and illness.",
+   "note": "illness"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 24,
+   "len": 48,
+   "first": 561,
+   "line": "That's an educated guess,",
+   "note": "an educated guess"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "key": 18,
+   "len": 36,
+   "first": 609,
+   "line": "not a hard number,",
+   "note": "not a hard number"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 24,
+   "len": 48,
+   "first": 645,
+   "line": "but it fits the evidence.",
+   "note": "fits the evidence"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 27,
+   "len": 54,
+   "first": 693,
+   "line": "And there's a grave that shows this",
+   "note": "a grave"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 31,
+   "len": 63,
+   "first": 747,
+   "line": "in a way no statistic can.",
+   "note": "no statistic can"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "key": 21,
+   "len": 42,
+   "first": 810,
+   "line": "In Montana, at a",
+   "note": "in Montana"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "key": 18,
+   "len": 36,
+   "first": 852,
+   "line": "place called Anzick,",
+   "note": "Anzick (photo slot)"
+  },
+  {
+   "id": "S19",
+   "size": "medium",
+   "key": 27,
+   "len": 54,
+   "first": 888,
+   "line": "construction workers found the grave",
+   "note": "construction workers found the grave"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "key": 28,
+   "len": 57,
+   "first": 942,
+   "line": "of a baby boy who",
+   "note": "a baby boy"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "key": 48,
+   "len": 96,
+   "first": 999,
+   "line": "died about twelve thousand six hundred years ago.",
+   "note": "died about 12,600 years ago"
+  },
+  {
+   "id": "S22",
+   "size": "insert",
+   "key": 24,
+   "len": 48,
+   "first": 1095,
+   "line": "He was around a year old.",
+   "note": "around a year old"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "key": 45,
+   "len": 90,
+   "first": 1143,
+   "line": "He was buried with more than a hundred tools",
+   "note": "more than a hundred tools"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "key": 24,
+   "len": 48,
+   "first": 1233,
+   "line": "made of stone and antler,",
+   "note": "stone and antler"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 36,
+   "len": 72,
+   "first": 1281,
+   "line": "and his bones were covered in red ochre,",
+   "note": "covered in red ochre"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 39,
+   "len": 78,
+   "first": 1353,
+   "line": "a natural red mineral used for paint.",
+   "note": "a natural red mineral used for paint"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "key": 27,
+   "len": 54,
+   "first": 1431,
+   "line": "Someone stood there and covered",
+   "note": "someone stood there"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "key": 22,
+   "len": 45,
+   "first": 1485,
+   "line": "a baby in red",
+   "note": "covered a baby in red"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 36,
+   "len": 73,
+   "first": 1530,
+   "line": "and laid the best tools they owned beside him.",
+   "note": "laid the best tools beside him"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "iceage-p16/voice.wav",
+  "sfx": "iceage-p16/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.2711,
+  "music": "iceage-p16/music.wav",
+  "musicVol": 0.2033
+ }
+}
