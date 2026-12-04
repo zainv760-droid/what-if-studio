@@ -1,0 +1,563 @@
+{
+ "slug": "iceage-p15",
+ "title": "",
+ "fps": 30,
+ "total": 1652,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 63,
+   "t0": 0,
+   "t1": 63,
+   "line": "Scientists think big bears may have"
+  },
+  {
+   "shot": "S2",
+   "a": 63,
+   "b": 126,
+   "t0": 0,
+   "t1": 63,
+   "line": "survived by stealing kills."
+  },
+  {
+   "shot": "S3",
+   "a": 126,
+   "b": 171,
+   "t0": 0,
+   "t1": 45,
+   "line": "Whether or not that's true,"
+  },
+  {
+   "shot": "S4",
+   "a": 171,
+   "b": 210,
+   "t0": 0,
+   "t1": 39,
+   "line": "the math is simple."
+  },
+  {
+   "shot": "S5",
+   "a": 210,
+   "b": 246,
+   "t0": 0,
+   "t1": 36,
+   "line": "One meal isn't"
+  },
+  {
+   "shot": "S6",
+   "a": 246,
+   "b": 279,
+   "t0": 0,
+   "t1": 33,
+   "line": "worth a life."
+  },
+  {
+   "shot": "S7",
+   "a": 279,
+   "b": 333,
+   "t0": 0,
+   "t1": 54,
+   "line": "Hunters who survived probably"
+  },
+  {
+   "shot": "S8",
+   "a": 333,
+   "b": 399,
+   "t0": 0,
+   "t1": 66,
+   "line": "learned to give up food rather"
+  },
+  {
+   "shot": "S9",
+   "a": 399,
+   "b": 450,
+   "t0": 0,
+   "t1": 51,
+   "line": "than gamble with their bodies."
+  },
+  {
+   "shot": "S10",
+   "a": 450,
+   "b": 501,
+   "t0": 0,
+   "t1": 51,
+   "line": "Meat can be replaced."
+  },
+  {
+   "shot": "S11",
+   "a": 501,
+   "b": 570,
+   "t0": 0,
+   "t1": 69,
+   "line": "A person with a broken arm can't."
+  },
+  {
+   "shot": "S12",
+   "a": 570,
+   "b": 633,
+   "t0": 0,
+   "t1": 63,
+   "line": "But if the bear didn't get you that day,"
+  },
+  {
+   "shot": "S13",
+   "a": 633,
+   "b": 711,
+   "t0": 0,
+   "t1": 78,
+   "line": "there was something far more common that might."
+  },
+  {
+   "shot": "S14",
+   "a": 711,
+   "b": 771,
+   "t0": 0,
+   "t1": 60,
+   "line": "So what was the real killer?"
+  },
+  {
+   "shot": "S15",
+   "a": 771,
+   "b": 804,
+   "t0": 0,
+   "t1": 33,
+   "line": "Not a bear."
+  },
+  {
+   "shot": "S16",
+   "a": 804,
+   "b": 837,
+   "t0": 0,
+   "t1": 33,
+   "line": "Not a lion."
+  },
+  {
+   "shot": "S17",
+   "a": 837,
+   "b": 885,
+   "t0": 0,
+   "t1": 48,
+   "line": "Something much smaller."
+  },
+  {
+   "shot": "S18",
+   "a": 885,
+   "b": 921,
+   "t0": 0,
+   "t1": 36,
+   "line": "Think about a cut."
+  },
+  {
+   "shot": "S19",
+   "a": 921,
+   "b": 972,
+   "t0": 0,
+   "t1": 51,
+   "line": "Today, you rinse it and"
+  },
+  {
+   "shot": "S20",
+   "a": 972,
+   "b": 1011,
+   "t0": 0,
+   "t1": 39,
+   "line": "put on a bandage."
+  },
+  {
+   "shot": "S21",
+   "a": 1011,
+   "b": 1053,
+   "t0": 0,
+   "t1": 42,
+   "line": "In Ice Age America,"
+  },
+  {
+   "shot": "S22",
+   "a": 1053,
+   "b": 1098,
+   "t0": 0,
+   "t1": 45,
+   "line": "a scrape from a stone,"
+  },
+  {
+   "shot": "S23",
+   "a": 1098,
+   "b": 1164,
+   "t0": 0,
+   "t1": 66,
+   "line": "or a slip while skinning an animal,"
+  },
+  {
+   "shot": "S24",
+   "a": 1164,
+   "b": 1203,
+   "t0": 0,
+   "t1": 39,
+   "line": "could get infected."
+  },
+  {
+   "shot": "S25",
+   "a": 1203,
+   "b": 1230,
+   "t0": 0,
+   "t1": 27,
+   "line": "There was dirt,"
+  },
+  {
+   "shot": "S26",
+   "a": 1230,
+   "b": 1257,
+   "t0": 0,
+   "t1": 27,
+   "line": "no soap,"
+  },
+  {
+   "shot": "S27",
+   "a": 1257,
+   "b": 1305,
+   "t0": 0,
+   "t1": 48,
+   "line": "and no antibiotics."
+  },
+  {
+   "shot": "S28",
+   "a": 1305,
+   "b": 1386,
+   "t0": 0,
+   "t1": 81,
+   "line": "A small infection could spread into the blood."
+  },
+  {
+   "shot": "S29",
+   "a": 1386,
+   "b": 1458,
+   "t0": 0,
+   "t1": 72,
+   "line": "And a broken leg wasn't just painful."
+  },
+  {
+   "shot": "S30",
+   "a": 1458,
+   "b": 1515,
+   "t0": 0,
+   "t1": 57,
+   "line": "For a group that had to keep moving,"
+  },
+  {
+   "shot": "S31",
+   "a": 1515,
+   "b": 1581,
+   "t0": 0,
+   "t1": 66,
+   "line": "it could be a death sentence for the person,"
+  },
+  {
+   "shot": "S32",
+   "a": 1581,
+   "b": 1652,
+   "t0": 0,
+   "t1": 71,
+   "line": "or an unbearable choice for the whole family."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "insert",
+   "key": 31,
+   "len": 63,
+   "first": 0,
+   "line": "Scientists think big bears may have",
+   "note": "scientists think big bears"
+  },
+  {
+   "id": "S2",
+   "size": "medium",
+   "key": 31,
+   "len": 63,
+   "first": 63,
+   "line": "survived by stealing kills.",
+   "note": "survived by stealing kills"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 22,
+   "len": 45,
+   "first": 126,
+   "line": "Whether or not that's true,",
+   "note": "whether or not that is true"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 19,
+   "len": 39,
+   "first": 171,
+   "line": "the math is simple.",
+   "note": "the math is simple"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 18,
+   "len": 36,
+   "first": 210,
+   "line": "One meal isn't",
+   "note": "one meal"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 16,
+   "len": 33,
+   "first": 246,
+   "line": "worth a life.",
+   "note": "is not worth a life"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "key": 27,
+   "len": 54,
+   "first": 279,
+   "line": "Hunters who survived probably",
+   "note": "hunters who survived probably learned"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 33,
+   "len": 66,
+   "first": 333,
+   "line": "learned to give up food rather",
+   "note": "to give up food"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 25,
+   "len": 51,
+   "first": 399,
+   "line": "than gamble with their bodies.",
+   "note": "gamble with their bodies"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 25,
+   "len": 51,
+   "first": 450,
+   "line": "Meat can be replaced.",
+   "note": "meat can be replaced"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 34,
+   "len": 69,
+   "first": 501,
+   "line": "A person with a broken arm can't.",
+   "note": "a person with a broken arm cannot"
+  },
+  {
+   "id": "S12",
+   "size": "medium",
+   "key": 31,
+   "len": 63,
+   "first": 570,
+   "line": "But if the bear didn't get you that day,",
+   "note": "but if the bear did not get you that day"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "key": 39,
+   "len": 78,
+   "first": 633,
+   "line": "there was something far more common that might.",
+   "note": "something far more common that might"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 30,
+   "len": 60,
+   "first": 711,
+   "line": "So what was the real killer?",
+   "note": "so what was the real killer"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 16,
+   "len": 33,
+   "first": 771,
+   "line": "Not a bear.",
+   "note": "not a bear"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 16,
+   "len": 33,
+   "first": 804,
+   "line": "Not a lion.",
+   "note": "not a lion"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "key": 24,
+   "len": 48,
+   "first": 837,
+   "line": "Something much smaller.",
+   "note": "something much smaller"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "key": 18,
+   "len": 36,
+   "first": 885,
+   "line": "Think about a cut.",
+   "note": "think about a cut"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 25,
+   "len": 51,
+   "first": 921,
+   "line": "Today, you rinse it and",
+   "note": "you rinse it"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "key": 19,
+   "len": 39,
+   "first": 972,
+   "line": "put on a bandage.",
+   "note": "and put on a bandage"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 21,
+   "len": 42,
+   "first": 1011,
+   "line": "In Ice Age America,",
+   "note": "in Ice Age America"
+  },
+  {
+   "id": "S22",
+   "size": "insert",
+   "key": 22,
+   "len": 45,
+   "first": 1053,
+   "line": "a scrape from a stone,",
+   "note": "a scrape from a stone"
+  },
+  {
+   "id": "S23",
+   "size": "medium",
+   "key": 33,
+   "len": 66,
+   "first": 1098,
+   "line": "or a slip while skinning an animal,",
+   "note": "a slip while skinning an animal"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "key": 19,
+   "len": 39,
+   "first": 1164,
+   "line": "could get infected.",
+   "note": "could get infected"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 13,
+   "len": 27,
+   "first": 1203,
+   "line": "There was dirt,",
+   "note": "there was dirt"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 13,
+   "len": 27,
+   "first": 1230,
+   "line": "no soap,",
+   "note": "no soap"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "key": 24,
+   "len": 48,
+   "first": 1257,
+   "line": "and no antibiotics.",
+   "note": "and no antibiotics"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "key": 40,
+   "len": 81,
+   "first": 1305,
+   "line": "A small infection could spread into the blood.",
+   "note": "a small infection could spread into the blood"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 36,
+   "len": 72,
+   "first": 1386,
+   "line": "And a broken leg wasn't just painful.",
+   "note": "a broken leg was not just painful"
+  },
+  {
+   "id": "S30",
+   "size": "wide",
+   "key": 28,
+   "len": 57,
+   "first": 1458,
+   "line": "For a group that had to keep moving,",
+   "note": "a group that had to keep moving"
+  },
+  {
+   "id": "S31",
+   "size": "wide",
+   "key": 33,
+   "len": 66,
+   "first": 1515,
+   "line": "it could be a death sentence for the person,",
+   "note": "a death sentence for the person"
+  },
+  {
+   "id": "S32",
+   "size": "medium",
+   "key": 35,
+   "len": 71,
+   "first": 1581,
+   "line": "or an unbearable choice for the whole family.",
+   "note": "an unbearable choice for the whole family"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "iceage-p15/voice.wav",
+  "sfx": "iceage-p15/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.2839,
+  "music": "iceage-p15/music.wav",
+  "musicVol": 0.1941
+ }
+}

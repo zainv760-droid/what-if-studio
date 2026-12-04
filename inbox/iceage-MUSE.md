@@ -1,6 +1,6 @@
-# MUSE: iceage video, footage (abhi tayyar parts: iceage-p01 se iceage-p10 tak)
+# MUSE: iceage video, footage (abhi tayyar parts: iceage-p01 se iceage-p15 tak; p14 aur p15 mein footage slot nahi)
 
-Tum (Muse) PC par ho: internet aur files tumhare paas hain. Neeche ke 6 files download karo.
+Tum (Muse) PC par ho: internet aur files tumhare paas hain. Neeche ke 9 files download karo.
 Baqi parts abhi bane NAHI, is liye poori video join mat karo.
 
 Rules: sirf free sources (Pexels, Pixabay, Wikimedia Commons, NASA, Unsplash). 1920x1080 ya bari, landscape, bina watermark.
@@ -48,11 +48,32 @@ Video clip kam se kam 4 second, h264 mp4, audio ki zaroorat nahi. Photos jpg/png
 - Credit text to show: Photo: <author> / Wikimedia Commons
 - Then put the real author/source into credit="..." in studio/src/episodes/iceage-p10/shots.tsx
 
+## 7. iceage-p12 / atlatl-museum  (image, about 1.5s)
+- Need: Museum photo of an atlatl (spear-thrower) with a dart or hook visible
+- Search: atlatl spear thrower museum   (preferred source: Wikimedia Commons)
+- Save as: studio/public/footage/iceage-p12/atlatl-museum.jpg
+- Credit text to show: Photo: <author> / Wikimedia Commons
+- Then put the real author/source into credit="..." in studio/src/episodes/iceage-p12/shots.tsx
+
+## 8. iceage-p13 / naco-mammoth  (image, about 3s)
+- Need: Photo of the Naco mammoth kill site in Arizona, or a mammoth skeleton with stone spear points
+- Search: Naco mammoth kill site Arizona Clovis   (preferred source: Wikimedia Commons)
+- Save as: studio/public/footage/iceage-p13/naco-mammoth.jpg
+- Credit text to show: Photo: <author> / Wikimedia Commons
+- Then put the real author/source into credit="..." in studio/src/episodes/iceage-p13/shots.tsx
+
+## 9. iceage-p13 / manis-bone-point  (image, about 1.5s)
+- Need: Photo of the Manis mastodon rib with the bone point embedded in it (Washington State), or the replica
+- Search: Manis mastodon rib bone point Sequim   (preferred source: Wikimedia Commons)
+- Save as: studio/public/footage/iceage-p13/manis-bone-point.jpg
+- Credit text to show: Photo: <author> / Wikimedia Commons
+- Then put the real author/source into credit="..." in studio/src/episodes/iceage-p13/shots.tsx
+
 ## Aakhri step
 ```
 cd what-if-studio
 python scripts/footage.py scan
-python scripts/footage.py status iceage-p03 && python scripts/footage.py status iceage-p05 && python scripts/footage.py status iceage-p07 && python scripts/footage.py status iceage-p09 && python scripts/footage.py status iceage-p10
+python scripts/footage.py status iceage-p03 && python scripts/footage.py status iceage-p05 && python scripts/footage.py status iceage-p07 && python scripts/footage.py status iceage-p09 && python scripts/footage.py status iceage-p10 && python scripts/footage.py status iceage-p12 && python scripts/footage.py status iceage-p13
 git add -A && git commit -m "[muse] iceage: footage added" && git push
 ```
 Jo slot MISSING ho woh owner ko batao.
