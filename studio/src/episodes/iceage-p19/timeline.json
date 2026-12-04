@@ -1,0 +1,563 @@
+{
+ "slug": "iceage-p19",
+ "title": "",
+ "fps": 30,
+ "total": 1653,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 63,
+   "t0": 0,
+   "t1": 63,
+   "line": "It happened within decades,"
+  },
+  {
+   "shot": "S2",
+   "a": 63,
+   "b": 120,
+   "t0": 0,
+   "t1": 57,
+   "line": "fast enough for someone's grandchildren"
+  },
+  {
+   "shot": "S3",
+   "a": 120,
+   "b": 174,
+   "t0": 0,
+   "t1": 54,
+   "line": "to see a different world."
+  },
+  {
+   "shot": "S4",
+   "a": 174,
+   "b": 222,
+   "t0": 0,
+   "t1": 48,
+   "line": "And around the same time,"
+  },
+  {
+   "shot": "S5",
+   "a": 222,
+   "b": 270,
+   "t0": 0,
+   "t1": 48,
+   "line": "many of the giant animals"
+  },
+  {
+   "shot": "S6",
+   "a": 270,
+   "b": 297,
+   "t0": 0,
+   "t1": 27,
+   "line": "disappeared."
+  },
+  {
+   "shot": "S7",
+   "a": 297,
+   "b": 411,
+   "t0": 0,
+   "t1": 114,
+   "line": "If your family had spent generations living around those animals,"
+  },
+  {
+   "shot": "S8",
+   "a": 411,
+   "b": 459,
+   "t0": 0,
+   "t1": 48,
+   "line": "imagine what that meant."
+  },
+  {
+   "shot": "S9",
+   "a": 459,
+   "b": 516,
+   "t0": 0,
+   "t1": 57,
+   "line": "And what they still argue about:"
+  },
+  {
+   "shot": "S10",
+   "a": 516,
+   "b": 567,
+   "t0": 0,
+   "t1": 51,
+   "line": "almost everything else."
+  },
+  {
+   "shot": "S11",
+   "a": 567,
+   "b": 621,
+   "t0": 0,
+   "t1": 54,
+   "line": "When the first people arrived."
+  },
+  {
+   "shot": "S12",
+   "a": 621,
+   "b": 666,
+   "t0": 0,
+   "t1": 45,
+   "line": "Which route they took."
+  },
+  {
+   "shot": "S13",
+   "a": 666,
+   "b": 747,
+   "t0": 0,
+   "t1": 81,
+   "line": "Whether people hunted the giants to extinction,"
+  },
+  {
+   "shot": "S14",
+   "a": 747,
+   "b": 786,
+   "t0": 0,
+   "t1": 39,
+   "line": "or the climate did it,"
+  },
+  {
+   "shot": "S15",
+   "a": 786,
+   "b": 813,
+   "t0": 0,
+   "t1": 27,
+   "line": "or both."
+  },
+  {
+   "shot": "S16",
+   "a": 813,
+   "b": 894,
+   "t0": 0,
+   "t1": 81,
+   "line": "Most researchers lean toward some mix,"
+  },
+  {
+   "shot": "S17",
+   "a": 894,
+   "b": 954,
+   "t0": 0,
+   "t1": 60,
+   "line": "but nobody has a final answer."
+  },
+  {
+   "shot": "S18",
+   "a": 954,
+   "b": 999,
+   "t0": 0,
+   "t1": 45,
+   "line": "So here's my answer."
+  },
+  {
+   "shot": "S19",
+   "a": 999,
+   "b": 1098,
+   "t0": 0,
+   "t1": 99,
+   "line": "The worst time to be human in Ice Age America"
+  },
+  {
+   "shot": "S20",
+   "a": 1098,
+   "b": 1128,
+   "t0": 0,
+   "t1": 30,
+   "line": "wasn't a date."
+  },
+  {
+   "shot": "S21",
+   "a": 1128,
+   "b": 1170,
+   "t0": 0,
+   "t1": 42,
+   "line": "It was two moments."
+  },
+  {
+   "shot": "S22",
+   "a": 1170,
+   "b": 1197,
+   "t0": 0,
+   "t1": 27,
+   "line": "The beginning,"
+  },
+  {
+   "shot": "S23",
+   "a": 1197,
+   "b": 1275,
+   "t0": 0,
+   "t1": 78,
+   "line": "when the first people walked in with no map."
+  },
+  {
+   "shot": "S24",
+   "a": 1275,
+   "b": 1305,
+   "t0": 0,
+   "t1": 30,
+   "line": "And the end,"
+  },
+  {
+   "shot": "S25",
+   "a": 1305,
+   "b": 1365,
+   "t0": 0,
+   "t1": 60,
+   "line": "when the world they had learned to live in"
+  },
+  {
+   "shot": "S26",
+   "a": 1365,
+   "b": 1404,
+   "t0": 0,
+   "t1": 39,
+   "line": "began to fall apart."
+  },
+  {
+   "shot": "S27",
+   "a": 1404,
+   "b": 1434,
+   "t0": 0,
+   "t1": 30,
+   "line": "In between,"
+  },
+  {
+   "shot": "S28",
+   "a": 1434,
+   "b": 1479,
+   "t0": 0,
+   "t1": 45,
+   "line": "they weren't just suffering."
+  },
+  {
+   "shot": "S29",
+   "a": 1479,
+   "b": 1512,
+   "t0": 0,
+   "t1": 33,
+   "line": "They were living."
+  },
+  {
+   "shot": "S30",
+   "a": 1512,
+   "b": 1578,
+   "t0": 0,
+   "t1": 66,
+   "line": "Now let's go back to that time machine."
+  },
+  {
+   "shot": "S31",
+   "a": 1578,
+   "b": 1629,
+   "t0": 0,
+   "t1": 51,
+   "line": "You wouldn't choose this time."
+  },
+  {
+   "shot": "S32",
+   "a": 1629,
+   "b": 1653,
+   "t0": 0,
+   "t1": 24,
+   "line": "I wouldn't either."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "insert",
+   "key": 31,
+   "len": 63,
+   "first": 0,
+   "line": "It happened within decades,",
+   "note": "it happened within decades"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "key": 28,
+   "len": 57,
+   "first": 63,
+   "line": "fast enough for someone's grandchildren",
+   "note": "fast enough for someone's grandchildren"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 27,
+   "len": 54,
+   "first": 120,
+   "line": "to see a different world.",
+   "note": "to see a different world"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 24,
+   "len": 48,
+   "first": 174,
+   "line": "And around the same time,",
+   "note": "and around the same time"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 24,
+   "len": 48,
+   "first": 222,
+   "line": "many of the giant animals",
+   "note": "many of the giant animals"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "key": 13,
+   "len": 27,
+   "first": 270,
+   "line": "disappeared.",
+   "note": "disappeared"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "key": 57,
+   "len": 114,
+   "first": 297,
+   "line": "If your family had spent generations living around those animals,",
+   "note": "if your family had spent generations around those animals"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 24,
+   "len": 48,
+   "first": 411,
+   "line": "imagine what that meant.",
+   "note": "imagine what that meant"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 28,
+   "len": 57,
+   "first": 459,
+   "line": "And what they still argue about:",
+   "note": "and what they still argue about"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 25,
+   "len": 51,
+   "first": 516,
+   "line": "almost everything else.",
+   "note": "almost everything else"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 27,
+   "len": 54,
+   "first": 567,
+   "line": "When the first people arrived.",
+   "note": "when the first people arrived"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 22,
+   "len": 45,
+   "first": 621,
+   "line": "Which route they took.",
+   "note": "which route they took"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 40,
+   "len": 81,
+   "first": 666,
+   "line": "Whether people hunted the giants to extinction,",
+   "note": "whether people hunted the giants to extinction"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 19,
+   "len": 39,
+   "first": 747,
+   "line": "or the climate did it,",
+   "note": "or the climate did it"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 13,
+   "len": 27,
+   "first": 786,
+   "line": "or both.",
+   "note": "or both"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 40,
+   "len": 81,
+   "first": 813,
+   "line": "Most researchers lean toward some mix,",
+   "note": "most researchers lean toward some mix"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "key": 30,
+   "len": 60,
+   "first": 894,
+   "line": "but nobody has a final answer.",
+   "note": "but nobody has a final answer"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "key": 22,
+   "len": 45,
+   "first": 954,
+   "line": "So here's my answer.",
+   "note": "so here's my answer"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 49,
+   "len": 99,
+   "first": 999,
+   "line": "The worst time to be human in Ice Age America",
+   "note": "the worst time to be human in Ice Age America"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "key": 15,
+   "len": 30,
+   "first": 1098,
+   "line": "wasn't a date.",
+   "note": "wasn't a date"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "key": 21,
+   "len": 42,
+   "first": 1128,
+   "line": "It was two moments.",
+   "note": "it was two moments"
+  },
+  {
+   "id": "S22",
+   "size": "insert",
+   "key": 13,
+   "len": 27,
+   "first": 1170,
+   "line": "The beginning,",
+   "note": "the beginning"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 39,
+   "len": 78,
+   "first": 1197,
+   "line": "when the first people walked in with no map.",
+   "note": "when the first people walked in with no map"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "key": 15,
+   "len": 30,
+   "first": 1275,
+   "line": "And the end,",
+   "note": "and the end"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "key": 30,
+   "len": 60,
+   "first": 1305,
+   "line": "when the world they had learned to live in",
+   "note": "when the world they had learned to live in"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "key": 19,
+   "len": 39,
+   "first": 1365,
+   "line": "began to fall apart.",
+   "note": "began to fall apart"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "key": 15,
+   "len": 30,
+   "first": 1404,
+   "line": "In between,",
+   "note": "in between"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "key": 22,
+   "len": 45,
+   "first": 1434,
+   "line": "they weren't just suffering.",
+   "note": "they weren't just suffering"
+  },
+  {
+   "id": "S29",
+   "size": "wide",
+   "key": 16,
+   "len": 33,
+   "first": 1479,
+   "line": "They were living.",
+   "note": "they were living"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 33,
+   "len": 66,
+   "first": 1512,
+   "line": "Now let's go back to that time machine.",
+   "note": "now let's go back to that time machine"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "key": 25,
+   "len": 51,
+   "first": 1578,
+   "line": "You wouldn't choose this time.",
+   "note": "you wouldn't choose this time"
+  },
+  {
+   "id": "S32",
+   "size": "insert",
+   "key": 12,
+   "len": 24,
+   "first": 1629,
+   "line": "I wouldn't either.",
+   "note": "I wouldn't either"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "iceage-p19/voice.wav",
+  "sfx": "iceage-p19/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.1964,
+  "music": "iceage-p19/music.wav",
+  "musicVol": 0.2033
+ }
+}
