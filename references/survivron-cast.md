@@ -93,4 +93,6 @@ doodle language, never realistic.
 - **On-screen text:** same rule as `look.md`: title card, short labels, numbers in the mono face. No speech bubbles.
 
 ## 5. Added by scripts
-(empty: first use of any new character, creature or place goes here with its hex colours.)
+- **Grocery video (owner decision 2026-12-05):** the Survivron hero + crow is "Pip" in the whole grocery video (p01-p15), with the grocery script and owner voice. Emma `crush`, Mr. Dunkley `suit`, Dylan `mo`, doctor `mom`, kid `sis`. Emma's yellow jacket must be a pale lemon, never the hero's mustard `#C99A2E`.
+- **Style notes from the owner:** no heavy glow/blush (flat `rimSoft`, bloom <= 0.08); more detail and depth: layered planes, gradients, contact shadows, rich environments. Fake-3D in SVG, no real 3D.
+- Courtyard (grocery-p01): school building, lamp posts, hedges, bin, bench, flag, trees, puddles; exported from `studio/src/episodes/grocery-p01/shots.tsx`.

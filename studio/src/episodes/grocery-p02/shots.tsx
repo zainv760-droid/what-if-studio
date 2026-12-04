@@ -26,7 +26,7 @@ const headOf = (p: Pose) => ({ x: p.x, y: p.y + HEAD.y * (p.scale ?? 1) });
 const Dark: React.FC<{ c?: string; glow?: [number, number] }> = ({ c = '#241E2E', glow }) => (
   <g>
     <rect width={1920} height={1080} fill={c} />
-    {glow ? <circle cx={glow[0]} cy={glow[1]} r={420} fill="url(#kitBloom)" opacity={0.06} /> : null}
+    {glow ? <circle cx={glow[0]} cy={glow[1]} r={420} fill="url(#kitBloom)" opacity={0.08} /> : null}
   </g>
 );
 

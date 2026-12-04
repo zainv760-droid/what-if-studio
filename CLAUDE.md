@@ -4,6 +4,9 @@ This repo makes "What If" stick-figure animation videos (Remotion + SVG, no imag
 different accounts, take turns on the same video. **The repo is the only shared memory.** Read this file, then
 `HANDOFF.md`, before doing anything.
 
+## Owner style rules (read before drawing)
+- Hero of the `grocery` video is the locked Survivron character (see HANDOFF "OWNER DECISION"). Soft rim only (`rimSoft`), minimal glow, rich layered environments with depth. Details in HANDOFF.
+
 ## Start of every session
 1. Read `HANDOFF.md` — it says which video, which part, which step, and the exact next action.
 2. Read `SKILL.md` and the `references/` it points to before writing shots (look.md, kit.md, traps.md, formula.md).

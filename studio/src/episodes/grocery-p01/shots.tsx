@@ -19,58 +19,124 @@ const seg = (t: number, a: number, b: number) => clamp((t - a) / (b - a), 0, 1);
 
 // ---------- local stage + props ----------
 
-export const Courtyard: React.FC<{ t: number; dim?: number }> = ({ t, dim = 0 }) => (
-  <g>
-    <rect width={1920} height={1080} fill="#93A894" />
-    <circle cx={1640} cy={150} r={120} fill="url(#kitBloom)" opacity={0.1} />
-    <circle cx={1640} cy={150} r={54} fill="#E9C46A" opacity={0.9} />
-    {[[320, 120], [720, 86], [1120, 128]].map(([x, y], i) => (
-      <g key={i} opacity={0.85}>
-        <ellipse cx={x} cy={y} rx={92} ry={26} fill="#F6EFE3" stroke="#1A1622" strokeWidth={3.5} />
-        <ellipse cx={x - 44} cy={y + 8} rx={52} ry={18} fill="#F6EFE3" stroke="#1A1622" strokeWidth={3.5} />
-        <ellipse cx={x + 48} cy={y + 8} rx={56} ry={19} fill="#F6EFE3" stroke="#1A1622" strokeWidth={3.5} />
-      </g>
-    ))}
-    {/* school building */}
-    <rect x={210} y={170} width={1500} height={470} fill="#66705F" stroke="#1A1622" strokeWidth={5} />
-    <polygon points="180,170 960,84 1740,170" fill="#4A5244" stroke="#1A1622" strokeWidth={5} />
-    {Array.from({ length: 8 }).map((_, i) => (
-      <g key={i}>
-        <rect x={300 + i * 170} y={250} width={104} height={128} fill="#B9C9C2" stroke="#1A1622" strokeWidth={4} />
-        <rect x={300 + i * 170} y={430} width={104} height={128} fill="#A7B8AE" stroke="#1A1622" strokeWidth={4} />
-        <path d={`M ${352 + i * 170} 250 L ${352 + i * 170} 378 M ${300 + i * 170} 314 L ${404 + i * 170} 314`} stroke="#1A1622" strokeWidth={3} opacity={0.55} />
-      </g>
-    ))}
-    <rect x={880} y={500} width={160} height={140} fill="#3E463A" stroke="#1A1622" strokeWidth={5} />
-    {/* pavement */}
-    <polygon points="0,640 1920,640 1920,1080 0,1080" fill="#55534B" />
-    <polygon points="0,640 1920,640 1920,700 0,700" fill="#615E54" />
-    {[760, 840, 920, 1000].map((y) => (
-      <path key={y} d={`M 0 ${y} L 1920 ${y}`} stroke="#3E3C36" strokeWidth={3} opacity={0.6} />
-    ))}
-    {[240, 560, 880, 1200, 1520].map((x) => (
-      <path key={x} d={`M ${x} 700 L ${x - 90} 1080`} stroke="#3E3C36" strokeWidth={3} opacity={0.45} />
-    ))}
-    {/* bench + trees */}
+export const Courtyard: React.FC<{ t: number; dim?: number }> = ({ t, dim = 0 }) => {
+  const INKC = '#1A1622';
+  return (
     <g>
-      <rect x={250} y={812} width={260} height={22} rx={8} fill="#6A4E40" stroke="#1A1622" strokeWidth={4} />
-      <path d="M 262 823 L 498 823 M 300 812 L 300 834 M 380 812 L 380 834 M 460 812 L 460 834" stroke="#3E2A20" strokeWidth={3} opacity={0.7} />
-      <rect x={270} y={834} width={22} height={62} fill="#4A352A" />
-      <rect x={468} y={834} width={22} height={62} fill="#4A352A" />
-    </g>
-    {[120, 1790].map((x, i) => (
-      <g key={i}>
-        <rect x={x - 14} y={560} width={28} height={340} fill="#4A352A" stroke="#1A1622" strokeWidth={4} />
-        <ellipse cx={x} cy={470} rx={130} ry={110} fill="#4E6B4F" stroke="#1A1622" strokeWidth={5} />
-        <ellipse cx={x - 60} cy={520} rx={80} ry={64} fill="#5D7D5E" stroke="#1A1622" strokeWidth={4} />
-        <ellipse cx={x + 58} cy={512} rx={72} ry={56} fill="#55754F" stroke="#1A1622" strokeWidth={4} />
-        <path d={`M ${x - 70} 452 q 28 -18 54 -6 M ${x + 6} 436 q 30 -12 52 4`} stroke="#2F5138" strokeWidth={4} fill="none" strokeLinecap="round" opacity={0.7} />
+      <defs>
+        <radialGradient id="cyVig" cx="0.5" cy="0.55" r="0.75"><stop offset="0.6" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#0B0A12" stopOpacity="0.35" /></radialGradient>
+        <linearGradient id="cySky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#7E9C93" />
+          <stop offset="1" stopColor="#B4C4A6" />
+        </linearGradient>
+        <linearGradient id="cyGround" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#6A675C" />
+          <stop offset="1" stopColor="#47453F" />
+        </linearGradient>
+        <linearGradient id="cyWall" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stopColor="#6E7966" />
+          <stop offset="1" stopColor="#5B6555" />
+        </linearGradient>
+      </defs>
+      <rect width={1920} height={1080} fill="url(#cySky)" />
+      {/* far layer: clouds drifting, hills, rooftops */}
+      {[[260, 120, 1], [820, 70, 0.7], [1380, 150, 0.9]].map(([x, y, sc], i) => (
+        <g key={i} transform={`translate(${x + Math.sin(t / 40 + i) * 8} ${y}) scale(${sc})`} opacity={0.75}>
+          <ellipse cx={0} cy={0} rx={110} ry={30} fill="#E9EEE6" />
+          <ellipse cx={-55} cy={8} rx={60} ry={22} fill="#E9EEE6" />
+          <ellipse cx={58} cy={8} rx={64} ry={23} fill="#E9EEE6" />
+        </g>
+      ))}
+      <circle cx={1640} cy={150} r={54} fill="#E9C46A" opacity={0.9} />
+      <path d="M 0 420 Q 300 330 640 400 Q 1000 320 1360 390 Q 1660 340 1920 400 L 1920 640 L 0 640 Z" fill="#8FA48C" opacity={0.7} />
+      {[60, 150, 1780, 1850].map((x, i) => (
+        <rect key={x} x={x} y={330 + (i % 2) * 30} width={64} height={190} fill="#7A8574" stroke={INKC} strokeWidth={3} opacity={0.7} />
+      ))}
+      {/* school building with a shaded right side, door steps and a flagpole */}
+      <rect x={210} y={170} width={1500} height={470} fill="url(#cyWall)" stroke={INKC} strokeWidth={5} />
+      <rect x={1560} y={170} width={150} height={470} fill="#3E463A" opacity={0.35} />
+      <polygon points="180,170 960,84 1740,170" fill="#4A5244" stroke={INKC} strokeWidth={5} />
+      <path d="M 220 190 L 960 108 L 1700 190" stroke="#8C9A84" strokeWidth={4} fill="none" opacity={0.5} />
+      <rect x={880} y={50} width={160} height={36} rx={6} fill="#E9C46A" stroke={INKC} strokeWidth={4} />
+      <text x={960} y={78} textAnchor="middle" fontFamily={FONT.ui} fontSize={24} fontWeight={800} letterSpacing={5} fill={INKC}>SCHOOL</text>
+      {Array.from({ length: 8 }).map((_, i) => (
+        <g key={i}>
+          <rect x={300 + i * 170} y={250} width={104} height={128} fill={i % 3 === 1 ? '#D9C98E' : '#B9C9C2'} stroke={INKC} strokeWidth={4} />
+          <rect x={300 + i * 170} y={430} width={104} height={128} fill="#A7B8AE" stroke={INKC} strokeWidth={4} />
+          <path d={`M ${352 + i * 170} 250 L ${352 + i * 170} 378 M ${300 + i * 170} 314 L ${404 + i * 170} 314`} stroke={INKC} strokeWidth={3} opacity={0.55} />
+          <rect x={294 + i * 170} y={378} width={116} height={12} fill="#8E9A86" stroke={INKC} strokeWidth={3} />
+          <path d={`M ${306 + i * 170} 256 L ${340 + i * 170} 256 L ${306 + i * 170} 300 Z`} fill="#FFFFFF" opacity={0.18} />
+        </g>
+      ))}
+      <rect x={880} y={500} width={160} height={140} fill="#3E463A" stroke={INKC} strokeWidth={5} />
+      <path d="M 960 500 L 960 640" stroke={INKC} strokeWidth={4} />
+      <circle cx={940} cy={580} r={6} fill="#E9C46A" />
+      <circle cx={980} cy={580} r={6} fill="#E9C46A" />
+      {[0, 1, 2].map((i) => (
+        <rect key={i} x={850 - i * 16} y={640 + i * 12} width={220 + i * 32} height={14} fill="#8E8A7E" stroke={INKC} strokeWidth={3} />
+      ))}
+      <path d="M 1580 640 L 1580 230" stroke="#6A6A6A" strokeWidth={8} />
+      <path d={`M 1584 236 C 1630 ${226 + Math.sin(t / 8) * 6} 1660 ${250 + Math.cos(t / 9) * 6} 1700 ${240}  L 1700 290 C 1660 ${300 + Math.sin(t / 9) * 5} 1630 ${278} 1584 290 Z`} fill="#D9534F" stroke={INKC} strokeWidth={4} />
+      {/* hedges in front of the wall */}
+      {[0, 1, 2, 3, 4, 5, 6].map((i) => (
+        <g key={i}>
+          <rect x={230 + i * 150} y={606} width={130} height={46} rx={20} fill={i % 2 ? '#4E6B4F' : '#5D7D5E'} stroke={INKC} strokeWidth={4} />
+          <path d={`M ${250 + i * 150} 622 q 14 -10 28 0 M ${300 + i * 150} 630 q 12 -9 26 0`} stroke="#33503A" strokeWidth={4} fill="none" strokeLinecap="round" />
+        </g>
+      ))}
+      {/* pavement: gradient, seams, depth lines, wet patches, leaves */}
+      <polygon points="0,640 1920,640 1920,1080 0,1080" fill="url(#cyGround)" />
+      <polygon points="0,640 1920,640 1920,700 0,700" fill="#74715F" opacity={0.7} />
+      {[760, 840, 920, 1000].map((y) => (
+        <path key={y} d={`M 0 ${y} L 1920 ${y}`} stroke="#35332E" strokeWidth={3} opacity={0.55} />
+      ))}
+      {[240, 560, 880, 1200, 1520].map((x) => (
+        <path key={x} d={`M ${x} 700 L ${x - 90} 1080`} stroke="#35332E" strokeWidth={3} opacity={0.4} />
+      ))}
+      <ellipse cx={1180} cy={960} rx={150} ry={20} fill="#8FA6B9" opacity={0.18} />
+      <ellipse cx={420} cy={1010} rx={110} ry={14} fill="#8FA6B9" opacity={0.15} />
+      {[[300, 980, 20], [900, 1040, -30], [1460, 990, 40], [1700, 1050, 10], [620, 930, -10]].map(([x, y, r], i) => (
+        <path key={i} d="M 0 0 Q 10 -10 22 0 Q 10 8 0 0 Z" transform={`translate(${x} ${y}) rotate(${r})`} fill={i % 2 ? '#B9823C' : '#9C6A32'} stroke={INKC} strokeWidth={2} />
+      ))}
+      {/* lamp posts, bench, bin, bike rack, trees */}
+      {[400, 1500].map((x) => (
+        <g key={x}>
+          <path d={`M ${x} 900 L ${x} 520`} stroke="#2A2A32" strokeWidth={12} strokeLinecap="round" />
+          <path d={`M ${x} 524 q 0 -26 38 -26`} stroke="#2A2A32" strokeWidth={10} fill="none" strokeLinecap="round" />
+          <ellipse cx={x + 46} cy={506} rx={30} ry={14} fill="#F2D27A" stroke={INKC} strokeWidth={4} />
+          <ellipse cx={x} cy={906} rx={34} ry={9} fill="#000" opacity={0.28} />
+        </g>
+      ))}
+      <g>
+        <rect x={250} y={812} width={260} height={22} rx={8} fill="#6A4E40" stroke={INKC} strokeWidth={4} />
+        <path d="M 256 812 L 256 760 M 504 812 L 504 760" stroke="#4A352A" strokeWidth={8} />
+        <rect x={252} y={764} width={256} height={16} rx={6} fill="#7A5A46" stroke={INKC} strokeWidth={4} />
+        <rect x={270} y={834} width={22} height={62} fill="#4A352A" />
+        <rect x={468} y={834} width={22} height={62} fill="#4A352A" />
+        <ellipse cx={380} cy={902} rx={150} ry={10} fill="#000" opacity={0.25} />
       </g>
-    ))}
-    <LightVeil id="cyveil" lights={[[1640, 170, 420], [960, 820, 520]]} o={0.07} />
-    {dim > 0 ? <rect width={1920} height={1080} fill="#14101E" opacity={dim} /> : null}
-  </g>
-);
+      <g>
+        <rect x={1620} y={830} width={50} height={70} rx={8} fill="#4E6B4F" stroke={INKC} strokeWidth={4} />
+        <rect x={1614} y={820} width={62} height={14} rx={6} fill="#3E5640" stroke={INKC} strokeWidth={4} />
+        <ellipse cx={1645} cy={904} rx={40} ry={8} fill="#000" opacity={0.25} />
+      </g>
+      {[120, 1790].map((x, i) => (
+        <g key={i}>
+          <ellipse cx={x} cy={906} rx={90} ry={14} fill="#000" opacity={0.28} />
+          <rect x={x - 14} y={560} width={28} height={340} fill="#4A352A" stroke={INKC} strokeWidth={4} />
+          <path d={`M ${x - 4} 600 L ${x - 6} 880`} stroke="#35261E" strokeWidth={5} opacity={0.6} />
+          <ellipse cx={x} cy={470} rx={130} ry={110} fill="#4E6B4F" stroke={INKC} strokeWidth={5} />
+          <ellipse cx={x - 60} cy={520} rx={80} ry={64} fill="#5D7D5E" stroke={INKC} strokeWidth={4} />
+          <ellipse cx={x + 62} cy={430} rx={60} ry={48} fill="#436548" stroke={INKC} strokeWidth={4} />
+          <path d={`M ${x - 80} 450 q 30 -20 60 -6 M ${x + 10} 410 q 30 -14 54 6`} stroke="#2F5138" strokeWidth={4} fill="none" strokeLinecap="round" opacity={0.7} />
+        </g>
+      ))}
+      <LightVeil id="cyveil" lights={[[1640, 170, 420], [960, 820, 520]]} o={0.3} />
+      <rect width={1920} height={1080} fill="url(#cyVig)" />
+      {dim > 0 ? <rect width={1920} height={1080} fill="#14101E" opacity={dim} /> : null}
+    </g>
+  );
+};
 
 const Pigeon: React.FC<{ x: number; y: number; s?: number; fly?: number; t: number; seed?: number }> = ({ x, y, s = 1, fly = 0, t, seed = 1 }) => {
   const dir = seed <= 2 ? -1 : 1;
@@ -413,7 +479,7 @@ const S12: React.FC<ShotProps> = ({ t }) => (
 const S13: React.FC<ShotProps> = ({ t }) => (
   <g>
     <rect width={1920} height={1080} fill="#241E2E" />
-    <circle cx={960} cy={500} r={360} fill="url(#kitBloom)" opacity={0.25} />
+    <circle cx={960} cy={500} r={360} fill="url(#kitBloom)" opacity={0.08} />
     <HeartCrack x={960} y={500} s={2.2} t={t} />
     <Hero look={HERO} pose={{ ...P(960, 930, 0.85, { yaw: 0, look: 0, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 }, headTilt: 6 }), ...faceAt(t, [[0, 'worried']]) }} rimId="rimSoft" shadow={0.5} />
     <LightVeil id="heartveil" lights={[[960, 470, 420]]} o={0.28} />
