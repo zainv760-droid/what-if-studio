@@ -123,7 +123,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | iceage-p08 | 53.2 s | Then there's fire. Today, you flick a lighter. Back then, fi... | done (29) | done | done | pc | claude-doc |
 | iceage-p09 | 55.9 s | In some ways, the ice age made this land more generous, not ... | done (28) | done | done | pc | claude-doc |
 | iceage-p10 | 51.0 s | Scientists still debate how it lived. Some think it was a hu... | done (26) | done | done | pc | claude-doc |
-| iceage-p11 | 52.5 s | They must have been dinner. And you'd think the fossils woul... | todo | todo | todo | pc | |
+| iceage-p11 | 52.5 s | They must have been dinner. And you'd think the fossils woul... | done (27) | done | done | pc | claude-sis |
 | iceage-p12 | 55.4 s | When you killed an animal, the smell traveled for miles. Eve... | todo | todo | todo | pc | |
 | iceage-p13 | 56.8 s | It's a stick with a hook on the end that holds the spear. Wh... | todo | todo | todo | pc | |
 | iceage-p14 | 53.8 s | Fish. Ducks. Rabbits. Plants. The mammoth was the jackpot, n... | todo | todo | todo | pc | |
@@ -148,3 +148,4 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 - 2026-12-04 [claude-doc] iceage-p08: 29 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.
 - 2026-12-04 [claude-doc] iceage-p09: 28 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.
 - 2026-12-04 [claude-doc] iceage-p10: 26 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.
+- 2026-12-04 [claude-sis] iceage-p11: 27 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.

@@ -1,0 +1,478 @@
+{
+ "slug": "iceage-p11",
+ "title": "",
+ "fps": 30,
+ "total": 1576,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 48,
+   "t0": 0,
+   "t1": 48,
+   "line": "They must have been dinner."
+  },
+  {
+   "shot": "S2",
+   "a": 48,
+   "b": 120,
+   "t0": 0,
+   "t1": 72,
+   "line": "And you'd think the fossils would be full of"
+  },
+  {
+   "shot": "S3",
+   "a": 120,
+   "b": 180,
+   "t0": 0,
+   "t1": 60,
+   "line": "people killed by lions and bears."
+  },
+  {
+   "shot": "S4",
+   "a": 180,
+   "b": 231,
+   "t0": 0,
+   "t1": 51,
+   "line": "But here's the strange part."
+  },
+  {
+   "shot": "S5",
+   "a": 231,
+   "b": 258,
+   "t0": 0,
+   "t1": 27,
+   "line": "They aren't."
+  },
+  {
+   "shot": "S6",
+   "a": 258,
+   "b": 294,
+   "t0": 0,
+   "t1": 36,
+   "line": "As far as I know,"
+  },
+  {
+   "shot": "S7",
+   "a": 294,
+   "b": 351,
+   "t0": 0,
+   "t1": 57,
+   "line": "we don't have a clear case of any of"
+  },
+  {
+   "shot": "S8",
+   "a": 351,
+   "b": 393,
+   "t0": 0,
+   "t1": 42,
+   "line": "these animals killing a human"
+  },
+  {
+   "shot": "S9",
+   "a": 393,
+   "b": 435,
+   "t0": 0,
+   "t1": 42,
+   "line": "in Ice Age America."
+  },
+  {
+   "shot": "S10",
+   "a": 435,
+   "b": 468,
+   "t0": 0,
+   "t1": 33,
+   "line": "Not one."
+  },
+  {
+   "shot": "S11",
+   "a": 468,
+   "b": 525,
+   "t0": 0,
+   "t1": 57,
+   "line": "That doesn't prove it never happened."
+  },
+  {
+   "shot": "S12",
+   "a": 525,
+   "b": 567,
+   "t0": 0,
+   "t1": 42,
+   "line": "Fossils are rare,"
+  },
+  {
+   "shot": "S13",
+   "a": 567,
+   "b": 618,
+   "t0": 0,
+   "t1": 51,
+   "line": "and early people were few."
+  },
+  {
+   "shot": "S14",
+   "a": 618,
+   "b": 681,
+   "t0": 0,
+   "t1": 63,
+   "line": "But it tells us the danger may have been"
+  },
+  {
+   "shot": "S15",
+   "a": 681,
+   "b": 744,
+   "t0": 0,
+   "t1": 63,
+   "line": "smaller than the movies make it seem."
+  },
+  {
+   "shot": "S16",
+   "a": 744,
+   "b": 771,
+   "t0": 0,
+   "t1": 27,
+   "line": "Why?"
+  },
+  {
+   "shot": "S17",
+   "a": 771,
+   "b": 822,
+   "t0": 0,
+   "t1": 51,
+   "line": "There are a few ideas."
+  },
+  {
+   "shot": "S18",
+   "a": 822,
+   "b": 894,
+   "t0": 0,
+   "t1": 72,
+   "line": "Most predators avoid groups of people,"
+  },
+  {
+   "shot": "S19",
+   "a": 894,
+   "b": 975,
+   "t0": 0,
+   "t1": 81,
+   "line": "especially people with fire and spears."
+  },
+  {
+   "shot": "S20",
+   "a": 975,
+   "b": 1071,
+   "t0": 0,
+   "t1": 96,
+   "line": "A bear or a lion usually wants an easy meal,"
+  },
+  {
+   "shot": "S21",
+   "a": 1071,
+   "b": 1173,
+   "t0": 0,
+   "t1": 102,
+   "line": "not a fight with twenty humans waving burning sticks."
+  },
+  {
+   "shot": "S22",
+   "a": 1173,
+   "b": 1275,
+   "t0": 0,
+   "t1": 102,
+   "line": "Another idea is that people were just smart about it."
+  },
+  {
+   "shot": "S23",
+   "a": 1275,
+   "b": 1329,
+   "t0": 0,
+   "t1": 54,
+   "line": "They traveled in groups,"
+  },
+  {
+   "shot": "S24",
+   "a": 1329,
+   "b": 1383,
+   "t0": 0,
+   "t1": 54,
+   "line": "camped where they could see far,"
+  },
+  {
+   "shot": "S25",
+   "a": 1383,
+   "b": 1434,
+   "t0": 0,
+   "t1": 51,
+   "line": "and kept fires going."
+  },
+  {
+   "shot": "S26",
+   "a": 1434,
+   "b": 1521,
+   "t0": 0,
+   "t1": 87,
+   "line": "But the real danger wasn't being hunted."
+  },
+  {
+   "shot": "S27",
+   "a": 1521,
+   "b": 1576,
+   "t0": 0,
+   "t1": 55,
+   "line": "It was something much more ordinary."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 24,
+   "len": 48,
+   "first": 0,
+   "line": "They must have been dinner.",
+   "note": "dinner? eyes in the dark"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 36,
+   "len": 72,
+   "first": 48,
+   "line": "And you'd think the fossils would be full of",
+   "note": "fossil pit full of bones"
+  },
+  {
+   "id": "S3",
+   "size": "medium",
+   "key": 30,
+   "len": 60,
+   "first": 120,
+   "line": "people killed by lions and bears.",
+   "note": "people killed by lions and bears"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 25,
+   "len": 51,
+   "first": 180,
+   "line": "But here's the strange part.",
+   "note": "but the strange part ?"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 13,
+   "len": 27,
+   "first": 231,
+   "line": "They aren't.",
+   "note": "they aren't: empty pit"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "key": 18,
+   "len": 36,
+   "first": 258,
+   "line": "As far as I know,",
+   "note": "as far as I know: tiny searcher"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 28,
+   "len": 57,
+   "first": 294,
+   "line": "we don't have a clear case of any of",
+   "note": "clear case? magnifier"
+  },
+  {
+   "id": "S8",
+   "size": "medium",
+   "key": 21,
+   "len": 42,
+   "first": 351,
+   "line": "these animals killing a human",
+   "note": "these animals badges"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "key": 21,
+   "len": 42,
+   "first": 393,
+   "line": "in Ice Age America.",
+   "note": "Ice Age America map"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 16,
+   "len": 33,
+   "first": 435,
+   "line": "Not one.",
+   "note": "not one: crossed person"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 28,
+   "len": 57,
+   "first": 468,
+   "line": "That doesn't prove it never happened.",
+   "note": "doesn't prove it never happened"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 21,
+   "len": 42,
+   "first": 525,
+   "line": "Fossils are rare,",
+   "note": "one bone: fossils rare"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 25,
+   "len": 51,
+   "first": 567,
+   "line": "and early people were few.",
+   "note": "few early people on map"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 31,
+   "len": 63,
+   "first": 618,
+   "line": "But it tells us the danger may have been",
+   "note": "danger meter drops"
+  },
+  {
+   "id": "S15",
+   "size": "medium",
+   "key": 31,
+   "len": 63,
+   "first": 681,
+   "line": "smaller than the movies make it seem.",
+   "note": "movie screen: smaller than movies"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 13,
+   "len": 27,
+   "first": 744,
+   "line": "Why?",
+   "note": "WHY?"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 25,
+   "len": 51,
+   "first": 771,
+   "line": "There are a few ideas.",
+   "note": "a few ideas: bulbs"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 36,
+   "len": 72,
+   "first": 822,
+   "line": "Most predators avoid groups of people,",
+   "note": "predators avoid groups"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 40,
+   "len": 81,
+   "first": 894,
+   "line": "especially people with fire and spears.",
+   "note": "fire and spears at night"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 48,
+   "len": 96,
+   "first": 975,
+   "line": "A bear or a lion usually wants an easy meal,",
+   "note": "easy meal"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 51,
+   "len": 102,
+   "first": 1071,
+   "line": "not a fight with twenty humans waving burning sticks.",
+   "note": "twenty humans with torches"
+  },
+  {
+   "id": "S22",
+   "size": "medium",
+   "key": 51,
+   "len": 102,
+   "first": 1173,
+   "line": "Another idea is that people were just smart about it.",
+   "note": "people were smart"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 27,
+   "len": 54,
+   "first": 1275,
+   "line": "They traveled in groups,",
+   "note": "travel in groups"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 27,
+   "len": 54,
+   "first": 1329,
+   "line": "camped where they could see far,",
+   "note": "camp where they see far"
+  },
+  {
+   "id": "S25",
+   "size": "medium",
+   "key": 25,
+   "len": 51,
+   "first": 1383,
+   "line": "and kept fires going.",
+   "note": "keep fires going"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 43,
+   "len": 87,
+   "first": 1434,
+   "line": "But the real danger wasn't being hunted.",
+   "note": "not being hunted"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "key": 27,
+   "len": 55,
+   "first": 1521,
+   "line": "It was something much more ordinary.",
+   "note": "something ordinary"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "iceage-p11/voice.wav",
+  "sfx": "iceage-p11/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.3374,
+  "music": "iceage-p11/music.wav",
+  "musicVol": 0.1941
+ }
+}

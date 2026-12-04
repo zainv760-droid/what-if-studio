@@ -666,6 +666,124 @@ export const Fuel: React.FC<{ kind: FuelKind; x: number; y: number; s?: number }
   </g>
 );
 
+// ---------------------------------------------------------------- hunting kit and food (claude-sis, parts 11-15)
+
+/** Mastodon: lower, longer body than the mammoth, flat back, low domed head, curved tusks. Side view facing right. Origin = feet, middle. */
+export const Mastodon: React.FC<{ x: number; y: number; s?: number; t?: number; walk?: number; flip?: boolean; sil?: string }> = ({ x, y, s = 1, t = 0, walk = 0, flip, sil }) => {
+  const f = sil ?? '#6A4430', d = sil ?? '#4E3022', iv = sil ?? '#F4EAD2';
+  const a = Math.sin(t / 8) * 12 * walk, tr = Math.sin(t / 16) * 10;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
+      <Leg x={-190} y={-170} a={-a} len={150} w={78} fill={d} /><Leg x={120} y={-170} a={a} len={150} w={78} fill={d} />
+      <path d="M -300 -230 C -310 -330 -160 -350 0 -345 C 120 -345 230 -340 260 -260 C 290 -180 240 -130 170 -125 C 60 -105 -180 -105 -260 -140 C -295 -160 -300 -200 -300 -230 Z" fill={f} stroke={INK} strokeWidth={9} />
+      {!sil ? Array.from({ length: 12 }).map((_, i) => <path key={i} d={`M ${-260 + i * 42} ${-135 + (i % 2) * 6} q 5 30 -7 ${46 + (i % 3) * 10}`} stroke={d} strokeWidth={11} fill="none" strokeLinecap="round" />) : null}
+      <path d="M -295 -250 q -45 25 -35 100" stroke={INK} strokeWidth={24} fill="none" strokeLinecap="round" /><path d="M -295 -250 q -45 25 -35 100" stroke={d} strokeWidth={12} fill="none" strokeLinecap="round" />
+      <Leg x={-250} y={-165} a={a} len={145} w={82} fill={f} /><Leg x={70} y={-165} a={-a} len={145} w={82} fill={f} />
+      <path d="M 200 -330 C 220 -420 340 -430 370 -340 C 395 -260 350 -215 285 -225 C 220 -235 190 -280 200 -330 Z" fill={f} stroke={INK} strokeWidth={9} />
+      <path d={`M 350 -290 C 420 -240 400 -150 ${405 + tr} -80 C ${410 + tr} -45 ${450 + tr} -42 ${460 + tr} -72`} stroke={INK} strokeWidth={70} fill="none" strokeLinecap="round" />
+      <path d={`M 350 -290 C 420 -240 400 -150 ${405 + tr} -80 C ${410 + tr} -45 ${450 + tr} -42 ${460 + tr} -72`} stroke={f} strokeWidth={52} fill="none" strokeLinecap="round" />
+      <path d="M 320 -250 C 340 -130 470 -120 540 -190 C 580 -230 570 -290 530 -300" stroke={INK} strokeWidth={42} fill="none" strokeLinecap="round" />
+      <path d="M 320 -250 C 340 -130 470 -120 540 -190 C 580 -230 570 -290 530 -300" stroke={iv} strokeWidth={26} fill="none" strokeLinecap="round" />
+      <path d="M 235 -330 C 185 -320 180 -250 225 -228 C 258 -250 268 -300 235 -330 Z" fill={d} stroke={INK} strokeWidth={7} />
+      {!sil ? <circle cx={325} cy={-318} r={10} fill={INK} /> : null}
+    </g>
+  );
+};
+
+/** Atlatl (spear-thrower): a short stick with a hook, a dart laid along it. Origin = centre of the stick, drawn horizontal, hook on the left. */
+export const Atlatl: React.FC<{ x: number; y: number; s?: number; rot?: number; dart?: boolean }> = ({ x, y, s = 1, rot = 0, dart = true }) => (
+  <g transform={`translate(${x} ${y}) scale(${s}) rotate(${rot})`}>
+    {dart ? (
+      <g>
+        <path d="M -330 -38 L 520 -38" stroke={INK} strokeWidth={26} strokeLinecap="round" /><path d="M -330 -38 L 520 -38" stroke="#B08450" strokeWidth={13} strokeLinecap="round" />
+        <path d="M 560 -38 L 470 -76 L 485 -38 L 470 2 Z" fill="#B9C2CC" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+        <path d="M -330 -38 L -380 -70 M -330 -38 L -385 -38 M -330 -38 L -380 -6" stroke="#E8DCC0" strokeWidth={9} strokeLinecap="round" />
+      </g>
+    ) : null}
+    <path d="M -300 0 L 280 0" stroke={INK} strokeWidth={46} strokeLinecap="round" /><path d="M -300 0 L 280 0" stroke="#8A5E3C" strokeWidth={28} strokeLinecap="round" />
+    <path d="M -300 -4 L -300 -34" stroke={INK} strokeWidth={30} strokeLinecap="round" /><path d="M -300 -4 L -300 -34" stroke="#E8DCC0" strokeWidth={14} strokeLinecap="round" />
+    <path d="M 180 0 L 180 40 M 230 0 L 230 40" stroke="#E8DCC0" strokeWidth={11} strokeLinecap="round" />
+  </g>
+);
+
+export const Duck: React.FC<{ x: number; y: number; s?: number; t?: number; flip?: boolean }> = ({ x, y, s = 1, t = 0, flip }) => (
+  <g transform={`translate(${x} ${y + Math.sin(t / 10 + x) * 5}) scale(${flip ? -s : s} ${s})`}>
+    <path d="M -130 -20 C -150 -80 -60 -90 0 -85 C 40 -85 60 -100 70 -135 C 75 -200 150 -205 150 -140 C 150 -110 120 -95 100 -85 C 90 -30 -40 20 -130 -20 Z" fill="#8C7A5A" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+    <path d="M -110 -45 C -60 -62 0 -52 30 -38" stroke="#5E4E36" strokeWidth={10} fill="none" strokeLinecap="round" />
+    <path d="M 70 -135 C 78 -200 150 -205 150 -140 C 130 -122 95 -122 70 -135 Z" fill="#2E6E55" stroke={INK} strokeWidth={7} />
+    <path d="M 148 -150 L 205 -138 L 150 -122 Z" fill="#E8A92E" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+    <circle cx={122} cy={-158} r={7} fill={INK} />
+    <path d="M -230 14 Q -115 40 0 14 T 230 14" stroke="#8FC3E0" strokeWidth={8} fill="none" strokeLinecap="round" opacity={0.8} />
+  </g>
+);
+
+/** Edible plants: cattail reeds, a berry bush, a root. Origin = ground. */
+export type PlantKind = 'cattail' | 'berries' | 'root';
+export const Plant: React.FC<{ kind: PlantKind; x: number; y: number; s?: number; t?: number }> = ({ kind, x, y, s = 1, t = 0 }) => {
+  const sw = Math.sin(t / 18) * 6;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      {kind === 'cattail' && (
+        <g>
+          {[-90, 0, 90].map((px, i) => (
+            <g key={i}>
+              <path d={`M ${px} 0 Q ${px + 10} -210 ${px + sw + i * 6} ${-330 - i * 40}`} stroke={INK} strokeWidth={22} fill="none" strokeLinecap="round" />
+              <path d={`M ${px} 0 Q ${px + 10} -210 ${px + sw + i * 6} ${-330 - i * 40}`} stroke="#6E8A3A" strokeWidth={10} fill="none" strokeLinecap="round" />
+              <ellipse cx={px + sw + i * 6} cy={-350 - i * 40} rx={22} ry={52} fill="#6A4428" stroke={INK} strokeWidth={8} />
+            </g>
+          ))}
+          {[-40, 50].map((px, i) => <path key={i} d={`M ${px} 0 Q ${px - 60} -140 ${px - 100 + sw} -230`} stroke="#6E8A3A" strokeWidth={14} fill="none" strokeLinecap="round" />)}
+        </g>
+      )}
+      {kind === 'berries' && (
+        <g>
+          <path d="M -150 0 Q -120 -170 0 -190 Q 130 -170 160 0 Z" fill="#3F6B34" stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+          {[[-80, -90], [-20, -140], [50, -80], [95, -130], [-40, -45], [20, -35], [110, -40], [-110, -35]].map(([bx, by], i) => <circle key={i} cx={bx} cy={by} r={17} fill="#5A2E6E" stroke={INK} strokeWidth={6} />)}
+        </g>
+      )}
+      {kind === 'root' && (
+        <g>
+          <path d="M -90 0 Q 0 -40 100 -6" stroke={INK} strokeWidth={14} fill="none" />
+          <path d="M -70 -10 C -80 -90 -10 -120 60 -90 C 120 -60 100 -10 40 0 Z" fill="#C9A06A" stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+          <path d="M 20 -92 C 10 -150 -30 -190 -60 -215 M 40 -90 C 60 -150 90 -180 130 -200" stroke="#6E8A3A" strokeWidth={14} fill="none" strokeLinecap="round" />
+          <path d="M -40 -60 l 40 12 M -10 -30 l 40 -4" stroke="#8A6A3C" strokeWidth={7} strokeLinecap="round" />
+        </g>
+      )}
+    </g>
+  );
+};
+
+/** Skeleton of a mammoth, side view facing right: skull and tusk, spine, ribs, leg bones. Origin = feet, middle. */
+export const MammothBones: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => {
+  const B = '#F0E4C8', S = '#C9BA98';
+  const bone = (d: string, w: number) => (<g><path d={d} stroke={INK} strokeWidth={w + 12} fill="none" strokeLinecap="round" /><path d={d} stroke={B} strokeWidth={w} fill="none" strokeLinecap="round" /></g>);
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      {bone('M -150 -170 L -150 -30 M -120 -170 L -120 -30', 26)}
+      {bone('M 120 -170 L 120 -30 M 150 -170 L 150 -30', 26)}
+      {bone('M -270 -300 C -200 -420 100 -430 210 -330', 34)}
+      {Array.from({ length: 8 }).map((_, i) => <g key={i}>{bone(`M ${-190 + i * 48} ${-368 + Math.abs(i - 3.5) * 9} C ${-215 + i * 48} -290 ${-205 + i * 48} -220 ${-150 + i * 48} -190`, 17)}</g>)}
+      <path d="M 200 -420 C 230 -500 360 -480 380 -380 C 395 -300 340 -250 280 -262 C 215 -275 185 -350 200 -420 Z" fill={B} stroke={INK} strokeWidth={9} />
+      <ellipse cx={315} cy={-370} rx={30} ry={26} fill="#2A2018" stroke={INK} strokeWidth={7} />
+      <path d="M 300 -290 C 320 -120 480 -100 560 -190 C 600 -235 590 -300 545 -312" stroke={INK} strokeWidth={46} fill="none" strokeLinecap="round" />
+      <path d="M 300 -290 C 320 -120 480 -100 560 -190 C 600 -235 590 -300 545 -312" stroke="#F4EAD2" strokeWidth={30} fill="none" strokeLinecap="round" />
+      <path d="M -270 -300 q -50 20 -60 90" stroke={S} strokeWidth={14} fill="none" strokeLinecap="round" />
+    </g>
+  );
+};
+
+/** Yellow school bus, side view facing right, for "heavy as a school bus". Origin = ground, middle. */
+export const SchoolBus: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <ellipse cx={0} cy={4} rx={330} ry={18} fill="#000" opacity={0.3} />
+    <path d="M -320 -50 L -320 -230 C -320 -250 -305 -262 -285 -262 L 160 -262 C 195 -262 215 -250 235 -220 L 300 -150 C 318 -130 322 -110 322 -90 L 322 -50 Z" fill="#F2B21C" stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+    {[-250, -160, -70, 20, 110].map((wx, i) => <rect key={i} x={wx} y={-225} width={68} height={60} rx={8} fill="#3A5A7A" stroke={INK} strokeWidth={6} />)}
+    <path d="M 180 -232 L 240 -180 L 180 -180 Z" fill="#3A5A7A" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+    <path d="M -318 -135 L 322 -135" stroke={INK} strokeWidth={7} />
+    {[-190, 190].map((wx, i) => <g key={i}><circle cx={wx} cy={-42} r={52} fill="#1A1A22" stroke={INK} strokeWidth={8} /><circle cx={wx} cy={-42} r={22} fill="#B8BCC4" /></g>)}
+  </g>
+);
+
 // ---------------------------------------------------------------- more predators
 
 /** Bear on all fours, side view facing right. legs > 1 makes it long-legged (short-faced bear). Origin = feet. */

@@ -13,5 +13,403 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "set": "iceage",
+   "note": "dinner? eyes in the dark"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "set": "iceage",
+   "note": "fossil pit full of bones"
+  },
+  {
+   "id": "S3",
+   "size": "medium",
+   "set": "iceage",
+   "note": "people killed by lions and bears"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "iceage",
+   "note": "but the strange part ?"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "set": "iceage",
+   "note": "they aren't: empty pit"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "set": "iceage",
+   "note": "as far as I know: tiny searcher"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "iceage",
+   "note": "clear case? magnifier"
+  },
+  {
+   "id": "S8",
+   "size": "medium",
+   "set": "iceage",
+   "note": "these animals badges"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "set": "iceage",
+   "note": "Ice Age America map"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "iceage",
+   "note": "not one: crossed person"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "iceage",
+   "note": "doesn't prove it never happened"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "set": "iceage",
+   "note": "one bone: fossils rare"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "iceage",
+   "note": "few early people on map"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "set": "iceage",
+   "note": "danger meter drops"
+  },
+  {
+   "id": "S15",
+   "size": "medium",
+   "set": "iceage",
+   "note": "movie screen: smaller than movies"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "set": "iceage",
+   "note": "WHY?"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "set": "iceage",
+   "note": "a few ideas: bulbs"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "iceage",
+   "note": "predators avoid groups"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "iceage",
+   "note": "fire and spears at night"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "set": "iceage",
+   "note": "easy meal"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "set": "iceage",
+   "note": "twenty humans with torches"
+  },
+  {
+   "id": "S22",
+   "size": "medium",
+   "set": "iceage",
+   "note": "people were smart"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "set": "iceage",
+   "note": "travel in groups"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "set": "iceage",
+   "note": "camp where they see far"
+  },
+  {
+   "id": "S25",
+   "size": "medium",
+   "set": "iceage",
+   "note": "keep fires going"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "set": "iceage",
+   "note": "not being hunted"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "set": "iceage",
+   "note": "something ordinary"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.6"
+  },
+  {
+   "shot": "S3",
+   "at": "s:4.0"
+  },
+  {
+   "shot": "S4",
+   "at": "s:6.0"
+  },
+  {
+   "shot": "S5",
+   "at": "s:7.7"
+  },
+  {
+   "shot": "S6",
+   "at": "s:8.6"
+  },
+  {
+   "shot": "S7",
+   "at": "s:9.8"
+  },
+  {
+   "shot": "S8",
+   "at": "s:11.7"
+  },
+  {
+   "shot": "S9",
+   "at": "s:13.1"
+  },
+  {
+   "shot": "S10",
+   "at": "s:14.5"
+  },
+  {
+   "shot": "S11",
+   "at": "s:15.6"
+  },
+  {
+   "shot": "S12",
+   "at": "s:17.5"
+  },
+  {
+   "shot": "S13",
+   "at": "s:18.9"
+  },
+  {
+   "shot": "S14",
+   "at": "s:20.6"
+  },
+  {
+   "shot": "S15",
+   "at": "s:22.7"
+  },
+  {
+   "shot": "S16",
+   "at": "s:24.8"
+  },
+  {
+   "shot": "S17",
+   "at": "s:25.7"
+  },
+  {
+   "shot": "S18",
+   "at": "s:27.4"
+  },
+  {
+   "shot": "S19",
+   "at": "s:29.8"
+  },
+  {
+   "shot": "S20",
+   "at": "s:32.5"
+  },
+  {
+   "shot": "S21",
+   "at": "s:35.7"
+  },
+  {
+   "shot": "S22",
+   "at": "s:39.1"
+  },
+  {
+   "shot": "S23",
+   "at": "s:42.5"
+  },
+  {
+   "shot": "S24",
+   "at": "s:44.3"
+  },
+  {
+   "shot": "S25",
+   "at": "s:46.1"
+  },
+  {
+   "shot": "S26",
+   "at": "s:47.8"
+  },
+  {
+   "shot": "S27",
+   "at": "s:50.7"
+  }
+ ],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "dread_drone": [
+    "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+    2.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "blip": [
+    "a small handheld game console bleeping one short electronic note, cartoon, soft, short",
+    0.6
+   ]
+  },
+  "events": [
+   [
+    "s:0.0",
+    "heartbeat",
+    0.025
+   ],
+   [
+    "s:1.6",
+    "select_draw",
+    0.016
+   ],
+   [
+    "s:6.0",
+    "dread_drone",
+    0.016
+   ],
+   [
+    "s:8.0",
+    "blip",
+    0.016
+   ],
+   [
+    "s:14.9",
+    "drone_hit",
+    0.012
+   ],
+   [
+    "s:20.6",
+    "scan_beep",
+    0.016
+   ],
+   [
+    "s:22.7",
+    "pop",
+    0.016
+   ],
+   [
+    "s:24.8",
+    "blip",
+    0.016
+   ],
+   [
+    "s:27.4",
+    "roof_wind",
+    0.02
+   ],
+   [
+    "s:35.7",
+    "point_chime",
+    0.016
+   ],
+   [
+    "s:39.1",
+    "pop",
+    0.016
+   ],
+   [
+    "s:46.1",
+    "roof_wind",
+    0.02
+   ],
+   [
+    "s:47.8",
+    "dread_drone",
+    0.014
+   ],
+   [
+    "s:50.7",
+    "heartbeat",
+    0.025
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -13.5,
+   "music_lu": -15
+  },
+  "music": {
+   "clip": "music"
+  }
+ }
 }
