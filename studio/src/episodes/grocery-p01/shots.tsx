@@ -561,7 +561,7 @@ const S20: React.FC<ShotProps> = ({ t }) => {
   return (
     <g>
       <Grocery t={t} id="g20" />
-      <GroceryAisle u={[0.1, 0.6]} />
+      <GroceryAisle u={[0.1, 0.6]} front={0.5} />
       <Hero look={HERO} pose={{ ...basePose, ...pip, yaw: 0.35, look: 0.6, ...faceAt(t, [[0, 'shock']]) }} rimId="rimSoft" shadow={0} />
       <Hero look={EMMA} pose={{ ...basePose, ...emma, yaw: -0.3, look: -0.6, armR: { a: 72, b: 0 }, handR: 'point', ...faceAt(t, [[0, 'smug']]) }} rimId="rimSoft" shadow={0} />
     </g>
@@ -574,7 +574,7 @@ const S21: React.FC<ShotProps> = ({ t }) => {
   return (
     <g transform={`translate(960 560) scale(${s}) translate(-960 -560)`}>
       <Grocery t={t} id="g21" veil={0.34} />
-      <GroceryAisle u={[0.04, 0.96]} />
+      <GroceryAisle u={[0.04, 0.96]} front={0.5} />
       <Hero look={HERO} pose={{ ...basePose, ...pip, yaw: -0.35, facing: -1, look: -0.5, armL: { a: 64, b: 10 }, handL: 'open', armR: { a: 14, b: -6 }, ...faceAt(t, [[0, 'worried']]) }} rimId="rimSoft" shadow={0} />
     </g>
   );

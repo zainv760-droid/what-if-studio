@@ -364,7 +364,7 @@ const S13: React.FC<ShotProps> = ({ t }) => {
   return (
     <g transform={`translate(${pip.x} ${pip.y}) scale(${1.5 + 0.04 * clamp(t / 30)}) translate(${-pip.x} ${-pip.y})`}>
       <Grocery t={t + 20} id="p2g13" />
-      <GroceryAisle u={[0.1, 0.9]} />
+      <GroceryAisle u={[0.1, 0.9]} front={0.5} />
       <Hero look={HERO} pose={{ ...pip, ...faceAt(t, [[0, 'neutral'], [8, 'happy']]) }} rimId="rimSoft" shadow={0} />
       <Fork x={hand.x} y={hand.y} s={0.7} rot={-8} />
     </g>
@@ -527,7 +527,7 @@ const S24: React.FC<ShotProps> = ({ t }) => {
   return (
     <g transform={`translate(960 560) scale(${1 + easeOut(seg(t, 0, 42)) * 0.06}) translate(-960 -560)`}>
       <Grocery t={t + 60} id="p2g24" veil={0.34} />
-      <GroceryAisle u={[0.04, 0.96]} />
+      <GroceryAisle u={[0.04, 0.96]} front={0.5} />
       <Hero look={HERO} pose={{ ...basePose, ...pip, yaw: 0.55, look: 0.9, ...ARMS, ...faceAt(t, [[0, 'neutral']]) }} rimId="rimSoft" shadow={0} />
     </g>
   );
@@ -563,7 +563,7 @@ const S27: React.FC<ShotProps> = ({ t }) => {
   return (
     <g>
       <Grocery t={t + 100} id="p2g27" veil={0.5} />
-      <GroceryAisle u={[0.04, 0.96]} />
+      <GroceryAisle u={[0.04, 0.96]} front={0.5} />
       <Hero look={HERO} pose={{ ...basePose, ...stand(GROCERY, 0.82, 0.55), yaw: -0.4, look: -0.5, ...ARMS, ...faceAt(t, [[0, 'shocked']]) }} rimId="rimSoft" shadow={0} />
       <g transform={`translate(960 ${340 + (1 - k) * 24}) scale(${0.85 + 0.15 * k})`} opacity={k}>
         <text textAnchor="middle" fontFamily={FONT.ui} fontSize={250} fontWeight={800} letterSpacing={6} fill="#E9C46A" stroke={INK} strokeWidth={12} paintOrder="stroke">30,000</text>
