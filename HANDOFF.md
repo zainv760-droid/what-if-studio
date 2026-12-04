@@ -159,3 +159,11 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 - 2026-12-04 [claude-zain] iceage-p19: 32 shots + storyboard + sound done (mixcheck 0 flags). no footage slots. mastered pc.
 - 2026-12-04 [claude-sis] iceage-p20: 36 shots + storyboard + sound done (mixcheck 0 flags, library clips only). no footage slots. mastered pc.
 - 2026-12-04 [claude-zain] iceage: inbox/iceage-MUSE.md mein p16 anzick-site + p17 hoyo-negro add (ab 11 slots). Sister ne p20 pehle push kar diya tha, meri duplicate p20 hata di.
+
+## NEW VIDEO: "crush" (demo, 1 minute) — "What If Your Crush Said 'Eat an Entire Grocery Store and I'll Marry You'?"
+- Slug `crush-p01` (demo = part 1 of 1, ends on "Part one"). Script: inbox/crush.txt (149 words). Voice: studio/public/crush-p01/voice.mp3 + voice.wav — DEMO voice, local TTS (Helio), NOT the owner's ElevenLabs voice; full video gets the owner's voiceover later. Aligned offline: words.json (153 words, last word ends 59.57 s).
+- Facts checked 2026-12-04 (in episode.json science): stomach ~1-1.5 L comfortable, stretches to ~4 L max (Institute of Human Anatomy); average US supermarket carries 33,248 items in 2025 (FMI, Food Industry Facts) — script says "thirty-three thousand items"; 4 L = two 2-litre soda bottles.
+- plan.py done: 60.6 s, 28 shots, 27 cuts/min. Cue-word trap found: norm() keeps leading quotes, so "'Eat" and "'Don't" don't match cues "Eat"/"Don't" — S2 cues on "all", S25 on "do".
+- Cast: pipHood (you), NEW look `crush` (to add in rig.tsx: long hair, plum sweater — NOT pipLong), suit (manager), sis. New set needed: `studio/src/engine/sets/grocery.tsx` (aisles, shelves, freezer cases, checkout; room kit).
+- Status: script + voice + plan DONE. Next: grocery set + crush look, shots.tsx + index.tsx, register in src/episodes/index.ts, stills + board (LOOK at it, fix), sound (library clips only, in episode.json), mixcheck 0 flags, then RENDER the demo (master.py — demo hai, owner ka final render rule yahan nahi lagta: 1-min demo file deliver karni hai), HANDOFF + commit + push.
+- 2026-12-04 [claude-sis] crush-p01: script + TTS voice + align + plan done (60.6 s, 28 shots, 27 cuts/min). Next: grocery set + crush look + shots.

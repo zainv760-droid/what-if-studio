@@ -1,0 +1,496 @@
+{
+ "slug": "crush-p01",
+ "title": "WHAT IF YOUR CRUSH SAID EAT A WHOLE STORE?",
+ "fps": 30,
+ "total": 1817,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 69,
+   "t0": 0,
+   "t1": 69,
+   "line": "Your crush points at the grocery store."
+  },
+  {
+   "shot": "S2",
+   "a": 69,
+   "b": 113,
+   "t0": 0,
+   "t1": 44,
+   "line": "'Eat all of it, and I'll marry"
+  },
+  {
+   "shot": "S3",
+   "a": 113,
+   "b": 208,
+   "t0": 0,
+   "t1": 95,
+   "line": "you. ' You laugh. She's not joking."
+  },
+  {
+   "shot": "S4",
+   "a": 208,
+   "b": 335,
+   "t0": 0,
+   "t1": 127,
+   "line": "What if your crush said, eat an entire grocery store and I'll marry you?"
+  },
+  {
+   "shot": "S5",
+   "a": 335,
+   "b": 383,
+   "t0": 0,
+   "t1": 48,
+   "line": "One rule. Everything."
+  },
+  {
+   "shot": "S6",
+   "a": 383,
+   "b": 440,
+   "t0": 0,
+   "t1": 57,
+   "line": "Every shelf. Every freezer."
+  },
+  {
+   "shot": "S7",
+   "a": 440,
+   "b": 486,
+   "t0": 0,
+   "t1": 46,
+   "line": "No throwing up."
+  },
+  {
+   "shot": "S8",
+   "a": 486,
+   "b": 509,
+   "t0": 0,
+   "t1": 23,
+   "line": "Aisle one:"
+  },
+  {
+   "shot": "S9",
+   "a": 509,
+   "b": 554,
+   "t0": 0,
+   "t1": 45,
+   "line": "chips. Easy."
+  },
+  {
+   "shot": "S10",
+   "a": 554,
+   "b": 602,
+   "t0": 0,
+   "t1": 48,
+   "line": "Aisle two: chocolate."
+  },
+  {
+   "shot": "S11",
+   "a": 602,
+   "b": 631,
+   "t0": 0,
+   "t1": 29,
+   "line": "Heaven."
+  },
+  {
+   "shot": "S12",
+   "a": 631,
+   "b": 688,
+   "t0": 0,
+   "t1": 57,
+   "line": "Aisle three: ice cream. Your"
+  },
+  {
+   "shot": "S13",
+   "a": 688,
+   "b": 718,
+   "t0": 0,
+   "t1": 30,
+   "line": "teeth hurt."
+  },
+  {
+   "shot": "S14",
+   "a": 718,
+   "b": 818,
+   "t0": 0,
+   "t1": 100,
+   "line": "Aisle four: cheese. You stop chewing. You just"
+  },
+  {
+   "shot": "S15",
+   "a": 818,
+   "b": 842,
+   "t0": 0,
+   "t1": 24,
+   "line": "stare."
+  },
+  {
+   "shot": "S16",
+   "a": 842,
+   "b": 916,
+   "t0": 0,
+   "t1": 74,
+   "line": "She's filming. Of course she's filming."
+  },
+  {
+   "shot": "S17",
+   "a": 916,
+   "b": 1016,
+   "t0": 0,
+   "t1": 100,
+   "line": "Here's the problem. Your stomach holds about a litre."
+  },
+  {
+   "shot": "S18",
+   "a": 1016,
+   "b": 1097,
+   "t0": 0,
+   "t1": 81,
+   "line": "Stretch it to the limit, four. That's real."
+  },
+  {
+   "shot": "S19",
+   "a": 1097,
+   "b": 1192,
+   "t0": 0,
+   "t1": 95,
+   "line": "Four litres. Two big bottles of soda."
+  },
+  {
+   "shot": "S20",
+   "a": 1192,
+   "b": 1280,
+   "t0": 0,
+   "t1": 88,
+   "line": "The store holds thirty- three thousand items. The"
+  },
+  {
+   "shot": "S21",
+   "a": 1280,
+   "b": 1325,
+   "t0": 0,
+   "t1": 45,
+   "line": "manager is watching. So is"
+  },
+  {
+   "shot": "S22",
+   "a": 1325,
+   "b": 1364,
+   "t0": 0,
+   "t1": 39,
+   "line": "security. He"
+  },
+  {
+   "shot": "S23",
+   "a": 1364,
+   "b": 1427,
+   "t0": 0,
+   "t1": 63,
+   "line": "walks over. Slowly. Your"
+  },
+  {
+   "shot": "S24",
+   "a": 1427,
+   "b": 1488,
+   "t0": 0,
+   "t1": 61,
+   "line": "little sister tugs your sleeve. 'Don't"
+  },
+  {
+   "shot": "S25",
+   "a": 1488,
+   "b": 1535,
+   "t0": 0,
+   "t1": 47,
+   "line": "do it. ' Your crush"
+  },
+  {
+   "shot": "S26",
+   "a": 1535,
+   "b": 1615,
+   "t0": 0,
+   "t1": 80,
+   "line": "smiles. 'One bite at a time. '"
+  },
+  {
+   "shot": "S27",
+   "a": 1615,
+   "b": 1704,
+   "t0": 0,
+   "t1": 89,
+   "line": "But your crush is still watching. Part one."
+  },
+  {
+   "shot": "S28",
+   "a": 1704,
+   "b": 1817,
+   "t0": 0,
+   "t1": 113,
+   "line": "Would you even try? Tell me in the comments."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 30,
+   "len": 69,
+   "first": 0,
+   "line": "Your crush points at the grocery store.",
+   "note": "Crush points down the aisle at the shelves; Pip beside her, grinning"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "key": 30,
+   "len": 44,
+   "first": 69,
+   "line": "'Eat all of it, and I'll marry",
+   "note": "Crush, pointing, teasing smile"
+  },
+  {
+   "id": "S3",
+   "size": "two-shot",
+   "key": 40,
+   "len": 95,
+   "first": 113,
+   "line": "you. ' You laugh. She's not joking.",
+   "note": "Pip laughs; Crush beside him, her face gone deadpan"
+  },
+  {
+   "id": "S4",
+   "size": "title, wide",
+   "key": 52,
+   "len": 127,
+   "first": 208,
+   "line": "What if your crush said, eat an entire grocery store and I'll marry you?",
+   "note": "the premise over the store at dusk; Pip small between the shelves"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 30,
+   "len": 48,
+   "first": 335,
+   "line": "One rule. Everything.",
+   "note": "shelves stretch away; Pip and Crush at the entrance"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 30,
+   "len": 57,
+   "first": 383,
+   "line": "Every shelf. Every freezer.",
+   "note": "freezer cases, frosted glass, rows of ice cream"
+  },
+  {
+   "id": "S7",
+   "size": "close-up",
+   "key": 20,
+   "len": 46,
+   "first": 440,
+   "line": "No throwing up.",
+   "note": "Pip, determined, shakes his head"
+  },
+  {
+   "id": "S8",
+   "size": "medium",
+   "key": 26,
+   "len": 23,
+   "first": 486,
+   "line": "Aisle one:",
+   "note": "Pip grabs a bag of chips from aisle one"
+  },
+  {
+   "id": "S9",
+   "size": "macro insert",
+   "key": 20,
+   "len": 45,
+   "first": 509,
+   "line": "chips. Easy.",
+   "note": "chips in his mitten, one crunching"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 26,
+   "len": 48,
+   "first": 554,
+   "line": "Aisle two: chocolate.",
+   "note": "Pip holds up a chocolate bar, aisle two"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "key": 20,
+   "len": 29,
+   "first": 602,
+   "line": "Heaven.",
+   "note": "Pip blissful, eyes shut, chocolate"
+  },
+  {
+   "id": "S12",
+   "size": "medium",
+   "key": 26,
+   "len": 57,
+   "first": 631,
+   "line": "Aisle three: ice cream. Your",
+   "note": "Pip at the open freezer, ice cream tub in hand"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "key": 14,
+   "len": 30,
+   "first": 688,
+   "line": "teeth hurt.",
+   "note": "Pip winces, brain freeze"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 30,
+   "len": 100,
+   "first": 718,
+   "line": "Aisle four: cheese. You stop chewing. You just",
+   "note": "Pip frozen mid-chew in the cheese aisle"
+  },
+  {
+   "id": "S15",
+   "size": "close-up",
+   "key": 20,
+   "len": 24,
+   "first": 818,
+   "line": "stare.",
+   "note": "Pip staring at a huge cheese wheel"
+  },
+  {
+   "id": "S16",
+   "size": "over-shoulder",
+   "key": 30,
+   "len": 74,
+   "first": 842,
+   "line": "She's filming. Of course she's filming.",
+   "note": "Crush filming Pip on her phone; Pip soft behind the phone"
+  },
+  {
+   "id": "S17",
+   "size": "schematic",
+   "key": 60,
+   "len": 100,
+   "first": 916,
+   "line": "Here's the problem. Your stomach holds about a litre.",
+   "note": "stomach outline draws on; 1 litre fills in"
+  },
+  {
+   "id": "S18",
+   "size": "schematic",
+   "key": 60,
+   "len": 81,
+   "first": 1016,
+   "line": "Stretch it to the limit, four. That's real.",
+   "note": "count-up 1 to 4 litres; the stomach stretches"
+  },
+  {
+   "id": "S19",
+   "size": "macro insert",
+   "key": 20,
+   "len": 95,
+   "first": 1097,
+   "line": "Four litres. Two big bottles of soda.",
+   "note": "two big soda bottles on the shelf"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 40,
+   "len": 88,
+   "first": 1192,
+   "line": "The store holds thirty- three thousand items. The",
+   "note": "endless shelves; a tag reads 33,000 ITEMS"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 30,
+   "len": 45,
+   "first": 1280,
+   "line": "manager is watching. So is",
+   "note": "the manager in a suit watches from the end of the aisle"
+  },
+  {
+   "id": "S22",
+   "size": "close-up",
+   "key": 20,
+   "len": 39,
+   "first": 1325,
+   "line": "security. He",
+   "note": "the manager, unimpressed"
+  },
+  {
+   "id": "S23",
+   "size": "low angle",
+   "key": 30,
+   "len": 63,
+   "first": 1364,
+   "line": "walks over. Slowly. Your",
+   "note": "the manager walks toward them, slowly"
+  },
+  {
+   "id": "S24",
+   "size": "two-shot",
+   "key": 30,
+   "len": 61,
+   "first": 1427,
+   "line": "little sister tugs your sleeve. 'Don't",
+   "note": "little sister tugs Pip's sleeve"
+  },
+  {
+   "id": "S25",
+   "size": "close-up",
+   "key": 20,
+   "len": 47,
+   "first": 1488,
+   "line": "do it. ' Your crush",
+   "note": "sister, worried: don't do it"
+  },
+  {
+   "id": "S26",
+   "size": "close-up",
+   "key": 30,
+   "len": 80,
+   "first": 1535,
+   "line": "smiles. 'One bite at a time. '",
+   "note": "Crush smiles: one bite at a time"
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 40,
+   "len": 89,
+   "first": 1615,
+   "line": "But your crush is still watching. Part one.",
+   "note": "Pip looks at Crush, then at the shelves"
+  },
+  {
+   "id": "S28",
+   "size": "close-up",
+   "key": 30,
+   "len": 113,
+   "first": 1704,
+   "line": "Would you even try? Tell me in the comments.",
+   "note": "Pip to camera: would you even try?"
+  }
+ ],
+ "fx": [
+  {
+   "color": "#FFF3DC",
+   "kind": "flash",
+   "f": 208
+  }
+ ],
+ "audio": {
+  "voice": "crush-p01/voice.wav"
+ }
+}
