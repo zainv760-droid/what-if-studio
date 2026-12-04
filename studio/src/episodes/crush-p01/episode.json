@@ -1,1 +1,511 @@
-{"accent":"WHOLE","cast":["pipHood","crush","suit","sis"],"edit":[{"at":"Your","shot":"S1"},{"at":"all","shot":"S2"},{"at":"You","shot":"S3"},{"at":"What","shot":"S4"},{"at":"One","shot":"S5"},{"at":"Every","shot":"S6"},{"at":"No","shot":"S7"},{"at":"Aisle","shot":"S8"},{"at":"chips","shot":"S9"},{"at":"Aisle","shot":"S10"},{"at":"Heaven","shot":"S11"},{"at":"Aisle","shot":"S12"},{"at":"teeth","shot":"S13"},{"at":"Aisle","shot":"S14"},{"at":"stare","shot":"S15"},{"at":"She's","shot":"S16"},{"at":"Here's","shot":"S17"},{"at":"Stretch","shot":"S18"},{"at":"Four#2","shot":"S19"},{"at":"The","shot":"S20"},{"at":"manager","shot":"S21"},{"at":"security","shot":"S22"},{"at":"walks","shot":"S23"},{"at":"little","shot":"S24"},{"at":"do","shot":"S25"},{"at":"smiles","shot":"S26"},{"at":"But","shot":"S27"},{"at":"Would","shot":"S28"}],"fx":[{"at":"S4","color":"#FFF3DC","kind":"flash"}],"id":"CrushP01","part":1,"parts":1,"power":{"look":"a dare: her pointing finger, then the shelves going on forever","rule":"everything on every shelf, no throwing up","word":"Eat it all."},"science":[{"claim":"A healthy adult stomach comfortably holds about 1 to 1.5 litres, and can stretch to about 4 litres at the maximum.","source":"Institute of Human Anatomy, 'How much food can the human stomach hold?' (instituteofhumananatomy.com)","working":"Institute of Human Anatomy: typical capacity 0.8-1.5 litres when fully expanded; 'a stomach can stretch to hold as much as 4 liters'. Script says 'about a litre' and 'four' - both inside the sourced range."},{"claim":"The average US supermarket carries 33,248 items.","source":"FMI, Food Industry Facts (2025, fmi.org)","working":"FMI, Food Industry Facts: 'On average, supermarkets carry 33,248 items in the store in 2025.' Script rounds to 'thirty-three thousand items'."},{"claim":"Four litres is two big (2-litre) bottles of soda.","source":"arithmetic","working":"2 x 2 litres = 4 litres."}],"script":[{"beat":"1 cold open: the dare","text":"Your crush points at the grocery store. 'Eat all of it, and I'll marry you.' You laugh. She's not joking."},{"beat":"2 the premise (title card)","text":"What if your crush said, eat an entire grocery store and I'll marry you?"},{"beat":"3 the rules + the fun: aisles one to four","text":"One rule. Everything. Every shelf. Every freezer. No throwing up. Aisle one: chips. Easy. Aisle two: chocolate. Heaven. Aisle three: ice cream. Your teeth hurt. Aisle four: cheese. You stop chewing. You just stare. She's filming. Of course she's filming."},{"beat":"4 the turn: the cost, two real facts","text":"Here's the problem. Your stomach holds about a litre. Stretch it to the limit, four. That's real. Four litres. Two big bottles of soda. The store holds thirty-three thousand items."},{"beat":"5 someone powerful notices","text":"The manager is watching. So is security. He walks over. Slowly."},{"beat":"6 the moral choice: little sister","text":"Your little sister tugs your sleeve. 'Don't do it.' Your crush smiles. 'One bite at a time.'"},{"beat":"7 cliffhanger","text":"But your crush is still watching. Part one. Would you even try? Tell me in the comments."}],"shots":[{"id":"S1","key":30,"note":"Crush points down the aisle at the shelves; Pip beside her, grinning","set":"grocery","size":"wide"},{"id":"S2","key":30,"note":"Crush, pointing, teasing smile","set":"grocery","size":"close-up"},{"id":"S3","key":40,"note":"Pip laughs; Crush beside him, her face gone deadpan","set":"grocery","size":"two-shot"},{"id":"S4","key":52,"note":"the premise over the store at dusk; Pip small between the shelves","set":"grocery","size":"title, wide"},{"id":"S5","key":30,"note":"shelves stretch away; Pip and Crush at the entrance","set":"grocery","size":"wide"},{"id":"S6","key":30,"note":"freezer cases, frosted glass, rows of ice cream","set":"grocery (freezer)","size":"insert"},{"id":"S7","key":20,"note":"Pip, determined, shakes his head","set":"grocery","size":"close-up"},{"id":"S8","key":26,"note":"Pip grabs a bag of chips from aisle one","set":"grocery","size":"medium"},{"id":"S9","key":20,"note":"chips in his mitten, one crunching","set":"grocery","size":"macro insert"},{"id":"S10","key":26,"note":"Pip holds up a chocolate bar, aisle two","set":"grocery","size":"medium"},{"id":"S11","key":20,"note":"Pip blissful, eyes shut, chocolate","set":"grocery","size":"close-up"},{"id":"S12","key":26,"note":"Pip at the open freezer, ice cream tub in hand","set":"grocery (freezer)","size":"medium"},{"id":"S13","key":14,"note":"Pip winces, brain freeze","set":"grocery","size":"close-up"},{"id":"S14","key":30,"note":"Pip frozen mid-chew in the cheese aisle","set":"grocery","size":"medium"},{"id":"S15","key":20,"note":"Pip staring at a huge cheese wheel","set":"grocery","size":"close-up"},{"id":"S16","key":30,"note":"Crush filming Pip on her phone; Pip soft behind the phone","set":"grocery","size":"over-shoulder"},{"id":"S17","key":60,"note":"stomach outline draws on; 1 litre fills in","set":"schematic","size":"schematic"},{"id":"S18","key":60,"note":"count-up 1 to 4 litres; the stomach stretches","set":"schematic","size":"schematic"},{"id":"S19","key":20,"note":"two big soda bottles on the shelf","set":"grocery","size":"macro insert"},{"id":"S20","key":40,"note":"endless shelves; a tag reads 33,000 ITEMS","set":"grocery","size":"wide"},{"id":"S21","key":30,"note":"the manager in a suit watches from the end of the aisle","set":"grocery","size":"medium"},{"id":"S22","key":20,"note":"the manager, unimpressed","set":"grocery","size":"close-up"},{"id":"S23","key":30,"note":"the manager walks toward them, slowly","set":"grocery","size":"low angle"},{"id":"S24","key":30,"note":"little sister tugs Pip's sleeve","set":"grocery","size":"two-shot"},{"id":"S25","key":20,"note":"sister, worried: don't do it","set":"grocery","size":"close-up"},{"id":"S26","key":30,"note":"Crush smiles: one bite at a time","set":"grocery","size":"close-up"},{"id":"S27","key":40,"note":"Pip looks at Crush, then at the shelves","set":"grocery","size":"medium"},{"id":"S28","key":30,"note":"Pip to camera: would you even try?","set":"grocery","size":"close-up"}],"slug":"crush-p01","sound":{"clips":{"cookie_crunch":["one crunchy bite into a chocolate chip cookie, close up",0.6],"counter_tick":["a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",1.6],"drone_hit":["a dark ominous low drone hit, deep cinematic horror sting",2.6],"gasp":["two young people gasping in surprise at the same moment, cartoon, short",0.8],"gulp":["a nervous cartoon gulp, short",0.5],"music":["playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",17.0],"point_chime":["a short bright soft arcade point-gain chime, two rising notes",0.5],"pop":["a cartoon speech bubble pop, short and bright",0.5],"room_tone":["quiet indoor room tone in the evening, faint distant city hum, no voices",12.5],"scan_beep":["a short electronic scanner sweep, thin rising beeps, science lab",0.7],"sparkle":["a short bright magical sparkle twinkle, cartoon",0.8],"step":["a single sneaker footstep on a wooden stair, close",0.5],"title_boom":["a cinematic whoosh rising into a deep boom impact",1.6]},"events":[["S1","room_tone",0.12,"onset","S17"],["S4","title_boom",0.35,"peak"],["S9+12","cookie_crunch",0.4],["S11+8","sparkle",0.25],["S13+16","gulp",0.4],["S15+10","gasp",0.4],["S17+3","scan_beep",0.3],["S18+4","counter_tick",0.16,"onset","S19"],["S19+12","pop",0.5],["S20+60","point_chime",0.4],["S21","drone_hit",0.3],["S23+6","step",0.4],["S23+18","step",0.4]],"levels":{"music_lu":-9.5,"sfx_lu":-1.5},"music":{"clip":"music","until":"S17"}},"tail":1.0,"title":["WHAT IF YOUR CRUSH SAID","EAT A WHOLE STORE?"],"topic":"What if your crush said, eat an entire grocery store and I'll marry you?","voice":{"note":"demo voice: local TTS (Helio), NOT the owner's ElevenLabs voice. Full video gets the owner's voiceover later."}}
+{
+ "accent": "WHOLE",
+ "cast": [
+  "pipHood",
+  "crush",
+  "suit",
+  "sis"
+ ],
+ "edit": [
+  {
+   "at": "Your",
+   "shot": "S1"
+  },
+  {
+   "at": "all",
+   "shot": "S2"
+  },
+  {
+   "at": "You",
+   "shot": "S3"
+  },
+  {
+   "at": "What",
+   "shot": "S4"
+  },
+  {
+   "at": "One",
+   "shot": "S5"
+  },
+  {
+   "at": "Every",
+   "shot": "S6"
+  },
+  {
+   "at": "No",
+   "shot": "S7"
+  },
+  {
+   "at": "Aisle",
+   "shot": "S8"
+  },
+  {
+   "at": "chips",
+   "shot": "S9"
+  },
+  {
+   "at": "Aisle",
+   "shot": "S10"
+  },
+  {
+   "at": "Heaven",
+   "shot": "S11"
+  },
+  {
+   "at": "Aisle",
+   "shot": "S12"
+  },
+  {
+   "at": "teeth",
+   "shot": "S13"
+  },
+  {
+   "at": "Aisle",
+   "shot": "S14"
+  },
+  {
+   "at": "stare",
+   "shot": "S15"
+  },
+  {
+   "at": "She's",
+   "shot": "S16"
+  },
+  {
+   "at": "Here's",
+   "shot": "S17"
+  },
+  {
+   "at": "Stretch",
+   "shot": "S18"
+  },
+  {
+   "at": "Four#2",
+   "shot": "S19"
+  },
+  {
+   "at": "The",
+   "shot": "S20"
+  },
+  {
+   "at": "manager",
+   "shot": "S21"
+  },
+  {
+   "at": "security",
+   "shot": "S22"
+  },
+  {
+   "at": "walks",
+   "shot": "S23"
+  },
+  {
+   "at": "little",
+   "shot": "S24"
+  },
+  {
+   "at": "do",
+   "shot": "S25"
+  },
+  {
+   "at": "smiles",
+   "shot": "S26"
+  },
+  {
+   "at": "But",
+   "shot": "S27"
+  },
+  {
+   "at": "Would",
+   "shot": "S28"
+  }
+ ],
+ "fx": [
+  {
+   "at": "S4",
+   "color": "#FFF3DC",
+   "kind": "flash"
+  }
+ ],
+ "id": "CrushP01",
+ "part": 1,
+ "parts": 1,
+ "power": {
+  "look": "a dare: her pointing finger, then the shelves going on forever",
+  "rule": "everything on every shelf, no throwing up",
+  "word": "Eat it all."
+ },
+ "science": [
+  {
+   "claim": "A healthy adult stomach comfortably holds about 1 to 1.5 litres, and can stretch to about 4 litres at the maximum.",
+   "source": "Institute of Human Anatomy, 'How much food can the human stomach hold?' (instituteofhumananatomy.com)",
+   "working": "Institute of Human Anatomy: typical capacity 0.8-1.5 litres when fully expanded; 'a stomach can stretch to hold as much as 4 liters'. Script says 'about a litre' and 'four' - both inside the sourced range."
+  },
+  {
+   "claim": "The average US supermarket carries 33,248 items.",
+   "source": "FMI, Food Industry Facts (2025, fmi.org)",
+   "working": "FMI, Food Industry Facts: 'On average, supermarkets carry 33,248 items in the store in 2025.' Script rounds to 'thirty-three thousand items'."
+  },
+  {
+   "claim": "Four litres is two big (2-litre) bottles of soda.",
+   "source": "arithmetic",
+   "working": "2 x 2 litres = 4 litres."
+  }
+ ],
+ "script": [
+  {
+   "beat": "1 cold open: the dare",
+   "text": "Your crush points at the grocery store. 'Eat all of it, and I'll marry you.' You laugh. She's not joking."
+  },
+  {
+   "beat": "2 the premise (title card)",
+   "text": "What if your crush said, eat an entire grocery store and I'll marry you?"
+  },
+  {
+   "beat": "3 the rules + the fun: aisles one to four",
+   "text": "One rule. Everything. Every shelf. Every freezer. No throwing up. Aisle one: chips. Easy. Aisle two: chocolate. Heaven. Aisle three: ice cream. Your teeth hurt. Aisle four: cheese. You stop chewing. You just stare. She's filming. Of course she's filming."
+  },
+  {
+   "beat": "4 the turn: the cost, two real facts",
+   "text": "Here's the problem. Your stomach holds about a litre. Stretch it to the limit, four. That's real. Four litres. Two big bottles of soda. The store holds thirty-three thousand items."
+  },
+  {
+   "beat": "5 someone powerful notices",
+   "text": "The manager is watching. So is security. He walks over. Slowly."
+  },
+  {
+   "beat": "6 the moral choice: little sister",
+   "text": "Your little sister tugs your sleeve. 'Don't do it.' Your crush smiles. 'One bite at a time.'"
+  },
+  {
+   "beat": "7 cliffhanger",
+   "text": "But your crush is still watching. Part one. Would you even try? Tell me in the comments."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "key": 30,
+   "note": "Crush points down the aisle at the shelves; Pip beside her, grinning",
+   "set": "grocery",
+   "size": "wide"
+  },
+  {
+   "id": "S2",
+   "key": 30,
+   "note": "Crush, pointing, teasing smile",
+   "set": "grocery",
+   "size": "close-up"
+  },
+  {
+   "id": "S3",
+   "key": 40,
+   "note": "Pip laughs; Crush beside him, her face gone deadpan",
+   "set": "grocery",
+   "size": "two-shot"
+  },
+  {
+   "id": "S4",
+   "key": 52,
+   "note": "the premise over the store at dusk; Pip small between the shelves",
+   "set": "grocery",
+   "size": "title, wide"
+  },
+  {
+   "id": "S5",
+   "key": 30,
+   "note": "shelves stretch away; Pip and Crush at the entrance",
+   "set": "grocery",
+   "size": "wide"
+  },
+  {
+   "id": "S6",
+   "key": 30,
+   "note": "freezer cases, frosted glass, rows of ice cream",
+   "set": "grocery (freezer)",
+   "size": "insert"
+  },
+  {
+   "id": "S7",
+   "key": 20,
+   "note": "Pip, determined, shakes his head",
+   "set": "grocery",
+   "size": "close-up"
+  },
+  {
+   "id": "S8",
+   "key": 26,
+   "note": "Pip grabs a bag of chips from aisle one",
+   "set": "grocery",
+   "size": "medium"
+  },
+  {
+   "id": "S9",
+   "key": 20,
+   "note": "chips in his mitten, one crunching",
+   "set": "grocery",
+   "size": "macro insert"
+  },
+  {
+   "id": "S10",
+   "key": 26,
+   "note": "Pip holds up a chocolate bar, aisle two",
+   "set": "grocery",
+   "size": "medium"
+  },
+  {
+   "id": "S11",
+   "key": 20,
+   "note": "Pip blissful, eyes shut, chocolate",
+   "set": "grocery",
+   "size": "close-up"
+  },
+  {
+   "id": "S12",
+   "key": 26,
+   "note": "Pip at the open freezer, ice cream tub in hand",
+   "set": "grocery (freezer)",
+   "size": "medium"
+  },
+  {
+   "id": "S13",
+   "key": 14,
+   "note": "Pip winces, brain freeze",
+   "set": "grocery",
+   "size": "close-up"
+  },
+  {
+   "id": "S14",
+   "key": 30,
+   "note": "Pip frozen mid-chew in the cheese aisle",
+   "set": "grocery",
+   "size": "medium"
+  },
+  {
+   "id": "S15",
+   "key": 20,
+   "note": "Pip staring at a huge cheese wheel",
+   "set": "grocery",
+   "size": "close-up"
+  },
+  {
+   "id": "S16",
+   "key": 30,
+   "note": "Crush filming Pip on her phone; Pip soft behind the phone",
+   "set": "grocery",
+   "size": "over-shoulder"
+  },
+  {
+   "id": "S17",
+   "key": 60,
+   "note": "stomach outline draws on; 1 litre fills in",
+   "set": "schematic",
+   "size": "schematic"
+  },
+  {
+   "id": "S18",
+   "key": 60,
+   "note": "count-up 1 to 4 litres; the stomach stretches",
+   "set": "schematic",
+   "size": "schematic"
+  },
+  {
+   "id": "S19",
+   "key": 20,
+   "note": "two big soda bottles on the shelf",
+   "set": "grocery",
+   "size": "macro insert"
+  },
+  {
+   "id": "S20",
+   "key": 40,
+   "note": "endless shelves; a tag reads 33,000 ITEMS",
+   "set": "grocery",
+   "size": "wide"
+  },
+  {
+   "id": "S21",
+   "key": 30,
+   "note": "the manager in a suit watches from the end of the aisle",
+   "set": "grocery",
+   "size": "medium"
+  },
+  {
+   "id": "S22",
+   "key": 20,
+   "note": "the manager, unimpressed",
+   "set": "grocery",
+   "size": "close-up"
+  },
+  {
+   "id": "S23",
+   "key": 30,
+   "note": "the manager walks toward them, slowly",
+   "set": "grocery",
+   "size": "low angle"
+  },
+  {
+   "id": "S24",
+   "key": 30,
+   "note": "little sister tugs Pip's sleeve",
+   "set": "grocery",
+   "size": "two-shot"
+  },
+  {
+   "id": "S25",
+   "key": 20,
+   "note": "sister, worried: don't do it",
+   "set": "grocery",
+   "size": "close-up"
+  },
+  {
+   "id": "S26",
+   "key": 30,
+   "note": "Crush smiles: one bite at a time",
+   "set": "grocery",
+   "size": "close-up"
+  },
+  {
+   "id": "S27",
+   "key": 40,
+   "note": "Pip looks at Crush, then at the shelves",
+   "set": "grocery",
+   "size": "medium"
+  },
+  {
+   "id": "S28",
+   "key": 30,
+   "note": "Pip to camera: would you even try?",
+   "set": "grocery",
+   "size": "close-up"
+  }
+ ],
+ "slug": "crush-p01",
+ "sound": {
+  "clips": {
+   "cookie_crunch": [
+    "one crunchy bite into a chocolate chip cookie, close up",
+    0.6
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "gasp": [
+    "two young people gasping in surprise at the same moment, cartoon, short",
+    0.8
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "room_tone": [
+    "quiet indoor room tone in the evening, faint distant city hum, no voices",
+    12.5
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "room_tone",
+    0.12,
+    "onset",
+    "S17"
+   ],
+   [
+    "S4",
+    "title_boom",
+    0.25,
+    "peak"
+   ],
+   [
+    "S9+12",
+    "cookie_crunch",
+    0.3
+   ],
+   [
+    "S11+16",
+    "sparkle",
+    0.25
+   ],
+   [
+    "S13+16",
+    "gulp",
+    0.4
+   ],
+   [
+    "S15+10",
+    "gasp",
+    0.4
+   ],
+   [
+    "S18+4",
+    "counter_tick",
+    0.16,
+    "onset",
+    "S19"
+   ],
+   [
+    "S19+24",
+    "pop",
+    0.35
+   ],
+   [
+    "S21",
+    "drone_hit",
+    0.08
+   ],
+   [
+    "S23+6",
+    "step",
+    0.25
+   ],
+   [
+    "S23+18",
+    "step",
+    0.25
+   ]
+  ],
+  "levels": {
+   "music_lu": -9.5,
+   "sfx_lu": -3.0
+  },
+  "music": {
+   "clip": "music",
+   "until": "S17"
+  }
+ },
+ "tail": 1.0,
+ "title": [
+  "WHAT IF YOUR CRUSH SAID",
+  "EAT A WHOLE STORE?"
+ ],
+ "topic": "What if your crush said, eat an entire grocery store and I'll marry you?",
+ "voice": {
+  "note": "demo voice: local TTS (Helio), NOT the owner's ElevenLabs voice. Full video gets the owner's voiceover later."
+ }
+}

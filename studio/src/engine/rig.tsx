@@ -31,7 +31,7 @@ export type Look = {
   hair: string;
   extra?: 'hood' | 'curls' | 'bunches' | 'bob' | 'suit' | 'long' | 'beard';
 };
-export type CastName = 'pip' | 'pipHood' | 'pipInk' | 'mo' | 'sis' | 'mom' | 'suit' | 'pipLong' | 'jake' | 'jakeLong';
+export type CastName = 'pip' | 'pipHood' | 'pipInk' | 'mo' | 'sis' | 'mom' | 'suit' | 'pipLong' | 'jake' | 'jakeLong' | 'crush';
 export const LOOKS: Record<CastName, Look> = {
   // A: Pip as built
   pip: { skin: C.skin, skinShade: C.skinShade, hand: C.skin, jacket: C.jacket, jacketShade: C.jacketShade, accent: C.jacketShade, limb: C.limb, line: C.ink, shoe: C.shoe, face: C.ink, hair: C.ink },
@@ -47,6 +47,8 @@ export const LOOKS: Record<CastName, Look> = {
   mom: { skin: C.skin, skinShade: C.skinShade, hand: C.skin, jacket: '#8A5A6A', jacketShade: '#704858', accent: '#E9C46A', limb: '#3A3446', line: '#14121C', shoe: '#5A4A6A', face: C.ink, hair: '#5A3226', extra: 'bob' },
   // Pip the morning after the switch (girl-for-a-day): the same dark hoodie and teal shoes, the hood down, long chestnut hair
   pipLong: { skin: C.skin, skinShade: C.skinShade, hand: C.skin, jacket: '#2E2B3D', jacketShade: '#24212F', accent: C.jacket, limb: '#2E2B3D', line: '#121019', shoe: C.shoe, face: C.ink, hair: '#7A4632', extra: 'long' },
+  // the crush (crush-p01): long dark hair, a plum sweater; plain shapes, nobody famous
+  crush: { skin: C.skin, skinShade: C.skinShade, hand: C.skin, jacket: '#7A4A6E', jacketShade: '#5E3856', accent: '#F2B33D', limb: '#3A3446', line: '#14121C', shoe: '#E9E6DF', face: C.ink, hair: '#2A1C18', extra: 'long' },
   // Jake (the "wake" long video): 25, short dark hair, a full beard, a slate-blue tee and grey joggers, white socks
   jake: { skin: '#E8C9A6', skinShade: '#D2AF8A', hand: '#E8C9A6', jacket: '#4A6A9A', jacketShade: '#3B5680', accent: '#F2B33D', limb: '#565C6B', line: '#141620', shoe: '#E9E6DF', face: C.ink, hair: '#3A2A22', extra: 'beard' },
   // Jake the morning after: the same tee, joggers and socks; long hair, no beard

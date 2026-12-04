@@ -19,6 +19,7 @@ export * from './sets/bedroom';
 export * from './sets/apartments';
 export * from './sets/lounge';
 export * from './sets/basement';
+export * from './sets/grocery';
 export * from './footage';
 export * from './sets/jungle';
 export * from './sets/iceage';

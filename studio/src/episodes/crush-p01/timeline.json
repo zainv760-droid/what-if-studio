@@ -491,6 +491,11 @@
   }
  ],
  "audio": {
-  "voice": "crush-p01/voice.wav"
+  "voice": "crush-p01/voice.wav",
+  "sfx": "crush-p01/sfx.wav",
+  "voiceVol": 0.7818,
+  "sfxVol": 0.8,
+  "music": "crush-p01/music.wav",
+  "musicVol": 0.139
  }
 }
