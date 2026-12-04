@@ -665,3 +665,75 @@ export const Fuel: React.FC<{ kind: FuelKind; x: number; y: number; s?: number }
     {kind === 'shrub' && <g>{[-120, -75, -30, 20, 70, 120].map((px, i) => <g key={i}><path d={`M 0 90 Q ${px * 0.3} 0 ${px} ${-80 - (i % 2) * 45}`} stroke={INK} strokeWidth={22} fill="none" strokeLinecap="round" /><path d={`M 0 90 Q ${px * 0.3} 0 ${px} ${-80 - (i % 2) * 45}`} stroke="#8A7040" strokeWidth={10} fill="none" strokeLinecap="round" /><circle cx={px} cy={-80 - (i % 2) * 45} r={26} fill="#6A8248" stroke={INK} strokeWidth={7} /></g>)}</g>}
   </g>
 );
+
+// ---------------------------------------------------------------- more predators
+
+/** Bear on all fours, side view facing right. legs > 1 makes it long-legged (short-faced bear). Origin = feet. */
+export const BearWalk: React.FC<{ x: number; y: number; s?: number; t?: number; walk?: number; flip?: boolean; legs?: number; sil?: string; color?: string; hump?: boolean }> = ({ x, y, s = 1, t = 0, walk = 0, flip, legs = 1, sil, color = '#5A3A28', hump }) => {
+  const f = sil ?? color, d = sil ?? '#3E2418';
+  const a = Math.sin(t / 8) * 14 * walk, L = 150 * legs;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
+      <Leg x={-150} y={-L - 20} a={-a} len={L} w={64} fill={d} /><Leg x={110} y={-L - 20} a={a} len={L} w={64} fill={d} />
+      <g transform={`translate(0 ${-L})`}>
+        <path d={`M -240 -60 C -260 -200 -80 -210 20 -${hump ? 190 : 175} C 90 -${hump ? 290 : 220} 220 -220 240 -120 C 250 -20 160 20 40 10 C -90 30 -230 30 -240 -60 Z`} fill={f} stroke={INK} strokeWidth={9} />
+      </g>
+      <Leg x={-190} y={-L - 20} a={a} len={L} w={70} fill={f} /><Leg x={160} y={-L - 20} a={-a} len={L} w={70} fill={f} />
+      <g transform={`translate(0 ${-L})`}>
+        <circle cx={245} cy={-215} r={30} fill={f} stroke={INK} strokeWidth={8} />
+        <path d="M 190 -150 C 200 -240 330 -240 345 -165 L 415 -135 C 425 -95 395 -70 345 -75 C 280 -50 190 -70 190 -150 Z" fill={f} stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+        {!sil ? <g><circle cx={308} cy={-160} r={10} fill={INK} /><ellipse cx={410} cy={-125} rx={17} ry={13} fill={INK} /><path d="M 345 -92 q 30 8 55 -4" stroke={INK} strokeWidth={7} fill="none" /></g> : null}
+      </g>
+    </g>
+  );
+};
+
+/** Smilodon: heavy forequarters, short tail, two long sabers. Side view facing right. Origin = feet. */
+export const Smilodon: React.FC<{ x: number; y: number; s?: number; t?: number; walk?: number; flip?: boolean; sil?: string }> = ({ x, y, s = 1, t = 0, walk = 0, flip, sil }) => {
+  const f = sil ?? '#B5813F', d = sil ?? '#8C602E';
+  const a = Math.sin(t / 7) * 15 * walk;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
+      <path d="M -210 -190 q -60 -10 -75 40" stroke={INK} strokeWidth={46} fill="none" strokeLinecap="round" /><path d="M -210 -190 q -60 -10 -75 40" stroke={f} strokeWidth={30} fill="none" strokeLinecap="round" />
+      <Leg x={-140} y={-140} a={-a} len={122} w={48} fill={d} /><Leg x={90} y={-190} a={a} len={168} w={74} fill={d} />
+      <path d="M -230 -165 C -225 -240 -110 -240 -30 -240 C 30 -330 220 -340 245 -230 C 260 -130 160 -100 60 -110 C -60 -90 -225 -80 -230 -165 Z" fill={f} stroke={INK} strokeWidth={9} />
+      {!sil ? [[-150, -190], [-90, -150], [-20, -200], [50, -170], [-60, -215]].map(([px, py], i) => <circle key={i} cx={px} cy={py} r={12} fill={d} />) : null}
+      <Leg x={-180} y={-135} a={a} len={118} w={52} fill={f} /><Leg x={165} y={-185} a={-a} len={164} w={84} fill={f} />
+      <circle cx={225} cy={-375} r={28} fill={f} stroke={INK} strokeWidth={8} />
+      <path d="M 170 -300 C 180 -390 320 -395 345 -320 L 395 -290 C 405 -255 380 -230 335 -232 C 270 -200 175 -220 170 -300 Z" fill={f} stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+      <path d="M 335 -238 C 352 -190 350 -140 328 -105 C 322 -150 312 -195 305 -232 Z" fill="#F6EFE3" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+      <path d="M 368 -240 C 388 -195 388 -155 372 -120 C 362 -160 350 -200 342 -233 Z" fill="#F6EFE3" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+      {!sil ? <g><circle cx={290} cy={-315} r={11} fill="#FFE27A" stroke={INK} strokeWidth={4} /><ellipse cx={290} cy={-315} rx={3} ry={8} fill={INK} /><ellipse cx={390} cy={-282} rx={14} ry={11} fill={INK} /></g> : null}
+    </g>
+  );
+};
+
+/** Wolf, side view facing right. Origin = feet. */
+export const Wolf: React.FC<{ x: number; y: number; s?: number; t?: number; walk?: number; flip?: boolean; sil?: string; color?: string }> = ({ x, y, s = 1, t = 0, walk = 0, flip, sil, color = '#6E6460' }) => {
+  const f = sil ?? color;
+  const a = Math.sin(t / 5 + x) * 20 * walk;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
+      <path d={`M -170 -190 C -250 -190 -280 -120 -${300 + Math.sin(t / 9) * 12} -80`} stroke={INK} strokeWidth={58} fill="none" strokeLinecap="round" /><path d={`M -170 -190 C -250 -190 -280 -120 -${300 + Math.sin(t / 9) * 12} -80`} stroke={f} strokeWidth={40} fill="none" strokeLinecap="round" />
+      <Leg x={-120} y={-155} a={-a} len={140} w={30} fill={f} /><Leg x={110} y={-165} a={a} len={150} w={30} fill={f} />
+      <path d="M -190 -180 C -190 -250 -80 -245 10 -235 C 80 -285 190 -270 200 -200 C 200 -130 110 -120 30 -135 C -60 -115 -185 -110 -190 -180 Z" fill={f} stroke={INK} strokeWidth={9} />
+      <Leg x={-160} y={-150} a={a} len={135} w={34} fill={f} /><Leg x={150} y={-160} a={-a} len={145} w={34} fill={f} />
+      <path d="M 170 -300 L 180 -385 L 220 -325 L 255 -378 L 270 -310 L 370 -260 C 378 -230 350 -218 305 -222 C 240 -190 150 -210 170 -300 Z" fill={f} stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+      {!sil ? <g><circle cx={256} cy={-278} r={10} fill="#FFE27A" stroke={INK} strokeWidth={4} /><ellipse cx={365} cy={-250} rx={13} ry={10} fill={INK} /><path d="M 305 -228 l 7 18 l 9 -17" fill="#F6EFE3" stroke={INK} strokeWidth={3} /></g> : null}
+    </g>
+  );
+};
+
+/** Big cat skull, side view facing right, jaw opens with `open` 0..1. Origin = centre. */
+export const CatSkull: React.FC<{ x: number; y: number; s?: number; open?: number }> = ({ x, y, s = 1, open = 0.5 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <g transform={`rotate(${open * 24} -150 40)`}>
+      <path d="M -170 40 C -80 150 190 150 320 90 L 300 55 C 170 75 0 80 -120 30 Z" fill="#E8DCC0" stroke={INK} strokeWidth={11} strokeLinejoin="round" />
+      <path d="M 220 68 L 244 5 L 268 64 Z M 150 72 l 18 -34 l 20 34 Z" fill="#F6EFE3" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+    </g>
+    <path d="M -230 -40 C -230 -220 60 -250 130 -140 C 220 -130 340 -90 350 -20 L 330 30 C 200 20 40 40 -80 30 C -150 80 -230 40 -230 -40 Z" fill="#F4EAD2" stroke={INK} strokeWidth={11} strokeLinejoin="round" />
+    <ellipse cx={60} cy={-80} rx={52} ry={42} fill="#2A2018" stroke={INK} strokeWidth={8} />
+    <ellipse cx={-110} cy={-30} rx={55} ry={34} fill="#C9BA98" />
+    <path d="M 220 24 L 244 118 L 270 22 Z M 140 28 l 20 40 l 22 -40 Z M 292 22 l 14 36 l 16 -34 Z" fill="#F6EFE3" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+  </g>
+);

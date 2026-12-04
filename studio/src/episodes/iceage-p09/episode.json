@@ -13,5 +13,445 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "set": "iceage",
+   "note": "in some ways"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "set": "iceage",
+   "note": "more generous"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "set": "iceage",
+   "note": "not less"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "set": "iceage",
+   "note": "grass fed herds"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "set": "iceage",
+   "note": "herds fed predators"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "set": "iceage",
+   "note": "animals fed people"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "set": "iceage",
+   "note": "not only a killer"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "set": "iceage",
+   "note": "food walking"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "set": "iceage",
+   "note": "the pattern"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "iceage",
+   "note": "could kill you"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "iceage",
+   "note": "couldn't live without"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "iceage",
+   "note": "the cold"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "iceage",
+   "note": "the animals"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "iceage",
+   "note": "open land"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "iceage",
+   "note": "speaking of animals"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "iceage",
+   "note": "time to meet them"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "iceage",
+   "note": "top of the food chain"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "iceage",
+   "note": "a monster"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "iceage",
+   "note": "short-faced bear"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "iceage",
+   "note": "photo: skeleton"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "set": "iceage",
+   "note": "900 kg"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "set": "iceage",
+   "note": "2,000 lb"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "set": "iceage",
+   "note": "twice a grizzly"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "set": "iceage",
+   "note": "long legs"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "set": "iceage",
+   "note": "taller than any bear"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "set": "iceage",
+   "note": "on back legs"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "set": "iceage",
+   "note": "estimates"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "set": "iceage",
+   "note": "10+ ft"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.25"
+  },
+  {
+   "shot": "S3",
+   "at": "s:3.75"
+  },
+  {
+   "shot": "S4",
+   "at": "s:4.75"
+  },
+  {
+   "shot": "S5",
+   "at": "s:7.3"
+  },
+  {
+   "shot": "S6",
+   "at": "s:9.2"
+  },
+  {
+   "shot": "S7",
+   "at": "s:11.15"
+  },
+  {
+   "shot": "S8",
+   "at": "s:13.35"
+  },
+  {
+   "shot": "S9",
+   "at": "s:16.85"
+  },
+  {
+   "shot": "S10",
+   "at": "s:19.15"
+  },
+  {
+   "shot": "S11",
+   "at": "s:21.0"
+  },
+  {
+   "shot": "S12",
+   "at": "s:23.35"
+  },
+  {
+   "shot": "S13",
+   "at": "s:24.25"
+  },
+  {
+   "shot": "S14",
+   "at": "s:25.25"
+  },
+  {
+   "shot": "S15",
+   "at": "s:26.45"
+  },
+  {
+   "shot": "S16",
+   "at": "s:27.9"
+  },
+  {
+   "shot": "S17",
+   "at": "s:30.6"
+  },
+  {
+   "shot": "S18",
+   "at": "s:32.95"
+  },
+  {
+   "shot": "S19",
+   "at": "s:35.7"
+  },
+  {
+   "shot": "S20",
+   "at": "s:38.25"
+  },
+  {
+   "shot": "S21",
+   "at": "s:41.8"
+  },
+  {
+   "shot": "S22",
+   "at": "s:43.15"
+  },
+  {
+   "shot": "S23",
+   "at": "s:45.25"
+  },
+  {
+   "shot": "S24",
+   "at": "s:47.5"
+  },
+  {
+   "shot": "S25",
+   "at": "s:48.85"
+  },
+  {
+   "shot": "S26",
+   "at": "s:51.7"
+  },
+  {
+   "shot": "S27",
+   "at": "s:53.1"
+  },
+  {
+   "shot": "S28",
+   "at": "s:54.35"
+  }
+ ],
+ "cast": [],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "dread_drone": [
+    "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+    2.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ]
+  },
+  "events": [
+   [
+    "s:0.0",
+    "roof_wind",
+    0.025
+   ],
+   [
+    "s:4.75",
+    "select_draw",
+    0.018
+   ],
+   [
+    "s:7.45",
+    "pop",
+    0.022
+   ],
+   [
+    "s:9.45",
+    "pop",
+    0.022
+   ],
+   [
+    "s:11.15",
+    "roof_wind",
+    0.025
+   ],
+   [
+    "s:16.85",
+    "select_draw",
+    0.018
+   ],
+   [
+    "s:19.2",
+    "drone_hit",
+    0.014
+   ],
+   [
+    "s:23.35",
+    "roof_wind",
+    0.024
+   ],
+   [
+    "s:24.2",
+    "pop",
+    0.016
+   ],
+   [
+    "s:25.2",
+    "pop",
+    0.018
+   ],
+   [
+    "s:28.3",
+    "heartbeat",
+    0.03
+   ],
+   [
+    "s:30.6",
+    "select_draw",
+    0.016
+   ],
+   [
+    "s:33.9",
+    "dread_drone",
+    0.018
+   ],
+   [
+    "s:34.9",
+    "drone_hit",
+    0.012
+   ],
+   [
+    "s:35.7",
+    "title_boom",
+    0.012
+   ],
+   [
+    "s:41.8",
+    "drone_hit",
+    0.016
+   ],
+   [
+    "s:43.15",
+    "pop",
+    0.018
+   ],
+   [
+    "s:47.5",
+    "step",
+    0.025
+   ],
+   [
+    "s:48.0",
+    "step",
+    0.025
+   ],
+   [
+    "s:51.9",
+    "dread_drone",
+    0.012
+   ],
+   [
+    "s:55.4",
+    "drone_hit",
+    0.012
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -13.5,
+   "music_lu": -15
+  },
+  "music": {
+   "clip": "music"
+  }
+ }
 }
