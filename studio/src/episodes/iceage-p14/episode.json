@@ -13,5 +13,449 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "insert",
+   "set": "iceage",
+   "note": "FISH"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "set": "iceage",
+   "note": "DUCKS"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "iceage",
+   "note": "RABBITS"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "iceage",
+   "note": "PLANTS"
+  },
+  {
+   "id": "S5",
+   "size": "medium",
+   "set": "iceage",
+   "note": "the mammoth was the jackpot"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "iceage",
+   "note": "not the daily special"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "iceage",
+   "note": "every hunt was dangerous"
+  },
+  {
+   "id": "S8",
+   "size": "medium",
+   "set": "iceage",
+   "note": "a mastodon could trample you"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "set": "iceage",
+   "note": "a giant bison"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "iceage",
+   "note": "even bigger than the ones today"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "set": "iceage",
+   "note": "toss you like a doll"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "iceage",
+   "note": "giant ground sloths were slow"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "set": "iceage",
+   "note": "claws a foot long"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "iceage",
+   "note": "one injury, far from camp"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "set": "iceage",
+   "note": "could be the end"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "set": "iceage",
+   "note": "so let us test you"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "iceage",
+   "note": "group brought down a bison"
+  },
+  {
+   "id": "S18",
+   "size": "medium",
+   "set": "iceage",
+   "note": "busy cutting up the meat"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "set": "iceage",
+   "note": "a hundred yards away"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "iceage",
+   "note": "a giant short-faced bear walking toward you"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "set": "iceage",
+   "note": "it has smelled the meat"
+  },
+  {
+   "id": "S22",
+   "size": "medium",
+   "set": "iceage",
+   "note": "nobody has a spear in their hand"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "set": "iceage",
+   "note": "what do you do"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "set": "iceage",
+   "note": "option 1: charge"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "set": "iceage",
+   "note": "option 2: stand and fight"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "set": "iceage",
+   "note": "option 3: back away slowly"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "set": "iceage",
+   "note": "pick one"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "set": "iceage",
+   "note": "if you picked fight, trouble"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "set": "iceage",
+   "note": "if you backed away, probably right"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.0"
+  },
+  {
+   "shot": "S3",
+   "at": "s:1.8"
+  },
+  {
+   "shot": "S4",
+   "at": "s:2.7"
+  },
+  {
+   "shot": "S5",
+   "at": "s:3.5"
+  },
+  {
+   "shot": "S6",
+   "at": "s:5.1"
+  },
+  {
+   "shot": "S7",
+   "at": "s:6.7"
+  },
+  {
+   "shot": "S8",
+   "at": "s:8.6"
+  },
+  {
+   "shot": "S9",
+   "at": "s:10.7"
+  },
+  {
+   "shot": "S10",
+   "at": "s:12.0"
+  },
+  {
+   "shot": "S11",
+   "at": "s:13.8"
+  },
+  {
+   "shot": "S12",
+   "at": "s:15.5"
+  },
+  {
+   "shot": "S13",
+   "at": "s:17.6"
+  },
+  {
+   "shot": "S14",
+   "at": "s:20.2"
+  },
+  {
+   "shot": "S15",
+   "at": "s:22.3"
+  },
+  {
+   "shot": "S16",
+   "at": "s:23.4"
+  },
+  {
+   "shot": "S17",
+   "at": "s:24.9"
+  },
+  {
+   "shot": "S18",
+   "at": "s:27.7"
+  },
+  {
+   "shot": "S19",
+   "at": "s:29.8"
+  },
+  {
+   "shot": "S20",
+   "at": "s:31.8"
+  },
+  {
+   "shot": "S21",
+   "at": "s:35.1"
+  },
+  {
+   "shot": "S22",
+   "at": "s:36.4"
+  },
+  {
+   "shot": "S23",
+   "at": "s:38.5"
+  },
+  {
+   "shot": "S24",
+   "at": "s:39.6"
+  },
+  {
+   "shot": "S25",
+   "at": "s:41.9"
+  },
+  {
+   "shot": "S26",
+   "at": "s:43.5"
+  },
+  {
+   "shot": "S27",
+   "at": "s:47.5"
+  },
+  {
+   "shot": "S28",
+   "at": "s:48.3"
+  },
+  {
+   "shot": "S29",
+   "at": "s:51.5"
+  }
+ ],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "dread_drone": [
+    "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+    2.5
+   ],
+   "fall_whoosh": [
+    "a small object falling fast through the air, short soft whoosh",
+    0.6
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "big_step": [
+    "a cartoon exaggerated careful tiptoe step, light airy whoosh",
+    0.7
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.02,
+    "onset",
+    "S17"
+   ],
+   [
+    "S5+10",
+    "point_chime",
+    0.016
+   ],
+   [
+    "S7+3",
+    "drone_hit",
+    0.012
+   ],
+   [
+    "s:10.3",
+    "land",
+    0.02
+   ],
+   [
+    "s:15.45",
+    "fall_whoosh",
+    0.03
+   ],
+   [
+    "S13+10",
+    "select_draw",
+    0.014
+   ],
+   [
+    "s:23.35",
+    "drone_hit",
+    0.012
+   ],
+   [
+    "s:24.7",
+    "select_draw",
+    0.014
+   ],
+   [
+    "S19+4",
+    "scan_beep",
+    0.012
+   ],
+   [
+    "S20+6",
+    "dread_drone",
+    0.014,
+    "onset",
+    "S23"
+   ],
+   [
+    "s:39.3",
+    "pop",
+    0.012
+   ],
+   [
+    "s:41.5",
+    "pop",
+    0.012
+   ],
+   [
+    "s:43.2",
+    "pop",
+    0.012
+   ],
+   [
+    "s:47.3",
+    "select_draw",
+    0.012
+   ],
+   [
+    "S28+30",
+    "buzzer",
+    0.01
+   ],
+   [
+    "S29+30",
+    "ding",
+    0.016
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -13.5,
+   "music_lu": -15
+  },
+  "music": {
+   "clip": "music"
+  }
+ }
 }

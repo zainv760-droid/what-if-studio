@@ -1,0 +1,512 @@
+{
+ "slug": "iceage-p14",
+ "title": "",
+ "fps": 30,
+ "total": 1615,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 30,
+   "t0": 0,
+   "t1": 30,
+   "line": "Fish."
+  },
+  {
+   "shot": "S2",
+   "a": 30,
+   "b": 54,
+   "t0": 0,
+   "t1": 24,
+   "line": "Ducks."
+  },
+  {
+   "shot": "S3",
+   "a": 54,
+   "b": 81,
+   "t0": 0,
+   "t1": 27,
+   "line": "Rabbits."
+  },
+  {
+   "shot": "S4",
+   "a": 81,
+   "b": 105,
+   "t0": 0,
+   "t1": 24,
+   "line": "Plants."
+  },
+  {
+   "shot": "S5",
+   "a": 105,
+   "b": 153,
+   "t0": 0,
+   "t1": 48,
+   "line": "The mammoth was the jackpot,"
+  },
+  {
+   "shot": "S6",
+   "a": 153,
+   "b": 201,
+   "t0": 0,
+   "t1": 48,
+   "line": "not the daily special."
+  },
+  {
+   "shot": "S7",
+   "a": 201,
+   "b": 258,
+   "t0": 0,
+   "t1": 57,
+   "line": "And every hunt was dangerous."
+  },
+  {
+   "shot": "S8",
+   "a": 258,
+   "b": 321,
+   "t0": 0,
+   "t1": 63,
+   "line": "A mastodon could trample you."
+  },
+  {
+   "shot": "S9",
+   "a": 321,
+   "b": 360,
+   "t0": 0,
+   "t1": 39,
+   "line": "A giant bison,"
+  },
+  {
+   "shot": "S10",
+   "a": 360,
+   "b": 414,
+   "t0": 0,
+   "t1": 54,
+   "line": "even bigger than the ones today,"
+  },
+  {
+   "shot": "S11",
+   "a": 414,
+   "b": 465,
+   "t0": 0,
+   "t1": 51,
+   "line": "could toss you like a doll."
+  },
+  {
+   "shot": "S12",
+   "a": 465,
+   "b": 528,
+   "t0": 0,
+   "t1": 63,
+   "line": "Giant ground sloths were slow,"
+  },
+  {
+   "shot": "S13",
+   "a": 528,
+   "b": 606,
+   "t0": 0,
+   "t1": 78,
+   "line": "but the biggest had claws about a foot long."
+  },
+  {
+   "shot": "S14",
+   "a": 606,
+   "b": 669,
+   "t0": 0,
+   "t1": 63,
+   "line": "One injury, far from camp,"
+  },
+  {
+   "shot": "S15",
+   "a": 669,
+   "b": 702,
+   "t0": 0,
+   "t1": 33,
+   "line": "could be the end."
+  },
+  {
+   "shot": "S16",
+   "a": 702,
+   "b": 747,
+   "t0": 0,
+   "t1": 45,
+   "line": "So let's test you."
+  },
+  {
+   "shot": "S17",
+   "a": 747,
+   "b": 831,
+   "t0": 0,
+   "t1": 84,
+   "line": "Your group has just brought down a bison."
+  },
+  {
+   "shot": "S18",
+   "a": 831,
+   "b": 894,
+   "t0": 0,
+   "t1": 63,
+   "line": "Everyone's busy cutting up the meat."
+  },
+  {
+   "shot": "S19",
+   "a": 894,
+   "b": 954,
+   "t0": 0,
+   "t1": 60,
+   "line": "Then, a hundred yards away,"
+  },
+  {
+   "shot": "S20",
+   "a": 954,
+   "b": 1053,
+   "t0": 0,
+   "t1": 99,
+   "line": "you see a giant short- faced bear walking toward you."
+  },
+  {
+   "shot": "S21",
+   "a": 1053,
+   "b": 1092,
+   "t0": 0,
+   "t1": 39,
+   "line": "It's smelled the meat."
+  },
+  {
+   "shot": "S22",
+   "a": 1092,
+   "b": 1155,
+   "t0": 0,
+   "t1": 63,
+   "line": "Nobody has a spear in their hand."
+  },
+  {
+   "shot": "S23",
+   "a": 1155,
+   "b": 1188,
+   "t0": 0,
+   "t1": 33,
+   "line": "What do you do?"
+  },
+  {
+   "shot": "S24",
+   "a": 1188,
+   "b": 1257,
+   "t0": 0,
+   "t1": 69,
+   "line": "Do you charge and try to scare it off?"
+  },
+  {
+   "shot": "S25",
+   "a": 1257,
+   "b": 1305,
+   "t0": 0,
+   "t1": 48,
+   "line": "Do you stand and fight?"
+  },
+  {
+   "shot": "S26",
+   "a": 1305,
+   "b": 1425,
+   "t0": 0,
+   "t1": 120,
+   "line": "Or do you back away slowly and leave the meat?"
+  },
+  {
+   "shot": "S27",
+   "a": 1425,
+   "b": 1449,
+   "t0": 0,
+   "t1": 24,
+   "line": "Pick one."
+  },
+  {
+   "shot": "S28",
+   "a": 1449,
+   "b": 1545,
+   "t0": 0,
+   "t1": 96,
+   "line": "If you picked fight, I'm sorry, you're in trouble."
+  },
+  {
+   "shot": "S29",
+   "a": 1545,
+   "b": 1615,
+   "t0": 0,
+   "t1": 70,
+   "line": "If you backed away, you're probably right."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "insert",
+   "key": 15,
+   "len": 30,
+   "first": 0,
+   "line": "Fish.",
+   "note": "FISH"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 12,
+   "len": 24,
+   "first": 30,
+   "line": "Ducks.",
+   "note": "DUCKS"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 13,
+   "len": 27,
+   "first": 54,
+   "line": "Rabbits.",
+   "note": "RABBITS"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 12,
+   "len": 24,
+   "first": 81,
+   "line": "Plants.",
+   "note": "PLANTS"
+  },
+  {
+   "id": "S5",
+   "size": "medium",
+   "key": 24,
+   "len": 48,
+   "first": 105,
+   "line": "The mammoth was the jackpot,",
+   "note": "the mammoth was the jackpot"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 24,
+   "len": 48,
+   "first": 153,
+   "line": "not the daily special.",
+   "note": "not the daily special"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 28,
+   "len": 57,
+   "first": 201,
+   "line": "And every hunt was dangerous.",
+   "note": "every hunt was dangerous"
+  },
+  {
+   "id": "S8",
+   "size": "medium",
+   "key": 31,
+   "len": 63,
+   "first": 258,
+   "line": "A mastodon could trample you.",
+   "note": "a mastodon could trample you"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "key": 19,
+   "len": 39,
+   "first": 321,
+   "line": "A giant bison,",
+   "note": "a giant bison"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 27,
+   "len": 54,
+   "first": 360,
+   "line": "even bigger than the ones today,",
+   "note": "even bigger than the ones today"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 25,
+   "len": 51,
+   "first": 414,
+   "line": "could toss you like a doll.",
+   "note": "toss you like a doll"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 31,
+   "len": 63,
+   "first": 465,
+   "line": "Giant ground sloths were slow,",
+   "note": "giant ground sloths were slow"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "key": 39,
+   "len": 78,
+   "first": 528,
+   "line": "but the biggest had claws about a foot long.",
+   "note": "claws a foot long"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 31,
+   "len": 63,
+   "first": 606,
+   "line": "One injury, far from camp,",
+   "note": "one injury, far from camp"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 16,
+   "len": 33,
+   "first": 669,
+   "line": "could be the end.",
+   "note": "could be the end"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 22,
+   "len": 45,
+   "first": 702,
+   "line": "So let's test you.",
+   "note": "so let us test you"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 42,
+   "len": 84,
+   "first": 747,
+   "line": "Your group has just brought down a bison.",
+   "note": "group brought down a bison"
+  },
+  {
+   "id": "S18",
+   "size": "medium",
+   "key": 31,
+   "len": 63,
+   "first": 831,
+   "line": "Everyone's busy cutting up the meat.",
+   "note": "busy cutting up the meat"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 30,
+   "len": 60,
+   "first": 894,
+   "line": "Then, a hundred yards away,",
+   "note": "a hundred yards away"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 49,
+   "len": 99,
+   "first": 954,
+   "line": "you see a giant short- faced bear walking toward you.",
+   "note": "a giant short-faced bear walking toward you"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "key": 19,
+   "len": 39,
+   "first": 1053,
+   "line": "It's smelled the meat.",
+   "note": "it has smelled the meat"
+  },
+  {
+   "id": "S22",
+   "size": "medium",
+   "key": 31,
+   "len": 63,
+   "first": 1092,
+   "line": "Nobody has a spear in their hand.",
+   "note": "nobody has a spear in their hand"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "key": 16,
+   "len": 33,
+   "first": 1155,
+   "line": "What do you do?",
+   "note": "what do you do"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "key": 34,
+   "len": 69,
+   "first": 1188,
+   "line": "Do you charge and try to scare it off?",
+   "note": "option 1: charge"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 24,
+   "len": 48,
+   "first": 1257,
+   "line": "Do you stand and fight?",
+   "note": "option 2: stand and fight"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 60,
+   "len": 120,
+   "first": 1305,
+   "line": "Or do you back away slowly and leave the meat?",
+   "note": "option 3: back away slowly"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "key": 12,
+   "len": 24,
+   "first": 1425,
+   "line": "Pick one.",
+   "note": "pick one"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "key": 48,
+   "len": 96,
+   "first": 1449,
+   "line": "If you picked fight, I'm sorry, you're in trouble.",
+   "note": "if you picked fight, trouble"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 35,
+   "len": 70,
+   "first": 1545,
+   "line": "If you backed away, you're probably right.",
+   "note": "if you backed away, probably right"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "iceage-p14/voice.wav",
+  "sfx": "iceage-p14/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.3222,
+  "music": "iceage-p14/music.wav",
+  "musicVol": 0.1897
+ }
+}

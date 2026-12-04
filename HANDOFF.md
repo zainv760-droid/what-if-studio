@@ -126,7 +126,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | iceage-p11 | 52.5 s | They must have been dinner. And you'd think the fossils woul... | done (27) | done | done | pc | claude-sis |
 | iceage-p12 | 55.4 s | When you killed an animal, the smell traveled for miles. Eve... | done (31) | done | done | pc | claude-sis |
 | iceage-p13 | 56.8 s | It's a stick with a hook on the end that holds the spear. Wh... | done (29) | done | done | pc | claude-sis |
-| iceage-p14 | 53.8 s | Fish. Ducks. Rabbits. Plants. The mammoth was the jackpot, n... | todo | todo | todo | pc | |
+| iceage-p14 | 53.8 s | Fish. Ducks. Rabbits. Plants. The mammoth was the jackpot, n... | done (29) | done | done | pc | claude-sis |
 | iceage-p15 | 55.1 s | Scientists think big bears may have survived by stealing kil... | todo | todo | todo | pc | |
 | iceage-p16 | 53.4 s | We can't know exact numbers. But scientists who study ancien... | todo | todo | todo | pc | |
 | iceage-p17 | 55.3 s | His DNA shows he is related to many Native Americans alive t... | todo | todo | todo | pc | |
@@ -151,3 +151,4 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 - 2026-12-04 [claude-sis] iceage-p11: 27 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.
 - 2026-12-04 [claude-sis] iceage-p12: 31 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.
 - 2026-12-04 [claude-sis] iceage-p13: 29 shots + storyboard + sound done (mixcheck 0 flags, library clips only). New props: Dart, BonePoint, Ribs, Trowel, DigPit. Footage slots: naco-mammoth, manis-bone-point. mastered pc.
+- 2026-12-04 [claude-sis] iceage-p14: 29 shots + storyboard + sound done (mixcheck 0 flags, library clips only, no footage slots). mastered pc.
