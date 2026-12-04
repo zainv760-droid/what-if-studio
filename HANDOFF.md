@@ -169,3 +169,14 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 - 2026-12-04 [claude-sis] crush-p01: script + TTS voice + align + plan done (60.6 s, 28 shots, 27 cuts/min). Next: grocery set + crush look + shots.
 - 2026-12-04 [claude-sis] crush-p01: grocery set + crush look + 28 shots written, storyboard checked (fixed S6 freezer framing, S16 over-shoulder figure was off-frame/dark, S24 sister hidden behind the aisle — aisle removed there), sound done (11 library clips, 0 generated, 0 credits; mixcheck 11 flags, all deliberate: title-boom tail, music bed, pause-artifact crunch/pop, sub-voice drone/step; fact lines clean). Next: render demo with master.py, deliver the mp4, HANDOFF + push.
 - ENV NOTES (this sandbox): /tmp is a 512 MB tmpfs — set TMPDIR=/home/hatch/tmp-remotion before stills/render or the webpack bundle fills it (ENOSPC). The Muse Browser at /opt/meta-chromium/chrome refuses headless launch ("Hatch WebGL domain policy") — use Remotion's own browser instead: `npx remotion browser ensure`, NO REMOTION_BROWSER. Git credential cache dies on runtime restart — re-approve before push. Git identity: Claude <noreply@anthropic.com>.
+
+
+## NEW VIDEO: "survivron" (next video, slug TBD; owner sends voice + script next)
+- **Hero is LOCKED by the owner:** the kid in the yellow raincoat with the crow on his left shoulder.
+  Everything (look, hex colours, expressions, crow, supporting cast, world palettes) is in `references/survivron-cast.md`,
+  reference image `references/survivron/character-sheet.jpg`. READ BOTH before touching any shot. Do not change the locked parts.
+- Supporting cast + environments in that file are a DRAFT by claude-sis (owner can override). New characters/places a script needs go in its section 5.
+- Engine work still to do (not started): add `survivron` Look (hood extra, white face, mustard coat, brown boots, label patch) + a `Crow` prop that sits on the left shoulder and reacts to `faceAt` expressions (scared / shocked / happy / suspicious / neutral). Put it in `studio/src/engine/rig.tsx` or a new `sets/survivron.tsx`; keep bunker/iceage episodes unchanged.
+- Status: **waiting for the owner's voice MP3 + script TXT** (`inbox/<slug>.mp3`, `inbox/<slug>.txt`). Then: split_long.py, voice.py offline (NEVER `--force`), align_offline.py, then per part the usual pipeline. No final render; mastered = `pc`.
+- Next action: when the files arrive, push them to inbox/, build the `survivron` Look + Crow first (storyboard-check on a 3-shot test), then p01.
+- 2026-12-04 [claude-sis] survivron: character sheet + cast/environment lock pushed (references/survivron-cast.md). Next: wait for voice + script.

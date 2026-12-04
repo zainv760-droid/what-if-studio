@@ -9,7 +9,8 @@ different accounts, take turns on the same video. **The repo is the only shared 
 2. Read `SKILL.md` and the `references/` it points to before writing shots (look.md, kit.md, traps.md, formula.md).
 3. Set up once: `bash setup.sh` (installs studio deps; works offline-from-Google-Fonts).
    - If Chromium is pre-installed (cloud sandbox), export `REMOTION_BROWSER=<path to chrome>`; setup.sh tries to find it.
-4. Continue from the exact next action. Do not redo finished parts.
+4. Working on the `survivron` video? Also read `references/survivron-cast.md` (locked hero, crow, cast, world) and look at `references/survivron/character-sheet.jpg`.
+5. Continue from the exact next action. Do not redo finished parts.
 
 ## Save often — the session can end at any moment
 - After **every finished step** (shots of a part written, storyboard checked, sound done, part mastered):
