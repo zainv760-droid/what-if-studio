@@ -29,9 +29,9 @@ export type Look = {
   shoe: string;
   face: string;
   hair: string;
-  extra?: 'hood' | 'curls' | 'bunches' | 'bob' | 'suit' | 'long' | 'beard';
+  extra?: 'hood' | 'curls' | 'bunches' | 'bob' | 'suit' | 'long' | 'beard' | 'survivron';
 };
-export type CastName = 'pip' | 'pipHood' | 'pipInk' | 'mo' | 'sis' | 'mom' | 'suit' | 'pipLong' | 'jake' | 'jakeLong' | 'crush';
+export type CastName = 'pip' | 'pipHood' | 'pipInk' | 'mo' | 'sis' | 'mom' | 'suit' | 'pipLong' | 'jake' | 'jakeLong' | 'crush' | 'survivron';
 export const LOOKS: Record<CastName, Look> = {
   // A: Pip as built
   pip: { skin: C.skin, skinShade: C.skinShade, hand: C.skin, jacket: C.jacket, jacketShade: C.jacketShade, accent: C.jacketShade, limb: C.limb, line: C.ink, shoe: C.shoe, face: C.ink, hair: C.ink },
@@ -53,13 +53,15 @@ export const LOOKS: Record<CastName, Look> = {
   jake: { skin: '#E8C9A6', skinShade: '#D2AF8A', hand: '#E8C9A6', jacket: '#4A6A9A', jacketShade: '#3B5680', accent: '#F2B33D', limb: '#565C6B', line: '#141620', shoe: '#E9E6DF', face: C.ink, hair: '#3A2A22', extra: 'beard' },
   // Jake the morning after: the same tee, joggers and socks; long hair, no beard
   jakeLong: { skin: '#E8C9A6', skinShade: '#D2AF8A', hand: '#E8C9A6', jacket: '#4A6A9A', jacketShade: '#3B5680', accent: '#F2B33D', limb: '#565C6B', line: '#141620', shoe: '#E9E6DF', face: C.ink, hair: '#5A3A2A', extra: 'long' },
+  // Survivron (owner-locked sheet): white face/hands, mustard raincoat + hood always up, brown boots, crow on the left shoulder
+  survivron: { skin: '#FFFFFF', skinShade: '#EFEFEF', hand: '#FFFFFF', jacket: '#C99A2E', jacketShade: '#A97E1F', accent: '#E9B93A', limb: '#C99A2E', line: '#161616', shoe: '#7A4A2A', face: '#161616', hair: '#3A2A22', extra: 'survivron' },
   suit: { skin: '#D9C6AE', skinShade: '#C2AE96', hand: '#D9C6AE', jacket: '#2B2F3A', jacketShade: '#20232C', accent: '#A8323E', limb: '#2B2F3A', line: '#0E0F14', shoe: '#14151A', face: C.ink, hair: '#17141A', extra: 'suit' },
 };
 
 // ---------- the hero ----------
 /** Mitten hands: open (a palm and a thumb) or pointing (a fist with the index finger out). */
 export type HandKind = 'open' | 'point';
-export type Expr = 'neutral' | 'happy' | 'smug' | 'shock' | 'worried' | 'oops' | 'cool' | 'dizzy' | 'tired' | 'angry';
+export type Expr = 'neutral' | 'happy' | 'smug' | 'shock' | 'worried' | 'oops' | 'cool' | 'dizzy' | 'tired' | 'angry' | 'scared' | 'shocked' | 'suspicious';
 export type Limb = { a: number; b: number }; // a: upper segment angle, b: bend of the lower segment (degrees)
 export type Pose = {
   x: number;
@@ -84,6 +86,7 @@ export type Pose = {
   sway: number; // secondary motion: how far loose things (the hood's drawstrings) swing, degrees-ish
   glint?: number; // 0..1 the eyes light up in the power's colour (set it after poseAt: it isn't interpolated)
   glintColor?: string;
+  back?: boolean; // survivron only: draw the back of the hood/coat (no face), for the sheet's BACK view
 };
 
 export const basePose: Pose = {
@@ -107,6 +110,7 @@ export const basePose: Pose = {
   handL: 'open',
   handR: 'open',
   sway: 0,
+  back: false,
 };
 
 type Key = { f: number; p: Partial<Pose>; ease?: (t: number) => number };
@@ -149,6 +153,7 @@ export const poseAt = (f: number, keys: Key[], from: Pose = basePose): Pose => {
         yaw: lerp(A.p.yaw, B.p.yaw, t),
         squash: lerp(A.p.squash, B.p.squash, t),
         sway: lerp(A.p.sway, B.p.sway, t),
+        back: t < 0.5 ? A.p.back : B.p.back,
       };
     }
   }
@@ -227,14 +232,14 @@ export const reachAngle = (pose: Pose, target: P) => {
   return world - pose.tilt;
 };
 
-const Face: React.FC<{ expr: Expr; blink: number; look: number; glasses: number; yaw?: number; ink?: string; glint?: number; glintColor?: string }> = ({ expr, blink, look, glasses, yaw = 0, ink = C.ink, glint = 0, glintColor = '#8FF0FF' }) => {
+const Face: React.FC<{ expr: Expr; blink: number; look: number; glasses: number; yaw?: number; ink?: string; glint?: number; glintColor?: string; tongue?: boolean }> = ({ expr, blink, look, glasses, yaw = 0, ink = C.ink, glint = 0, glintColor = '#8FF0FF', tongue = false }) => {
   const ex = look * 7;
   const ay = Math.min(1, Math.abs(yaw));
   const farHidden = ay > 0.72;
   const farSide = yaw > 0 ? -1 : 1; // facing screen-right hides the screen-left eye
   const eyeY = HEAD.y - 4;
   // heavy lids: half shut when smug or cool, more than half when tired (with dark rings under the eyes)
-  const lid = expr === 'smug' || expr === 'cool' ? 0.45 : expr === 'tired' ? 0.58 : 0;
+  const lid = expr === 'smug' || expr === 'cool' ? 0.45 : expr === 'tired' ? 0.58 : expr === 'suspicious' ? 0.5 : 0;
   const open = Math.max(0.08, 1 - Math.max(blink, lid));
   const eye = (cx: number) => {
     if (farHidden && Math.sign(cx) === farSide) return null;
@@ -249,9 +254,9 @@ const Face: React.FC<{ expr: Expr; blink: number; look: number; glasses: number;
           {expr === 'tired' ? <path d={`M ${cx - 12} ${eyeY + 15} Q ${cx} ${eyeY + 22} ${cx + 12} ${eyeY + 15}`} stroke="#8C7AA6" strokeWidth={4.5} fill="none" strokeLinecap="round" opacity={0.85} /> : null}
         </g>
       );
-    const big = expr === 'shock';
-    const rx = big ? 11 : 7;
-    const ry = (big ? 13 : 10) * open;
+    const big = expr === 'shock' || expr === 'shocked' || expr === 'scared';
+    const rx = expr === 'shocked' ? 12 : big ? 10 : 7;
+    const ry = (expr === 'shocked' ? 14 : big ? 12 : 10) * open;
     return (
       <g>
         <ellipse cx={cx + ex} cy={eyeY + (lid ? 3 : 0)} rx={rx} ry={ry} fill={ink} />
@@ -272,6 +277,9 @@ const Face: React.FC<{ expr: Expr; blink: number; look: number; glasses: number;
     dizzy: '',
     tired: `M -33 ${eyeY - 17} Q -22 ${eyeY - 21} -11 ${eyeY - 19} M 11 ${eyeY - 19} Q 22 ${eyeY - 21} 33 ${eyeY - 17}`,
     angry: `M -36 ${eyeY - 30} L -9 ${eyeY - 14} M 9 ${eyeY - 14} L 36 ${eyeY - 30}`,
+    scared: `M -34 ${eyeY - 20} L -10 ${eyeY - 30} M 10 ${eyeY - 30} L 34 ${eyeY - 20}`,
+    shocked: `M -33 ${eyeY - 32} Q -21 ${eyeY - 42} -9 ${eyeY - 33} M 9 ${eyeY - 33} Q 21 ${eyeY - 42} 33 ${eyeY - 32}`,
+    suspicious: `M -34 ${eyeY - 25} L -12 ${eyeY - 25} M 12 ${eyeY - 17} L 34 ${eyeY - 23}`,
   };
   const mY = HEAD.y + 28;
   const mouth: Record<Expr, React.ReactNode> = {
@@ -285,14 +293,25 @@ const Face: React.FC<{ expr: Expr; blink: number; look: number; glasses: number;
     dizzy: <path d={`M -14 ${mY + 4} Q -7 ${mY - 4} 0 ${mY + 4} Q 7 ${mY + 12} 14 ${mY + 4}`} stroke={ink} strokeWidth={5} fill="none" strokeLinecap="round" />,
     tired: <path d={`M -11 ${mY + 4} Q 0 ${mY} 11 ${mY + 4}`} stroke={ink} strokeWidth={5} fill="none" strokeLinecap="round" />,
     angry: <path d={`M -14 ${mY + 8} Q 0 ${mY - 2} 14 ${mY + 8}`} stroke={ink} strokeWidth={5.5} fill="none" strokeLinecap="round" />,
+    scared: <path d={`M -16 ${mY + 4} L -10 ${mY - 2} L -4 ${mY + 5} L 2 ${mY - 2} L 8 ${mY + 5} L 16 ${mY}`} stroke={ink} strokeWidth={5} fill="none" strokeLinecap="round" strokeLinejoin="round" />,
+    shocked: <g><ellipse cx={0} cy={mY + 6} rx={10} ry={16} fill={ink} /><ellipse cx={0} cy={mY + 15} rx={6} ry={5} fill="#F28C9A" /></g>,
+    suspicious: <path d={`M -12 ${mY + 2} L 12 ${mY + 2}`} stroke={ink} strokeWidth={5} fill="none" strokeLinecap="round" />,
   };
   return (
     <g transform={`translate(${yaw * 30} 0) scale(${1 - 0.28 * ay} 1)`}>
       {eye(-21)}
       {eye(21)}
       {brows[expr] ? <path d={brows[expr]} stroke={ink} strokeWidth={5} fill="none" strokeLinecap="round" /> : null}
-      {mouth[expr]}
+      {expr === 'happy' && tongue ? (
+        <g>
+          <path d={`M -22 ${mY - 6} Q 0 ${mY + 30} 22 ${mY - 6} Z`} fill={ink} />
+          <path d={`M -12 ${mY + 13} Q 0 ${mY + 24} 12 ${mY + 13} Q 0 ${mY + 18} -12 ${mY + 13} Z`} fill="#F28C9A" />
+        </g>
+      ) : (
+        mouth[expr]
+      )}
       {expr === 'shock' || expr === 'oops' ? <path d={`M 52 ${HEAD.y - 30} q 6 10 0 16 q -6 -6 0 -16 Z`} fill="#8FD3FF" /> : null}
+      {expr === 'scared' ? <path d={`M -52 ${HEAD.y - 30} q 6 10 0 16 q -6 -6 0 -16 Z`} fill="#8FD3FF" /> : null}
       {/* a power lighting the eyes: a soft halo, a bright iris, a white catchlight (none while the lids are shut) */}
       {glint > 0.01 && blink < 0.95
         ? [-21, 21].map((cx) =>
@@ -319,9 +338,69 @@ const Face: React.FC<{ expr: Expr; blink: number; look: number; glasses: number;
   );
 };
 
+export type CrowMood = 'neutral' | 'scared' | 'shocked' | 'happy' | 'suspicious';
+
+/** Survivron's crow: a small black bird drawn at (x, y) in rig-local space, beak pointing +x unless flipped. */
+export const Crow: React.FC<{ x: number; y: number; scale?: number; flip?: 1 | -1; mood?: CrowMood; t?: number }> = ({ x, y, scale = 1, flip = 1, mood = 'neutral', t = 0 }) => {
+  const shiver = mood === 'scared' ? Math.sin(t * 1.7) * 1.6 : 0;
+  const beak =
+    mood === 'shocked' ? (
+      <g stroke="#161616" strokeWidth={3.5} strokeLinejoin="round">
+        <path d="M 30 -25 L 60 -18 L 30 -10 Z" fill="#E8862A" />
+        <path d="M 30 -6 L 56 3 L 30 5 Z" fill="#E8862A" />
+        <path d="M 33 -12 L 49 -10 L 35 -4 Z" fill="#3A1E16" stroke="none" />
+      </g>
+    ) : mood === 'scared' ? (
+      <g stroke="#161616" strokeWidth={3.5} strokeLinejoin="round">
+        <path d="M 31 -21 L 53 -16 L 31 -12 Z" fill="#E8862A" />
+        <path d="M 31 -9 L 49 -5 L 31 -1 Z" fill="#E8862A" />
+      </g>
+    ) : mood === 'happy' ? (
+      <g stroke="#161616" strokeWidth={3.5} strokeLinejoin="round">
+        <path d="M 31 -20 L 55 -14 L 31 -8 Z" fill="#E8862A" />
+        <path d="M 31 -6 Q 43 1 51 -4 Q 41 5 31 -1 Z" fill="#E8862A" />
+      </g>
+    ) : (
+      <path d="M 31 -20 L 55 -13 L 31 -6 Z" fill="#E8862A" stroke="#161616" strokeWidth={3.5} strokeLinejoin="round" />
+    );
+  const eye =
+    mood === 'happy' ? (
+      <path d="M 18 -20 Q 24 -27 30 -20" stroke="#FFFFFF" strokeWidth={3.5} fill="none" strokeLinecap="round" />
+    ) : mood === 'suspicious' ? (
+      <g>
+        <path d="M 17 -20 L 31 -20" stroke="#FFFFFF" strokeWidth={3.5} strokeLinecap="round" />
+        <circle cx={28} cy={-19} r={2} fill="#FFFFFF" />
+      </g>
+    ) : (
+      <g>
+        <circle cx={24} cy={-20} r={mood === 'scared' ? 6.5 : 5} fill="#FFFFFF" />
+        <circle cx={mood === 'shocked' ? 25 : 24} cy={-20} r={2.2} fill="#161616" />
+      </g>
+    );
+  return (
+    <g transform={`translate(${x + shiver} ${y}) scale(${flip * scale} ${scale})`}>
+      <path d="M -24 10 L -40 22 L -34 6 L -42 -2 L -24 -2 Z" fill="#1E1E22" stroke="#161616" strokeWidth={3.5} strokeLinejoin="round" />
+      {mood === 'scared' ? <path d="M -30 -20 L -22 -30 L -14 -21 L -4 -31 L 2 -20" fill="none" stroke="#161616" strokeWidth={3.5} strokeLinecap="round" strokeLinejoin="round" /> : null}
+      <ellipse cx={0} cy={0} rx={30} ry={24} fill="#1E1E22" stroke="#161616" strokeWidth={4} />
+      <ellipse cx={-4} cy={5} rx={18} ry={12} transform="rotate(-12 -4 5)" fill="#2C2C32" stroke="#161616" strokeWidth={3} />
+      <circle cx={18} cy={-16} r={17} fill="#1E1E22" stroke="#161616" strokeWidth={4} />
+      {beak}
+      {eye}
+      <path d="M -7 22 L -9 33 M -14 33 L -4 33 M 8 22 L 10 33 M 5 33 L 15 33" stroke="#161616" strokeWidth={3} strokeLinecap="round" fill="none" />
+      {mood === 'scared' ? (
+        <g stroke="#161616" strokeWidth={3} strokeLinecap="round" fill="none" opacity={0.85}>
+          <path d="M -42 -16 q -7 9 0 18 M 42 -30 q 7 8 0 16 M -38 18 q -6 7 0 14" />
+        </g>
+      ) : null}
+    </g>
+  );
+};
+
 export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?: Look }> = ({ pose, shadow = 1, rimId = 'rimR', look = LOOKS.pipHood }) => {
   const j = joints(pose);
   const L = look;
+  const isSurv = L.extra === 'survivron';
+  const back = isSurv && !!pose.back;
   // limbs are light with a dark outline, so they read on the dark sets (navy limbs vanished on navy walls)
   const limb = (o: { root: P; mid: P; end: P }, w: number) => {
     const d = `M ${o.root.x} ${o.root.y} L ${o.mid.x} ${o.mid.y} L ${o.end.x} ${o.end.y}`;
@@ -335,6 +414,27 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
   const shoe = (o: { root: P; mid: P; end: P }) => (
     <ellipse cx={o.end.x + pose.facing * 9} cy={o.end.y + 4} rx={22} ry={11} fill={L.shoe} stroke={L.line} strokeWidth={4} />
   );
+  const thinLeg = (o: { root: P; mid: P; end: P }) => (
+    <path d={`M ${o.root.x} ${o.root.y} L ${o.mid.x} ${o.mid.y} L ${o.end.x} ${o.end.y}`} stroke={L.line} strokeWidth={5} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+  );
+  const boot = (o: { root: P; mid: P; end: P }, side: 1 | -1 = 1) => {
+    const fx = o.end.x;
+    const fy = o.end.y;
+    const profile = Math.abs(pose.yaw) > 0.5;
+    const toe = pose.facing * 30;
+    const cx = fx + side * 10;
+    return profile ? (
+      <g>
+        <path d={`M ${fx - 13} ${fy + 8} L ${fx - 13} ${fy - 25} Q ${fx - 13} ${fy - 36} ${fx + 1} ${fy - 36} L ${fx + 8} ${fy - 18} L ${fx + toe} ${fy - 5} Q ${fx + toe + 8} ${fy + 3} ${fx + toe} ${fy + 8} Z`} fill={L.shoe} stroke={L.line} strokeWidth={4} strokeLinejoin="round" />
+        <path d={`M ${fx - 13} ${fy + 2} L ${fx + toe} ${fy + 2}`} stroke="#5A3420" strokeWidth={4} strokeLinecap="round" />
+      </g>
+    ) : (
+      <g>
+        <path d={`M ${cx - 13} ${fy + 8} L ${cx - 13} ${fy - 24} Q ${cx - 13} ${fy - 35} ${cx} ${fy - 35} Q ${cx + 13} ${fy - 35} ${cx + 13} ${fy - 24} L ${cx + 13} ${fy + 8} Z`} fill={L.shoe} stroke={L.line} strokeWidth={4} strokeLinejoin="round" />
+        <path d={`M ${cx - 13} ${fy + 2} L ${cx + 13} ${fy + 2}`} stroke="#5A3420" strokeWidth={4} strokeLinecap="round" />
+      </g>
+    );
+  };
   // a mitten along the forearm: the palm, the thumb toward the body, two knuckle marks; or a pointing fist
   const hand = (o: { mid: P; end: P }, side: 1 | -1, kind: HandKind) => {
     const ang = (Math.atan2(o.end.x - o.mid.x, o.end.y - o.mid.y) * 180) / Math.PI;
@@ -357,7 +457,21 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
     );
   };
   const kw = turnWidth(pose.yaw);
-  const torso = (
+  const torso = isSurv ? (
+    <g transform={`rotate(${pose.tilt}) translate(${pose.yaw * 6} 0) scale(${kw} 1)`}>
+      <path d="M -58 -116 Q 0 -126 58 -116 L 66 8 Q 0 18 -66 8 Z" fill={L.jacket} stroke={L.line} strokeWidth={5} strokeLinejoin="round" />
+      <path d="M 18 -118 Q 38 -116 58 -116 L 66 8 Q 42 14 20 12 Z" fill={L.jacketShade} opacity={0.5} />
+      <path d="M -66 8 Q 0 18 66 8 L 62 -6 Q 0 4 -62 -6 Z" fill={L.jacketShade} opacity={0.32} />
+      {back ? (
+        <text x={0} y={-66} textAnchor="middle" fontFamily="Arial, sans-serif" fontSize={17} fontWeight={800} letterSpacing={1} fill={L.line}>SURVIVRON</text>
+      ) : Math.abs(pose.yaw) < 0.6 ? (
+        <g>
+          <rect x={6} y={-86} width={52} height={17} rx={2} fill="#2A2418" stroke={L.line} strokeWidth={2.5} />
+          <text x={32} y={-74} textAnchor="middle" fontFamily="Arial, sans-serif" fontSize={7.5} fontWeight={800} letterSpacing={0.4} fill="#E9B93A">SURVIVRON</text>
+        </g>
+      ) : null}
+    </g>
+  ) : (
     <g transform={`rotate(${pose.tilt}) translate(${pose.yaw * 6} 0) scale(${kw} 1)`}>
       <path d="M -46 -112 Q 0 -124 46 -112 L 40 2 Q 0 12 -40 2 Z" fill={L.jacket} stroke={L.line} strokeWidth={4} strokeLinejoin="round" />
       <path d="M 10 -116 Q 30 -114 46 -112 L 40 2 Q 26 8 12 9 Z" fill={L.jacketShade} opacity={0.55} />
@@ -387,9 +501,24 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
           strokeLinejoin="round"
         />
       ) : null}
-      <circle cx={HEAD.x} cy={HEAD.y} r={HEAD.r} fill={L.skin} stroke={L.line} strokeWidth={4} />
-      <path d={`M ${HEAD.x + 14} ${HEAD.y + 58} A ${HEAD.r} ${HEAD.r} 0 0 0 ${HEAD.x + 60} ${HEAD.y + 14} A 70 70 0 0 1 ${HEAD.x + 14} ${HEAD.y + 58} Z`} fill={L.skinShade} />
-      {L.extra === 'bunches' || L.extra === 'bob' || L.extra === 'suit' || L.extra === 'long' || L.extra === 'beard' ? null : (
+      {isSurv ? (
+        <path
+          transform={`translate(${-pose.yaw * 8} 0)`}
+          d={back ? `M -78 ${HEAD.y + 42} Q -88 ${HEAD.y - 78} 0 ${HEAD.y - 86} Q 88 ${HEAD.y - 78} 78 ${HEAD.y + 42} Q 40 ${HEAD.y + 58} 0 ${HEAD.y + 54} Q -40 ${HEAD.y + 58} -78 ${HEAD.y + 42} Z` : `M -76 ${HEAD.y + 28} Q -86 ${HEAD.y - 76} 0 ${HEAD.y - 84} Q 86 ${HEAD.y - 76} 76 ${HEAD.y + 28} Q 58 ${HEAD.y + 48} 0 ${HEAD.y + 44} Q -58 ${HEAD.y + 48} -76 ${HEAD.y + 28} Z`}
+          fill={L.jacket}
+          stroke={L.line}
+          strokeWidth={5}
+          strokeLinejoin="round"
+        />
+      ) : null}
+      {back ? null : (
+        <>
+          <circle cx={HEAD.x} cy={HEAD.y} r={HEAD.r} fill={L.skin} stroke={L.line} strokeWidth={4} />
+          <path d={`M ${HEAD.x + 14} ${HEAD.y + 58} A ${HEAD.r} ${HEAD.r} 0 0 0 ${HEAD.x + 60} ${HEAD.y + 14} A 70 70 0 0 1 ${HEAD.x + 14} ${HEAD.y + 58} Z`} fill={L.skinShade} />
+          {isSurv ? <path d={`M 42 ${HEAD.y - 50} Q 64 ${HEAD.y} 42 ${HEAD.y + 50} Q 56 ${HEAD.y} 42 ${HEAD.y - 50} Z`} fill={L.jacketShade} opacity={0.38} /> : null}
+        </>
+      )}
+      {L.extra === 'bunches' || L.extra === 'bob' || L.extra === 'suit' || L.extra === 'long' || L.extra === 'beard' || isSurv ? null : (
         <path transform={`translate(${-pose.yaw * 16} 0)`} d={`M -6 ${HEAD.y - 60} q 10 -26 30 -18 q -16 2 -14 16 q -8 -10 -16 2 Z`} fill={L.hair} />
       )}
       {L.extra === 'bunches' ? (
@@ -436,7 +565,13 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
           <path d={`M -24 ${HEAD.y + 18} Q 0 ${HEAD.y + 8} 24 ${HEAD.y + 18} Q 0 ${HEAD.y + 16} -24 ${HEAD.y + 18} Z`} fill={L.hair} stroke={L.line} strokeWidth={3} strokeLinejoin="round" />
         </g>
       ) : null}
-      <Face expr={pose.expr} blink={pose.blink} look={pose.look} glasses={pose.glasses} yaw={pose.yaw} ink={L.face} glint={pose.glint} glintColor={pose.glintColor} />
+      {isSurv && !back ? (
+        <g transform={`translate(${-pose.yaw * 10} 0)`}>
+          <path d={`M -58 ${HEAD.y - 18} Q -62 ${HEAD.y - 70} -10 ${HEAD.y - 66} L -2 ${HEAD.y - 88} L 10 ${HEAD.y - 64} Q 34 ${HEAD.y - 72} 58 ${HEAD.y - 30} Q 42 ${HEAD.y - 42} 24 ${HEAD.y - 34} Q 8 ${HEAD.y - 48} -8 ${HEAD.y - 34} Q -30 ${HEAD.y - 44} -58 ${HEAD.y - 18} Z`} fill={L.hair} stroke={L.line} strokeWidth={3.5} strokeLinejoin="round" />
+          <path d={`M 52 ${HEAD.y - 38} q 14 -6 22 2 M 54 ${HEAD.y - 28} q 12 -2 18 6`} stroke={L.hair} strokeWidth={4} fill="none" strokeLinecap="round" />
+        </g>
+      ) : null}
+      {back ? null : <Face expr={pose.expr} blink={pose.blink} look={pose.look} glasses={pose.glasses} yaw={pose.yaw} ink={L.face} glint={pose.glint} glintColor={pose.glintColor} tongue={isSurv} />}
       {L.extra === 'curls'
         ? [-150, -125, -100, -78, -55, -30].map((deg, k) => {
             const a = (deg * Math.PI) / 180;
@@ -445,16 +580,35 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
         : null}
     </g>
   );
+  const crowMood: CrowMood =
+    pose.expr === 'scared' || pose.expr === 'worried'
+      ? 'scared'
+      : pose.expr === 'shocked' || pose.expr === 'shock' || pose.expr === 'oops'
+        ? 'shocked'
+        : pose.expr === 'happy'
+          ? 'happy'
+          : pose.expr === 'suspicious' || pose.expr === 'smug' || pose.expr === 'cool'
+            ? 'suspicious'
+            : 'neutral';
+  const crowAy = Math.min(1, Math.abs(pose.yaw));
+  const crowFlip: 1 | -1 = back || pose.yaw < -0.15 ? -1 : 1;
+  const crowTurn = crowAy <= 0.5 ? 0 : Math.pow((crowAy - 0.5) / 0.5, 0.8);
+  const crowX = back ? -86 : pose.yaw < -0.15 ? (crowAy <= 0.5 ? 90 - 30 * crowAy : lerp(70, 58, crowTurn)) : crowAy <= 0.5 ? 90 - 30 * crowAy : lerp(70, -58, crowTurn);
+  const crowY = -154 + crowAy * 10;
   return (
     <g>
       {shadow > 0 ? <ellipse cx={pose.x} cy={pose.y + LEG_LEN * pose.scale + 10} rx={70 * pose.scale} ry={12 * pose.scale} fill="#000" opacity={0.25 * shadow} /> : null}
       <g transform={`translate(${pose.x} ${pose.y}) scale(${pose.scale}) rotate(${pose.spin} 0 -90)`} filter={`url(#${rimId})`}>
         <g transform={`translate(0 ${LEG_LEN}) scale(${1 + 0.6 * pose.squash} ${1 - pose.squash}) translate(0 ${-LEG_LEN})`}>
           {/* the far side is drawn first, so a turned body overlaps itself the right way */}
-          {pose.yaw < 0 ? <>{limb(j.legR, 12)}{shoe(j.legR)}{limb(j.legL, 12)}{shoe(j.legL)}</> : <>{limb(j.legL, 12)}{shoe(j.legL)}{limb(j.legR, 12)}{shoe(j.legR)}</>}
-          {pose.yaw < 0 ? <>{limb(j.armR, 11)}{hand(j.armR, -1, pose.handR)}</> : <>{limb(j.armL, 11)}{hand(j.armL, 1, pose.handL)}</>}
+          {isSurv ? (
+            pose.yaw < 0 ? <>{thinLeg(j.legR)}{boot(j.legR, 1)}{thinLeg(j.legL)}{boot(j.legL, -1)}</> : <>{thinLeg(j.legL)}{boot(j.legL, -1)}{thinLeg(j.legR)}{boot(j.legR, 1)}</>
+          ) : pose.yaw < 0 ? <>{limb(j.legR, 12)}{shoe(j.legR)}{limb(j.legL, 12)}{shoe(j.legL)}</> : <>{limb(j.legL, 12)}{shoe(j.legL)}{limb(j.legR, 12)}{shoe(j.legR)}</>}
+          {isSurv ? (
+            pose.yaw < 0 ? <>{limb(j.armR, 11)}{hand(j.armR, -1, pose.handR)}{limb(j.armL, 11)}{hand(j.armL, 1, pose.handL)}</> : <>{limb(j.armL, 11)}{hand(j.armL, 1, pose.handL)}{limb(j.armR, 11)}{hand(j.armR, -1, pose.handR)}</>
+          ) : pose.yaw < 0 ? <>{limb(j.armR, 11)}{hand(j.armR, -1, pose.handR)}</> : <>{limb(j.armL, 11)}{hand(j.armL, 1, pose.handL)}</>}
           {torso}
-          {pose.yaw < 0 ? <>{limb(j.armL, 11)}{hand(j.armL, 1, pose.handL)}</> : <>{limb(j.armR, 11)}{hand(j.armR, -1, pose.handR)}</>}
+          {isSurv ? null : pose.yaw < 0 ? <>{limb(j.armL, 11)}{hand(j.armL, 1, pose.handL)}</> : <>{limb(j.armR, 11)}{hand(j.armR, -1, pose.handR)}</>}
           {L.extra === 'hood' ? (
             <g transform={`rotate(${pose.tilt}) rotate(${pose.headTilt * 0.5} 0 ${HEAD.y + 40})`}>
               <path d={`M -70 ${HEAD.y + 14} Q -80 ${HEAD.y - 74} 0 ${HEAD.y - 80} Q 80 ${HEAD.y - 74} 70 ${HEAD.y + 14} Q 52 -100 0 -106 Q -52 -100 -70 ${HEAD.y + 14} Z`} fill={L.jacket} stroke={L.line} strokeWidth={4} />
@@ -478,6 +632,7 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
             </g>
           ) : null}
           {head}
+          {isSurv ? <Crow x={crowX} y={crowY} flip={crowFlip} mood={crowMood} t={pose.sway * 10} /> : null}
         </g>
       </g>
     </g>
