@@ -1,0 +1,631 @@
+{
+ "slug": "iceage-p20",
+ "title": "",
+ "fps": 30,
+ "total": 2145,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 57,
+   "t0": 0,
+   "t1": 57,
+   "line": "You'd last about a week."
+  },
+  {
+   "shot": "S2",
+   "a": 57,
+   "b": 111,
+   "t0": 0,
+   "t1": 54,
+   "line": "You wouldn't know which plants to eat,"
+  },
+  {
+   "shot": "S3",
+   "a": 111,
+   "b": 159,
+   "t0": 0,
+   "t1": 48,
+   "line": "which animals to avoid,"
+  },
+  {
+   "shot": "S4",
+   "a": 159,
+   "b": 210,
+   "t0": 0,
+   "t1": 51,
+   "line": "where the safe ground was,"
+  },
+  {
+   "shot": "S5",
+   "a": 210,
+   "b": 285,
+   "t0": 0,
+   "t1": 75,
+   "line": "or how to keep a fire alive in the wind."
+  },
+  {
+   "shot": "S6",
+   "a": 285,
+   "b": 330,
+   "t0": 0,
+   "t1": 45,
+   "line": "The cold would find you."
+  },
+  {
+   "shot": "S7",
+   "a": 330,
+   "b": 369,
+   "t0": 0,
+   "t1": 39,
+   "line": "Or an infection."
+  },
+  {
+   "shot": "S8",
+   "a": 369,
+   "b": 420,
+   "t0": 0,
+   "t1": 51,
+   "line": "Or just one wrong step."
+  },
+  {
+   "shot": "S9",
+   "a": 420,
+   "b": 477,
+   "t0": 0,
+   "t1": 57,
+   "line": "But here's what I want you to remember."
+  },
+  {
+   "shot": "S10",
+   "a": 477,
+   "b": 522,
+   "t0": 0,
+   "t1": 45,
+   "line": "The people who lived here"
+  },
+  {
+   "shot": "S11",
+   "a": 522,
+   "b": 570,
+   "t0": 0,
+   "t1": 48,
+   "line": "didn't choose this time either."
+  },
+  {
+   "shot": "S12",
+   "a": 570,
+   "b": 615,
+   "t0": 0,
+   "t1": 45,
+   "line": "They were born into it."
+  },
+  {
+   "shot": "S13",
+   "a": 615,
+   "b": 672,
+   "t0": 0,
+   "t1": 57,
+   "line": "And they didn't just survive it."
+  },
+  {
+   "shot": "S14",
+   "a": 672,
+   "b": 711,
+   "t0": 0,
+   "t1": 39,
+   "line": "They raised children,"
+  },
+  {
+   "shot": "S15",
+   "a": 711,
+   "b": 762,
+   "t0": 0,
+   "t1": 51,
+   "line": "buried their dead with care,"
+  },
+  {
+   "shot": "S16",
+   "a": 762,
+   "b": 801,
+   "t0": 0,
+   "t1": 39,
+   "line": "followed the herds,"
+  },
+  {
+   "shot": "S17",
+   "a": 801,
+   "b": 897,
+   "t0": 0,
+   "t1": 96,
+   "line": "and passed everything they knew to the next generation."
+  },
+  {
+   "shot": "S18",
+   "a": 897,
+   "b": 972,
+   "t0": 0,
+   "t1": 75,
+   "line": "Some of their descendants are alive today."
+  },
+  {
+   "shot": "S19",
+   "a": 972,
+   "b": 1044,
+   "t0": 0,
+   "t1": 72,
+   "line": "What looks like the worst time to us"
+  },
+  {
+   "shot": "S20",
+   "a": 1044,
+   "b": 1095,
+   "t0": 0,
+   "t1": 51,
+   "line": "was simply home to them."
+  },
+  {
+   "shot": "S21",
+   "a": 1095,
+   "b": 1173,
+   "t0": 0,
+   "t1": 78,
+   "line": "So, was it the worst time to be human?"
+  },
+  {
+   "shot": "S22",
+   "a": 1173,
+   "b": 1215,
+   "t0": 0,
+   "t1": 42,
+   "line": "For a visitor, maybe."
+  },
+  {
+   "shot": "S23",
+   "a": 1215,
+   "b": 1302,
+   "t0": 0,
+   "t1": 87,
+   "line": "For a stranger with no knowledge, definitely."
+  },
+  {
+   "shot": "S24",
+   "a": 1302,
+   "b": 1362,
+   "t0": 0,
+   "t1": 60,
+   "line": "But I think the real answer is this."
+  },
+  {
+   "shot": "S25",
+   "a": 1362,
+   "b": 1425,
+   "t0": 0,
+   "t1": 63,
+   "line": "The worst time to be human is"
+  },
+  {
+   "shot": "S26",
+   "a": 1425,
+   "b": 1467,
+   "t0": 0,
+   "t1": 42,
+   "line": "whenever you're the first."
+  },
+  {
+   "shot": "S27",
+   "a": 1467,
+   "b": 1521,
+   "t0": 0,
+   "t1": 54,
+   "line": "The first to cross the ice."
+  },
+  {
+   "shot": "S28",
+   "a": 1521,
+   "b": 1569,
+   "t0": 0,
+   "t1": 48,
+   "line": "The first to meet the bear."
+  },
+  {
+   "shot": "S29",
+   "a": 1569,
+   "b": 1671,
+   "t0": 0,
+   "t1": 102,
+   "line": "The first to find out what the land can take from you."
+  },
+  {
+   "shot": "S30",
+   "a": 1671,
+   "b": 1728,
+   "t0": 0,
+   "t1": 57,
+   "line": "Every danger in this video was"
+  },
+  {
+   "shot": "S31",
+   "a": 1728,
+   "b": 1782,
+   "t0": 0,
+   "t1": 54,
+   "line": "a lesson that someone paid for,"
+  },
+  {
+   "shot": "S32",
+   "a": 1782,
+   "b": 1851,
+   "t0": 0,
+   "t1": 69,
+   "line": "so that someone else wouldn't have to."
+  },
+  {
+   "shot": "S33",
+   "a": 1851,
+   "b": 1950,
+   "t0": 0,
+   "t1": 99,
+   "line": "And the giants they met are only part of the story."
+  },
+  {
+   "shot": "S34",
+   "a": 1950,
+   "b": 2022,
+   "t0": 0,
+   "t1": 72,
+   "line": "If you want to see what else lived in this world,"
+  },
+  {
+   "shot": "S35",
+   "a": 2022,
+   "b": 2088,
+   "t0": 0,
+   "t1": 66,
+   "line": "there's a video on screen right now."
+  },
+  {
+   "shot": "S36",
+   "a": 2088,
+   "b": 2145,
+   "t0": 0,
+   "t1": 57,
+   "line": "Thanks for watching."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "insert",
+   "key": 28,
+   "len": 57,
+   "first": 0,
+   "line": "You'd last about a week.",
+   "note": "you'd last about a week"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 27,
+   "len": 54,
+   "first": 57,
+   "line": "You wouldn't know which plants to eat,",
+   "note": "you wouldn't know which plants to eat"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 24,
+   "len": 48,
+   "first": 111,
+   "line": "which animals to avoid,",
+   "note": "which animals to avoid"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 25,
+   "len": 51,
+   "first": 159,
+   "line": "where the safe ground was,",
+   "note": "where the safe ground was"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 37,
+   "len": 75,
+   "first": 210,
+   "line": "or how to keep a fire alive in the wind.",
+   "note": "or how to keep a fire alive in the wind"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 22,
+   "len": 45,
+   "first": 285,
+   "line": "The cold would find you.",
+   "note": "the cold would find you"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 19,
+   "len": 39,
+   "first": 330,
+   "line": "Or an infection.",
+   "note": "or an infection"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 25,
+   "len": 51,
+   "first": 369,
+   "line": "Or just one wrong step.",
+   "note": "or just one wrong step"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 28,
+   "len": 57,
+   "first": 420,
+   "line": "But here's what I want you to remember.",
+   "note": "but here's what I want you to remember"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 22,
+   "len": 45,
+   "first": 477,
+   "line": "The people who lived here",
+   "note": "the people who lived here"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 24,
+   "len": 48,
+   "first": 522,
+   "line": "didn't choose this time either.",
+   "note": "didn't choose this time either"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 22,
+   "len": 45,
+   "first": 570,
+   "line": "They were born into it.",
+   "note": "they were born into it"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "key": 28,
+   "len": 57,
+   "first": 615,
+   "line": "And they didn't just survive it.",
+   "note": "and they didn't just survive it"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 19,
+   "len": 39,
+   "first": 672,
+   "line": "They raised children,",
+   "note": "they raised children"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 25,
+   "len": 51,
+   "first": 711,
+   "line": "buried their dead with care,",
+   "note": "buried their dead with care"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 19,
+   "len": 39,
+   "first": 762,
+   "line": "followed the herds,",
+   "note": "followed the herds"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 48,
+   "len": 96,
+   "first": 801,
+   "line": "and passed everything they knew to the next generation.",
+   "note": "and passed everything they knew to the next generation"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "key": 37,
+   "len": 75,
+   "first": 897,
+   "line": "Some of their descendants are alive today.",
+   "note": "some of their descendants are alive today"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 36,
+   "len": 72,
+   "first": 972,
+   "line": "What looks like the worst time to us",
+   "note": "what looks like the worst time to us"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 25,
+   "len": 51,
+   "first": 1044,
+   "line": "was simply home to them.",
+   "note": "was simply home to them"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "key": 39,
+   "len": 78,
+   "first": 1095,
+   "line": "So, was it the worst time to be human?",
+   "note": "so, was it the worst time to be human"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 21,
+   "len": 42,
+   "first": 1173,
+   "line": "For a visitor, maybe.",
+   "note": "for a visitor, maybe"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 43,
+   "len": 87,
+   "first": 1215,
+   "line": "For a stranger with no knowledge, definitely.",
+   "note": "for a stranger with no knowledge, definitely"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "key": 30,
+   "len": 60,
+   "first": 1302,
+   "line": "But I think the real answer is this.",
+   "note": "but I think the real answer is this"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 31,
+   "len": 63,
+   "first": 1362,
+   "line": "The worst time to be human is",
+   "note": "the worst time to be human is"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "key": 21,
+   "len": 42,
+   "first": 1425,
+   "line": "whenever you're the first.",
+   "note": "whenever you're the first"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "key": 27,
+   "len": 54,
+   "first": 1467,
+   "line": "The first to cross the ice.",
+   "note": "the first to cross the ice"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 24,
+   "len": 48,
+   "first": 1521,
+   "line": "The first to meet the bear.",
+   "note": "the first to meet the bear"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 51,
+   "len": 102,
+   "first": 1569,
+   "line": "The first to find out what the land can take from you.",
+   "note": "the first to find out what the land can take from you"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 28,
+   "len": 57,
+   "first": 1671,
+   "line": "Every danger in this video was",
+   "note": "every danger in this video"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "key": 27,
+   "len": 54,
+   "first": 1728,
+   "line": "a lesson that someone paid for,",
+   "note": "was a lesson that someone paid for"
+  },
+  {
+   "id": "S32",
+   "size": "wide",
+   "key": 34,
+   "len": 69,
+   "first": 1782,
+   "line": "so that someone else wouldn't have to.",
+   "note": "so that someone else wouldn't have to"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 49,
+   "len": 99,
+   "first": 1851,
+   "line": "And the giants they met are only part of the story.",
+   "note": "and the giants they met are only part of the story"
+  },
+  {
+   "id": "S34",
+   "size": "wide",
+   "key": 36,
+   "len": 72,
+   "first": 1950,
+   "line": "If you want to see what else lived in this world,",
+   "note": "what else lived in this world"
+  },
+  {
+   "id": "S35",
+   "size": "insert",
+   "key": 33,
+   "len": 66,
+   "first": 2022,
+   "line": "there's a video on screen right now.",
+   "note": "there's a video on screen right now"
+  },
+  {
+   "id": "S36",
+   "size": "wide",
+   "key": 28,
+   "len": 57,
+   "first": 2088,
+   "line": "Thanks for watching.",
+   "note": "thanks for watching"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "iceage-p20/voice.wav",
+  "sfx": "iceage-p20/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.1897,
+  "music": "iceage-p20/music.wav",
+  "musicVol": 0.1941
+ }
+}

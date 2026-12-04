@@ -13,5 +13,505 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 1.0
+ "tail": 1.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "insert",
+   "set": "iceage",
+   "note": "you'd last about a week"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "set": "iceage",
+   "note": "you wouldn't know which plants to eat"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "set": "iceage",
+   "note": "which animals to avoid"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "set": "iceage",
+   "note": "where the safe ground was"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "set": "iceage",
+   "note": "or how to keep a fire alive in the wind"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "iceage",
+   "note": "the cold would find you"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "iceage",
+   "note": "or an infection"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "set": "iceage",
+   "note": "or just one wrong step"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "set": "iceage",
+   "note": "but here's what I want you to remember"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "iceage",
+   "note": "the people who lived here"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "iceage",
+   "note": "didn't choose this time either"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "set": "iceage",
+   "note": "they were born into it"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "set": "iceage",
+   "note": "and they didn't just survive it"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "iceage",
+   "note": "they raised children"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "set": "iceage",
+   "note": "buried their dead with care"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "iceage",
+   "note": "followed the herds"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "iceage",
+   "note": "and passed everything they knew to the next generation"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "set": "iceage",
+   "note": "some of their descendants are alive today"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "iceage",
+   "note": "what looks like the worst time to us"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "iceage",
+   "note": "was simply home to them"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "set": "iceage",
+   "note": "so, was it the worst time to be human"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "set": "iceage",
+   "note": "for a visitor, maybe"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "set": "iceage",
+   "note": "for a stranger with no knowledge, definitely"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "set": "iceage",
+   "note": "but I think the real answer is this"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "set": "iceage",
+   "note": "the worst time to be human is"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "set": "iceage",
+   "note": "whenever you're the first"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "set": "iceage",
+   "note": "the first to cross the ice"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "set": "iceage",
+   "note": "the first to meet the bear"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "set": "iceage",
+   "note": "the first to find out what the land can take from you"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "set": "iceage",
+   "note": "every danger in this video"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "set": "iceage",
+   "note": "was a lesson that someone paid for"
+  },
+  {
+   "id": "S32",
+   "size": "wide",
+   "set": "iceage",
+   "note": "so that someone else wouldn't have to"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "set": "iceage",
+   "note": "and the giants they met are only part of the story"
+  },
+  {
+   "id": "S34",
+   "size": "wide",
+   "set": "iceage",
+   "note": "what else lived in this world"
+  },
+  {
+   "id": "S35",
+   "size": "insert",
+   "set": "iceage",
+   "note": "there's a video on screen right now"
+  },
+  {
+   "id": "S36",
+   "size": "wide",
+   "set": "iceage",
+   "note": "thanks for watching"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.3"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.9"
+  },
+  {
+   "shot": "S3",
+   "at": "s:3.7"
+  },
+  {
+   "shot": "S4",
+   "at": "s:5.3"
+  },
+  {
+   "shot": "S5",
+   "at": "s:7.0"
+  },
+  {
+   "shot": "S6",
+   "at": "s:9.5"
+  },
+  {
+   "shot": "S7",
+   "at": "s:11.0"
+  },
+  {
+   "shot": "S8",
+   "at": "s:12.3"
+  },
+  {
+   "shot": "S9",
+   "at": "s:14.0"
+  },
+  {
+   "shot": "S10",
+   "at": "s:15.9"
+  },
+  {
+   "shot": "S11",
+   "at": "s:17.4"
+  },
+  {
+   "shot": "S12",
+   "at": "s:19.0"
+  },
+  {
+   "shot": "S13",
+   "at": "s:20.5"
+  },
+  {
+   "shot": "S14",
+   "at": "s:22.4"
+  },
+  {
+   "shot": "S15",
+   "at": "s:23.7"
+  },
+  {
+   "shot": "S16",
+   "at": "s:25.4"
+  },
+  {
+   "shot": "S17",
+   "at": "s:26.7"
+  },
+  {
+   "shot": "S18",
+   "at": "s:29.9"
+  },
+  {
+   "shot": "S19",
+   "at": "s:32.4"
+  },
+  {
+   "shot": "S20",
+   "at": "s:34.8"
+  },
+  {
+   "shot": "S21",
+   "at": "s:36.5"
+  },
+  {
+   "shot": "S22",
+   "at": "s:39.1"
+  },
+  {
+   "shot": "S23",
+   "at": "s:40.5"
+  },
+  {
+   "shot": "S24",
+   "at": "s:43.4"
+  },
+  {
+   "shot": "S25",
+   "at": "s:45.4"
+  },
+  {
+   "shot": "S26",
+   "at": "s:47.5"
+  },
+  {
+   "shot": "S27",
+   "at": "s:48.9"
+  },
+  {
+   "shot": "S28",
+   "at": "s:50.7"
+  },
+  {
+   "shot": "S29",
+   "at": "s:52.3"
+  },
+  {
+   "shot": "S30",
+   "at": "s:55.7"
+  },
+  {
+   "shot": "S31",
+   "at": "s:57.6"
+  },
+  {
+   "shot": "S32",
+   "at": "s:59.4"
+  },
+  {
+   "shot": "S33",
+   "at": "s:61.7"
+  },
+  {
+   "shot": "S34",
+   "at": "s:65.0"
+  },
+  {
+   "shot": "S35",
+   "at": "s:67.4"
+  },
+  {
+   "shot": "S36",
+   "at": "s:69.6"
+  }
+ ],
+ "sound": {
+  "clips": {
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "dread_drone": [
+    "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+    2.5
+   ],
+   "fall_whoosh": [
+    "a small object falling fast through the air, short soft whoosh",
+    0.6
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "crack": [
+    "glass cracking sharply, the crack spreading across a pane",
+    1.1
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.02,
+    "onset",
+    "S36"
+   ],
+   [
+    "s:9.4",
+    "drone_hit",
+    0.012
+   ],
+   [
+    "s:12.15",
+    "buzzer",
+    0.01
+   ],
+   [
+    "s:13.75",
+    "land",
+    0.012
+   ],
+   [
+    "s:15.85",
+    "pop",
+    0.012
+   ],
+   [
+    "s:32.3",
+    "point_chime",
+    0.012
+   ],
+   [
+    "s:36.3",
+    "ding",
+    0.012
+   ],
+   [
+    "s:36.5",
+    "pop",
+    0.012
+   ],
+   [
+    "s:43.2",
+    "buzzer",
+    0.01
+   ],
+   [
+    "s:45.25",
+    "ding",
+    0.012
+   ],
+   [
+    "s:51.95",
+    "dread_drone",
+    0.014
+   ],
+   [
+    "s:55.5",
+    "point_chime",
+    0.012
+   ],
+   [
+    "s:67.3",
+    "select_draw",
+    0.01
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -15,
+   "music_lu": -15
+  },
+  "music": {
+   "clip": "music"
+  }
+ }
 }

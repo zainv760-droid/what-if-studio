@@ -1,7 +1,7 @@
-# MUSE: iceage video, footage (abhi tayyar parts: iceage-p01 se iceage-p15 tak; p14 aur p15 mein footage slot nahi)
+# MUSE: iceage video, footage (abhi tayyar parts: iceage-p01 se iceage-p20 tak; p11, p14, p15, p18, p19, p20 mein footage slot nahi)
 
 Tum (Muse) PC par ho: internet aur files tumhare paas hain. Neeche ke 9 files download karo.
-Baqi parts abhi bane NAHI, is liye poori video join mat karo.
+Saare 20 parts (p01-p20) ab bane hue hain. Footage ke baad render + join ke liye inbox/iceage-RENDER.md dekho.
 
 Rules: sirf free sources (Pexels, Pixabay, Wikimedia Commons, NASA, Unsplash). 1920x1080 ya bari, landscape, bina watermark.
 Video clip kam se kam 4 second, h264 mp4, audio ki zaroorat nahi. Photos jpg/png (png ho to naam wahi, extension .png).
