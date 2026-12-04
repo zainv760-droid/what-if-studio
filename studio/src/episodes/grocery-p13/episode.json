@@ -1,0 +1,17 @@
+{
+ "id": "GroceryP13",
+ "slug": "grocery-p13",
+ "part": 13,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 13",
+   "text": "You eat the candy. It is sour. It is perfect. You lie down on the floor and cry. The store is empty. You did it. Ten: the answer. Day thirty. You wake up in a store with no food. Not one grain of rice. Not one bag of chips. The shelves are bare. The fridge hums with nothing inside. Mr. Dunkley hands you a certificate. Fairmart's Most Dedicated Customer.\" You hug him. You almost break him. He survives. Barely. You can't fit in your car, so you walk. It takes two hours. You walk past the school. Past the park. Past the courtyard where it all began. Each step feels like carrying a refrigerator. You stop at Emma's house. You hold flowers in one hand. A crowd follows you from a distance, filming. You knock. Once. Twice. Three times. The door opens. Emma looks at you. Her jaw drops. Oh my gosh,\" she says. What happened to you?\" You smile. A proud, exhausted smile."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

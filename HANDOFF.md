@@ -171,6 +171,34 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 - ENV NOTES (this sandbox): /tmp is a 512 MB tmpfs — set TMPDIR=/home/hatch/tmp-remotion before stills/render or the webpack bundle fills it (ENOSPC). The Muse Browser at /opt/meta-chromium/chrome refuses headless launch ("Hatch WebGL domain policy") — use Remotion's own browser instead: `npx remotion browser ensure`, NO REMOTION_BROWSER. Git credential cache dies on runtime restart — re-approve before push. Git identity: Claude <noreply@anthropic.com>.
 
 
+## NEW VIDEO: "grocery" (full video, 14:57 of owner voice, 15 parts)
+- Voice: inbox/grocery.mp3, script: inbox/grocery.txt (owner voice, arrived 2026-12-05; the crush-p01 demo above was the 1-minute TTS test of this topic — the full video uses this owner take). Split with split_long.py into 15 parts of ~1 min (grocery-p01 .. p15); voice.py offline run for all parts (words.json + voice.wav exist, NEVER `--force`).
+- Cast: Pip = pipHood, Emma = crush, Mr. Dunkley = suit, Dylan = mo, doctor = mom (glasses as a local prop), kid = sis. Emma wears a yellow jacket on day five and in the viral crowd (p05/p10): draw the jacket as a local overlay on the crush look. Pip's weight gain: draw a belly ellipse over the torso, bigger each part; keep his head the same size.
+- Facts in the script (for the parts that carry them): ~30,000 products (crush section above has the FMI 33,248 figure), stomach stretches to ~4 L, 1 lb fat ≈ 3,500 calories, sodium limit 2,300 mg/day, 76 hot dogs in 10 minutes (2021).
+- Title (p01): WHAT IF YOUR CRUSH SAID / EAT A WHOLE STORE? (accent WHOLE). No final render in the sandbox; mastered = `pc`.
+
+| part | length | beat | shots | sound | mastered | who |
+|---|---|---|---|---|---|---|
+| grocery-p01 | 57.9 s | proposal, rejection, the challenge, day-five reward begins | done (26) | done | pc | claude-sis |
+| grocery-p02 | 59.0 s | rewards, deal, rules, One: the shopping list, money | todo | todo | pc | claude-sis |
+| grocery-p03 | 61.1 s | guitar, Mr. Dunkley, scale 160, first apple, Two: healthy start | todo | todo | pc | claude-sis |
+| grocery-p04 | 57.2 s | spinach, scale 163, camera wink, Three: dairy wall, stomach fact | todo | todo | pc | claude-sis |
+| grocery-p05 | 59.4 s | scale 168, Four: day five, Emma's hour, the gut comment | todo | todo | pc | claude-sis |
+| grocery-p06 | 58.4 s | hour ends, 171 lb, Five: frozen aisle, chips salt | todo | todo | pc | claude-sis |
+| grocery-p07 | 61.0 s | water, fat math, 183 lb, Six: day-ten kiss | todo | todo | pc | claude-sis |
+| grocery-p08 | 59.0 s | knees buckle, button cracks camera, 194 lb, Seven: pantry grind | todo | todo | pc | claude-sis |
+| grocery-p09 | 59.3 s | chair breaks, door stuck, doctor, sodium fact | todo | todo | pc | claude-sis |
+| grocery-p10 | 60.1 s | Eight: Dylan's video, crowd, reporter, Emma typing | todo | todo | pc | claude-sis |
+| grocery-p11 | 57.7 s | why, hot-dog fact, scale says Error, Nine: baby food | todo | todo | pc | claude-sis |
+| grocery-p12 | 54.8 s | pet aisle, dog biscuits, the last lemon candy | todo | todo | pc | claude-sis |
+| grocery-p13 | 56.6 s | store empty, Ten: certificate, walk to Emma's door | todo | todo | pc | claude-sis |
+| grocery-p14 | 53.8 s | the second proposal, No, the door closes | todo | todo | pc | claude-sis |
+| grocery-p15 | 52.2 s | the price lesson, friends, CTA, Big Bite Foods | todo | todo | pc | claude-sis |
+
+- Next action: grocery-p02 (shot list + cues, plan.py, shots.tsx + index.tsx + register, stills + board LOOK at it, sound library clips only, mixcheck 0 flags), then HANDOFF + commit + push.
+- 2026-12-05 [claude-sis] grocery: owner voice + script split into 15 parts, voice.py offline done for all. Next: p01 shots.
+- 2026-12-05 [claude-sis] grocery-p01: 26 shots + storyboard checked (fixed classroom seating, pigeon flight, grocery aisle visibility) + sound done (12 library clips, 0 generated; mixcheck 0 flags). mastered pc. Next: p02.
+
 ## NEW VIDEO: "survivron" (next video, slug TBD; owner sends voice + script next)
 - **Hero is LOCKED by the owner:** the kid in the yellow raincoat with the crow on his left shoulder.
   Everything (look, hex colours, expressions, crow, supporting cast, world palettes) is in `references/survivron-cast.md`,

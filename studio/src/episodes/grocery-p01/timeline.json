@@ -1,0 +1,461 @@
+{
+ "slug": "grocery-p01",
+ "title": "WHAT IF YOUR CRUSH SAID EAT A WHOLE STORE?",
+ "fps": 30,
+ "total": 1736,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 58,
+   "t0": 0,
+   "t1": 58,
+   "line": "Hands shaking, you hold out the"
+  },
+  {
+   "shot": "S2",
+   "a": 58,
+   "b": 99,
+   "t0": 0,
+   "t1": 41,
+   "line": "flowers. Emma."
+  },
+  {
+   "shot": "S3",
+   "a": 99,
+   "b": 171,
+   "t0": 0,
+   "t1": 72,
+   "line": "Will you marry me?\" The courtyard goes"
+  },
+  {
+   "shot": "S4",
+   "a": 171,
+   "b": 194,
+   "t0": 0,
+   "t1": 23,
+   "line": "silent."
+  },
+  {
+   "shot": "S5",
+   "a": 194,
+   "b": 256,
+   "t0": 0,
+   "t1": 62,
+   "line": "Two years. Two years of"
+  },
+  {
+   "shot": "S6",
+   "a": 256,
+   "b": 364,
+   "t0": 0,
+   "t1": 108,
+   "line": "staring at the back of her head in class. Two years of"
+  },
+  {
+   "shot": "S7",
+   "a": 364,
+   "b": 440,
+   "t0": 0,
+   "t1": 76,
+   "line": "practicing one sentence. Then she"
+  },
+  {
+   "shot": "S8",
+   "a": 440,
+   "b": 528,
+   "t0": 0,
+   "t1": 88,
+   "line": "laughs. Not a nice laugh. A laugh so"
+  },
+  {
+   "shot": "S9",
+   "a": 528,
+   "b": 580,
+   "t0": 0,
+   "t1": 52,
+   "line": "loud the pigeons leave."
+  },
+  {
+   "shot": "S10",
+   "a": 580,
+   "b": 651,
+   "t0": 0,
+   "t1": 71,
+   "line": "Marry you? Have you ever looked in a"
+  },
+  {
+   "shot": "S11",
+   "a": 651,
+   "b": 690,
+   "t0": 0,
+   "t1": 39,
+   "line": "mirror? No."
+  },
+  {
+   "shot": "S12",
+   "a": 690,
+   "b": 751,
+   "t0": 0,
+   "t1": 61,
+   "line": "Absolutely not.\" Your heart"
+  },
+  {
+   "shot": "S13",
+   "a": 751,
+   "b": 809,
+   "t0": 0,
+   "t1": 58,
+   "line": "cracks right down the middle. You"
+  },
+  {
+   "shot": "S14",
+   "a": 809,
+   "b": 909,
+   "t0": 0,
+   "t1": 100,
+   "line": "stand up. You start walking away. Then she says,"
+  },
+  {
+   "shot": "S15",
+   "a": 909,
+   "b": 940,
+   "t0": 0,
+   "t1": 31,
+   "line": "Wait.\" You"
+  },
+  {
+   "shot": "S16",
+   "a": 940,
+   "b": 967,
+   "t0": 0,
+   "t1": 27,
+   "line": "turn around."
+  },
+  {
+   "shot": "S17",
+   "a": 967,
+   "b": 1094,
+   "t0": 0,
+   "t1": 127,
+   "line": "Hope is a terrible thing. She smiles. It's the smile a"
+  },
+  {
+   "shot": "S18",
+   "a": 1094,
+   "b": 1205,
+   "t0": 0,
+   "t1": 111,
+   "line": "cat gives a mouse. There is one way,\" she says."
+  },
+  {
+   "shot": "S19",
+   "a": 1205,
+   "b": 1271,
+   "t0": 0,
+   "t1": 66,
+   "line": "Eat an entire grocery store."
+  },
+  {
+   "shot": "S20",
+   "a": 1271,
+   "b": 1319,
+   "t0": 0,
+   "t1": 48,
+   "line": "Every aisle. Every"
+  },
+  {
+   "shot": "S21",
+   "a": 1319,
+   "b": 1377,
+   "t0": 0,
+   "t1": 58,
+   "line": "shelf. Every last item."
+  },
+  {
+   "shot": "S22",
+   "a": 1377,
+   "b": 1415,
+   "t0": 0,
+   "t1": 38,
+   "line": "Thirty days."
+  },
+  {
+   "shot": "S23",
+   "a": 1415,
+   "b": 1499,
+   "t0": 0,
+   "t1": 84,
+   "line": "Finish it, and I'll marry you.\" You wait for the"
+  },
+  {
+   "shot": "S24",
+   "a": 1499,
+   "b": 1578,
+   "t0": 0,
+   "t1": 79,
+   "line": "punchline. There isn't one. And because I'm"
+  },
+  {
+   "shot": "S25",
+   "a": 1578,
+   "b": 1673,
+   "t0": 0,
+   "t1": 95,
+   "line": "generous,\" she says, there are rewards. On day"
+  },
+  {
+   "shot": "S26",
+   "a": 1673,
+   "b": 1736,
+   "t0": 0,
+   "t1": 63,
+   "line": "five, I'll spend one full hour with you."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 24,
+   "len": 58,
+   "first": 0,
+   "line": "Hands shaking, you hold out the",
+   "note": "Courtyard wide: Pip holds out shaking flowers to Emma, pigeons on the pavement"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 20,
+   "len": 41,
+   "first": 58,
+   "line": "flowers. Emma.",
+   "note": "Insert: the bouquet trembles in Pip hands"
+  },
+  {
+   "id": "S3",
+   "size": "medium",
+   "key": 24,
+   "len": 72,
+   "first": 99,
+   "line": "Will you marry me?\" The courtyard goes",
+   "note": "Pip holds the flowers out and asks Emma to marry him"
+  },
+  {
+   "id": "S4",
+   "size": "close-up",
+   "key": 18,
+   "len": 23,
+   "first": 171,
+   "line": "silent.",
+   "note": "Emma silent, the courtyard holding its breath"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 30,
+   "len": 62,
+   "first": 194,
+   "line": "Two years. Two years of",
+   "note": "Two years: Pip watches Emma across the courtyard"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "key": 42,
+   "len": 108,
+   "first": 256,
+   "line": "staring at the back of her head in class. Two years of",
+   "note": "Classroom: Pip stares at the back of Emma head"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 36,
+   "len": 76,
+   "first": 364,
+   "line": "practicing one sentence. Then she",
+   "note": "Insert: Pip practices the one sentence over his notebook"
+  },
+  {
+   "id": "S8",
+   "size": "medium",
+   "key": 36,
+   "len": 88,
+   "first": 440,
+   "line": "laughs. Not a nice laugh. A laugh so",
+   "note": "Emma bursts out laughing at the proposal"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "key": 24,
+   "len": 52,
+   "first": 528,
+   "line": "loud the pigeons leave.",
+   "note": "The laugh is so loud the pigeons leave"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "key": 24,
+   "len": 71,
+   "first": 580,
+   "line": "Marry you? Have you ever looked in a",
+   "note": "Emma smug: Marry you?"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 20,
+   "len": 39,
+   "first": 651,
+   "line": "mirror? No.",
+   "note": "Insert: a mirror shows Pip worried face"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "key": 24,
+   "len": 61,
+   "first": 690,
+   "line": "Absolutely not.\" Your heart",
+   "note": "Emma flat and final: absolutely not"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "key": 30,
+   "len": 58,
+   "first": 751,
+   "line": "cracks right down the middle. You",
+   "note": "Insert: a heart cracks down the middle"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 36,
+   "len": 100,
+   "first": 809,
+   "line": "stand up. You start walking away. Then she says,",
+   "note": "Pip stands and walks away from Emma"
+  },
+  {
+   "id": "S15",
+   "size": "close-up",
+   "key": 18,
+   "len": 31,
+   "first": 909,
+   "line": "Wait.\" You",
+   "note": "Emma raises a hand: Wait"
+  },
+  {
+   "id": "S16",
+   "size": "medium",
+   "key": 24,
+   "len": 27,
+   "first": 940,
+   "line": "turn around.",
+   "note": "Pip turns back toward Emma"
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "key": 24,
+   "len": 127,
+   "first": 967,
+   "line": "Hope is a terrible thing. She smiles. It's the smile a",
+   "note": "Pip hopeful, hope written on his face"
+  },
+  {
+   "id": "S18",
+   "size": "medium",
+   "key": 30,
+   "len": 111,
+   "first": 1094,
+   "line": "cat gives a mouse. There is one way,\" she says.",
+   "note": "Emma cat-smiles; Pip is the mouse"
+  },
+  {
+   "id": "S19",
+   "size": "medium",
+   "key": 30,
+   "len": 66,
+   "first": 1205,
+   "line": "Eat an entire grocery store.",
+   "note": "Emma points out the challenge: eat a grocery store"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 24,
+   "len": 48,
+   "first": 1271,
+   "line": "Every aisle. Every",
+   "note": "Inside Fairmart: Pip small between the aisles"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "key": 24,
+   "len": 58,
+   "first": 1319,
+   "line": "shelf. Every last item.",
+   "note": "Insert: shelf after shelf of products"
+  },
+  {
+   "id": "S22",
+   "size": "schematic",
+   "key": 24,
+   "len": 38,
+   "first": 1377,
+   "line": "Thirty days.",
+   "note": "Schematic: thirty days on a calendar"
+  },
+  {
+   "id": "S23",
+   "size": "medium",
+   "key": 36,
+   "len": 84,
+   "first": 1415,
+   "line": "Finish it, and I'll marry you.\" You wait for the",
+   "note": "Emma: finish it and I will marry you"
+  },
+  {
+   "id": "S24",
+   "size": "close-up",
+   "key": 30,
+   "len": 79,
+   "first": 1499,
+   "line": "punchline. There isn't one. And because I'm",
+   "note": "Pip waits for a punchline that never comes"
+  },
+  {
+   "id": "S25",
+   "size": "medium",
+   "key": 48,
+   "len": 95,
+   "first": 1578,
+   "line": "generous,\" she says, there are rewards. On day",
+   "note": "Emma generous: the rewards begin"
+  },
+  {
+   "id": "S26",
+   "size": "close-up",
+   "key": 36,
+   "len": 63,
+   "first": 1673,
+   "line": "five, I'll spend one full hour with you.",
+   "note": "Reward card: day five, one full hour"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "grocery-p01/voice.wav",
+  "sfx": "grocery-p01/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.2871,
+  "music": "grocery-p01/music.wav",
+  "musicVol": 0.1225
+ }
+}

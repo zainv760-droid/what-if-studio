@@ -1,0 +1,17 @@
+{
+ "id": "GroceryP15",
+ "slug": "grocery-p15",
+ "part": 15,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 15",
+   "text": "A person who sets a price on loving you will always raise it. Thirty days. Thirty thousand items. And the price still wasn't enough. You didn't lose a bet. You lost thirty days, your health, and your guitar. You found out something important though. You found out who your friends are. Dylan is already walking up the street with a wheelchair. Mr. Dunkley is sending a gift basket. Strangers are leaving kind comments online. You stare at the sky. And you start to laugh. Because it's finally over. So tell me in the comments. Would you have taken Emma's challenge? Or would you have walked away on day one? Tell me why. And subscribe, so you find out what happens next. Because the store is empty. The internet knows your face. And now there's a new message on your phone. It's from a company called Big Bite Foods.\" Their subject line says: We saw the video. How would you like to eat our entire warehouse?\" So what would you say?"
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 1.0
+}

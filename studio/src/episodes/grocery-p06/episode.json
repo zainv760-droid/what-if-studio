@@ -1,0 +1,17 @@
+{
+ "id": "GroceryP06",
+ "slug": "grocery-p06",
+ "part": 6,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 6",
+   "text": "She smiles. Sure it is.\" The hour ends. She leaves. At the door, she turns. Don't stop. I'm counting on you.\" You smile like an idiot. Twenty- five days left. One hundred seventy- one pounds. Five: the frozen aisle. Days six and seven. Nuggets. Pizza. Waffles. Fish sticks. Ice cream in every flavor ever invented. And some flavors that should never have been invented. Pickle ice cream. You regret it instantly. You eat a full tub of cookie dough ice cream in one sitting. Your brain freezes. Your vision goes white. You fall off the stool. You lie there whispering, My wedding. My wedding.\" Mr. Dunkley kneels down beside you. Son, do you want me to call someone?\" Call Emma,\" you whisper. Tell her I'm still alive.\" He does not call Emma. He brings you a blanket. A very kind man. Day eight. The chips aisle. Salt. So much salt. Your lips burn."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

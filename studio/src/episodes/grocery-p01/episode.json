@@ -1,0 +1,418 @@
+{
+ "id": "GroceryP01",
+ "slug": "grocery-p01",
+ "part": 1,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 1",
+   "text": "Hands shaking, you hold out the flowers. Emma. Will you marry me?\" The courtyard goes silent. Two years. Two years of staring at the back of her head in class. Two years of practicing one sentence. Then she laughs. Not a nice laugh. A laugh so loud the pigeons leave. Marry you? Have you ever looked in a mirror? No. Absolutely not.\" Your heart cracks right down the middle. You stand up. You start walking away. Then she says, Wait.\" You turn around. Hope is a terrible thing. She smiles. It's the smile a cat gives a mouse. There is one way,\" she says. Eat an entire grocery store. Every aisle. Every shelf. Every last item. Thirty days. Finish it, and I'll marry you.\" You wait for the punchline. There isn't one. And because I'm generous,\" she says, there are rewards. On day five, I'll spend one full hour with you."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [
+  "WHAT IF YOUR CRUSH SAID",
+  "EAT A WHOLE STORE?"
+ ],
+ "tail": 0.0,
+ "accent": "WHOLE",
+ "cast": [
+  "pipHood",
+  "crush"
+ ],
+ "science": [],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 24,
+   "note": "Courtyard wide: Pip holds out shaking flowers to Emma, pigeons on the pavement"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 20,
+   "note": "Insert: the bouquet trembles in Pip hands"
+  },
+  {
+   "id": "S3",
+   "size": "medium",
+   "key": 24,
+   "note": "Pip holds the flowers out and asks Emma to marry him"
+  },
+  {
+   "id": "S4",
+   "size": "close-up",
+   "key": 18,
+   "note": "Emma silent, the courtyard holding its breath"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 30,
+   "note": "Two years: Pip watches Emma across the courtyard"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "key": 42,
+   "note": "Classroom: Pip stares at the back of Emma head"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 36,
+   "note": "Insert: Pip practices the one sentence over his notebook"
+  },
+  {
+   "id": "S8",
+   "size": "medium",
+   "key": 36,
+   "note": "Emma bursts out laughing at the proposal"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "key": 24,
+   "note": "The laugh is so loud the pigeons leave"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "key": 24,
+   "note": "Emma smug: Marry you?"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 20,
+   "note": "Insert: a mirror shows Pip worried face"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "key": 24,
+   "note": "Emma flat and final: absolutely not"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: a heart cracks down the middle"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 36,
+   "note": "Pip stands and walks away from Emma"
+  },
+  {
+   "id": "S15",
+   "size": "close-up",
+   "key": 18,
+   "note": "Emma raises a hand: Wait"
+  },
+  {
+   "id": "S16",
+   "size": "medium",
+   "key": 24,
+   "note": "Pip turns back toward Emma"
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "key": 24,
+   "note": "Pip hopeful, hope written on his face"
+  },
+  {
+   "id": "S18",
+   "size": "medium",
+   "key": 30,
+   "note": "Emma cat-smiles; Pip is the mouse"
+  },
+  {
+   "id": "S19",
+   "size": "medium",
+   "key": 30,
+   "note": "Emma points out the challenge: eat a grocery store"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 24,
+   "note": "Inside Fairmart: Pip small between the aisles"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "key": 24,
+   "note": "Insert: shelf after shelf of products"
+  },
+  {
+   "id": "S22",
+   "size": "schematic",
+   "key": 24,
+   "note": "Schematic: thirty days on a calendar"
+  },
+  {
+   "id": "S23",
+   "size": "medium",
+   "key": 36,
+   "note": "Emma: finish it and I will marry you"
+  },
+  {
+   "id": "S24",
+   "size": "close-up",
+   "key": 30,
+   "note": "Pip waits for a punchline that never comes"
+  },
+  {
+   "id": "S25",
+   "size": "medium",
+   "key": 48,
+   "note": "Emma generous: the rewards begin"
+  },
+  {
+   "id": "S26",
+   "size": "close-up",
+   "key": 36,
+   "note": "Reward card: day five, one full hour"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "Hands"
+  },
+  {
+   "shot": "S2",
+   "at": "flowers"
+  },
+  {
+   "shot": "S3",
+   "at": "Will"
+  },
+  {
+   "shot": "S4",
+   "at": "silent"
+  },
+  {
+   "shot": "S5",
+   "at": "Two"
+  },
+  {
+   "shot": "S6",
+   "at": "staring"
+  },
+  {
+   "shot": "S7",
+   "at": "practicing"
+  },
+  {
+   "shot": "S8",
+   "at": "laughs"
+  },
+  {
+   "shot": "S9",
+   "at": "loud"
+  },
+  {
+   "shot": "S10",
+   "at": "Marry"
+  },
+  {
+   "shot": "S11",
+   "at": "mirror"
+  },
+  {
+   "shot": "S12",
+   "at": "Absolutely"
+  },
+  {
+   "shot": "S13",
+   "at": "cracks"
+  },
+  {
+   "shot": "S14",
+   "at": "stand"
+  },
+  {
+   "shot": "S15",
+   "at": "Wait"
+  },
+  {
+   "shot": "S16",
+   "at": "turn"
+  },
+  {
+   "shot": "S17",
+   "at": "Hope"
+  },
+  {
+   "shot": "S18",
+   "at": "cat"
+  },
+  {
+   "shot": "S19",
+   "at": "Eat"
+  },
+  {
+   "shot": "S20",
+   "at": "Every"
+  },
+  {
+   "shot": "S21",
+   "at": "shelf"
+  },
+  {
+   "shot": "S22",
+   "at": "Thirty"
+  },
+  {
+   "shot": "S23",
+   "at": "Finish"
+  },
+  {
+   "shot": "S24",
+   "at": "punchline"
+  },
+  {
+   "shot": "S25",
+   "at": "generous"
+  },
+  {
+   "shot": "S26",
+   "at": "five"
+  }
+ ],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "laugh": [
+    "a small classroom of kids bursting out laughing",
+    1.6
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "crack": [
+    "glass cracking sharply, the crack spreading across a pane",
+    1.1
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "copy_click": [
+    "a crisp satisfying computer copy click with a tiny soft digital chime, short",
+    0.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.04,
+    "onset",
+    "S5"
+   ],
+   [
+    "S2+8",
+    "gulp",
+    0.1
+   ],
+   [
+    "S8+6",
+    "laugh",
+    0.12
+   ],
+   [
+    "S11+8",
+    "pop",
+    0.06
+   ],
+   [
+    "S13+10",
+    "crack",
+    0.14
+   ],
+   [
+    "S14+8",
+    "step",
+    0.08
+   ],
+   [
+    "S14+28",
+    "step",
+    0.08
+   ],
+   [
+    "S15+2",
+    "copy_click",
+    0.08
+   ],
+   [
+    "S19",
+    "drone_hit",
+    0.07,
+    "peak"
+   ],
+   [
+    "S22+6",
+    "counter_tick",
+    0.06,
+    "onset",
+    "S23"
+   ],
+   [
+    "S25+12",
+    "point_chime",
+    0.04
+   ],
+   [
+    "S26+10",
+    "sparkle",
+    0.05
+   ]
+  ],
+  "music": {
+   "clip": "music",
+   "from": "S19"
+  },
+  "levels": {
+   "sfx_lu": -11,
+   "music_lu": -14
+  }
+ }
+}

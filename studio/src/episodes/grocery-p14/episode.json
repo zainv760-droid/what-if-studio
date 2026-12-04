@@ -1,0 +1,17 @@
+{
+ "id": "GroceryP14",
+ "slug": "grocery-p14",
+ "part": 14,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 14",
+   "text": "I finished. Every item. Every aisle. Just like you said.\" You hold out the flowers. So... will you marry me?\" She stares at you. Long. Silent. Then she takes a step back. No,\" she says. The word hits harder than any stomachache. What?\" you whisper. Emma, you said...\" I said it was a challenge,\" she says. I never said I'd actually do it.\" But the rewards... the hour... the kiss...\" Those were for fun,\" she says. You didn't actually think I'd marry someone who looks like...\" She waves a hand at you. She doesn't finish the sentence. She doesn't have to. Behind you, the crowd goes quiet. Somebody's phone drops. Emma shrugs. Sorry. But you're just not my type anymore.\" She closes the door. Click. And you stand on her porch. A hundred pounds heavier. Holding flowers that suddenly feel very, very small. Here's the thing. It was never really about the groceries."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

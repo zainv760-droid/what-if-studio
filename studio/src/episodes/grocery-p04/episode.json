@@ -1,0 +1,17 @@
+{
+ "id": "GroceryP04",
+ "slug": "grocery-p04",
+ "part": 4,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 4",
+   "text": "Day two, you eat every bag of spinach in the store. You don't want to talk about it. You step on the scale. One hundred sixty- three pounds. Three pounds in two days. You laugh. This is easy. You even wink at the security camera. The security camera does not wink back. Three: the dairy wall. Days three and four. Milk. Yogurt. Butter. Cheese. So much cheese. Wheels of cheese. Bricks of cheese. A cheese shaped like a little pig. Then the bakery. Bagels. Donuts. A cake with your name on it. Well, not really. But you ate it like it did. Here's something strange. An empty stomach is about the size of your fist. But it can stretch. Some estimates say it can hold several liters when pushed. That's real. Your stomach is basically a balloon with feelings. And right now, those feelings are angry. You lie on the floor of aisle six. A kid points at you. Mommy, is he dead?\""
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

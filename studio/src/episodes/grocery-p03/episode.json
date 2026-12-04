@@ -1,0 +1,17 @@
+{
+ "id": "GroceryP03",
+ "slug": "grocery-p03",
+ "part": 3,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 3",
+   "text": "You sell your guitar, which you never learned to play anyway. You walk up to the manager, Mr. Dunkley, with a shoebox full of cash. I want to buy everything,\" you say. Eventually. One aisle at a time.\" Mr. Dunkley looks at you for a long time. Is this about a girl?\" Yes.\" He nods slowly. Take a cart.\" You step on the scale by the pharmacy. One hundred sixty pounds. You take a deep breath. You grab an apple. One aisle down. Twenty- nine thousand nine hundred ninety- nine items to go. Two: the healthy start. Days one and two. You're a genius. You start with produce. Apples. Bananas. Grapes. Carrots. Salad in giant plastic bags. You tell yourself this isn't a challenge, it's a lifestyle. You eat a whole watermelon like a cartoon character. A lady at the register says you're an inspiration. You feel like a champion. By night, you're full. Really full. You've eaten so much fiber that your stomach sounds like a haunted house."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

@@ -1,0 +1,17 @@
+{
+ "id": "GroceryP05",
+ "slug": "grocery-p05",
+ "part": 5,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 5",
+   "text": "No, sweetie,\" she says. He's in love.\" You step on the scale. One hundred sixty- eight pounds. Your jeans are getting a little snug. Just a little. You tell yourself it's the dryer. Four: the first reward. Day five. You wake up before your alarm. Today is the day. Emma walks into Fairmart wearing a yellow jacket and sunglasses. She looks like a movie star. You look like someone who ate a bakery. One hour,\" she says. Starting now.\" You grab two carts. You race her down the cereal aisle. She wins. She always wins. You share an ice cream sandwich in the freezer section. Her laugh echoes off the cold glass. For a whole hour, you forget about the challenge. You forget about the rice. You forget about the guy stocking shelves, who keeps whispering, Bro, it's working.\" But Emma keeps glancing at your stomach. Not in a romantic way. In a measuring way. Is that shirt tight?\" she asks. It's the style,\" you say, sucking in your gut so hard your ears pop."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

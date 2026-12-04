@@ -1,0 +1,17 @@
+{
+ "id": "GroceryP09",
+ "slug": "grocery-p09",
+ "part": 9,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 9",
+   "text": "Your life changes. You sit on a chair at school. The chair breaks. You step on the bus. The driver says, Maybe wait for the next one.\" You try to squeeze through the store door sideways. You get stuck. Three people have to pull you out. It sounds like a cork leaving a bottle. Mr. Dunkley puts up a new sign: Door widening in progress.\" Then your doctor calls. You go in for a checkup. She reads the numbers. She looks at you over her glasses. Your blood pressure is very high,\" she says. How much salt are you eating?\" You think about the chips. The soup. The pickles. The salty crackers. Experts say most adults should stay under twenty- three hundred milligrams of sodium a day. That's real. One can of soup can have close to a whole day's worth. You've eaten forty cans this week. I'm fine,\" you say. I'm in love.\" She sighs. Love isn't a medical condition.\" Tell that to my heart,\" you say. She hands you a pamphlet. You use it as a napkin. Eight: the viral store guy."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

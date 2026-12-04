@@ -1,0 +1,17 @@
+{
+ "id": "GroceryP12",
+ "slug": "grocery-p12",
+ "part": 12,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 12",
+   "text": "Then you get to the pet aisle. You stare at the dog biscuits. You read the rule again in your head. Every item. You look at Mr. Dunkley. He shakes his head. Son, we agreed on food only.\" You nod. Relief floods your body. Then he adds, Except the dog biscuits. Those are technically edible. For humans, I mean. Legally.\" Your soul leaves your body. You eat one dog biscuit. It tastes like sadness and crunchy cardboard. You eat all of them. You decide never to speak of this again. Day twenty- nine. You've got one shelf left. The candy aisle. You look at it with love and hate at the same time. All that's left is one tiny lemon candy. One. It sits there all alone, shining like a little yellow trophy. You pick it up. You hold it in your fingers. You promise yourself that this is the last time you'll ever look at food again. The store is quiet. The crowd is gone. Mr. Dunkley turns off half the lights."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

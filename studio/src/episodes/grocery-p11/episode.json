@@ -1,0 +1,17 @@
+{
+ "id": "GroceryP11",
+ "slug": "grocery-p11",
+ "part": 11,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 11",
+   "text": "But why?\" You think about it. Honestly, you're not sure anymore. You eat another bag of rice. You're not sure of anything except that you hate rice now. Here's a fun fact to keep you company. In twenty twenty- one, a competitive eater ate seventy- six hot dogs in ten minutes. That's real. Seventy- six. In ten minutes. And then he went home. You don't get to go home. You live in aisle nine. You've been eating for twenty- six days. And you've still got three aisles to go. One hundred ninety- four pounds becomes two hundred twenty. Then two hundred forty. The scale stops counting. It just says, Error.\" Even the scale gives up on you. Even the scale. Nine: the last aisles. Days twenty- seven to twenty- nine. Only a few shelves left. But they're the worst ones. Spices. Cooking oil. Pickles. Hot sauce. Baby food. Yes, baby food. You eat forty jars of mashed carrots. They taste like a hug from a ghost."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

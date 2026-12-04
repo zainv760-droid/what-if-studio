@@ -1,0 +1,17 @@
+{
+ "id": "GroceryP10",
+ "slug": "grocery-p10",
+ "part": 10,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 10",
+   "text": "Days twenty- one to twenty- six. Your friend Dylan finds out. He posts a video. The video explodes. Guy eating entire grocery store for a girl.\" Millions of views. Strangers show up at Fairmart with signs. Eat it for love!\" Don't give up!\" A kid brings you a handmade medal. It's made of tinfoil. You cry a little. Not because of the medal. Because your stomach is begging you to stop. You can't walk anymore. Not really. Mr. Dunkley rolls a cart over and says, Sir, your dinner has arrived.\" You get a standing ovation. You can't stand up to thank them. A news reporter asks, Why are you doing this?\" You look into the camera. Because she said I could marry her.\" The reporter pauses. Who's the lucky girl?\" Emma.\" In the crowd, you spot a girl in a yellow jacket. She's watching from the back. She isn't smiling. She's typing something on her phone. Dylan sits beside you at night. Dude, please stop,\" he says. You can barely breathe.\" I'm almost there,\" you say."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

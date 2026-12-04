@@ -1,0 +1,17 @@
+{
+ "id": "GroceryP02",
+ "slug": "grocery-p02",
+ "part": 2,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 2",
+   "text": "Just us. On day ten, I'll give you a kiss on the cheek. Deal?\" You think about the mirror comment. You think about love. You think about how much a grocery store weighs. Deal,\" you say. Big mistake. Huge. What if your crush told you to eat an entire grocery store? And you actually tried? Here are the rules. Rule one: you have thirty days. Rule two: every item in the store, nothing left on the shelves. Rule three: you can't quit, because if you quit, you lose her. Sounds delicious, right? Let's eat. One: the shopping list. Day one. You walk into Fairmart, the biggest grocery store in town. You stare at the shelves. They stare back. A store like this carries around thirty thousand different products. That's real. Thirty thousand. You've never even finished a pizza by yourself. There's one small problem. Money. You sell your bike. You sell your game console."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

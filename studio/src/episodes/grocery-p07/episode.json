@@ -1,0 +1,17 @@
+{
+ "id": "GroceryP07",
+ "slug": "grocery-p07",
+ "part": 7,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 7",
+   "text": "Your tongue feels like sandpaper. You drink a gallon of water. Then another. You're basically a human sponge. Day nine, you do some math. One pound of body fat is about thirty- five hundred calories. That's the number most experts use. If you eat an extra ten thousand calories a day, that's almost three pounds a day. In theory. Real bodies are messier. But the scale doesn't care. One hundred eighty- three pounds. You're not worried. You're thirty percent done. Six: the kiss. Day ten. The second reward. You've been thinking about it for five days. You brushed your teeth three times. You put on cologne. You put on your best shirt. It does not button. You put on your second- best shirt. It does not button either. You wear a jacket in the middle of summer. Emma arrives. She stops. She looks you up and down. You've changed,\" she says. Love does that,\" you say, wheezing slightly. She leans in. She kisses you on the cheek. It lasts one second. It feels like fireworks."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

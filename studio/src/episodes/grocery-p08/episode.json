@@ -1,0 +1,17 @@
+{
+ "id": "GroceryP08",
+ "slug": "grocery-p08",
+ "part": 8,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 8",
+   "text": "Your knees buckle. A can of beans falls off the shelf behind you. Angels sing. Okay, maybe it was the store radio. But still. Twenty more days,\" she says. I believe in you.\" Then she walks out. You stand there. Frozen. Smiling. A button flies off your jacket, hits the security camera, and cracks the lens. You look at the scale. One hundred ninety- four pounds. You made it halfway to the finish. You're also halfway to needing new pants. Again. Seven: the pantry grind. Days eleven to twenty. This is where it gets serious. Rice. Pasta. Flour. Sugar. Oil. Hundreds of cans. Soup. Beans. Corn. Tuna. Things you didn't know came in cans. Your schedule is now simple. Breakfast: thirty eggs and ten pancakes. Lunch: five pounds of pasta. Dinner: whatever is left. Every day you open the store, you eat, you go home, you sleep, and you repeat."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}
