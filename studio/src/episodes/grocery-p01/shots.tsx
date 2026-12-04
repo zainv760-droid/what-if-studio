@@ -6,9 +6,9 @@ import {
 } from '../../engine';
 
 // Grocery full video, part 1: the courtyard proposal, the rejection, the challenge, and the day-five reward.
-// Cast: Pip (you) and Emma (crush look). Courtyard/classroom props are local to this part.
+// Cast: Survivron (you, owner-locked yellow coat + crow) and Emma (crush look). Courtyard/classroom props are local to this part.
 
-const PIP = LOOKS.pipHood;
+const HERO = LOOKS.survivron;
 const EMMA = LOOKS.crush;
 const GY = 900; // courtyard ground (feet line)
 
@@ -22,8 +22,15 @@ const seg = (t: number, a: number, b: number) => clamp((t - a) / (b - a), 0, 1);
 export const Courtyard: React.FC<{ t: number; dim?: number }> = ({ t, dim = 0 }) => (
   <g>
     <rect width={1920} height={1080} fill="#93A894" />
-    <circle cx={1640} cy={150} r={230} fill="url(#kitBloom)" opacity={0.35} />
+    <circle cx={1640} cy={150} r={120} fill="url(#kitBloom)" opacity={0.1} />
     <circle cx={1640} cy={150} r={54} fill="#E9C46A" opacity={0.9} />
+    {[[320, 120], [720, 86], [1120, 128]].map(([x, y], i) => (
+      <g key={i} opacity={0.85}>
+        <ellipse cx={x} cy={y} rx={92} ry={26} fill="#F6EFE3" stroke="#1A1622" strokeWidth={3.5} />
+        <ellipse cx={x - 44} cy={y + 8} rx={52} ry={18} fill="#F6EFE3" stroke="#1A1622" strokeWidth={3.5} />
+        <ellipse cx={x + 48} cy={y + 8} rx={56} ry={19} fill="#F6EFE3" stroke="#1A1622" strokeWidth={3.5} />
+      </g>
+    ))}
     {/* school building */}
     <rect x={210} y={170} width={1500} height={470} fill="#66705F" stroke="#1A1622" strokeWidth={5} />
     <polygon points="180,170 960,84 1740,170" fill="#4A5244" stroke="#1A1622" strokeWidth={5} />
@@ -47,6 +54,7 @@ export const Courtyard: React.FC<{ t: number; dim?: number }> = ({ t, dim = 0 })
     {/* bench + trees */}
     <g>
       <rect x={250} y={812} width={260} height={22} rx={8} fill="#6A4E40" stroke="#1A1622" strokeWidth={4} />
+      <path d="M 262 823 L 498 823 M 300 812 L 300 834 M 380 812 L 380 834 M 460 812 L 460 834" stroke="#3E2A20" strokeWidth={3} opacity={0.7} />
       <rect x={270} y={834} width={22} height={62} fill="#4A352A" />
       <rect x={468} y={834} width={22} height={62} fill="#4A352A" />
     </g>
@@ -55,9 +63,11 @@ export const Courtyard: React.FC<{ t: number; dim?: number }> = ({ t, dim = 0 })
         <rect x={x - 14} y={560} width={28} height={340} fill="#4A352A" stroke="#1A1622" strokeWidth={4} />
         <ellipse cx={x} cy={470} rx={130} ry={110} fill="#4E6B4F" stroke="#1A1622" strokeWidth={5} />
         <ellipse cx={x - 60} cy={520} rx={80} ry={64} fill="#5D7D5E" stroke="#1A1622" strokeWidth={4} />
+        <ellipse cx={x + 58} cy={512} rx={72} ry={56} fill="#55754F" stroke="#1A1622" strokeWidth={4} />
+        <path d={`M ${x - 70} 452 q 28 -18 54 -6 M ${x + 6} 436 q 30 -12 52 4`} stroke="#2F5138" strokeWidth={4} fill="none" strokeLinecap="round" opacity={0.7} />
       </g>
     ))}
-    <LightVeil id="cyveil" lights={[[1640, 170, 420], [960, 820, 520]]} o={0.32} />
+    <LightVeil id="cyveil" lights={[[1640, 170, 420], [960, 820, 520]]} o={0.07} />
     {dim > 0 ? <rect width={1920} height={1080} fill="#14101E" opacity={dim} /> : null}
   </g>
 );
@@ -171,7 +181,7 @@ const ClassBack: React.FC<{ t: number }> = ({ t }) => (
         })}
       </g>
     ))}
-    <Hero look={PIP} pose={{ ...P(720, 812, 0.98, { yaw: 0.55, look: 0.9, armL: { a: 24, b: 30 }, armR: { a: 24, b: 30 } }), ...faceAt(t, [[0, 'neutral'], [50, 'happy']]) }} rimId="rimL" shadow={0.4} />
+    <Hero look={HERO} pose={{ ...P(720, 812, 0.98, { yaw: 0.55, look: 0.9, armL: { a: 24, b: 30 }, armR: { a: 24, b: 30 } }), ...faceAt(t, [[0, 'neutral'], [50, 'happy']]) }} rimId="rimSoft" shadow={0.4} />
     {/* Emma from behind: hair, shoulders, and her desk in front of her */}
     <g transform="translate(1180 600)">
       <path d="M -118 190 C -132 30 -92 -140 0 -158 C 92 -140 132 30 118 190 C 70 214 -70 214 -118 190 Z" fill="#3A2A22" stroke="#1A1622" strokeWidth={7} />
@@ -203,7 +213,7 @@ export const Storefront: React.FC<{ x: number; y: number; s?: number; t: number 
         ))}
       </g>
     ))}
-    <Glow x={0} y={-140} r={220} o={0.25 + 0.1 * Math.sin(t / 5)} />
+
   </g>
 );
 
@@ -271,8 +281,8 @@ const S1: React.FC<ShotProps> = ({ t }) => {
   return (
     <g>
       <Courtyard t={t} />
-      <Hero look={EMMA} pose={{ ...emma, ...faceAt(t, [[0, 'neutral']]) }} rimId="rimR" shadow={0.7} />
-      <Hero look={PIP} pose={{ ...pip, ...faceAt(t, [[0, 'worried']]) }} rimId="rimL" shadow={0.7} />
+      <Hero look={EMMA} pose={{ ...emma, ...faceAt(t, [[0, 'neutral']]) }} rimId="rimSoft" shadow={0.7} />
+      <Hero look={HERO} pose={{ ...pip, ...faceAt(t, [[0, 'worried']]) }} rimId="rimSoft" shadow={0.7} />
       <Flowers x={900} y={690} s={1.05} t={t} />
       <Pigeons t={t} />
     </g>
@@ -286,7 +296,7 @@ const S2: React.FC<ShotProps> = ({ t }) => (
     <path d="M 420 760 C 600 700 720 650 820 610" fill="none" stroke="#FFB46A" strokeWidth={5} strokeLinecap="round" opacity={0.55} />
     <circle cx={840} cy={604} r={34} fill="#FFF7E8" stroke="#1A1622" strokeWidth={6} />
     <Flowers x={980} y={560} s={2.4} t={t} shake={1.6} />
-    <Glow x={980} y={500} r={260} o={0.25} />
+
   </g>
 );
 
@@ -300,8 +310,8 @@ const S3: React.FC<ShotProps> = ({ t }) => {
   return (
     <g>
       <Courtyard t={t} />
-      <Hero look={EMMA} pose={{ ...emma, ...faceAt(t, [[0, 'neutral'], [40, 'worried']]) }} rimId="rimR" shadow={0.7} />
-      <Hero look={PIP} pose={{ ...pip, ...faceAt(t, [[0, 'worried'], [34, 'happy']]) }} rimId="rimL" shadow={0.7} />
+      <Hero look={EMMA} pose={{ ...emma, ...faceAt(t, [[0, 'neutral'], [40, 'worried']]) }} rimId="rimSoft" shadow={0.7} />
+      <Hero look={HERO} pose={{ ...pip, ...faceAt(t, [[0, 'worried'], [34, 'happy']]) }} rimId="rimSoft" shadow={0.7} />
       <Flowers x={980} y={610} s={1.35} t={t} />
       <Pigeons t={t} />
     </g>
@@ -311,7 +321,7 @@ const S3: React.FC<ShotProps> = ({ t }) => {
 const S4: React.FC<ShotProps> = ({ t }) => (
   <g>
     <Courtyard t={t} dim={0.12} />
-    <Hero look={EMMA} pose={{ ...close(960, 470, 3.1, { yaw: -0.12, look: -0.35, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 }, headTilt: kf(t, [[0, 0], [18, 2]]) }), ...faceAt(t, [[0, 'neutral']]) }} rimId="rimR" shadow={0} />
+    <Hero look={EMMA} pose={{ ...close(960, 470, 3.1, { yaw: -0.12, look: -0.35, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 }, headTilt: kf(t, [[0, 0], [18, 2]]) }), ...faceAt(t, [[0, 'neutral']]) }} rimId="rimSoft" shadow={0} />
     <Pigeon x={560} y={900} s={0.8} t={t} seed={5} />
     <Pigeon x={1360} y={906} s={0.75} t={t} seed={6} />
   </g>
@@ -323,8 +333,8 @@ const S5: React.FC<ShotProps> = ({ t }) => {
   return (
     <g>
       <Courtyard t={t} />
-      <Hero look={EMMA} pose={{ ...emma, ...faceAt(t, [[0, 'neutral']]) }} rimId="rimR" shadow={0.6} />
-      <Hero look={PIP} pose={{ ...pip, ...faceAt(t, [[0, 'neutral'], [34, 'happy']]) }} rimId="rimL" shadow={0.6} />
+      <Hero look={EMMA} pose={{ ...emma, ...faceAt(t, [[0, 'neutral']]) }} rimId="rimSoft" shadow={0.6} />
+      <Hero look={HERO} pose={{ ...pip, ...faceAt(t, [[0, 'neutral'], [34, 'happy']]) }} rimId="rimSoft" shadow={0.6} />
       <g transform={`translate(960 ${330 + Math.sin(t / 6) * 4})`}>
         <rect x={-150} y={-54} width={300} height={108} rx={16} fill="#F6EFE3" stroke="#1A1622" strokeWidth={6} />
         <text x={0} y={16} textAnchor="middle" fontFamily={FONT.ui} fontSize={48} fontWeight={800} letterSpacing={3} fill="#1A1622">2 YEARS</text>
@@ -340,7 +350,7 @@ const S7: React.FC<ShotProps> = ({ t }) => (
     <rect width={1920} height={1080} fill="#2A282E" />
     <rect x={240} y={760} width={1440} height={90} rx={18} fill="#6A4E40" stroke="#1A1622" strokeWidth={6} />
     <Notebook x={900} y={520} s={1.25} t={t} />
-    <Hero look={PIP} pose={{ ...close(1450, 420, 2.2, { yaw: -0.35, look: -0.7, armL: { a: 30, b: 36 }, armR: { a: 44, b: 44 }, headTilt: kf(t, [[0, 0], [24, -4], [48, 2]]) }), ...faceAt(t, [[0, 'neutral'], [36, 'happy']]) }} rimId="rimL" shadow={0} />
+    <Hero look={HERO} pose={{ ...close(1450, 420, 2.2, { yaw: -0.35, look: -0.7, armL: { a: 30, b: 36 }, armR: { a: 44, b: 44 }, headTilt: kf(t, [[0, 0], [24, -4], [48, 2]]) }), ...faceAt(t, [[0, 'neutral'], [36, 'happy']]) }} rimId="rimSoft" shadow={0} />
     <LightVeil id="noteveil" lights={[[900, 500, 420], [1450, 420, 300]]} o={0.3} />
   </g>
 );
@@ -355,8 +365,8 @@ const S8: React.FC<ShotProps> = ({ t }) => {
   return (
     <g>
       <Courtyard t={t} />
-      <Hero look={PIP} pose={{ ...pip, ...faceAt(t, [[0, 'happy'], [18, 'shock']]) }} rimId="rimL" shadow={0.6} />
-      <Hero look={EMMA} pose={{ ...emma, ...faceAt(t, [[0, 'neutral'], [10, 'happy']]) }} rimId="rimR" shadow={0.7} />
+      <Hero look={HERO} pose={{ ...pip, ...faceAt(t, [[0, 'happy'], [18, 'shock']]) }} rimId="rimSoft" shadow={0.6} />
+      <Hero look={EMMA} pose={{ ...emma, ...faceAt(t, [[0, 'neutral'], [10, 'happy']]) }} rimId="rimSoft" shadow={0.7} />
       <Flowers x={760} y={760} s={0.8} t={t} shake={0.4} />
     </g>
   );
@@ -367,8 +377,8 @@ const S9: React.FC<ShotProps> = ({ t }) => {
   return (
     <g>
       <Courtyard t={t} />
-      <Hero look={PIP} pose={{ ...P(620, groundY(1.05), 1.05, { yaw: 0.6, look: 0.7, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 } }), ...faceAt(t, [[0, 'shock']]) }} rimId="rimL" shadow={0.6} />
-      <Hero look={EMMA} pose={{ ...P(1240, groundY(1.05), 1.05, { yaw: -0.5, look: -0.7, armL: { a: 38, b: 24 }, armR: { a: 38, b: 24 }, headTilt: -6 }), ...faceAt(t, [[0, 'happy']]) }} rimId="rimR" shadow={0.6} />
+      <Hero look={HERO} pose={{ ...P(620, groundY(1.05), 1.05, { yaw: 0.6, look: 0.7, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 } }), ...faceAt(t, [[0, 'shock']]) }} rimId="rimSoft" shadow={0.6} />
+      <Hero look={EMMA} pose={{ ...P(1240, groundY(1.05), 1.05, { yaw: -0.5, look: -0.7, armL: { a: 38, b: 24 }, armR: { a: 38, b: 24 }, headTilt: -6 }), ...faceAt(t, [[0, 'happy']]) }} rimId="rimSoft" shadow={0.6} />
       <Pigeons t={t} fly={fly} />
     </g>
   );
@@ -377,8 +387,8 @@ const S9: React.FC<ShotProps> = ({ t }) => {
 const S10: React.FC<ShotProps> = ({ t }) => (
   <g>
     <Courtyard t={t} dim={0.1} />
-    <Hero look={PIP} pose={{ ...close(430, 650, 2.0, { yaw: 0.65, look: 0.9 }), ...faceAt(t, [[0, 'worried']]) }} rimId="rimL" shadow={0} />
-    <Hero look={EMMA} pose={{ ...close(1120, 460, 3.0, { yaw: -0.18, look: -0.55, armR: { a: 58, b: 8 }, handR: 'point', headTilt: kf(t, [[0, 0], [24, -3]]) }), ...faceAt(t, [[0, 'smug']]) }} rimId="rimR" shadow={0} />
+    <Hero look={HERO} pose={{ ...close(430, 650, 2.0, { yaw: 0.65, look: 0.9 }), ...faceAt(t, [[0, 'worried']]) }} rimId="rimSoft" shadow={0} />
+    <Hero look={EMMA} pose={{ ...close(1120, 460, 3.0, { yaw: -0.18, look: -0.55, armR: { a: 58, b: 8 }, handR: 'point', headTilt: kf(t, [[0, 0], [24, -3]]) }), ...faceAt(t, [[0, 'smug']]) }} rimId="rimSoft" shadow={0} />
   </g>
 );
 
@@ -388,15 +398,15 @@ const S11: React.FC<ShotProps> = ({ t }) => (
     <Mirror x={960} y={500} s={1.55} t={t} />
     <path d="M 1240 760 C 1160 700 1080 660 1010 640" fill="none" stroke="#7A3A4E" strokeWidth={48} strokeLinecap="round" />
     <circle cx={1000} cy={636} r={30} fill="#FFF7E8" stroke="#1A1622" strokeWidth={6} />
-    <Glow x={960} y={460} r={300} o={0.22} />
+
   </g>
 );
 
 const S12: React.FC<ShotProps> = ({ t }) => (
   <g>
     <Courtyard t={t} dim={0.14} />
-    <Hero look={PIP} pose={{ ...close(420, 660, 1.9, { yaw: 0.6, look: 0.8 }), ...faceAt(t, [[0, 'shock']]) }} rimId="rimL" shadow={0} />
-    <Hero look={EMMA} pose={{ ...close(1120, 460, 3.05, { yaw: -0.1, look: -0.4, armL: { a: 34, b: 54 }, armR: { a: 34, b: 54 }, headTilt: kf(t, [[0, 0], [16, -4], [32, 2]]) }), ...faceAt(t, [[0, 'suspicious']]) }} rimId="rimR" shadow={0} />
+    <Hero look={HERO} pose={{ ...close(420, 660, 1.9, { yaw: 0.6, look: 0.8 }), ...faceAt(t, [[0, 'shock']]) }} rimId="rimSoft" shadow={0} />
+    <Hero look={EMMA} pose={{ ...close(1120, 460, 3.05, { yaw: -0.1, look: -0.4, armL: { a: 34, b: 54 }, armR: { a: 34, b: 54 }, headTilt: kf(t, [[0, 0], [16, -4], [32, 2]]) }), ...faceAt(t, [[0, 'suspicious']]) }} rimId="rimSoft" shadow={0} />
   </g>
 );
 
@@ -405,7 +415,7 @@ const S13: React.FC<ShotProps> = ({ t }) => (
     <rect width={1920} height={1080} fill="#241E2E" />
     <circle cx={960} cy={500} r={360} fill="url(#kitBloom)" opacity={0.25} />
     <HeartCrack x={960} y={500} s={2.2} t={t} />
-    <Hero look={PIP} pose={{ ...P(960, 930, 0.85, { yaw: 0, look: 0, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 }, headTilt: 6 }), ...faceAt(t, [[0, 'worried']]) }} rimId="rimL" shadow={0.5} />
+    <Hero look={HERO} pose={{ ...P(960, 930, 0.85, { yaw: 0, look: 0, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 }, headTilt: 6 }), ...faceAt(t, [[0, 'worried']]) }} rimId="rimSoft" shadow={0.5} />
     <LightVeil id="heartveil" lights={[[960, 470, 420]]} o={0.28} />
   </g>
 );
@@ -416,9 +426,9 @@ const S14: React.FC<ShotProps> = ({ t }) => {
   return (
     <g>
       <Courtyard t={t} dim={0.08} />
-      <Hero look={EMMA} pose={{ ...P(1260, groundY(1.2), 1.2, { yaw: -0.55, look: -0.8, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 } }), ...faceAt(t, [[0, 'neutral'], [62, 'worried']]) }} rimId="rimR" shadow={0.6} />
+      <Hero look={EMMA} pose={{ ...P(1260, groundY(1.2), 1.2, { yaw: -0.55, look: -0.8, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 } }), ...faceAt(t, [[0, 'neutral'], [62, 'worried']]) }} rimId="rimSoft" shadow={0.6} />
       <Flowers x={900} y={880} s={0.65} t={t} shake={0.2} />
-      <Hero look={PIP} pose={{ ...pip, ...faceAt(t, [[0, 'worried']]) }} rimId="rimL" shadow={0.7} />
+      <Hero look={HERO} pose={{ ...pip, ...faceAt(t, [[0, 'worried']]) }} rimId="rimSoft" shadow={0.7} />
     </g>
   );
 };
@@ -426,8 +436,8 @@ const S14: React.FC<ShotProps> = ({ t }) => {
 const S15: React.FC<ShotProps> = ({ t }) => (
   <g>
     <Courtyard t={t} />
-    <Hero look={PIP} pose={{ ...close(470, 620, 2.1, { yaw: -0.75, look: -0.5 }), ...faceAt(t, [[0, 'worried']]) }} rimId="rimL" shadow={0} />
-    <Hero look={EMMA} pose={{ ...close(1130, 460, 3.0, { yaw: -0.2, look: -0.6, armR: { a: 86, b: 6 }, handR: 'open', headTilt: -3 }), ...faceAt(t, [[0, 'worried']]) }} rimId="rimR" shadow={0} />
+    <Hero look={HERO} pose={{ ...close(470, 620, 2.1, { yaw: -0.75, look: -0.5 }), ...faceAt(t, [[0, 'worried']]) }} rimId="rimSoft" shadow={0} />
+    <Hero look={EMMA} pose={{ ...close(1130, 460, 3.0, { yaw: -0.2, look: -0.6, armR: { a: 86, b: 6 }, handR: 'open', headTilt: -3 }), ...faceAt(t, [[0, 'worried']]) }} rimId="rimSoft" shadow={0} />
   </g>
 );
 
@@ -439,8 +449,8 @@ const S16: React.FC<ShotProps> = ({ t }) => {
   return (
     <g>
       <Courtyard t={t} />
-      <Hero look={EMMA} pose={{ ...P(1220, groundY(1.3), 1.3, { yaw: -0.55, look: -0.8, armR: { a: 70, b: 4 }, handR: 'open' }), ...faceAt(t, [[0, 'neutral']]) }} rimId="rimR" shadow={0.6} />
-      <Hero look={PIP} pose={{ ...pip, ...faceAt(t, [[0, 'worried'], [18, 'shock']]) }} rimId="rimL" shadow={0.7} />
+      <Hero look={EMMA} pose={{ ...P(1220, groundY(1.3), 1.3, { yaw: -0.55, look: -0.8, armR: { a: 70, b: 4 }, handR: 'open' }), ...faceAt(t, [[0, 'neutral']]) }} rimId="rimSoft" shadow={0.6} />
+      <Hero look={HERO} pose={{ ...pip, ...faceAt(t, [[0, 'worried'], [18, 'shock']]) }} rimId="rimSoft" shadow={0.7} />
     </g>
   );
 };
@@ -450,8 +460,8 @@ const S17: React.FC<ShotProps> = ({ t }) => {
   return (
     <g>
       <Courtyard t={t} dim={0.06} />
-      <Glow x={960} y={450} r={360} o={0.2 + 0.12 * seg(t, 20, 80)} />
-      <Hero look={PIP} pose={{ ...close(960, 470, s, { yaw: 0.18, look: 0.55, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 }, headTilt: kf(t, [[0, 3], [50, -2], [100, -4]]) }), ...faceAt(t, [[0, 'worried'], [46, 'happy'], [92, 'worried']]) }} rimId="rimL" shadow={0} />
+
+      <Hero look={HERO} pose={{ ...close(960, 470, s, { yaw: 0.18, look: 0.55, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 }, headTilt: kf(t, [[0, 3], [50, -2], [100, -4]]) }), ...faceAt(t, [[0, 'worried'], [46, 'happy'], [92, 'worried']]) }} rimId="rimSoft" shadow={0} />
     </g>
   );
 };
@@ -460,8 +470,8 @@ const S18: React.FC<ShotProps> = ({ t }) => (
   <g>
     <Courtyard t={t} dim={0.12} />
     <CatMouse t={t} />
-    <Hero look={PIP} pose={{ ...P(620, groundY(1.25), 1.25, { yaw: 0.65, look: 0.9, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 } }), ...faceAt(t, [[0, 'worried']]) }} rimId="rimL" shadow={0.6} />
-    <Hero look={EMMA} pose={{ ...P(1220, groundY(1.45), 1.45, { yaw: -0.5, look: -0.75, armL: { a: 20, b: 16 }, armR: { a: 20, b: 16 }, headTilt: -4 }), ...faceAt(t, [[0, 'smug']]) }} rimId="rimR" shadow={0.7} />
+    <Hero look={HERO} pose={{ ...P(620, groundY(1.25), 1.25, { yaw: 0.65, look: 0.9, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 } }), ...faceAt(t, [[0, 'worried']]) }} rimId="rimSoft" shadow={0.6} />
+    <Hero look={EMMA} pose={{ ...P(1220, groundY(1.45), 1.45, { yaw: -0.5, look: -0.75, armL: { a: 20, b: 16 }, armR: { a: 20, b: 16 }, headTilt: -4 }), ...faceAt(t, [[0, 'smug']]) }} rimId="rimSoft" shadow={0.7} />
   </g>
 );
 
@@ -473,8 +483,8 @@ const S19: React.FC<ShotProps> = ({ t }) => {
       <g opacity={k} transform={`translate(0 ${(1 - k) * 40})`}>
         <Storefront x={1280} y={430} s={0.92} t={t} />
       </g>
-      <Hero look={PIP} pose={{ ...P(560, groundY(1.3), 1.3, { yaw: 0.7, look: 0.9, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 } }), ...faceAt(t, [[0, 'neutral'], [22, 'shock']]) }} rimId="rimL" shadow={0.6} />
-      <Hero look={EMMA} pose={{ ...P(900, groundY(1.45), 1.45, { yaw: 0.35, look: 0.65, armR: { a: 82, b: 0 }, handR: 'point', headTilt: -3 }), ...faceAt(t, [[0, 'smug']]) }} rimId="rimR" shadow={0.7} />
+      <Hero look={HERO} pose={{ ...P(560, groundY(1.3), 1.3, { yaw: 0.7, look: 0.9, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 } }), ...faceAt(t, [[0, 'neutral'], [22, 'shock']]) }} rimId="rimSoft" shadow={0.6} />
+      <Hero look={EMMA} pose={{ ...P(900, groundY(1.45), 1.45, { yaw: 0.35, look: 0.65, armR: { a: 82, b: 0 }, handR: 'point', headTilt: -3 }), ...faceAt(t, [[0, 'smug']]) }} rimId="rimSoft" shadow={0.7} />
     </g>
   );
 };
@@ -486,8 +496,8 @@ const S20: React.FC<ShotProps> = ({ t }) => {
     <g>
       <Grocery t={t} id="g20" />
       <GroceryAisle u={[0.1, 0.6]} />
-      <Hero look={PIP} pose={{ ...basePose, ...pip, yaw: 0.35, look: 0.6, ...faceAt(t, [[0, 'shock']]) }} rimId="rimL" shadow={0} />
-      <Hero look={EMMA} pose={{ ...basePose, ...emma, yaw: -0.3, look: -0.6, armR: { a: 72, b: 0 }, handR: 'point', ...faceAt(t, [[0, 'smug']]) }} rimId="rimR" shadow={0} />
+      <Hero look={HERO} pose={{ ...basePose, ...pip, yaw: 0.35, look: 0.6, ...faceAt(t, [[0, 'shock']]) }} rimId="rimSoft" shadow={0} />
+      <Hero look={EMMA} pose={{ ...basePose, ...emma, yaw: -0.3, look: -0.6, armR: { a: 72, b: 0 }, handR: 'point', ...faceAt(t, [[0, 'smug']]) }} rimId="rimSoft" shadow={0} />
     </g>
   );
 };
@@ -499,7 +509,7 @@ const S21: React.FC<ShotProps> = ({ t }) => {
     <g transform={`translate(960 560) scale(${s}) translate(-960 -560)`}>
       <Grocery t={t} id="g21" veil={0.34} />
       <GroceryAisle u={[0.04, 0.96]} />
-      <Hero look={PIP} pose={{ ...basePose, ...pip, yaw: -0.35, facing: -1, look: -0.5, armL: { a: 64, b: 10 }, handL: 'open', armR: { a: 14, b: -6 }, ...faceAt(t, [[0, 'worried']]) }} rimId="rimL" shadow={0} />
+      <Hero look={HERO} pose={{ ...basePose, ...pip, yaw: -0.35, facing: -1, look: -0.5, armL: { a: 64, b: 10 }, handL: 'open', armR: { a: 14, b: -6 }, ...faceAt(t, [[0, 'worried']]) }} rimId="rimSoft" shadow={0} />
     </g>
   );
 };
@@ -510,8 +520,8 @@ const S23: React.FC<ShotProps> = ({ t }) => (
   <g>
     <Courtyard t={t} />
     <Storefront x={1450} y={390} s={0.62} t={t} />
-    <Hero look={PIP} pose={{ ...P(620, groundY(1.3), 1.3, { yaw: 0.65, look: 0.9, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 } }), ...faceAt(t, [[0, 'worried'], [36, 'happy']]) }} rimId="rimL" shadow={0.6} />
-    <Hero look={EMMA} pose={{ ...P(1050, groundY(1.45), 1.45, { yaw: -0.5, look: -0.75, armL: { a: 24, b: 18 }, armR: { a: 24, b: 18 }, headTilt: -3 }), ...faceAt(t, [[0, 'smug']]) }} rimId="rimR" shadow={0.7} />
+    <Hero look={HERO} pose={{ ...P(620, groundY(1.3), 1.3, { yaw: 0.65, look: 0.9, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 } }), ...faceAt(t, [[0, 'worried'], [36, 'happy']]) }} rimId="rimSoft" shadow={0.6} />
+    <Hero look={EMMA} pose={{ ...P(1050, groundY(1.45), 1.45, { yaw: -0.5, look: -0.75, armL: { a: 24, b: 18 }, armR: { a: 24, b: 18 }, headTilt: -3 }), ...faceAt(t, [[0, 'smug']]) }} rimId="rimSoft" shadow={0.7} />
     <g transform="translate(1050 610)">
       <circle cx={0} cy={0} r={34} fill="none" stroke="#E9C46A" strokeWidth={10} />
       <path d="M 0 -48 L 22 -72 L 0 -86 L -22 -72 Z" fill="#B9C9C2" stroke="#1A1622" strokeWidth={4} strokeLinejoin="round" />
@@ -522,8 +532,8 @@ const S23: React.FC<ShotProps> = ({ t }) => (
 const S24: React.FC<ShotProps> = ({ t }) => (
   <g>
     <Courtyard t={t} dim={0.16} />
-    <Hero look={EMMA} pose={{ ...close(1320, 520, 2.2, { yaw: -0.35, look: -0.6 }), ...faceAt(t, [[0, 'neutral']]) }} rimId="rimR" shadow={0} />
-    <Hero look={PIP} pose={{ ...close(760, 470, 2.9, { yaw: 0.25, look: 0.55, headTilt: kf(t, [[0, 0], [30, 3], [60, 6]]) }), ...faceAt(t, [[0, 'happy'], [34, 'neutral'], [58, 'worried']]) }} rimId="rimL" shadow={0} />
+    <Hero look={EMMA} pose={{ ...close(1320, 520, 2.2, { yaw: -0.35, look: -0.6 }), ...faceAt(t, [[0, 'neutral']]) }} rimId="rimSoft" shadow={0} />
+    <Hero look={HERO} pose={{ ...close(760, 470, 2.9, { yaw: 0.25, look: 0.55, headTilt: kf(t, [[0, 0], [30, 3], [60, 6]]) }), ...faceAt(t, [[0, 'happy'], [34, 'neutral'], [58, 'worried']]) }} rimId="rimSoft" shadow={0} />
     <g transform={`translate(500 830) rotate(${Math.sin(t / 5) * 4})`}>
       <circle cx={0} cy={0} r={54} fill="#F6EFE3" stroke="#1A1622" strokeWidth={6} />
       <path d="M 0 0 L 0 -34 M 0 0 L 24 12" stroke="#1A1622" strokeWidth={6} strokeLinecap="round" />
@@ -534,8 +544,8 @@ const S24: React.FC<ShotProps> = ({ t }) => (
 const S25: React.FC<ShotProps> = ({ t }) => (
   <g>
     <Courtyard t={t} />
-    <Hero look={PIP} pose={{ ...P(600, groundY(1.3), 1.3, { yaw: 0.65, look: 0.9, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 } }), ...faceAt(t, [[0, 'worried'], [44, 'happy']]) }} rimId="rimL" shadow={0.6} />
-    <Hero look={EMMA} pose={{ ...P(1040, groundY(1.45), 1.45, { yaw: -0.45, look: -0.7, armR: { a: 66, b: 8 }, handR: 'open', headTilt: -3 }), ...faceAt(t, [[0, 'smug'], [40, 'happy']]) }} rimId="rimR" shadow={0.7} />
+    <Hero look={HERO} pose={{ ...P(600, groundY(1.3), 1.3, { yaw: 0.65, look: 0.9, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 } }), ...faceAt(t, [[0, 'worried'], [44, 'happy']]) }} rimId="rimSoft" shadow={0.6} />
+    <Hero look={EMMA} pose={{ ...P(1040, groundY(1.45), 1.45, { yaw: -0.45, look: -0.7, armR: { a: 66, b: 8 }, handR: 'open', headTilt: -3 }), ...faceAt(t, [[0, 'smug'], [40, 'happy']]) }} rimId="rimSoft" shadow={0.7} />
     <RewardCard x={1380} y={470} s={0.9} t={t} />
   </g>
 );
@@ -543,10 +553,10 @@ const S25: React.FC<ShotProps> = ({ t }) => (
 const S26: React.FC<ShotProps> = ({ t }) => (
   <g>
     <Courtyard t={t} dim={0.08} />
-    <Hero look={PIP} pose={{ ...P(560, groundY(0.95), 0.95, { yaw: 0.65, look: 0.9 }), ...faceAt(t, [[0, 'happy']]) }} rimId="rimL" shadow={0.5} />
-    <Hero look={EMMA} pose={{ ...P(760, groundY(0.95), 0.95, { yaw: -0.45, look: -0.6 }), ...faceAt(t, [[0, 'happy']]) }} rimId="rimR" shadow={0.5} />
+    <Hero look={HERO} pose={{ ...P(560, groundY(0.95), 0.95, { yaw: 0.65, look: 0.9 }), ...faceAt(t, [[0, 'happy']]) }} rimId="rimSoft" shadow={0.5} />
+    <Hero look={EMMA} pose={{ ...P(760, groundY(0.95), 0.95, { yaw: -0.45, look: -0.6 }), ...faceAt(t, [[0, 'happy']]) }} rimId="rimSoft" shadow={0.5} />
     <RewardCard x={1180} y={500} s={1.45} t={t} />
-    <Glow x={1180} y={470} r={330} o={0.25} />
+
   </g>
 );
 

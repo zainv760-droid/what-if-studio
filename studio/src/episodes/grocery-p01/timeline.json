@@ -221,7 +221,7 @@
    "len": 58,
    "first": 0,
    "line": "Hands shaking, you hold out the",
-   "note": "Courtyard wide: Pip holds out shaking flowers to Emma, pigeons on the pavement"
+   "note": "Courtyard wide: Survivron holds out shaking flowers to Emma, pigeons on the pavement"
   },
   {
    "id": "S2",
@@ -230,7 +230,7 @@
    "len": 41,
    "first": 58,
    "line": "flowers. Emma.",
-   "note": "Insert: the bouquet trembles in Pip hands"
+   "note": "Insert: the bouquet trembles in Survivron hands"
   },
   {
    "id": "S3",
@@ -239,7 +239,7 @@
    "len": 72,
    "first": 99,
    "line": "Will you marry me?\" The courtyard goes",
-   "note": "Pip holds the flowers out and asks Emma to marry him"
+   "note": "Survivron holds the flowers out and asks Emma to marry him"
   },
   {
    "id": "S4",
@@ -257,7 +257,7 @@
    "len": 62,
    "first": 194,
    "line": "Two years. Two years of",
-   "note": "Two years: Pip watches Emma across the courtyard"
+   "note": "Two years: Survivron watches Emma across the courtyard"
   },
   {
    "id": "S6",
@@ -266,7 +266,7 @@
    "len": 108,
    "first": 256,
    "line": "staring at the back of her head in class. Two years of",
-   "note": "Classroom: Pip stares at the back of Emma head"
+   "note": "Classroom: Survivron stares at the back of Emma head"
   },
   {
    "id": "S7",
@@ -275,7 +275,7 @@
    "len": 76,
    "first": 364,
    "line": "practicing one sentence. Then she",
-   "note": "Insert: Pip practices the one sentence over his notebook"
+   "note": "Insert: Survivron practices the one sentence over his notebook"
   },
   {
    "id": "S8",
@@ -311,7 +311,7 @@
    "len": 39,
    "first": 651,
    "line": "mirror? No.",
-   "note": "Insert: a mirror shows Pip worried face"
+   "note": "Insert: a mirror shows Survivron worried face"
   },
   {
    "id": "S12",
@@ -338,7 +338,7 @@
    "len": 100,
    "first": 809,
    "line": "stand up. You start walking away. Then she says,",
-   "note": "Pip stands and walks away from Emma"
+   "note": "Survivron stands and walks away from Emma"
   },
   {
    "id": "S15",
@@ -356,7 +356,7 @@
    "len": 27,
    "first": 940,
    "line": "turn around.",
-   "note": "Pip turns back toward Emma"
+   "note": "Survivron turns back toward Emma"
   },
   {
    "id": "S17",
@@ -365,7 +365,7 @@
    "len": 127,
    "first": 967,
    "line": "Hope is a terrible thing. She smiles. It's the smile a",
-   "note": "Pip hopeful, hope written on his face"
+   "note": "Survivron hopeful, hope written on his face"
   },
   {
    "id": "S18",
@@ -374,7 +374,7 @@
    "len": 111,
    "first": 1094,
    "line": "cat gives a mouse. There is one way,\" she says.",
-   "note": "Emma cat-smiles; Pip is the mouse"
+   "note": "Emma cat-smiles; Survivron is the mouse"
   },
   {
    "id": "S19",
@@ -392,7 +392,7 @@
    "len": 48,
    "first": 1271,
    "line": "Every aisle. Every",
-   "note": "Inside Fairmart: Pip small between the aisles"
+   "note": "Inside Fairmart: Survivron small between the aisles"
   },
   {
    "id": "S21",
@@ -428,7 +428,7 @@
    "len": 79,
    "first": 1499,
    "line": "punchline. There isn't one. And because I'm",
-   "note": "Pip waits for a punchline that never comes"
+   "note": "Survivron waits for a punchline that never comes"
   },
   {
    "id": "S25",
@@ -451,11 +451,11 @@
  ],
  "fx": [],
  "audio": {
-  "voice": "grocery-p01/voice.wav",
-  "sfx": "grocery-p01/sfx.wav",
   "voiceVol": 0.8,
   "sfxVol": 0.2871,
-  "music": "grocery-p01/music.wav",
-  "musicVol": 0.1225
+  "musicVol": 0.1225,
+  "voice": "grocery-p01/voice.wav",
+  "sfx": "grocery-p01/sfx.wav",
+  "music": "grocery-p01/music.wav"
  }
 }

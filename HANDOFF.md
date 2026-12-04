@@ -173,7 +173,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 
 ## NEW VIDEO: "grocery" (full video, 14:57 of owner voice, 15 parts)
 - Voice: inbox/grocery.mp3, script: inbox/grocery.txt (owner voice, arrived 2026-12-05; the crush-p01 demo above was the 1-minute TTS test of this topic — the full video uses this owner take). Split with split_long.py into 15 parts of ~1 min (grocery-p01 .. p15); voice.py offline run for all parts (words.json + voice.wav exist, NEVER `--force`).
-- Cast: Pip = pipHood, Emma = crush, Mr. Dunkley = suit, Dylan = mo, doctor = mom (glasses as a local prop), kid = sis. Emma wears a yellow jacket on day five and in the viral crowd (p05/p10): draw the jacket as a local overlay on the crush look. Pip's weight gain: draw a belly ellipse over the torso, bigger each part; keep his head the same size.
+- Cast (owner clarified 2026-12-05: the grocery hero is Survivron): hero (script "you") = survivron (yellow coat + crow), Emma = crush, Mr. Dunkley = suit, Dylan = mo, doctor = mom (glasses as a local prop), kid = sis. Emma wears a yellow jacket on day five and in the viral crowd (p05/p10): draw the jacket as a local overlay on the crush look. Hero weight gain: draw a belly ellipse over the yellow coat, bigger each part; keep his head the same size.
 - Facts in the script (for the parts that carry them): ~30,000 products (crush section above has the FMI 33,248 figure), stomach stretches to ~4 L, 1 lb fat ≈ 3,500 calories, sodium limit 2,300 mg/day, 76 hot dogs in 10 minutes (2021).
 - Title (p01): WHAT IF YOUR CRUSH SAID / EAT A WHOLE STORE? (accent WHOLE). No final render in the sandbox; mastered = `pc`.
 
@@ -195,10 +195,11 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | grocery-p14 | 53.8 s | the second proposal, No, the door closes | todo | todo | pc | claude-sis |
 | grocery-p15 | 52.2 s | the price lesson, friends, CTA, Big Bite Foods | todo | todo | pc | claude-sis |
 
-- Next action: grocery-p03 (guitar, Mr. Dunkley, scale 160, first apple, Two: healthy start): shot list + cues, plan.py, shots.tsx + index.tsx + register in src/episodes/index.ts, stills + board (LOOK at it), sound (library clips only), mixcheck 0 flags, then HANDOFF + commit + push. Reuse from p01/p02: `Courtyard`, `Mirror`, `Storefront` are now exported from `grocery-p01/shots.tsx`; p02 has local `Fork`, `Heart(s)`, `Bike`, `Sold`, `Console`, `Pizza`, `Wallet`, `ShelfEyes`, `RuleCard`, `CardBig`. Pip's belly ellipse starts in p03 (scale 160 lb).
+- Next action: grocery-p03 (guitar, Mr. Dunkley, scale 160, first apple, Two: healthy start): shot list + cues, plan.py, shots.tsx + index.tsx + register in src/episodes/index.ts, stills + board (LOOK at it), sound (library clips only), mixcheck 0 flags, then HANDOFF + commit + push. Reuse from p01/p02: `Courtyard`, `Mirror`, `Storefront` are now exported from `grocery-p01/shots.tsx`; p02 has local `Fork`, `Heart(s)`, `Bike`, `Sold`, `Console`, `Pizza`, `Wallet`, `ShelfEyes`, `RuleCard`, `CardBig`. Hero belly ellipse starts in p03 (scale 160 lb), over the yellow coat.
 - 2026-12-05 [claude-sis] grocery: owner voice + script split into 15 parts, voice.py offline done for all. Next: p01 shots.
 - 2026-12-05 [claude-sis] grocery-p01: 26 shots + storyboard checked (fixed classroom seating, pigeon flight, grocery aisle visibility) + sound done (12 library clips, 0 generated; mixcheck 0 flags). mastered pc. Next: p02.
 - 2026-12-05 [claude-sis] grocery-p02: 33 shots + storyboard checked (fixed S33 sign cropped, S8/S2 too small, S13 zoom, S28 pizza bite) + sound done (12 library clips, 0 generated; mixcheck 0 flags after moving gasp to S11+14 and dropping the buzzer). mastered pc. Next: p03. Note: survivron voice/script still NOT in inbox/ (checked 2026-12-05), engine p00 waiting.
+- 2026-12-05 [claude-sis] grocery p01+p02 hero rebuild (owner: Survivron is the grocery hero): p01/p02 hero look changed to `survivron`, flat `rimSoft` rims, glow/bloom removed, courtyard detail added, crow profile placement fixed; storyboards re-checked, mixcheck 0 flags. Next: grocery-p03 with Survivron hero.
 
 ## NEW VIDEO: "survivron" (next video, slug TBD; owner sends voice + script next)
 - **Hero is LOCKED by the owner:** the kid in the yellow raincoat with the crow on his left shoulder.

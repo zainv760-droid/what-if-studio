@@ -594,9 +594,9 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
             : 'neutral';
   const crowAy = Math.min(1, Math.abs(pose.yaw));
   const crowFlip: 1 | -1 = back || pose.yaw < -0.15 ? -1 : 1;
-  const crowTurn = crowAy <= 0.5 ? 0 : Math.pow((crowAy - 0.5) / 0.5, 0.8);
-  const crowX = back ? -86 : pose.yaw < -0.15 ? (crowAy <= 0.5 ? 90 - 30 * crowAy : lerp(70, 58, crowTurn)) : crowAy <= 0.5 ? 90 - 30 * crowAy : lerp(70, -58, crowTurn);
-  const crowY = -154 + crowAy * 10;
+  const crowTurn = crowAy <= 0.35 ? 0 : Math.pow((crowAy - 0.35) / 0.65, 0.55);
+  const crowX = back ? -86 : pose.yaw < -0.15 ? (crowAy <= 0.35 ? 90 - 30 * crowAy : lerp(80, 78, crowTurn)) : crowAy <= 0.35 ? 90 - 30 * crowAy : lerp(80, -78, crowTurn);
+  const crowY = -154 + crowAy * 34;
   return (
     <g>
       {shadow > 0 ? <ellipse cx={pose.x} cy={pose.y + LEG_LEN * pose.scale + 10} rx={70 * pose.scale} ry={12 * pose.scale} fill="#000" opacity={0.25 * shadow} /> : null}
@@ -634,7 +634,7 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
             </g>
           ) : null}
           {head}
-          {isSurv ? <Crow x={crowX} y={crowY} flip={crowFlip} mood={crowMood} t={pose.sway * 10} /> : null}
+          {isSurv ? <Crow x={crowX} y={crowY} scale={1 - crowAy * 0.28} flip={crowFlip} mood={crowMood} t={pose.sway * 10} /> : null}
         </g>
       </g>
     </g>

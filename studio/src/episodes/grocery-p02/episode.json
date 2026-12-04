@@ -31,7 +31,7 @@
    "id": "S3",
    "size": "medium",
    "key": 30,
-   "note": "Emma points at her cheek, Pip floats with hearts"
+   "note": "Emma points at her cheek, Survivron floats with hearts"
   },
   {
    "id": "S4",
@@ -43,7 +43,7 @@
    "id": "S5",
    "size": "medium",
    "key": 36,
-   "note": "Pip thinks, thought bubble"
+   "note": "Survivron thinks, thought bubble"
   },
   {
    "id": "S6",
@@ -67,19 +67,19 @@
    "id": "S9",
    "size": "close-up",
    "key": 24,
-   "note": "Pip close-up: Deal, he says"
+   "note": "Survivron close-up: Deal, he says"
   },
   {
    "id": "S10",
    "size": "medium",
    "key": 30,
-   "note": "Handshake, Pip realises"
+   "note": "Handshake, Survivron realises"
   },
   {
    "id": "S11",
    "size": "close-up",
    "key": 30,
-   "note": "Pip shocked close-up: HUGE"
+   "note": "Survivron shocked close-up: HUGE"
   },
   {
    "id": "S12",
@@ -91,7 +91,7 @@
    "id": "S13",
    "size": "medium",
    "key": 30,
-   "note": "Pip in the aisle, fork raised: and you actually tried"
+   "note": "Survivron in the aisle, fork raised: and you actually tried"
   },
   {
    "id": "S14",
@@ -127,19 +127,19 @@
    "id": "S19",
    "size": "wide",
    "key": 48,
-   "note": "Courtyard: Emma walks away, Pip alone: you lose her"
+   "note": "Courtyard: Emma walks away, Survivron alone: you lose her"
   },
   {
    "id": "S20",
    "size": "medium",
    "key": 30,
-   "note": "Pip hungry, fork up: sounds delicious"
+   "note": "Survivron hungry, fork up: sounds delicious"
   },
   {
    "id": "S21",
    "size": "wide",
    "key": 36,
-   "note": "Pip runs to Fairmart: let's eat"
+   "note": "Survivron runs to Fairmart: let's eat"
   },
   {
    "id": "S22",
@@ -151,13 +151,13 @@
    "id": "S23",
    "size": "wide",
    "key": 48,
-   "note": "Day one: Pip walks into Fairmart"
+   "note": "Day one: Survivron walks into Fairmart"
   },
   {
    "id": "S24",
    "size": "medium",
    "key": 36,
-   "note": "Pip stares at the shelves in the aisle"
+   "note": "Survivron stares at the shelves in the aisle"
   },
   {
    "id": "S25",
@@ -175,19 +175,19 @@
    "id": "S27",
    "size": "wide",
    "key": 42,
-   "note": "30,000 over the store, Pip tiny"
+   "note": "30,000 over the store, Survivron tiny"
   },
   {
    "id": "S28",
    "size": "medium",
    "key": 36,
-   "note": "Pip with one pizza, tired"
+   "note": "Survivron with one pizza, tired"
   },
   {
    "id": "S29",
    "size": "close-up",
    "key": 24,
-   "note": "Pip close-up: one small problem"
+   "note": "Survivron close-up: one small problem"
   },
   {
    "id": "S30",
@@ -199,7 +199,7 @@
    "id": "S31",
    "size": "medium",
    "key": 42,
-   "note": "Pip sells his bike"
+   "note": "Survivron sells his bike"
   },
   {
    "id": "S32",
@@ -211,7 +211,7 @@
    "id": "S33",
    "size": "low",
    "key": 36,
-   "note": "Low angle: Pip tiny under the giant Fairmart sign, the biggest store in town"
+   "note": "Low angle: Survivron tiny under the giant Fairmart sign, the biggest store in town"
   }
  ],
  "edit": [
@@ -350,7 +350,7 @@
  ],
  "fx": [],
  "cast": [
-  "pipHood",
+  "survivron",
   "crush"
  ],
  "sound": {

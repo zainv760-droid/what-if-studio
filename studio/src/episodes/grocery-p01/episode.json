@@ -19,7 +19,7 @@
  "tail": 0.0,
  "accent": "WHOLE",
  "cast": [
-  "pipHood",
+  "survivron",
   "crush"
  ],
  "science": [],
@@ -28,19 +28,19 @@
    "id": "S1",
    "size": "wide",
    "key": 24,
-   "note": "Courtyard wide: Pip holds out shaking flowers to Emma, pigeons on the pavement"
+   "note": "Courtyard wide: Survivron holds out shaking flowers to Emma, pigeons on the pavement"
   },
   {
    "id": "S2",
    "size": "insert",
    "key": 20,
-   "note": "Insert: the bouquet trembles in Pip hands"
+   "note": "Insert: the bouquet trembles in Survivron hands"
   },
   {
    "id": "S3",
    "size": "medium",
    "key": 24,
-   "note": "Pip holds the flowers out and asks Emma to marry him"
+   "note": "Survivron holds the flowers out and asks Emma to marry him"
   },
   {
    "id": "S4",
@@ -52,19 +52,19 @@
    "id": "S5",
    "size": "wide",
    "key": 30,
-   "note": "Two years: Pip watches Emma across the courtyard"
+   "note": "Two years: Survivron watches Emma across the courtyard"
   },
   {
    "id": "S6",
    "size": "medium",
    "key": 42,
-   "note": "Classroom: Pip stares at the back of Emma head"
+   "note": "Classroom: Survivron stares at the back of Emma head"
   },
   {
    "id": "S7",
    "size": "insert",
    "key": 36,
-   "note": "Insert: Pip practices the one sentence over his notebook"
+   "note": "Insert: Survivron practices the one sentence over his notebook"
   },
   {
    "id": "S8",
@@ -88,7 +88,7 @@
    "id": "S11",
    "size": "insert",
    "key": 20,
-   "note": "Insert: a mirror shows Pip worried face"
+   "note": "Insert: a mirror shows Survivron worried face"
   },
   {
    "id": "S12",
@@ -106,7 +106,7 @@
    "id": "S14",
    "size": "medium",
    "key": 36,
-   "note": "Pip stands and walks away from Emma"
+   "note": "Survivron stands and walks away from Emma"
   },
   {
    "id": "S15",
@@ -118,19 +118,19 @@
    "id": "S16",
    "size": "medium",
    "key": 24,
-   "note": "Pip turns back toward Emma"
+   "note": "Survivron turns back toward Emma"
   },
   {
    "id": "S17",
    "size": "close-up",
    "key": 24,
-   "note": "Pip hopeful, hope written on his face"
+   "note": "Survivron hopeful, hope written on his face"
   },
   {
    "id": "S18",
    "size": "medium",
    "key": 30,
-   "note": "Emma cat-smiles; Pip is the mouse"
+   "note": "Emma cat-smiles; Survivron is the mouse"
   },
   {
    "id": "S19",
@@ -142,7 +142,7 @@
    "id": "S20",
    "size": "wide",
    "key": 24,
-   "note": "Inside Fairmart: Pip small between the aisles"
+   "note": "Inside Fairmart: Survivron small between the aisles"
   },
   {
    "id": "S21",
@@ -166,7 +166,7 @@
    "id": "S24",
    "size": "close-up",
    "key": 30,
-   "note": "Pip waits for a punchline that never comes"
+   "note": "Survivron waits for a punchline that never comes"
   },
   {
    "id": "S25",
