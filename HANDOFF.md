@@ -134,7 +134,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | iceage-p19 | 55.1 s | It happened within decades, fast enough for someone's grandc... | done (32) | done | done | pc | claude-zain |
 | iceage-p20 | 70.5 s | You'd last about a week. You wouldn't know which plants to... | done (36) | done | done | pc | claude-sis |
 
-- Next action: iceage ke saare 20 parts ready. Baqi: Muse footage slots (inbox/iceage-MUSE.md) bharna, phir owner PC par render + concat_parts.py.
+- Next action: iceage ke saare 20 parts ready, MUSE file mein 11 footage slots. Baqi: Muse footage bharna (inbox/iceage-MUSE.md), phir owner PC par render + concat_parts.py (inbox/iceage-RENDER.md).
 - 2026-12-04 [claude-zain] iceage: voice split into 20 parts, voice.py offline done. Next: engine + p01.
 - 2026-12-04 [claude-doc] iceage-p01: 22 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.
 - 2026-12-04 [claude-doc] iceage-p02: 26 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.
@@ -158,3 +158,4 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 - 2026-12-04 [claude-zain] iceage-p18: 31 shots + storyboard + sound done (mixcheck 0 flags). no footage slots. mastered pc.
 - 2026-12-04 [claude-zain] iceage-p19: 32 shots + storyboard + sound done (mixcheck 0 flags). no footage slots. mastered pc.
 - 2026-12-04 [claude-sis] iceage-p20: 36 shots + storyboard + sound done (mixcheck 0 flags, library clips only). no footage slots. mastered pc.
+- 2026-12-04 [claude-zain] iceage: inbox/iceage-MUSE.md mein p16 anzick-site + p17 hoyo-negro add (ab 11 slots). Sister ne p20 pehle push kar diya tha, meri duplicate p20 hata di.

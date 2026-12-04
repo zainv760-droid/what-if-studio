@@ -1,6 +1,6 @@
 # MUSE: iceage video, footage (abhi tayyar parts: iceage-p01 se iceage-p20 tak; p11, p14, p15, p18, p19, p20 mein footage slot nahi)
 
-Tum (Muse) PC par ho: internet aur files tumhare paas hain. Neeche ke 9 files download karo.
+Tum (Muse) PC par ho: internet aur files tumhare paas hain. Neeche ke 11 files download karo.
 Saare 20 parts (p01-p20) ab bane hue hain. Footage ke baad render + join ke liye inbox/iceage-RENDER.md dekho.
 
 Rules: sirf free sources (Pexels, Pixabay, Wikimedia Commons, NASA, Unsplash). 1920x1080 ya bari, landscape, bina watermark.
@@ -68,6 +68,20 @@ Video clip kam se kam 4 second, h264 mp4, audio ki zaroorat nahi. Photos jpg/png
 - Save as: studio/public/footage/iceage-p13/manis-bone-point.jpg
 - Credit text to show: Photo: <author> / Wikimedia Commons
 - Then put the real author/source into credit="..." in studio/src/episodes/iceage-p13/shots.tsx
+
+## 10. iceage-p16 / anzick-site  (image, about 2.4s)
+- Need: Photo of the Anzick site in Montana (rock shelter / bluff near Wilsall where the Clovis burial was found), or the monument/marker
+- Search: Anzick site Wilsall Montana Clovis burial   (preferred source: Wikimedia Commons)
+- Save as: studio/public/footage/iceage-p16/anzick-site.jpg
+- Credit text to show: Photo: <author> / Wikimedia Commons
+- Then put the real author/source into credit="..." in studio/src/episodes/iceage-p16/shots.tsx
+
+## 11. iceage-p17 / hoyo-negro  (image, about 1.2s)
+- Need: Photo of the Hoyo Negro pit in the Sac Actun cave system, Mexico (divers with lights over the dark pit, or the Naia skeleton in the cave)
+- Search: Hoyo Negro Naia skeleton cave Mexico divers   (preferred source: Wikimedia Commons)
+- Save as: studio/public/footage/iceage-p17/hoyo-negro.jpg
+- Credit text to show: Photo: <author> / Wikimedia Commons
+- Then put the real author/source into credit="..." in studio/src/episodes/iceage-p17/shots.tsx
 
 ## Aakhri step
 ```
