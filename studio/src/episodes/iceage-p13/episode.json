@@ -13,5 +13,503 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "insert",
+   "set": "iceage",
+   "note": "a stick with a hook"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "set": "iceage",
+   "note": "holds the spear"
+  },
+  {
+   "id": "S3",
+   "size": "medium",
+   "set": "iceage",
+   "note": "you throw"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "iceage",
+   "note": "speed and force"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "set": "iceage",
+   "note": "hit from a distance"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "iceage",
+   "note": "distance matters a lot"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "set": "iceage",
+   "note": "the target has tusks"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "set": "iceage",
+   "note": "we have proof"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "set": "iceage",
+   "note": "Arizona, Naco on the map"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "iceage",
+   "note": "archaeologists dig, eight points"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "iceage",
+   "note": "skeleton of a single mammoth (photo slot)"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "iceage",
+   "note": "eight points in one animal"
+  },
+  {
+   "id": "S13",
+   "size": "medium",
+   "set": "iceage",
+   "note": "not a quick kill"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "set": "iceage",
+   "note": "Washington State on the map"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "iceage",
+   "note": "a mastodon"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "set": "iceage",
+   "note": "bone point stuck in a rib"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "set": "iceage",
+   "note": "dated (bone point photo slot)"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "set": "iceage",
+   "note": "13,800 years ago"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "set": "iceage",
+   "note": "some scientists argue"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "iceage",
+   "note": "hunting these giants"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "set": "iceage",
+   "note": "even before Clovis"
+  },
+  {
+   "id": "S22",
+   "size": "insert",
+   "set": "iceage",
+   "note": "something interesting"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "set": "iceage",
+   "note": "only about a dozen sites"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "set": "iceage",
+   "note": "true kills across North America"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "set": "iceage",
+   "note": "a dozen across thousands of years"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "set": "iceage",
+   "note": "a whole continent"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "set": "iceage",
+   "note": "rarer"
+  },
+  {
+   "id": "S28",
+   "size": "medium",
+   "set": "iceage",
+   "note": "the cartoons"
+  },
+  {
+   "id": "S29",
+   "size": "medium",
+   "set": "iceage",
+   "note": "most meals were smaller"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.5"
+  },
+  {
+   "shot": "S3",
+   "at": "s:2.9"
+  },
+  {
+   "shot": "S4",
+   "at": "s:4.4"
+  },
+  {
+   "shot": "S5",
+   "at": "s:6.6"
+  },
+  {
+   "shot": "S6",
+   "at": "s:8.5"
+  },
+  {
+   "shot": "S7",
+   "at": "s:10.2"
+  },
+  {
+   "shot": "S8",
+   "at": "s:12.0"
+  },
+  {
+   "shot": "S9",
+   "at": "s:13.6"
+  },
+  {
+   "shot": "S10",
+   "at": "s:16.1"
+  },
+  {
+   "shot": "S11",
+   "at": "s:18.4"
+  },
+  {
+   "shot": "S12",
+   "at": "s:21.1"
+  },
+  {
+   "shot": "S13",
+   "at": "s:22.8"
+  },
+  {
+   "shot": "S14",
+   "at": "s:24.8"
+  },
+  {
+   "shot": "S15",
+   "at": "s:26.3"
+  },
+  {
+   "shot": "S16",
+   "at": "s:27.8"
+  },
+  {
+   "shot": "S17",
+   "at": "s:30.7"
+  },
+  {
+   "shot": "S18",
+   "at": "s:32.2"
+  },
+  {
+   "shot": "S19",
+   "at": "s:34.2"
+  },
+  {
+   "shot": "S20",
+   "at": "s:36.0"
+  },
+  {
+   "shot": "S21",
+   "at": "s:37.9"
+  },
+  {
+   "shot": "S22",
+   "at": "s:39.8"
+  },
+  {
+   "shot": "S23",
+   "at": "s:41.3"
+  },
+  {
+   "shot": "S24",
+   "at": "s:44.4"
+  },
+  {
+   "shot": "S25",
+   "at": "s:47.5"
+  },
+  {
+   "shot": "S26",
+   "at": "s:49.6"
+  },
+  {
+   "shot": "S27",
+   "at": "s:51.0"
+  },
+  {
+   "shot": "S28",
+   "at": "s:53.5"
+  },
+  {
+   "shot": "S29",
+   "at": "s:54.8"
+  }
+ ],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "dread_drone": [
+    "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+    2.5
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "crack": [
+    "glass cracking sharply, the crack spreading across a pane",
+    1.1
+   ],
+   "big_step": [
+    "a cartoon exaggerated careful tiptoe step, light airy whoosh",
+    0.7
+   ],
+   "fall_whoosh": [
+    "a small object falling fast through the air, short soft whoosh",
+    0.6
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.02,
+    "onset",
+    "S9"
+   ],
+   [
+    "S1+2",
+    "select_draw",
+    0.014
+   ],
+   [
+    "S3+18",
+    "fall_whoosh",
+    0.03
+   ],
+   [
+    "S4+4",
+    "fall_whoosh",
+    0.025
+   ],
+   [
+    "s:8.45",
+    "land",
+    0.02
+   ],
+   [
+    "S7+8",
+    "big_step",
+    0.02
+   ],
+   [
+    "s:13.5",
+    "ding",
+    0.016
+   ],
+   [
+    "S9+10",
+    "pop",
+    0.016
+   ],
+   [
+    "S10+30",
+    "counter_tick",
+    0.014
+   ],
+   [
+    "S12+18",
+    "point_chime",
+    0.016
+   ],
+   [
+    "S13+10",
+    "dread_drone",
+    0.014
+   ],
+   [
+    "S14+8",
+    "pop",
+    0.016
+   ],
+   [
+    "S16+40",
+    "land",
+    0.02
+   ],
+   [
+    "S17",
+    "scan_beep",
+    0.012
+   ],
+   [
+    "S18+2",
+    "counter_tick",
+    0.016
+   ],
+   [
+    "S19",
+    "pop",
+    0.014
+   ],
+   [
+    "S21+4",
+    "scan_beep",
+    0.014
+   ],
+   [
+    "S22",
+    "drone_hit",
+    0.012
+   ],
+   [
+    "S23+18",
+    "select_draw",
+    0.014
+   ],
+   [
+    "S24+6",
+    "pop",
+    0.014
+   ],
+   [
+    "S26+8",
+    "pop",
+    0.014
+   ],
+   [
+    "S27+6",
+    "fall_whoosh",
+    0.02
+   ],
+   [
+    "S28",
+    "buzzer",
+    0.01
+   ],
+   [
+    "S29+6",
+    "point_chime",
+    0.016
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -13.5,
+   "music_lu": -15
+  },
+  "music": {
+   "clip": "music"
+  }
+ }
 }

@@ -855,3 +855,62 @@ export const CatSkull: React.FC<{ x: number; y: number; s?: number; open?: numbe
     <path d="M 220 24 L 244 118 L 270 22 Z M 140 28 l 20 40 l 22 -40 Z M 292 22 l 14 36 l 16 -34 Z" fill="#F6EFE3" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
   </g>
 );
+
+// ---------------------------------------------------------------- part 13 props: darts, bone points, ribs, a dig
+
+/** A thrown spear (dart): shaft with a stone tip and fletching, pointing right. Origin = middle of the shaft. */
+export const Dart: React.FC<{ x: number; y: number; s?: number; rot?: number }> = ({ x, y, s = 1, rot = 0 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s}) rotate(${rot})`}>
+    <path d="M -260 0 L 250 0" stroke={INK} strokeWidth={22} strokeLinecap="round" /><path d="M -260 0 L 250 0" stroke="#B08450" strokeWidth={11} strokeLinecap="round" />
+    <path d="M 340 0 L 235 -40 L 252 0 L 235 40 Z" fill="#B9C2CC" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+    <path d="M -260 0 L -310 -34 M -260 0 L -318 0 M -260 0 L -310 34" stroke="#E8DCC0" strokeWidth={9} strokeLinecap="round" />
+  </g>
+);
+
+/** A sharpened bone point (tapered spike), pointing right. Origin = middle. */
+export const BonePoint: React.FC<{ x: number; y: number; s?: number; rot?: number }> = ({ x, y, s = 1, rot = 0 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s}) rotate(${rot})`}>
+    <path d="M -200 -34 L 200 -7 L 245 0 L 200 7 L -200 34 Z" fill="#F0E4C8" stroke={INK} strokeWidth={10} strokeLinejoin="round" />
+    <path d="M -165 0 L 190 0" stroke="#C9BA98" strokeWidth={7} strokeLinecap="round" />
+  </g>
+);
+
+/** Rib cage seen from the side (spine on top, ribs hanging). point > 0 sticks a bone point into the fourth rib. Origin = middle of the spine. */
+export const Ribs: React.FC<{ x: number; y: number; s?: number; point?: number }> = ({ x, y, s = 1, point = 0 }) => {
+  const B = '#F0E4C8';
+  const bone = (d: string, w: number, k: string | number) => (<g key={k}><path d={d} stroke={INK} strokeWidth={w + 12} fill="none" strokeLinecap="round" /><path d={d} stroke={B} strokeWidth={w} fill="none" strokeLinecap="round" /></g>);
+  const u = clamp(point);
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      {Array.from({ length: 7 }).map((_, i) => bone(`M ${-330 + i * 110} -10 C ${-370 + i * 110} 140 ${-340 + i * 110} 300 ${-250 + i * 110} 400`, 28, i))}
+      {bone('M -440 10 C -200 -50 200 -50 440 10', 44, 's')}
+      {point > 0 ? <g opacity={u > 0 ? 1 : 0}><BonePoint x={-236 - (1 - u) * 160} y={235 + (1 - u) * 30} rot={-10} s={0.95} /></g> : null}
+    </g>
+  );
+};
+
+/** Small mason's trowel for dig scenes, blade pointing right. Origin = middle of the handle. */
+export const Trowel: React.FC<{ x: number; y: number; s?: number; rot?: number }> = ({ x, y, s = 1, rot = 0 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s}) rotate(${rot})`}>
+    <path d="M -150 0 L -40 0" stroke={INK} strokeWidth={50} strokeLinecap="round" /><path d="M -150 0 L -40 0" stroke="#8A5E3C" strokeWidth={34} strokeLinecap="round" />
+    <path d="M -40 0 L 10 0" stroke={INK} strokeWidth={14} strokeLinecap="round" />
+    <path d="M 10 -6 L 120 -52 L 250 0 L 120 52 L 10 6 Z" fill="#B9C2CC" stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+    <path d="M 40 0 L 200 0" stroke="#E6EDF2" strokeWidth={8} strokeLinecap="round" />
+  </g>
+);
+
+/** A cutaway of an excavation: sky, grass edge, layered soil and a stepped pit. Floor of the pit is y = 790. Children draw on the pit floor. */
+export const DigPit: React.FC<{ t: number; id: string; children?: React.ReactNode }> = ({ t, id, children }) => (
+  <g>
+    <defs><linearGradient id={`${id}sk`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={IT.day.skyTop} /><stop offset="1" stopColor={IT.day.skyBot} /></linearGradient></defs>
+    <rect x={-400} y={-400} width={2720} height={870} fill={`url(#${id}sk)`} />
+    <rect x={-400} y={440} width={2720} height={1100} fill="#8A6A4C" />
+    {[540, 640, 740, 840, 940].map((yy, i) => <path key={i} d={`M -400 ${yy} C 200 ${yy - 30 + i * 6} 900 ${yy + 24} 1500 ${yy - 14} S 2200 ${yy + 10} 2320 ${yy}`} stroke={i % 2 ? '#775A40' : '#A07C58'} strokeWidth={14} fill="none" />)}
+    <path d="M -400 470 L 2320 470" stroke={INK} strokeWidth={8} />
+    <rect x={-400} y={430} width={2720} height={44} fill={IT.day.grass} stroke={INK} strokeWidth={8} />
+    <path d="M 440 470 L 520 560 L 520 790 L 1400 790 L 1400 560 L 1480 470 Z" fill="#5C4430" stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+    <rect x={520} y={790} width={880} height={26} fill="#6E5238" stroke={INK} strokeWidth={6} />
+    {Array.from({ length: 14 }).map((_, i) => <circle key={i} cx={560 + rnd(61, i) * 800} cy={810 + rnd(62, i) * 400} r={8 + rnd(63, i) * 12} fill="#775A40" opacity={0.8} />)}
+    {children}
+  </g>
+);

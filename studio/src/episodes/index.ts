@@ -32,5 +32,6 @@ import { iceageP09 } from './iceage-p09';
 import { iceageP10 } from './iceage-p10';
 import { iceageP11 } from './iceage-p11';
 import { iceageP12 } from './iceage-p12';
+import { iceageP13 } from './iceage-p13';
 
-export const EPISODES = [rewind, copyPaste, girlForADay, wakeP01, wakeP02, wakeP03, wakeP04, bunkerP01, bunkerP02, bunkerP03, bunkerP04, bunkerP05, bunkerP06, bunkerP07, bunkerP08, bunkerP09, bunkerP10, bunkerP11, bunkerP12, bunkerP13, jungleP01, iceageP01, iceageP02, iceageP03, iceageP04, iceageP05, iceageP06, iceageP07, iceageP08, iceageP09, iceageP10, iceageP11, iceageP12];
+export const EPISODES = [rewind, copyPaste, girlForADay, wakeP01, wakeP02, wakeP03, wakeP04, bunkerP01, bunkerP02, bunkerP03, bunkerP04, bunkerP05, bunkerP06, bunkerP07, bunkerP08, bunkerP09, bunkerP10, bunkerP11, bunkerP12, bunkerP13, jungleP01, iceageP01, iceageP02, iceageP03, iceageP04, iceageP05, iceageP06, iceageP07, iceageP08, iceageP09, iceageP10, iceageP11, iceageP12, iceageP13];

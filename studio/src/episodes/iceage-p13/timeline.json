@@ -1,0 +1,512 @@
+{
+ "slug": "iceage-p13",
+ "title": "",
+ "fps": 30,
+ "total": 1704,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 45,
+   "t0": 0,
+   "t1": 45,
+   "line": "It's a stick with a hook on"
+  },
+  {
+   "shot": "S2",
+   "a": 45,
+   "b": 87,
+   "t0": 0,
+   "t1": 42,
+   "line": "the end that holds the spear."
+  },
+  {
+   "shot": "S3",
+   "a": 87,
+   "b": 132,
+   "t0": 0,
+   "t1": 45,
+   "line": "When you throw, it gives"
+  },
+  {
+   "shot": "S4",
+   "a": 132,
+   "b": 198,
+   "t0": 0,
+   "t1": 66,
+   "line": "the spear far more speed and force,"
+  },
+  {
+   "shot": "S5",
+   "a": 198,
+   "b": 255,
+   "t0": 0,
+   "t1": 57,
+   "line": "so you can hit from a distance."
+  },
+  {
+   "shot": "S6",
+   "a": 255,
+   "b": 306,
+   "t0": 0,
+   "t1": 51,
+   "line": "And distance matters a lot"
+  },
+  {
+   "shot": "S7",
+   "a": 306,
+   "b": 360,
+   "t0": 0,
+   "t1": 54,
+   "line": "when the target has tusks."
+  },
+  {
+   "shot": "S8",
+   "a": 360,
+   "b": 408,
+   "t0": 0,
+   "t1": 48,
+   "line": "And we have proof they did it."
+  },
+  {
+   "shot": "S9",
+   "a": 408,
+   "b": 483,
+   "t0": 0,
+   "t1": 75,
+   "line": "In Arizona, at a place called Naco,"
+  },
+  {
+   "shot": "S10",
+   "a": 483,
+   "b": 552,
+   "t0": 0,
+   "t1": 69,
+   "line": "archaeologists found eight stone spear points with"
+  },
+  {
+   "shot": "S11",
+   "a": 552,
+   "b": 633,
+   "t0": 0,
+   "t1": 81,
+   "line": "the skeleton of a single mammoth."
+  },
+  {
+   "shot": "S12",
+   "a": 633,
+   "b": 684,
+   "t0": 0,
+   "t1": 51,
+   "line": "Eight points in one animal."
+  },
+  {
+   "shot": "S13",
+   "a": 684,
+   "b": 744,
+   "t0": 0,
+   "t1": 60,
+   "line": "That tells you it wasn't a quick kill."
+  },
+  {
+   "shot": "S14",
+   "a": 744,
+   "b": 789,
+   "t0": 0,
+   "t1": 45,
+   "line": "And in Washington State,"
+  },
+  {
+   "shot": "S15",
+   "a": 789,
+   "b": 834,
+   "t0": 0,
+   "t1": 45,
+   "line": "there's a mastodon"
+  },
+  {
+   "shot": "S16",
+   "a": 834,
+   "b": 921,
+   "t0": 0,
+   "t1": 87,
+   "line": "with a bone point stuck in one of its ribs,"
+  },
+  {
+   "shot": "S17",
+   "a": 921,
+   "b": 966,
+   "t0": 0,
+   "t1": 45,
+   "line": "dated to around thirteen"
+  },
+  {
+   "shot": "S18",
+   "a": 966,
+   "b": 1026,
+   "t0": 0,
+   "t1": 60,
+   "line": "thousand eight hundred years ago."
+  },
+  {
+   "shot": "S19",
+   "a": 1026,
+   "b": 1080,
+   "t0": 0,
+   "t1": 54,
+   "line": "Some scientists argue that it shows"
+  },
+  {
+   "shot": "S20",
+   "a": 1080,
+   "b": 1137,
+   "t0": 0,
+   "t1": 57,
+   "line": "people were hunting these giants"
+  },
+  {
+   "shot": "S21",
+   "a": 1137,
+   "b": 1194,
+   "t0": 0,
+   "t1": 57,
+   "line": "even before Clovis."
+  },
+  {
+   "shot": "S22",
+   "a": 1194,
+   "b": 1239,
+   "t0": 0,
+   "t1": 45,
+   "line": "But here's something interesting."
+  },
+  {
+   "shot": "S23",
+   "a": 1239,
+   "b": 1332,
+   "t0": 0,
+   "t1": 93,
+   "line": "Archaeologists accept only about a dozen sites in"
+  },
+  {
+   "shot": "S24",
+   "a": 1332,
+   "b": 1425,
+   "t0": 0,
+   "t1": 93,
+   "line": "North America as true mammoth or mastodon kills."
+  },
+  {
+   "shot": "S25",
+   "a": 1425,
+   "b": 1488,
+   "t0": 0,
+   "t1": 63,
+   "line": "A dozen, across thousands of years and"
+  },
+  {
+   "shot": "S26",
+   "a": 1488,
+   "b": 1530,
+   "t0": 0,
+   "t1": 42,
+   "line": "a whole continent."
+  },
+  {
+   "shot": "S27",
+   "a": 1530,
+   "b": 1605,
+   "t0": 0,
+   "t1": 75,
+   "line": "So big- game hunting may have been rarer than"
+  },
+  {
+   "shot": "S28",
+   "a": 1605,
+   "b": 1644,
+   "t0": 0,
+   "t1": 39,
+   "line": "the cartoons suggest."
+  },
+  {
+   "shot": "S29",
+   "a": 1644,
+   "b": 1704,
+   "t0": 0,
+   "t1": 60,
+   "line": "Most meals were probably smaller."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "insert",
+   "key": 22,
+   "len": 45,
+   "first": 0,
+   "line": "It's a stick with a hook on",
+   "note": "a stick with a hook"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 21,
+   "len": 42,
+   "first": 45,
+   "line": "the end that holds the spear.",
+   "note": "holds the spear"
+  },
+  {
+   "id": "S3",
+   "size": "medium",
+   "key": 22,
+   "len": 45,
+   "first": 87,
+   "line": "When you throw, it gives",
+   "note": "you throw"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 33,
+   "len": 66,
+   "first": 132,
+   "line": "the spear far more speed and force,",
+   "note": "speed and force"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 28,
+   "len": 57,
+   "first": 198,
+   "line": "so you can hit from a distance.",
+   "note": "hit from a distance"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 25,
+   "len": 51,
+   "first": 255,
+   "line": "And distance matters a lot",
+   "note": "distance matters a lot"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 27,
+   "len": 54,
+   "first": 306,
+   "line": "when the target has tusks.",
+   "note": "the target has tusks"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 24,
+   "len": 48,
+   "first": 360,
+   "line": "And we have proof they did it.",
+   "note": "we have proof"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 37,
+   "len": 75,
+   "first": 408,
+   "line": "In Arizona, at a place called Naco,",
+   "note": "Arizona, Naco on the map"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 34,
+   "len": 69,
+   "first": 483,
+   "line": "archaeologists found eight stone spear points with",
+   "note": "archaeologists dig, eight points"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 40,
+   "len": 81,
+   "first": 552,
+   "line": "the skeleton of a single mammoth.",
+   "note": "skeleton of a single mammoth (photo slot)"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 25,
+   "len": 51,
+   "first": 633,
+   "line": "Eight points in one animal.",
+   "note": "eight points in one animal"
+  },
+  {
+   "id": "S13",
+   "size": "medium",
+   "key": 30,
+   "len": 60,
+   "first": 684,
+   "line": "That tells you it wasn't a quick kill.",
+   "note": "not a quick kill"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 22,
+   "len": 45,
+   "first": 744,
+   "line": "And in Washington State,",
+   "note": "Washington State on the map"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 22,
+   "len": 45,
+   "first": 789,
+   "line": "there's a mastodon",
+   "note": "a mastodon"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 43,
+   "len": 87,
+   "first": 834,
+   "line": "with a bone point stuck in one of its ribs,",
+   "note": "bone point stuck in a rib"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "key": 22,
+   "len": 45,
+   "first": 921,
+   "line": "dated to around thirteen",
+   "note": "dated (bone point photo slot)"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "key": 30,
+   "len": 60,
+   "first": 966,
+   "line": "thousand eight hundred years ago.",
+   "note": "13,800 years ago"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 27,
+   "len": 54,
+   "first": 1026,
+   "line": "Some scientists argue that it shows",
+   "note": "some scientists argue"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 28,
+   "len": 57,
+   "first": 1080,
+   "line": "people were hunting these giants",
+   "note": "hunting these giants"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "key": 28,
+   "len": 57,
+   "first": 1137,
+   "line": "even before Clovis.",
+   "note": "even before Clovis"
+  },
+  {
+   "id": "S22",
+   "size": "insert",
+   "key": 22,
+   "len": 45,
+   "first": 1194,
+   "line": "But here's something interesting.",
+   "note": "something interesting"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "key": 46,
+   "len": 93,
+   "first": 1239,
+   "line": "Archaeologists accept only about a dozen sites in",
+   "note": "only about a dozen sites"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "key": 46,
+   "len": 93,
+   "first": 1332,
+   "line": "North America as true mammoth or mastodon kills.",
+   "note": "true kills across North America"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 31,
+   "len": 63,
+   "first": 1425,
+   "line": "A dozen, across thousands of years and",
+   "note": "a dozen across thousands of years"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 21,
+   "len": 42,
+   "first": 1488,
+   "line": "a whole continent.",
+   "note": "a whole continent"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "key": 37,
+   "len": 75,
+   "first": 1530,
+   "line": "So big- game hunting may have been rarer than",
+   "note": "rarer"
+  },
+  {
+   "id": "S28",
+   "size": "medium",
+   "key": 19,
+   "len": 39,
+   "first": 1605,
+   "line": "the cartoons suggest.",
+   "note": "the cartoons"
+  },
+  {
+   "id": "S29",
+   "size": "medium",
+   "key": 30,
+   "len": 60,
+   "first": 1644,
+   "line": "Most meals were probably smaller.",
+   "note": "most meals were smaller"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "iceage-p13/voice.wav",
+  "sfx": "iceage-p13/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.3222,
+  "music": "iceage-p13/music.wav",
+  "musicVol": 0.2033
+ }
+}
