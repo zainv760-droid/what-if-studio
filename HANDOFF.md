@@ -122,7 +122,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | iceage-p07 | 56.1 s | And now they were about to walk into a land full of giants. ... | done (27) | done | done | pc | claude-doc |
 | iceage-p08 | 53.2 s | Then there's fire. Today, you flick a lighter. Back then, fi... | done (29) | done | done | pc | claude-doc |
 | iceage-p09 | 55.9 s | In some ways, the ice age made this land more generous, not ... | done (28) | done | done | pc | claude-doc |
-| iceage-p10 | 51.0 s | Scientists still debate how it lived. Some think it was a hu... | todo | todo | todo | pc | |
+| iceage-p10 | 51.0 s | Scientists still debate how it lived. Some think it was a hu... | done (26) | done | done | pc | claude-doc |
 | iceage-p11 | 52.5 s | They must have been dinner. And you'd think the fossils woul... | todo | todo | todo | pc | |
 | iceage-p12 | 55.4 s | When you killed an animal, the smell traveled for miles. Eve... | todo | todo | todo | pc | |
 | iceage-p13 | 56.8 s | It's a stick with a hook on the end that holds the spear. Wh... | todo | todo | todo | pc | |
@@ -134,7 +134,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | iceage-p19 | 55.1 s | It happened within decades, fast enough for someone's grandc... | todo | todo | todo | pc | |
 | iceage-p20 | 70.5 s | You'd last about a week. You wouldn't know which plants to e... | todo | todo | todo | pc | |
 
-- Next action: iceage-p10 shots (pattern: src/episodes/iceage-p09; Smilodon/Wolf/CatSkull already in sets/iceage.tsx). Then p11 ... p20. After new <Footage/> slots rewrite inbox/iceage-MUSE.md with all slots in one file.
+- Next action: iceage-p11 shots (pattern: src/episodes/iceage-p10). Then p12 ... p20. After new <Footage/> slots rewrite inbox/iceage-MUSE.md with all slots in one file.
 - 2026-12-04 [claude-zain] iceage: voice split into 20 parts, voice.py offline done. Next: engine + p01.
 - 2026-12-04 [claude-doc] iceage-p01: 22 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.
 - 2026-12-04 [claude-doc] iceage-p02: 26 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.
@@ -147,3 +147,4 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 - 2026-12-04 [claude-doc] iceage-p07: 27 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.
 - 2026-12-04 [claude-doc] iceage-p08: 29 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.
 - 2026-12-04 [claude-doc] iceage-p09: 28 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.
+- 2026-12-04 [claude-doc] iceage-p10: 26 shots + storyboard + sound done (mixcheck 0 flags, library clips only). mastered pc.

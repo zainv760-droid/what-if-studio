@@ -1,0 +1,461 @@
+{
+ "slug": "iceage-p10",
+ "title": "",
+ "fps": 30,
+ "total": 1531,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 82,
+   "t0": 0,
+   "t1": 82,
+   "line": "Scientists still debate how it lived."
+  },
+  {
+   "shot": "S2",
+   "a": 82,
+   "b": 135,
+   "t0": 0,
+   "t1": 53,
+   "line": "Some think it was a hunter."
+  },
+  {
+   "shot": "S3",
+   "a": 135,
+   "b": 210,
+   "t0": 0,
+   "t1": 75,
+   "line": "Others think it was more of a bully that"
+  },
+  {
+   "shot": "S4",
+   "a": 210,
+   "b": 266,
+   "t0": 0,
+   "t1": 56,
+   "line": "stole kills from other predators,"
+  },
+  {
+   "shot": "S5",
+   "a": 266,
+   "b": 344,
+   "t0": 0,
+   "t1": 78,
+   "line": "just by walking up and looking enormous."
+  },
+  {
+   "shot": "S6",
+   "a": 344,
+   "b": 435,
+   "t0": 0,
+   "t1": 91,
+   "line": "Either way, you do not want it near your dinner."
+  },
+  {
+   "shot": "S7",
+   "a": 435,
+   "b": 501,
+   "t0": 0,
+   "t1": 66,
+   "line": "Next, the American lion."
+  },
+  {
+   "shot": "S8",
+   "a": 501,
+   "b": 572,
+   "t0": 0,
+   "t1": 71,
+   "line": "Bigger than any lion alive today,"
+  },
+  {
+   "shot": "S9",
+   "a": 572,
+   "b": 674,
+   "t0": 0,
+   "t1": 102,
+   "line": "with a skull and jaws built for taking down"
+  },
+  {
+   "shot": "S10",
+   "a": 674,
+   "b": 702,
+   "t0": 0,
+   "t1": 28,
+   "line": "huge prey."
+  },
+  {
+   "shot": "S11",
+   "a": 702,
+   "b": 790,
+   "t0": 0,
+   "t1": 88,
+   "line": "Some scientists think it may have lived in groups,"
+  },
+  {
+   "shot": "S12",
+   "a": 790,
+   "b": 837,
+   "t0": 0,
+   "t1": 47,
+   "line": "like modern lions."
+  },
+  {
+   "shot": "S13",
+   "a": 837,
+   "b": 879,
+   "t0": 0,
+   "t1": 42,
+   "line": "Others aren't sure."
+  },
+  {
+   "shot": "S14",
+   "a": 879,
+   "b": 930,
+   "t0": 0,
+   "t1": 51,
+   "line": "Then the saber- tooth cat,"
+  },
+  {
+   "shot": "S15",
+   "a": 930,
+   "b": 966,
+   "t0": 0,
+   "t1": 36,
+   "line": "Smilodon."
+  },
+  {
+   "shot": "S16",
+   "a": 966,
+   "b": 1024,
+   "t0": 0,
+   "t1": 58,
+   "line": "About as heavy as a big tiger,"
+  },
+  {
+   "shot": "S17",
+   "a": 1024,
+   "b": 1068,
+   "t0": 0,
+   "t1": 44,
+   "line": "but built even stronger,"
+  },
+  {
+   "shot": "S18",
+   "a": 1068,
+   "b": 1116,
+   "t0": 0,
+   "t1": 48,
+   "line": "with arms like a wrestler and"
+  },
+  {
+   "shot": "S19",
+   "a": 1116,
+   "b": 1180,
+   "t0": 0,
+   "t1": 64,
+   "line": "two teeth as long as your hand,"
+  },
+  {
+   "shot": "S20",
+   "a": 1180,
+   "b": 1248,
+   "t0": 0,
+   "t1": 68,
+   "line": "made to stab deep into prey."
+  },
+  {
+   "shot": "S21",
+   "a": 1248,
+   "b": 1275,
+   "t0": 0,
+   "t1": 27,
+   "line": "And finally,"
+  },
+  {
+   "shot": "S22",
+   "a": 1275,
+   "b": 1330,
+   "t0": 0,
+   "t1": 55,
+   "line": "packs of dire wolves,"
+  },
+  {
+   "shot": "S23",
+   "a": 1330,
+   "b": 1380,
+   "t0": 0,
+   "t1": 50,
+   "line": "heavier than gray wolves,"
+  },
+  {
+   "shot": "S24",
+   "a": 1380,
+   "b": 1426,
+   "t0": 0,
+   "t1": 46,
+   "line": "with a stronger bite."
+  },
+  {
+   "shot": "S25",
+   "a": 1426,
+   "b": 1480,
+   "t0": 0,
+   "t1": 54,
+   "line": "So here's what you'd expect."
+  },
+  {
+   "shot": "S26",
+   "a": 1480,
+   "b": 1531,
+   "t0": 0,
+   "t1": 51,
+   "line": "Humans in the middle of all this?"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 41,
+   "len": 82,
+   "first": 0,
+   "line": "Scientists still debate how it lived.",
+   "note": "still debated"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "key": 26,
+   "len": 53,
+   "first": 82,
+   "line": "Some think it was a hunter.",
+   "note": "hunter?"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 37,
+   "len": 75,
+   "first": 135,
+   "line": "Others think it was more of a bully that",
+   "note": "bully?"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 28,
+   "len": 56,
+   "first": 210,
+   "line": "stole kills from other predators,",
+   "note": "stole kills"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 39,
+   "len": 78,
+   "first": 266,
+   "line": "just by walking up and looking enormous.",
+   "note": "looking enormous"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "key": 45,
+   "len": 91,
+   "first": 344,
+   "line": "Either way, you do not want it near your dinner.",
+   "note": "not near dinner"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "key": 33,
+   "len": 66,
+   "first": 435,
+   "line": "Next, the American lion.",
+   "note": "American lion"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 35,
+   "len": 71,
+   "first": 501,
+   "line": "Bigger than any lion alive today,",
+   "note": "bigger than today"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "key": 51,
+   "len": 102,
+   "first": 572,
+   "line": "with a skull and jaws built for taking down",
+   "note": "skull and jaws"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 14,
+   "len": 28,
+   "first": 674,
+   "line": "huge prey.",
+   "note": "huge prey"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 44,
+   "len": 88,
+   "first": 702,
+   "line": "Some scientists think it may have lived in groups,",
+   "note": "groups?"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 23,
+   "len": 47,
+   "first": 790,
+   "line": "like modern lions.",
+   "note": "like modern lions"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 21,
+   "len": 42,
+   "first": 837,
+   "line": "Others aren't sure.",
+   "note": "not sure"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 25,
+   "len": 51,
+   "first": 879,
+   "line": "Then the saber- tooth cat,",
+   "note": "saber-tooth"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 18,
+   "len": 36,
+   "first": 930,
+   "line": "Smilodon.",
+   "note": "photo: Smilodon"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 29,
+   "len": 58,
+   "first": 966,
+   "line": "About as heavy as a big tiger,",
+   "note": "heavy as tiger"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 22,
+   "len": 44,
+   "first": 1024,
+   "line": "but built even stronger,",
+   "note": "stronger"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 24,
+   "len": 48,
+   "first": 1068,
+   "line": "with arms like a wrestler and",
+   "note": "wrestler arms"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 32,
+   "len": 64,
+   "first": 1116,
+   "line": "two teeth as long as your hand,",
+   "note": "teeth = hand"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 34,
+   "len": 68,
+   "first": 1180,
+   "line": "made to stab deep into prey.",
+   "note": "stab deep"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 13,
+   "len": 27,
+   "first": 1248,
+   "line": "And finally,",
+   "note": "and finally"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 27,
+   "len": 55,
+   "first": 1275,
+   "line": "packs of dire wolves,",
+   "note": "dire wolves"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 25,
+   "len": 50,
+   "first": 1330,
+   "line": "heavier than gray wolves,",
+   "note": "heavier"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 23,
+   "len": 46,
+   "first": 1380,
+   "line": "with a stronger bite.",
+   "note": "bite"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "key": 27,
+   "len": 54,
+   "first": 1426,
+   "line": "So here's what you'd expect.",
+   "note": "you would expect"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "key": 25,
+   "len": 51,
+   "first": 1480,
+   "line": "Humans in the middle of all this?",
+   "note": "humans in middle"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.2742,
+  "musicVol": 0.1919,
+  "voice": "iceage-p10/voice.wav",
+  "sfx": "iceage-p10/sfx.wav",
+  "music": "iceage-p10/music.wav"
+ }
+}

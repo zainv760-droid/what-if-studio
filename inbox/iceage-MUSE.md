@@ -1,6 +1,6 @@
-# MUSE: iceage video, footage (abhi tayyar parts: iceage-p01 se iceage-p09 tak)
+# MUSE: iceage video, footage (abhi tayyar parts: iceage-p01 se iceage-p10 tak)
 
-Tum (Muse) PC par ho: internet aur files tumhare paas hain. Neeche ke 5 files download karo.
+Tum (Muse) PC par ho: internet aur files tumhare paas hain. Neeche ke 6 files download karo.
 Baqi parts abhi bane NAHI, is liye poori video join mat karo.
 
 Rules: sirf free sources (Pexels, Pixabay, Wikimedia Commons, NASA, Unsplash). 1920x1080 ya bari, landscape, bina watermark.
@@ -41,11 +41,18 @@ Video clip kam se kam 4 second, h264 mp4, audio ki zaroorat nahi. Photos jpg/png
 - Credit text to show: Photo: <author> / Wikimedia Commons
 - Then put the real author/source into credit="..." in studio/src/episodes/iceage-p09/shots.tsx
 
+## 6. iceage-p10 / smilodon-skull  (image, about 4s)
+- Need: Museum Smilodon skull or skeleton with both long saber teeth visible
+- Search: Smilodon skull museum   (preferred source: Wikimedia Commons)
+- Save as: studio/public/footage/iceage-p10/smilodon-skull.jpg
+- Credit text to show: Photo: <author> / Wikimedia Commons
+- Then put the real author/source into credit="..." in studio/src/episodes/iceage-p10/shots.tsx
+
 ## Aakhri step
 ```
 cd what-if-studio
 python scripts/footage.py scan
-python scripts/footage.py status iceage-p03 && python scripts/footage.py status iceage-p05 && python scripts/footage.py status iceage-p07 && python scripts/footage.py status iceage-p09
+python scripts/footage.py status iceage-p03 && python scripts/footage.py status iceage-p05 && python scripts/footage.py status iceage-p07 && python scripts/footage.py status iceage-p09 && python scripts/footage.py status iceage-p10
 git add -A && git commit -m "[muse] iceage: footage added" && git push
 ```
 Jo slot MISSING ho woh owner ko batao.
