@@ -38,6 +38,10 @@ export const KitDefs: React.FC = () => (
       <feDropShadow dx={-4} dy={-1} stdDeviation={1.8} floodColor={D.rim} floodOpacity={1} />
       <feDropShadow dx={0} dy={0} stdDeviation={14} floodColor="#FF9A4A" floodOpacity={0.35} />
     </filter>
+    {/* survivron: a whisper of rim only — the locked sheet is flat ink, no orange blush */}
+    <filter id="rimSoft" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx={2} dy={-1} stdDeviation={1.1} floodColor="#FFF3D6" floodOpacity={0.32} />
+    </filter>
     <filter id="rimRed" x="-40%" y="-40%" width="180%" height="180%">
       <feDropShadow dx={0} dy={-2} stdDeviation={2} floodColor="#FF4A4A" floodOpacity={1} />
       <feDropShadow dx={0} dy={0} stdDeviation={16} floodColor="#FF2A3A" floodOpacity={0.45} />

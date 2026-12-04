@@ -383,6 +383,7 @@ export const Crow: React.FC<{ x: number; y: number; scale?: number; flip?: 1 | -
       {mood === 'scared' ? <path d="M -30 -20 L -22 -30 L -14 -21 L -4 -31 L 2 -20" fill="none" stroke="#161616" strokeWidth={3.5} strokeLinecap="round" strokeLinejoin="round" /> : null}
       <ellipse cx={0} cy={0} rx={30} ry={24} fill="#1E1E22" stroke="#161616" strokeWidth={4} />
       <ellipse cx={-4} cy={5} rx={18} ry={12} transform="rotate(-12 -4 5)" fill="#2C2C32" stroke="#161616" strokeWidth={3} />
+      <path d="M -16 0 Q -4 6 8 2 M -14 8 Q -2 13 8 10" stroke="#45454E" strokeWidth={2.5} fill="none" strokeLinecap="round" />
       <circle cx={18} cy={-16} r={17} fill="#1E1E22" stroke="#161616" strokeWidth={4} />
       {beak}
       {eye}
@@ -459,9 +460,10 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
   const kw = turnWidth(pose.yaw);
   const torso = isSurv ? (
     <g transform={`rotate(${pose.tilt}) translate(${pose.yaw * 6} 0) scale(${kw} 1)`}>
-      <path d="M -58 -116 Q 0 -126 58 -116 L 66 8 Q 0 18 -66 8 Z" fill={L.jacket} stroke={L.line} strokeWidth={5} strokeLinejoin="round" />
-      <path d="M 18 -118 Q 38 -116 58 -116 L 66 8 Q 42 14 20 12 Z" fill={L.jacketShade} opacity={0.5} />
-      <path d="M -66 8 Q 0 18 66 8 L 62 -6 Q 0 4 -62 -6 Z" fill={L.jacketShade} opacity={0.32} />
+      <path d="M -54 -116 Q 0 -126 54 -116 L 76 8 Q 0 20 -76 8 Z" fill={L.jacket} stroke={L.line} strokeWidth={5} strokeLinejoin="round" />
+      <path d="M 16 -118 Q 36 -116 54 -116 L 76 8 Q 48 16 18 12 Z" fill={L.jacketShade} opacity={0.45} />
+      <path d="M -76 8 Q 0 20 76 8 L 72 -6 Q 0 6 -72 -6 Z" fill={L.jacketShade} opacity={0.3} />
+      <path d="M -54 -104 Q -62 -40 -70 2 M 54 -104 Q 62 -40 70 2" stroke={L.jacketShade} strokeWidth={4} fill="none" opacity={0.55} />
       {back ? (
         <text x={0} y={-66} textAnchor="middle" fontFamily="Arial, sans-serif" fontSize={17} fontWeight={800} letterSpacing={1} fill={L.line}>SURVIVRON</text>
       ) : Math.abs(pose.yaw) < 0.6 ? (
@@ -568,7 +570,7 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
       {isSurv && !back ? (
         <g transform={`translate(${-pose.yaw * 10} 0)`}>
           <path d={`M -58 ${HEAD.y - 18} Q -62 ${HEAD.y - 70} -10 ${HEAD.y - 66} L -2 ${HEAD.y - 88} L 10 ${HEAD.y - 64} Q 34 ${HEAD.y - 72} 58 ${HEAD.y - 30} Q 42 ${HEAD.y - 42} 24 ${HEAD.y - 34} Q 8 ${HEAD.y - 48} -8 ${HEAD.y - 34} Q -30 ${HEAD.y - 44} -58 ${HEAD.y - 18} Z`} fill={L.hair} stroke={L.line} strokeWidth={3.5} strokeLinejoin="round" />
-          <path d={`M 52 ${HEAD.y - 38} q 14 -6 22 2 M 54 ${HEAD.y - 28} q 12 -2 18 6`} stroke={L.hair} strokeWidth={4} fill="none" strokeLinecap="round" />
+          <path d={`M 52 ${HEAD.y - 38} q 14 -6 22 2 M 54 ${HEAD.y - 28} q 12 -2 18 6 M -54 ${HEAD.y - 34} q -10 -4 -16 2 M 30 ${HEAD.y - 58} q 8 -10 18 -10`} stroke={L.hair} strokeWidth={4} fill="none" strokeLinecap="round" />
         </g>
       ) : null}
       {back ? null : <Face expr={pose.expr} blink={pose.blink} look={pose.look} glasses={pose.glasses} yaw={pose.yaw} ink={L.face} glint={pose.glint} glintColor={pose.glintColor} tongue={isSurv} />}
@@ -598,14 +600,14 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
   return (
     <g>
       {shadow > 0 ? <ellipse cx={pose.x} cy={pose.y + LEG_LEN * pose.scale + 10} rx={70 * pose.scale} ry={12 * pose.scale} fill="#000" opacity={0.25 * shadow} /> : null}
-      <g transform={`translate(${pose.x} ${pose.y}) scale(${pose.scale}) rotate(${pose.spin} 0 -90)`} filter={`url(#${rimId})`}>
+      <g transform={`translate(${pose.x} ${pose.y}) scale(${pose.scale}) rotate(${pose.spin} 0 -90)`} filter={`url(#${isSurv ? 'rimSoft' : rimId})`}>
         <g transform={`translate(0 ${LEG_LEN}) scale(${1 + 0.6 * pose.squash} ${1 - pose.squash}) translate(0 ${-LEG_LEN})`}>
           {/* the far side is drawn first, so a turned body overlaps itself the right way */}
           {isSurv ? (
             pose.yaw < 0 ? <>{thinLeg(j.legR)}{boot(j.legR, 1)}{thinLeg(j.legL)}{boot(j.legL, -1)}</> : <>{thinLeg(j.legL)}{boot(j.legL, -1)}{thinLeg(j.legR)}{boot(j.legR, 1)}</>
           ) : pose.yaw < 0 ? <>{limb(j.legR, 12)}{shoe(j.legR)}{limb(j.legL, 12)}{shoe(j.legL)}</> : <>{limb(j.legL, 12)}{shoe(j.legL)}{limb(j.legR, 12)}{shoe(j.legR)}</>}
           {isSurv ? (
-            pose.yaw < 0 ? <>{limb(j.armR, 11)}{hand(j.armR, -1, pose.handR)}{limb(j.armL, 11)}{hand(j.armL, 1, pose.handL)}</> : <>{limb(j.armL, 11)}{hand(j.armL, 1, pose.handL)}{limb(j.armR, 11)}{hand(j.armR, -1, pose.handR)}</>
+            pose.yaw < 0 ? <>{limb(j.armR, 13)}{hand(j.armR, -1, pose.handR)}{limb(j.armL, 13)}{hand(j.armL, 1, pose.handL)}</> : <>{limb(j.armL, 13)}{hand(j.armL, 1, pose.handL)}{limb(j.armR, 13)}{hand(j.armR, -1, pose.handR)}</>
           ) : pose.yaw < 0 ? <>{limb(j.armR, 11)}{hand(j.armR, -1, pose.handR)}</> : <>{limb(j.armL, 11)}{hand(j.armL, 1, pose.handL)}</>}
           {torso}
           {isSurv ? null : pose.yaw < 0 ? <>{limb(j.armL, 11)}{hand(j.armL, 1, pose.handL)}</> : <>{limb(j.armR, 11)}{hand(j.armR, -1, pose.handR)}</>}

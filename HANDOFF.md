@@ -209,3 +209,4 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 - Next action: when the files arrive, push them to inbox/, run split_long.py + voice.py offline + align_offline.py, then survivron-p01 (engine already built; do not rebuild Look/Crow unless a storyboard shows a defect).
 - 2026-12-04 [claude-sis] survivron: character sheet + cast/environment lock pushed (references/survivron-cast.md). Next: wait for voice + script.
 - 2026-12-05 [claude-sis] survivron p00: Look + Crow engine + 3-shot test storyboard ok. Next: wait for voice + script, then p01.
+- 2026-12-05 [claude-sis] survivron p00 visual fix (owner note: character/environment too glowy, detail low): survivron now uses the flat `rimSoft` filter (no orange rim blush), wider A-line coat + thicker sleeves, crow feather lines, and a detailed test stage (clouds, hills, layered trees, fence, path, grass). Storyboard re-checked. Next: wait for voice + script, then p01.

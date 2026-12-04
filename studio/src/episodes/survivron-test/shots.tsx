@@ -8,23 +8,50 @@ const SURV = LOOKS.survivron;
 
 const Stage: React.FC<{ t: number }> = ({ t }) => (
   <g>
-    <rect x={0} y={0} width={1920} height={1080} fill="#9DB8A0" />
-    <circle cx={1580} cy={185} r={92} fill="#F2D27A" stroke="#161616" strokeWidth={5} />
-    <polygon points="1180,0 1500,0 1120,900 760,900" fill="#FFFFFF" opacity={0.1} />
-    {[180, 360, 1510, 1700].map((x, i) => (
-      <g key={x}>
-        <rect x={x} y={250 + (i % 2) * 40} width={34} height={650} fill="#3A2A22" stroke="#161616" strokeWidth={4} />
-        <ellipse cx={x + 17} cy={230 + (i % 2) * 40} rx={150} ry={105} fill={i % 2 ? '#3F6A4A' : '#5E7A52'} stroke="#161616" strokeWidth={5} />
+    <rect x={0} y={0} width={1920} height={1080} fill="#A9BFA5" />
+    <rect x={0} y={0} width={1920} height={330} fill="#B7CCB2" />
+    {/* clouds */}
+    {[[300, 150, 1], [760, 105, 0.75], [1240, 165, 0.9]].map(([x, y, sc], i) => (
+      <g key={i} transform={`translate(${x + Math.sin(t / 30 + i) * 6} ${y}) scale(${sc})`} opacity={0.9}>
+        <ellipse cx={0} cy={0} rx={110} ry={34} fill="#F6EFE3" stroke="#161616" strokeWidth={4} />
+        <ellipse cx={-55} cy={8} rx={62} ry={24} fill="#F6EFE3" stroke="#161616" strokeWidth={4} />
+        <ellipse cx={58} cy={8} rx={66} ry={25} fill="#F6EFE3" stroke="#161616" strokeWidth={4} />
       </g>
     ))}
+    <circle cx={1620} cy={170} r={64} fill="#F2D27A" stroke="#161616" strokeWidth={5} />
+    <circle cx={1620} cy={170} r={92} fill="none" stroke="#F2D27A" strokeWidth={5} opacity={0.35} />
+    {/* distant hills */}
+    <path d="M 0 640 Q 360 520 760 610 Q 1180 500 1560 600 Q 1780 560 1920 610 L 1920 900 L 0 900 Z" fill="#7E9A78" stroke="#161616" strokeWidth={4} />
+    {/* trees with layered canopies */}
+    {[170, 360, 1520, 1710].map((x, i) => (
+      <g key={x}>
+        <path d={`M ${x} 900 L ${x + 10} 430 M ${x + 8} 560 L ${x - 70} 470 M ${x + 10} 520 L ${x + 84} 440`} stroke="#3A2A22" strokeWidth={16} strokeLinecap="round" fill="none" />
+        <ellipse cx={x + 8} cy={360 + (i % 2) * 34} rx={150} ry={104} fill={i % 2 ? '#3F6A4A' : '#55754F'} stroke="#161616" strokeWidth={5} />
+        <ellipse cx={x - 62} cy={402 + (i % 2) * 30} rx={88} ry={62} fill="#5E7A52" stroke="#161616" strokeWidth={4} />
+        <ellipse cx={x + 76} cy={398 + (i % 2) * 30} rx={82} ry={58} fill="#476B4B" stroke="#161616" strokeWidth={4} />
+        <path d={`M ${x - 80} ${340 + (i % 2) * 30} q 30 -22 62 -8 M ${x + 10} ${322 + (i % 2) * 30} q 34 -16 60 4`} stroke="#2F5138" strokeWidth={5} fill="none" strokeLinecap="round" opacity={0.7} />
+      </g>
+    ))}
+    {/* fence */}
+    {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((i) => (
+      <rect key={i} x={90 + i * 155} y={792} width={20} height={108} rx={6} fill="#6A4E40" stroke="#161616" strokeWidth={3.5} />
+    ))}
+    <rect x={70} y={828} width={1780} height={16} fill="#7A5A46" stroke="#161616" strokeWidth={3.5} />
+    {/* ground, path and stones */}
     <rect x={0} y={900} width={1920} height={180} fill="#5E7A52" />
     <path d="M 0 900 Q 480 870 960 900 T 1920 900" stroke="#161616" strokeWidth={5} fill="none" />
-    <ellipse cx={960} cy={945} rx={520} ry={42} fill="#D9B26E" opacity={0.35} />
-    {[120, 300, 1620, 1800].map((x, i) => (
-      <path key={x} d={`M ${x} 1010 q ${18 + (i % 2) * 8} -70 ${44 + (i % 3) * 10} -96 M ${x + 26} 1012 q -4 -58 -34 -88 M ${x + 48} 1014 q 22 -52 58 -70`} stroke="#2F5138" strokeWidth={7} fill="none" strokeLinecap="round" />
+    <path d="M 760 1080 L 900 900 L 1080 900 L 1240 1080 Z" fill="#C9B083" stroke="#161616" strokeWidth={4} />
+    {[[880, 960, 46], [1010, 1006, 58], [930, 1040, 70], [1080, 950, 36]].map(([x, y, rx], i) => (
+      <ellipse key={i} cx={x} cy={y} rx={rx} ry={13} fill="#B39B6E" stroke="#161616" strokeWidth={3} opacity={0.8} />
     ))}
-    <circle cx={760 + Math.sin(t / 18) * 8} cy={330} r={5} fill="#FFFFFF" opacity={0.55} />
-    <circle cx={1120 + Math.cos(t / 22) * 10} cy={430} r={4} fill="#FFFFFF" opacity={0.45} />
+    {/* grass tufts and flowers */}
+    {[90, 230, 420, 560, 1330, 1480, 1640, 1810].map((x, i) => (
+      <g key={x}>
+        <path d={`M ${x} 1018 q ${16 + (i % 2) * 8} -64 ${40 + (i % 3) * 10} -88 M ${x + 24} 1020 q -4 -52 -30 -80 M ${x + 44} 1022 q 20 -46 52 -62`} stroke="#2F5138" strokeWidth={6} fill="none" strokeLinecap="round" />
+        <circle cx={x + 18} cy={982} r={7} fill={i % 2 ? '#E9C46A' : '#F2C9D8'} stroke="#161616" strokeWidth={2.5} />
+        <circle cx={x + 48} cy={996} r={6} fill="#F6EFE3" stroke="#161616" strokeWidth={2.5} />
+      </g>
+    ))}
   </g>
 );
 
