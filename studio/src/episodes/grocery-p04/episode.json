@@ -13,5 +13,457 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 20,
+   "note": "Survivron in a spinach aisle surrounded by empty spinach crates, crow beside him"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 24,
+   "note": "Insert: empty spinach crates stacked, a lone leaf on the floor"
+  },
+  {
+   "id": "S3",
+   "size": "close",
+   "key": 14,
+   "note": "Close-up: Survivron deadpan, crow side-eyeing, 'do not want to talk about it'"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 30,
+   "note": "Pharmacy: Survivron walks to the scale, belly slightly round"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: sneakers on the scale platform, needle-less readout counting"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 34,
+   "note": "Readout 163 lb big"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 26,
+   "note": "Survivron reads it, crow shocked then relieved"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 34,
+   "note": "Chip: +3 LB IN 2 DAYS, readout 160 to 163"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 20,
+   "note": "Survivron laughs, happy, crow happy"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 24,
+   "note": "Survivron shrugs, arms out, this is easy"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 30,
+   "note": "Store ceiling and security camera over the aisle, Survivron small below, winking"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 24,
+   "note": "Security camera huge, red light, lens"
+  },
+  {
+   "id": "S13",
+   "size": "close",
+   "key": 18,
+   "note": "Survivron wink close-up, crow suspicious"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 30,
+   "note": "Camera still, blinking red light, no wink"
+  },
+  {
+   "id": "S15",
+   "size": "medium",
+   "key": 30,
+   "note": "Survivron waits, face falls, crow stares up at camera"
+  },
+  {
+   "id": "S16",
+   "size": "chapter",
+   "key": 14,
+   "note": "Chapter card 3 THE DAIRY WALL"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 30,
+   "note": "Dairy wall wide, long glowing fridge wall, Survivron tiny in front"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "key": 24,
+   "note": "Milk cartons on shelf, one drops in"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 22,
+   "note": "Insert: yogurt cups row and butter blocks, spoon scoop and knife slice (Yogurt + Butter)"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 26,
+   "note": "Survivron holding cheese in both arms, belly growing"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 36,
+   "note": "Cheese pyramid so much cheese, Survivron dwarfed"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "key": 26,
+   "note": "Wheel of cheese big, holes, rolling"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "key": 26,
+   "note": "Brick of cheese block stack, label"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 34,
+   "note": "Cheese shaped like a little pig, pink snout, close"
+  },
+  {
+   "id": "S26",
+   "size": "medium",
+   "key": 30,
+   "note": "Survivron staring at the pig cheese, crow looking at it, nibble"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "key": 30,
+   "note": "Bakery counter wide, bagels donuts racks, Survivron walks in"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "key": 22,
+   "note": "Bagels in a basket"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 22,
+   "note": "Donut rack close, sprinkles"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 40,
+   "note": "Big cake with SURVIVRON written in icing, close"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 26,
+   "note": "Survivron eating the cake face in frosting, crow with a crumb"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 20,
+   "note": "Survivron to camera: well, not really, deadpan, frosting on face"
+  },
+  {
+   "id": "S33",
+   "size": "medium",
+   "key": 26,
+   "note": "He ate it like it did: Survivron licks fork, cake gone"
+  },
+  {
+   "id": "S34",
+   "size": "insert",
+   "key": 22,
+   "note": "Stomach at fist size: fist next to a small stomach on schematic"
+  },
+  {
+   "id": "S35",
+   "size": "chapter",
+   "key": 30,
+   "note": "Schematic: empty stomach the size of your fist"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 34,
+   "note": "Fist and stomach side-by-side comparison"
+  },
+  {
+   "id": "S37",
+   "size": "insert",
+   "key": 34,
+   "note": "Stomach stretching bigger, arrows"
+  },
+  {
+   "id": "S38",
+   "size": "insert",
+   "key": 34,
+   "note": "Stomach balloon holds SEVERAL LITERS, jug icons filling"
+  },
+  {
+   "id": "S39",
+   "size": "medium",
+   "key": 20,
+   "note": "Survivron nods slowly, crow nods, that's real"
+  },
+  {
+   "id": "S40",
+   "size": "insert",
+   "key": 34,
+   "note": "Stomach drawn as a balloon with a tiny face, feelings"
+  },
+  {
+   "id": "S41",
+   "size": "close",
+   "key": 24,
+   "note": "Survivron holds belly, groan, crow wincing"
+  },
+  {
+   "id": "S42",
+   "size": "insert",
+   "key": 24,
+   "note": "Angry stomach balloon with red storm cloud and zigzag"
+  },
+  {
+   "id": "S43",
+   "size": "high",
+   "key": 30,
+   "note": "High angle: Survivron lying on floor of aisle six, big belly, sign 6"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 30,
+   "note": "Kid pointing at him, mom behind, kid small"
+  },
+  {
+   "id": "S45",
+   "size": "close",
+   "key": 26,
+   "note": "Kid close-up asking mommy is he dead, Survivron one eye cracked, crow poking him"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:2.0"
+  },
+  {
+   "shot": "S3",
+   "at": "s:3.45"
+  },
+  {
+   "shot": "S4",
+   "at": "s:4.6"
+  },
+  {
+   "shot": "S5",
+   "at": "s:5.4"
+  },
+  {
+   "shot": "S6",
+   "at": "s:6.0"
+  },
+  {
+   "shot": "S7",
+   "at": "s:7.75"
+  },
+  {
+   "shot": "S8",
+   "at": "s:8.2"
+  },
+  {
+   "shot": "S9",
+   "at": "s:10.2"
+  },
+  {
+   "shot": "S10",
+   "at": "s:11.05"
+  },
+  {
+   "shot": "S11",
+   "at": "s:12.15"
+  },
+  {
+   "shot": "S12",
+   "at": "s:13.05"
+  },
+  {
+   "shot": "S13",
+   "at": "s:13.6"
+  },
+  {
+   "shot": "S14",
+   "at": "s:14.15"
+  },
+  {
+   "shot": "S15",
+   "at": "s:15.5"
+  },
+  {
+   "shot": "S16",
+   "at": "s:16.75"
+  },
+  {
+   "shot": "S17",
+   "at": "s:18.7"
+  },
+  {
+   "shot": "S18",
+   "at": "s:20.1"
+  },
+  {
+   "shot": "S19",
+   "at": "s:20.65"
+  },
+  {
+   "shot": "S21",
+   "at": "s:21.65"
+  },
+  {
+   "shot": "S22",
+   "at": "s:22.35"
+  },
+  {
+   "shot": "S23",
+   "at": "s:23.35"
+  },
+  {
+   "shot": "S24",
+   "at": "s:24.35"
+  },
+  {
+   "shot": "S25",
+   "at": "s:25.35"
+  },
+  {
+   "shot": "S26",
+   "at": "s:27.0"
+  },
+  {
+   "shot": "S27",
+   "at": "s:28.05"
+  },
+  {
+   "shot": "S28",
+   "at": "s:29.65"
+  },
+  {
+   "shot": "S29",
+   "at": "s:30.15"
+  },
+  {
+   "shot": "S30",
+   "at": "s:30.75"
+  },
+  {
+   "shot": "S31",
+   "at": "s:32.4"
+  },
+  {
+   "shot": "S32",
+   "at": "s:33.85"
+  },
+  {
+   "shot": "S33",
+   "at": "s:35.15"
+  },
+  {
+   "shot": "S34",
+   "at": "s:36.75"
+  },
+  {
+   "shot": "S35",
+   "at": "s:38.15"
+  },
+  {
+   "shot": "S36",
+   "at": "s:40.0"
+  },
+  {
+   "shot": "S37",
+   "at": "s:40.85"
+  },
+  {
+   "shot": "S38",
+   "at": "s:42.25"
+  },
+  {
+   "shot": "S39",
+   "at": "s:45.65"
+  },
+  {
+   "shot": "S40",
+   "at": "s:46.55"
+  },
+  {
+   "shot": "S41",
+   "at": "s:49.55"
+  },
+  {
+   "shot": "S42",
+   "at": "s:51.4"
+  },
+  {
+   "shot": "S43",
+   "at": "s:52.15"
+  },
+  {
+   "shot": "S44",
+   "at": "s:54.45"
+  },
+  {
+   "shot": "S45",
+   "at": "s:55.75"
+  }
+ ],
+ "fx": [],
+ "cast": [
+  "survivron",
+  "crush",
+  "suit",
+  "mom",
+  "sis"
+ ]
 }

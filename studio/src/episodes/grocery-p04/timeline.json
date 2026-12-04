@@ -1,0 +1,762 @@
+{
+ "slug": "grocery-p04",
+ "title": "",
+ "fps": 30,
+ "total": 1716,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 60,
+   "t0": 0,
+   "t1": 60,
+   "line": "Day two, you eat every"
+  },
+  {
+   "shot": "S2",
+   "a": 60,
+   "b": 104,
+   "t0": 0,
+   "t1": 44,
+   "line": "bag of spinach in the store."
+  },
+  {
+   "shot": "S3",
+   "a": 104,
+   "b": 138,
+   "t0": 0,
+   "t1": 34,
+   "line": "You don't want to talk about it."
+  },
+  {
+   "shot": "S4",
+   "a": 138,
+   "b": 162,
+   "t0": 0,
+   "t1": 24,
+   "line": "You step on the"
+  },
+  {
+   "shot": "S5",
+   "a": 162,
+   "b": 180,
+   "t0": 0,
+   "t1": 18,
+   "line": "scale."
+  },
+  {
+   "shot": "S6",
+   "a": 180,
+   "b": 232,
+   "t0": 0,
+   "t1": 52,
+   "line": "One hundred sixty- three"
+  },
+  {
+   "shot": "S7",
+   "a": 232,
+   "b": 246,
+   "t0": 0,
+   "t1": 14,
+   "line": "pounds."
+  },
+  {
+   "shot": "S8",
+   "a": 246,
+   "b": 306,
+   "t0": 0,
+   "t1": 60,
+   "line": "Three pounds in two days."
+  },
+  {
+   "shot": "S9",
+   "a": 306,
+   "b": 332,
+   "t0": 0,
+   "t1": 26,
+   "line": "You laugh."
+  },
+  {
+   "shot": "S10",
+   "a": 332,
+   "b": 364,
+   "t0": 0,
+   "t1": 32,
+   "line": "This is easy."
+  },
+  {
+   "shot": "S11",
+   "a": 364,
+   "b": 392,
+   "t0": 0,
+   "t1": 28,
+   "line": "You even wink at the"
+  },
+  {
+   "shot": "S12",
+   "a": 392,
+   "b": 408,
+   "t0": 0,
+   "t1": 16,
+   "line": "security"
+  },
+  {
+   "shot": "S13",
+   "a": 408,
+   "b": 424,
+   "t0": 0,
+   "t1": 16,
+   "line": "camera."
+  },
+  {
+   "shot": "S14",
+   "a": 424,
+   "b": 465,
+   "t0": 0,
+   "t1": 41,
+   "line": "The security camera"
+  },
+  {
+   "shot": "S15",
+   "a": 465,
+   "b": 502,
+   "t0": 0,
+   "t1": 37,
+   "line": "does not wink back."
+  },
+  {
+   "shot": "S16",
+   "a": 502,
+   "b": 561,
+   "t0": 0,
+   "t1": 59,
+   "line": "Three: the dairy wall."
+  },
+  {
+   "shot": "S17",
+   "a": 561,
+   "b": 603,
+   "t0": 0,
+   "t1": 42,
+   "line": "Days three and four."
+  },
+  {
+   "shot": "S18",
+   "a": 603,
+   "b": 620,
+   "t0": 0,
+   "t1": 17,
+   "line": "Milk."
+  },
+  {
+   "shot": "S19",
+   "a": 620,
+   "b": 650,
+   "t0": 0,
+   "t1": 30,
+   "line": "Yogurt. Butter."
+  },
+  {
+   "shot": "S21",
+   "a": 650,
+   "b": 670,
+   "t0": 0,
+   "t1": 20,
+   "line": "Cheese."
+  },
+  {
+   "shot": "S22",
+   "a": 670,
+   "b": 700,
+   "t0": 0,
+   "t1": 30,
+   "line": "So much cheese."
+  },
+  {
+   "shot": "S23",
+   "a": 700,
+   "b": 730,
+   "t0": 0,
+   "t1": 30,
+   "line": "Wheels of cheese."
+  },
+  {
+   "shot": "S24",
+   "a": 730,
+   "b": 760,
+   "t0": 0,
+   "t1": 30,
+   "line": "Bricks of cheese."
+  },
+  {
+   "shot": "S25",
+   "a": 760,
+   "b": 810,
+   "t0": 0,
+   "t1": 50,
+   "line": "A cheese shaped like a"
+  },
+  {
+   "shot": "S26",
+   "a": 810,
+   "b": 842,
+   "t0": 0,
+   "t1": 32,
+   "line": "little pig."
+  },
+  {
+   "shot": "S27",
+   "a": 842,
+   "b": 890,
+   "t0": 0,
+   "t1": 48,
+   "line": "Then the bakery."
+  },
+  {
+   "shot": "S28",
+   "a": 890,
+   "b": 904,
+   "t0": 0,
+   "t1": 14,
+   "line": "Bagels."
+  },
+  {
+   "shot": "S29",
+   "a": 904,
+   "b": 922,
+   "t0": 0,
+   "t1": 18,
+   "line": "Donuts."
+  },
+  {
+   "shot": "S30",
+   "a": 922,
+   "b": 972,
+   "t0": 0,
+   "t1": 50,
+   "line": "A cake with your"
+  },
+  {
+   "shot": "S31",
+   "a": 972,
+   "b": 1016,
+   "t0": 0,
+   "t1": 44,
+   "line": "name on it."
+  },
+  {
+   "shot": "S32",
+   "a": 1016,
+   "b": 1054,
+   "t0": 0,
+   "t1": 38,
+   "line": "Well, not really."
+  },
+  {
+   "shot": "S33",
+   "a": 1054,
+   "b": 1102,
+   "t0": 0,
+   "t1": 48,
+   "line": "But you ate it like it did."
+  },
+  {
+   "shot": "S34",
+   "a": 1102,
+   "b": 1144,
+   "t0": 0,
+   "t1": 42,
+   "line": "Here's something strange."
+  },
+  {
+   "shot": "S35",
+   "a": 1144,
+   "b": 1200,
+   "t0": 0,
+   "t1": 56,
+   "line": "An empty stomach is about the size"
+  },
+  {
+   "shot": "S36",
+   "a": 1200,
+   "b": 1226,
+   "t0": 0,
+   "t1": 26,
+   "line": "of your fist."
+  },
+  {
+   "shot": "S37",
+   "a": 1226,
+   "b": 1268,
+   "t0": 0,
+   "t1": 42,
+   "line": "But it can stretch."
+  },
+  {
+   "shot": "S38",
+   "a": 1268,
+   "b": 1370,
+   "t0": 0,
+   "t1": 102,
+   "line": "Some estimates say it can hold several liters when pushed."
+  },
+  {
+   "shot": "S39",
+   "a": 1370,
+   "b": 1396,
+   "t0": 0,
+   "t1": 26,
+   "line": "That's real."
+  },
+  {
+   "shot": "S40",
+   "a": 1396,
+   "b": 1486,
+   "t0": 0,
+   "t1": 90,
+   "line": "Your stomach is basically a balloon with feelings."
+  },
+  {
+   "shot": "S41",
+   "a": 1486,
+   "b": 1542,
+   "t0": 0,
+   "t1": 56,
+   "line": "And right now,"
+  },
+  {
+   "shot": "S42",
+   "a": 1542,
+   "b": 1564,
+   "t0": 0,
+   "t1": 22,
+   "line": "those feelings are angry."
+  },
+  {
+   "shot": "S43",
+   "a": 1564,
+   "b": 1634,
+   "t0": 0,
+   "t1": 70,
+   "line": "You lie on the floor of aisle six."
+  },
+  {
+   "shot": "S44",
+   "a": 1634,
+   "b": 1672,
+   "t0": 0,
+   "t1": 38,
+   "line": "A kid points at you."
+  },
+  {
+   "shot": "S45",
+   "a": 1672,
+   "b": 1716,
+   "t0": 0,
+   "t1": 44,
+   "line": "Mommy, is he dead?\""
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 20,
+   "len": 60,
+   "first": 0,
+   "line": "Day two, you eat every",
+   "note": "Survivron in a spinach aisle surrounded by empty spinach crates, crow beside him"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 24,
+   "len": 44,
+   "first": 60,
+   "line": "bag of spinach in the store.",
+   "note": "Insert: empty spinach crates stacked, a lone leaf on the floor"
+  },
+  {
+   "id": "S3",
+   "size": "close",
+   "key": 14,
+   "len": 34,
+   "first": 104,
+   "line": "You don't want to talk about it.",
+   "note": "Close-up: Survivron deadpan, crow side-eyeing, 'do not want to talk about it'"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 30,
+   "len": 24,
+   "first": 138,
+   "line": "You step on the",
+   "note": "Pharmacy: Survivron walks to the scale, belly slightly round"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 30,
+   "len": 18,
+   "first": 162,
+   "line": "scale.",
+   "note": "Insert: sneakers on the scale platform, needle-less readout counting"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 34,
+   "len": 52,
+   "first": 180,
+   "line": "One hundred sixty- three",
+   "note": "Readout 163 lb big"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 26,
+   "len": 14,
+   "first": 232,
+   "line": "pounds.",
+   "note": "Survivron reads it, crow shocked then relieved"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 34,
+   "len": 60,
+   "first": 246,
+   "line": "Three pounds in two days.",
+   "note": "Chip: +3 LB IN 2 DAYS, readout 160 to 163"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 20,
+   "len": 26,
+   "first": 306,
+   "line": "You laugh.",
+   "note": "Survivron laughs, happy, crow happy"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 24,
+   "len": 32,
+   "first": 332,
+   "line": "This is easy.",
+   "note": "Survivron shrugs, arms out, this is easy"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 30,
+   "len": 28,
+   "first": 364,
+   "line": "You even wink at the",
+   "note": "Store ceiling and security camera over the aisle, Survivron small below, winking"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 24,
+   "len": 16,
+   "first": 392,
+   "line": "security",
+   "note": "Security camera huge, red light, lens"
+  },
+  {
+   "id": "S13",
+   "size": "close",
+   "key": 18,
+   "len": 16,
+   "first": 408,
+   "line": "camera.",
+   "note": "Survivron wink close-up, crow suspicious"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 30,
+   "len": 41,
+   "first": 424,
+   "line": "The security camera",
+   "note": "Camera still, blinking red light, no wink"
+  },
+  {
+   "id": "S15",
+   "size": "medium",
+   "key": 30,
+   "len": 37,
+   "first": 465,
+   "line": "does not wink back.",
+   "note": "Survivron waits, face falls, crow stares up at camera"
+  },
+  {
+   "id": "S16",
+   "size": "chapter",
+   "key": 14,
+   "len": 59,
+   "first": 502,
+   "line": "Three: the dairy wall.",
+   "note": "Chapter card 3 THE DAIRY WALL"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 30,
+   "len": 42,
+   "first": 561,
+   "line": "Days three and four.",
+   "note": "Dairy wall wide, long glowing fridge wall, Survivron tiny in front"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "key": 24,
+   "len": 17,
+   "first": 603,
+   "line": "Milk.",
+   "note": "Milk cartons on shelf, one drops in"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 22,
+   "len": 30,
+   "first": 620,
+   "line": "Yogurt. Butter.",
+   "note": "Insert: yogurt cups row and butter blocks, spoon scoop and knife slice (Yogurt + Butter)"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 26,
+   "len": 20,
+   "first": 650,
+   "line": "Cheese.",
+   "note": "Survivron holding cheese in both arms, belly growing"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 36,
+   "len": 30,
+   "first": 670,
+   "line": "So much cheese.",
+   "note": "Cheese pyramid so much cheese, Survivron dwarfed"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "key": 26,
+   "len": 30,
+   "first": 700,
+   "line": "Wheels of cheese.",
+   "note": "Wheel of cheese big, holes, rolling"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "key": 26,
+   "len": 30,
+   "first": 730,
+   "line": "Bricks of cheese.",
+   "note": "Brick of cheese block stack, label"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 34,
+   "len": 50,
+   "first": 760,
+   "line": "A cheese shaped like a",
+   "note": "Cheese shaped like a little pig, pink snout, close"
+  },
+  {
+   "id": "S26",
+   "size": "medium",
+   "key": 30,
+   "len": 32,
+   "first": 810,
+   "line": "little pig.",
+   "note": "Survivron staring at the pig cheese, crow looking at it, nibble"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "key": 30,
+   "len": 48,
+   "first": 842,
+   "line": "Then the bakery.",
+   "note": "Bakery counter wide, bagels donuts racks, Survivron walks in"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "key": 22,
+   "len": 14,
+   "first": 890,
+   "line": "Bagels.",
+   "note": "Bagels in a basket"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 22,
+   "len": 18,
+   "first": 904,
+   "line": "Donuts.",
+   "note": "Donut rack close, sprinkles"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 40,
+   "len": 50,
+   "first": 922,
+   "line": "A cake with your",
+   "note": "Big cake with SURVIVRON written in icing, close"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 26,
+   "len": 44,
+   "first": 972,
+   "line": "name on it.",
+   "note": "Survivron eating the cake face in frosting, crow with a crumb"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 20,
+   "len": 38,
+   "first": 1016,
+   "line": "Well, not really.",
+   "note": "Survivron to camera: well, not really, deadpan, frosting on face"
+  },
+  {
+   "id": "S33",
+   "size": "medium",
+   "key": 26,
+   "len": 48,
+   "first": 1054,
+   "line": "But you ate it like it did.",
+   "note": "He ate it like it did: Survivron licks fork, cake gone"
+  },
+  {
+   "id": "S34",
+   "size": "insert",
+   "key": 22,
+   "len": 42,
+   "first": 1102,
+   "line": "Here's something strange.",
+   "note": "Stomach at fist size: fist next to a small stomach on schematic"
+  },
+  {
+   "id": "S35",
+   "size": "chapter",
+   "key": 30,
+   "len": 56,
+   "first": 1144,
+   "line": "An empty stomach is about the size",
+   "note": "Schematic: empty stomach the size of your fist"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 34,
+   "len": 26,
+   "first": 1200,
+   "line": "of your fist.",
+   "note": "Fist and stomach side-by-side comparison"
+  },
+  {
+   "id": "S37",
+   "size": "insert",
+   "key": 34,
+   "len": 42,
+   "first": 1226,
+   "line": "But it can stretch.",
+   "note": "Stomach stretching bigger, arrows"
+  },
+  {
+   "id": "S38",
+   "size": "insert",
+   "key": 34,
+   "len": 102,
+   "first": 1268,
+   "line": "Some estimates say it can hold several liters when pushed.",
+   "note": "Stomach balloon holds SEVERAL LITERS, jug icons filling"
+  },
+  {
+   "id": "S39",
+   "size": "medium",
+   "key": 20,
+   "len": 26,
+   "first": 1370,
+   "line": "That's real.",
+   "note": "Survivron nods slowly, crow nods, that's real"
+  },
+  {
+   "id": "S40",
+   "size": "insert",
+   "key": 34,
+   "len": 90,
+   "first": 1396,
+   "line": "Your stomach is basically a balloon with feelings.",
+   "note": "Stomach drawn as a balloon with a tiny face, feelings"
+  },
+  {
+   "id": "S41",
+   "size": "close",
+   "key": 24,
+   "len": 56,
+   "first": 1486,
+   "line": "And right now,",
+   "note": "Survivron holds belly, groan, crow wincing"
+  },
+  {
+   "id": "S42",
+   "size": "insert",
+   "key": 24,
+   "len": 22,
+   "first": 1542,
+   "line": "those feelings are angry.",
+   "note": "Angry stomach balloon with red storm cloud and zigzag"
+  },
+  {
+   "id": "S43",
+   "size": "high",
+   "key": 30,
+   "len": 70,
+   "first": 1564,
+   "line": "You lie on the floor of aisle six.",
+   "note": "High angle: Survivron lying on floor of aisle six, big belly, sign 6"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 30,
+   "len": 38,
+   "first": 1634,
+   "line": "A kid points at you.",
+   "note": "Kid pointing at him, mom behind, kid small"
+  },
+  {
+   "id": "S45",
+   "size": "close",
+   "key": 26,
+   "len": 44,
+   "first": 1672,
+   "line": "Mommy, is he dead?\"",
+   "note": "Kid close-up asking mommy is he dead, Survivron one eye cracked, crow poking him"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "grocery-p04/voice.wav"
+ }
+}
