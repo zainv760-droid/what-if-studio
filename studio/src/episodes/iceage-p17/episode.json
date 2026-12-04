@@ -13,5 +13,495 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "insert",
+   "set": "iceage",
+   "note": "his DNA shows"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "set": "iceage",
+   "note": "he is related to"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "iceage",
+   "note": "many Native Americans"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "iceage",
+   "note": "alive today"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "set": "iceage",
+   "note": "that grave tells you more about this era"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "iceage",
+   "note": "than any list of monsters"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "set": "iceage",
+   "note": "these people weren't brutes"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "set": "iceage",
+   "note": "they loved their children"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "set": "iceage",
+   "note": "they held funerals"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "iceage",
+   "note": "and the grave of a one-year-old"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "iceage",
+   "note": "tells us what"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "set": "iceage",
+   "note": "the real danger of the time was"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "set": "iceage",
+   "note": "small"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "set": "iceage",
+   "note": "ordinary"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "set": "iceage",
+   "note": "loss"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "set": "iceage",
+   "note": "here's another one"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "set": "iceage",
+   "note": "in Mexico"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "set": "iceage",
+   "note": "in a flooded cave"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "set": "iceage",
+   "note": "called Hoyo Negro (photo slot)"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "set": "iceage",
+   "note": "which means Black Hole"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "set": "iceage",
+   "note": "scientists found the skeleton"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "set": "iceage",
+   "note": "of a teenage girl"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "set": "iceage",
+   "note": "they named Naia"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "set": "iceage",
+   "note": "she lived around twelve to thirteen thousand years ago"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "set": "iceage",
+   "note": "back then the cave was dry"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "set": "iceage",
+   "note": "looking for water"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "set": "iceage",
+   "note": "and fell into a deep pit"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "set": "iceage",
+   "note": "that's it"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "set": "iceage",
+   "note": "no bear"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "set": "iceage",
+   "note": "no lion"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "set": "iceage",
+   "note": "just one wrong step in the dark"
+  },
+  {
+   "id": "S32",
+   "size": "wide",
+   "set": "iceage",
+   "note": "that's the quiet truth about this era"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "set": "iceage",
+   "note": "the danger wasn't one giant monster"
+  },
+  {
+   "id": "S34",
+   "size": "insert",
+   "set": "iceage",
+   "note": "a world where every small mistake"
+  },
+  {
+   "id": "S35",
+   "size": "insert",
+   "set": "iceage",
+   "note": "had no safety net"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.2"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.0"
+  },
+  {
+   "shot": "S3",
+   "at": "s:2.6"
+  },
+  {
+   "shot": "S4",
+   "at": "s:4.1"
+  },
+  {
+   "shot": "S5",
+   "at": "s:5.2"
+  },
+  {
+   "shot": "S6",
+   "at": "s:6.5"
+  },
+  {
+   "shot": "S7",
+   "at": "s:7.6"
+  },
+  {
+   "shot": "S8",
+   "at": "s:9.4"
+  },
+  {
+   "shot": "S9",
+   "at": "s:11.1"
+  },
+  {
+   "shot": "S10",
+   "at": "s:12.6"
+  },
+  {
+   "shot": "S11",
+   "at": "s:14.6"
+  },
+  {
+   "shot": "S12",
+   "at": "s:16.0"
+  },
+  {
+   "shot": "S13",
+   "at": "s:18.5"
+  },
+  {
+   "shot": "S14",
+   "at": "s:19.3"
+  },
+  {
+   "shot": "S15",
+   "at": "s:20.1"
+  },
+  {
+   "shot": "S16",
+   "at": "s:20.7"
+  },
+  {
+   "shot": "S17",
+   "at": "s:21.9"
+  },
+  {
+   "shot": "S18",
+   "at": "s:23.1"
+  },
+  {
+   "shot": "S19",
+   "at": "s:24.1"
+  },
+  {
+   "shot": "S20",
+   "at": "s:25.3"
+  },
+  {
+   "shot": "S21",
+   "at": "s:26.7"
+  },
+  {
+   "shot": "S22",
+   "at": "s:28.5"
+  },
+  {
+   "shot": "S23",
+   "at": "s:29.4"
+  },
+  {
+   "shot": "S24",
+   "at": "s:30.6"
+  },
+  {
+   "shot": "S25",
+   "at": "s:34.6"
+  },
+  {
+   "shot": "S26",
+   "at": "s:36.7"
+  },
+  {
+   "shot": "S27",
+   "at": "s:39.3"
+  },
+  {
+   "shot": "S28",
+   "at": "s:41.6"
+  },
+  {
+   "shot": "S29",
+   "at": "s:42.4"
+  },
+  {
+   "shot": "S30",
+   "at": "s:43.3"
+  },
+  {
+   "shot": "S31",
+   "at": "s:44.3"
+  },
+  {
+   "shot": "S32",
+   "at": "s:46.5"
+  },
+  {
+   "shot": "S33",
+   "at": "s:48.8"
+  },
+  {
+   "shot": "S34",
+   "at": "s:51.6"
+  },
+  {
+   "shot": "S35",
+   "at": "s:54.0"
+  }
+ ],
+ "sound": {
+  "clips": {
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "dread_drone": [
+    "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+    2.5
+   ],
+   "fall_whoosh": [
+    "a small object falling fast through the air, short soft whoosh",
+    0.6
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "crack": [
+    "glass cracking sharply, the crack spreading across a pane",
+    1.1
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.02,
+    "onset",
+    "S35"
+   ],
+   [
+    "s:5.15",
+    "dread_drone",
+    0.012
+   ],
+   [
+    "s:12.55",
+    "drone_hit",
+    0.01
+   ],
+   [
+    "s:20.65",
+    "point_chime",
+    0.014
+   ],
+   [
+    "s:21.85",
+    "scan_beep",
+    0.012
+   ],
+   [
+    "s:23.05",
+    "dread_drone",
+    0.014
+   ],
+   [
+    "s:39.9",
+    "fall_whoosh",
+    0.025
+   ],
+   [
+    "s:41.1",
+    "land",
+    0.02
+   ],
+   [
+    "s:41.55",
+    "drone_hit",
+    0.014
+   ],
+   [
+    "s:42.35",
+    "buzzer",
+    0.01
+   ],
+   [
+    "s:43.25",
+    "buzzer",
+    0.01
+   ],
+   [
+    "s:48.7",
+    "drone_hit",
+    0.012
+   ],
+   [
+    "s:54.0",
+    "dread_drone",
+    0.014
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -13.5,
+   "music_lu": -15
+  },
+  "music": {
+   "clip": "music"
+  }
+ }
 }
