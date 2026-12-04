@@ -13,5 +13,434 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "set": "iceage",
+   "note": "between ice walls"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "set": "iceage",
+   "note": "the catch"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "set": "iceage",
+   "note": "opened late"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "set": "iceage",
+   "note": "cold"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "set": "iceage",
+   "note": "mud and wind"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "set": "iceage",
+   "note": "nothing to eat"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "set": "iceage",
+   "note": "road to nowhere"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "set": "iceage",
+   "note": "maybe both"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "set": "iceage",
+   "note": "maybe neither"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "iceage",
+   "note": "route not found"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "iceage",
+   "note": "nobody knows"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "iceage",
+   "note": "think about it"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "iceage",
+   "note": "no one to call"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "iceage",
+   "note": "what is ahead"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "iceage",
+   "note": "food runs out"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "iceage",
+   "note": "weather turns"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "iceage",
+   "note": "broken leg"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "iceage",
+   "note": "no rescue, no second try"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "iceage",
+   "note": "every mile a bet"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "iceage",
+   "note": "they made it"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "set": "iceage",
+   "note": "something important"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "set": "iceage",
+   "note": "not lost wanderers"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "set": "iceage",
+   "note": "experts"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "set": "iceage",
+   "note": "fire"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "set": "iceage",
+   "note": "tools"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "set": "iceage",
+   "note": "language"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "set": "iceage",
+   "note": "knowledge"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "set": "iceage",
+   "note": "coldest edge"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:3.7"
+  },
+  {
+   "shot": "S3",
+   "at": "s:5.05"
+  },
+  {
+   "shot": "S4",
+   "at": "s:8.5"
+  },
+  {
+   "shot": "S5",
+   "at": "s:11.2"
+  },
+  {
+   "shot": "S6",
+   "at": "s:13.3"
+  },
+  {
+   "shot": "S7",
+   "at": "s:15.05"
+  },
+  {
+   "shot": "S8",
+   "at": "s:16.6"
+  },
+  {
+   "shot": "S9",
+   "at": "s:18.3"
+  },
+  {
+   "shot": "S10",
+   "at": "s:19.3"
+  },
+  {
+   "shot": "S11",
+   "at": "s:21.95"
+  },
+  {
+   "shot": "S12",
+   "at": "s:23.25"
+  },
+  {
+   "shot": "S13",
+   "at": "s:25.2"
+  },
+  {
+   "shot": "S14",
+   "at": "s:27.5"
+  },
+  {
+   "shot": "S15",
+   "at": "s:29.45"
+  },
+  {
+   "shot": "S16",
+   "at": "s:30.8"
+  },
+  {
+   "shot": "S17",
+   "at": "s:32.05"
+  },
+  {
+   "shot": "S18",
+   "at": "s:33.6"
+  },
+  {
+   "shot": "S19",
+   "at": "s:36.4"
+  },
+  {
+   "shot": "S20",
+   "at": "s:39.0"
+  },
+  {
+   "shot": "S21",
+   "at": "s:40.45"
+  },
+  {
+   "shot": "S22",
+   "at": "s:42.5"
+  },
+  {
+   "shot": "S23",
+   "at": "s:45.8"
+  },
+  {
+   "shot": "S24",
+   "at": "s:47.2"
+  },
+  {
+   "shot": "S25",
+   "at": "s:48.45"
+  },
+  {
+   "shot": "S26",
+   "at": "s:49.15"
+  },
+  {
+   "shot": "S27",
+   "at": "s:49.95"
+  },
+  {
+   "shot": "S28",
+   "at": "s:52.0"
+  }
+ ],
+ "cast": [],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "blip": [
+    "a small handheld game console bleeping one short electronic note, cartoon, soft, short",
+    0.6
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "s:0.0",
+    "roof_wind",
+    0.03
+   ],
+   [
+    "s:3.55",
+    "drone_hit",
+    0.016
+   ],
+   [
+    "s:5.1",
+    "select_draw",
+    0.02
+   ],
+   [
+    "s:11.0",
+    "roof_wind",
+    0.025
+   ],
+   [
+    "s:14.9",
+    "pop",
+    0.025
+   ],
+   [
+    "s:16.6",
+    "pop",
+    0.025
+   ],
+   [
+    "s:18.3",
+    "pop",
+    0.02
+   ],
+   [
+    "s:21.7",
+    "heartbeat",
+    0.035
+   ],
+   [
+    "s:25.2",
+    "blip",
+    0.025
+   ],
+   [
+    "s:29.45",
+    "pop",
+    0.02
+   ],
+   [
+    "s:30.8",
+    "roof_wind",
+    0.035
+   ],
+   [
+    "s:33.35",
+    "drone_hit",
+    0.018
+   ],
+   [
+    "s:36.15",
+    "step",
+    0.025
+   ],
+   [
+    "s:38.7",
+    "title_boom",
+    0.014
+   ],
+   [
+    "s:43.9",
+    "pop",
+    0.015
+   ],
+   [
+    "s:45.65",
+    "point_chime",
+    0.02
+   ],
+   [
+    "s:47.2",
+    "select_draw",
+    0.018
+   ],
+   [
+    "s:51.8",
+    "roof_wind",
+    0.03
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -13.5,
+   "music_lu": -15
+  },
+  "music": {
+   "clip": "music"
+  }
+ }
 }
