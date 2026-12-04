@@ -1,6 +1,6 @@
 # MUSE: iceage, footage + render + join (saare 20 parts: iceage-p01 .. iceage-p20)
 
-Pehle inbox/iceage-MUSE.md ke 9 footage slots bharo (python scripts/footage.py scan, status). Phir render.
+Pehle inbox/iceage-MUSE.md ke 11 footage slots bharo (python scripts/footage.py scan, status). Phir render.
 Rules: koi API key/token print ya commit mat karo. voice.py kabhi mat chalana (--force to bilkul nahi). Stock footage sirf free sources se, MUSE.md ke rules ke mutabiq.
 
 ## Setup (ek baar)
