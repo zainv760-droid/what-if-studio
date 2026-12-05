@@ -197,7 +197,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | grocery-p04 | 57.2 s | spinach, scale 163, camera wink, Three: dairy wall, stomach fact | done (44) | done | pc | claude-bhai |
 | grocery-p05 | 59.4 s | scale 168, Four: day five, Emma's hour, the gut comment | done (46) | done | pc | claude-bhai |
 | grocery-p06 | 58.4 s | hour ends, 171 lb, Five: frozen aisle, chips salt | todo | todo | pc | claude-sis |
-| grocery-p07 | 61.0 s | water, fat math, 183 lb, Six: day-ten kiss | todo | todo | pc | claude-sis |
+| grocery-p07 | 61.0 s | water, fat math, 183 lb, Six: day-ten kiss | in progress | todo | pc | claude-sis (claude-sis #3, forward after bhai's p06) |
 | grocery-p08 | 59.0 s | knees buckle, button cracks camera, 194 lb, Seven: pantry grind | todo | todo | pc | claude-sis |
 | grocery-p09 | 59.3 s | chair breaks, door stuck, doctor, sodium fact | todo | todo | pc | claude-sis |
 | grocery-p10 | 60.1 s | Eight: Dylan's video, crowd, reporter, Emma typing | todo | todo | pc | claude-sis |
@@ -229,3 +229,5 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 - 2026-12-05 [claude-sis] survivron p00 visual fix (owner note: character/environment too glowy, detail low): survivron now uses the flat `rimSoft` filter (no orange rim blush), wider A-line coat + thicker sleeves, crow feather lines, and a detailed test stage (clouds, hills, layered trees, fence, path, grass). Storyboard re-checked. Next: wait for voice + script, then p01.
 - 2026-12-05 [claude-sis] OWNER DECISION: grocery now uses the Survivron hero + crow, less glow, more detail/depth. p01 + p02 re-skinned and Courtyard upgraded (storyboards re-checked). Next: p03 with the Survivron hero, then upgrade the Grocery set detail.
 - 2026-12-05 [claude-bhai] grocery-p05: 46 shots + storyboard checked (freezer bank added, S26/S36 framing, croissant, S39 back-view foreground) + sound done (14 library clips + music from S11, 0 generated; mixcheck 0 flags). mastered pc. Next: p06.
+
+- 2026-12-05 [claude-sis] survivron: inbox mein voice/script abhi NAHI (checked 14:00 UTC); Look+Crow engine p00 already done. Isliye grocery-p07 claim kiya (bhai p06 par, sis#2 p15->p11 par). Next: p07 shots.
