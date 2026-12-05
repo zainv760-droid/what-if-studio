@@ -621,7 +621,7 @@ const S16: React.FC<ShotProps> = ({ t, len }) => {
       <Cam z={1.06 + 0.03 * clamp(t / len)} y={640}>
         <Hero look={DOC} pose={{ ...pose, ...faceAt(t, [[0, 'neutral'], [16, 'suspicious']]) }} rimId="rimSoft" />
         <Clip x={1090} y={760} s={1.05} rot={-8} />
-        <Pip pose={{ ...sit(1560, 626 + 150 * 1.35 - 150 * 1.35 + 20, 1.35, { yaw: -0.9, facing: -1, look: -0.6 }), ...faceAt(t, [[0, 'worried']]) }} k={K} />
+        <Pip pose={{ ...sit(1540, 850, 1.35, { yaw: -0.9, facing: -1, look: -0.6 }), ...faceAt(t, [[0, 'worried']]) }} k={K} />
       </Cam>
       <Vignette id="p9s16" o={0.32} />
     </g>

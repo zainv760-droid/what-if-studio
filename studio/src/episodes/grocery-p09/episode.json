@@ -423,5 +423,299 @@
   "survivron",
   "mom",
   "suit"
- ]
+ ],
+ "sound": {
+  "clips": {
+   "blip": [
+    "a small handheld game console bleeping one short electronic note, cartoon, soft, short",
+    0.6
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "cookie_crunch": [
+    "one crunchy bite into a chocolate chip cookie, close up",
+    0.6
+   ],
+   "crack": [
+    "glass cracking sharply, the crack spreading across a pane",
+    1.1
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "gasp": [
+    "two young people gasping in surprise at the same moment, cartoon, short",
+    0.8
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "paper_land": [
+    "a thick stack of paper sheets dropped flat on a wooden desk, a soft slap and rustle",
+    0.7
+   ],
+   "paste_pop": [
+    "a bright magical pop as an object appears out of thin air, a soft shimmering whoosh into a pop",
+    0.7
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "tumble": [
+    "a cartoon character tumbling down wooden stairs, a quick series of bumps and thuds",
+    1.3
+   ]
+  },
+  "events": [
+   [
+    "S3+6",
+    "crack",
+    0.06
+   ],
+   [
+    "S4+1",
+    "land",
+    0.07
+   ],
+   [
+    "S4+12",
+    "gasp",
+    0.04
+   ],
+   [
+    "S5+3",
+    "step",
+    0.05
+   ],
+   [
+    "S6+4",
+    "blip",
+    0.03
+   ],
+   [
+    "S8+40",
+    "gulp",
+    0.04
+   ],
+   [
+    "S9+3",
+    "land",
+    0.05
+   ],
+   [
+    "S10+8",
+    "tumble",
+    0.04
+   ],
+   [
+    "S11+36",
+    "pop",
+    0.09
+   ],
+   [
+    "S12+3",
+    "select_draw",
+    0.04
+   ],
+   [
+    "S13+4",
+    "paste_pop",
+    0.05
+   ],
+   [
+    "S14+3",
+    "blip",
+    0.04
+   ],
+   [
+    "S14+13",
+    "blip",
+    0.04
+   ],
+   [
+    "S14+23",
+    "blip",
+    0.04
+   ],
+   [
+    "S15+4",
+    "step",
+    0.04
+   ],
+   [
+    "S15+16",
+    "step",
+    0.04
+   ],
+   [
+    "S16+4",
+    "paper_land",
+    0.04
+   ],
+   [
+    "S18+6",
+    "scan_beep",
+    0.04
+   ],
+   [
+    "S19+10",
+    "buzzer",
+    0.04
+   ],
+   [
+    "S20+3",
+    "paste_pop",
+    0.05
+   ],
+   [
+    "S21+8",
+    "pop",
+    0.07
+   ],
+   [
+    "S22+3",
+    "paste_pop",
+    0.05
+   ],
+   [
+    "S23+3",
+    "paste_pop",
+    0.05
+   ],
+   [
+    "S24+3",
+    "paste_pop",
+    0.05
+   ],
+   [
+    "S25+3",
+    "paste_pop",
+    0.05
+   ],
+   [
+    "S27+6",
+    "ding",
+    0.05
+   ],
+   [
+    "S28+4",
+    "cookie_crunch",
+    0.04
+   ],
+   [
+    "S29+3",
+    "land",
+    0.05
+   ],
+   [
+    "S30+3",
+    "pop",
+    0.05
+   ],
+   [
+    "S31+10",
+    "point_chime",
+    0.05
+   ],
+   [
+    "S32+60",
+    "drone_hit",
+    0.04
+   ],
+   [
+    "S33+4",
+    "gulp",
+    0.04
+   ],
+   [
+    "S34+4",
+    "sparkle",
+    0.05
+   ],
+   [
+    "S34+14",
+    "heartbeat",
+    0.05
+   ],
+   [
+    "S35+3",
+    "blip",
+    0.03
+   ],
+   [
+    "S36+14",
+    "buzzer",
+    0.04
+   ],
+   [
+    "S37+6",
+    "heartbeat",
+    0.05
+   ],
+   [
+    "S38+4",
+    "paper_land",
+    0.05
+   ],
+   [
+    "S39+3",
+    "cookie_crunch",
+    0.04
+   ],
+   [
+    "S40+4",
+    "select_draw",
+    0.04
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -11,
+   "music_lu": -14.8
+  },
+  "music": {
+   "clip": "music",
+   "from": "S33"
+  }
+ }
 }
