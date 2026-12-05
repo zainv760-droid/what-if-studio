@@ -13,5 +13,477 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 24,
+   "note": "Mom and the kid at the end of aisle six, Survivron lying far behind them, Mom: No sweetie"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 20,
+   "note": "Close-up: Mom, gentle, He's in love"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 30,
+   "note": "Pharmacy: Survivron walks to the scale, belly bigger"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: boots on the scale platform, readout wakes"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 40,
+   "note": "Readout counts up to 168 LB"
+  },
+  {
+   "id": "S6",
+   "size": "close",
+   "key": 14,
+   "note": "Close-up: Survivron reads 168, deadpan, crow stares"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 36,
+   "note": "Insert: jeans on a table, the button strains"
+  },
+  {
+   "id": "S8",
+   "size": "close",
+   "key": 16,
+   "note": "Close-up: Survivron wincing, tugging at the waist, belly in frame"
+  },
+  {
+   "id": "S9",
+   "size": "medium",
+   "key": 24,
+   "note": "Survivron lying to himself, crow suspicious"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 36,
+   "note": "Insert: dryer door, jeans tumbling, DRYER label"
+  },
+  {
+   "id": "S11",
+   "size": "schematic",
+   "key": 30,
+   "note": "Chapter card 4: THE FIRST REWARD"
+  },
+  {
+   "id": "S12",
+   "size": "schematic",
+   "key": 24,
+   "note": "Calendar: DAY 5 big"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 30,
+   "note": "Bedroom, morning: Survivron sits up before the alarm"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 28,
+   "note": "Insert: alarm clock 06:58, hand not yet ringing"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 20,
+   "note": "Close-up: Survivron determined, crow happy, Today is the day"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 36,
+   "note": "Fairmart entrance: Emma walks in through sliding doors"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 24,
+   "note": "Medium: Emma in the pale lemon jacket"
+  },
+  {
+   "id": "S18",
+   "size": "close",
+   "key": 24,
+   "note": "Close-up: Emma in sunglasses"
+  },
+  {
+   "id": "S19",
+   "size": "low",
+   "key": 30,
+   "note": "Low angle: Emma, movie star, sparkles"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 24,
+   "note": "Medium: Survivron with belly, crumbs on the coat"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: crumbs and a croissant stuck to the coat belly"
+  },
+  {
+   "id": "S22",
+   "size": "medium",
+   "key": 28,
+   "note": "Medium: Emma points up one finger, ONE HOUR"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "key": 34,
+   "note": "Insert: timer 60:00 starts"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 30,
+   "note": "Survivron grabs two carts"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "key": 30,
+   "note": "Cereal aisle: the cart race"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "key": 30,
+   "note": "Emma at the end of the aisle, arms up; Survivron far behind"
+  },
+  {
+   "id": "S27",
+   "size": "close",
+   "key": 20,
+   "note": "Close-up: Survivron panting, crow hanging on"
+  },
+  {
+   "id": "S28",
+   "size": "medium",
+   "key": 26,
+   "note": "Freezer aisle: they share an ice cream sandwich"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 24,
+   "note": "Insert: sandwich snapped in two"
+  },
+  {
+   "id": "S30",
+   "size": "wide",
+   "key": 30,
+   "note": "Freezer aisle wide, both small, cold glass"
+  },
+  {
+   "id": "S31",
+   "size": "close",
+   "key": 20,
+   "note": "Close-up: Emma laughing"
+  },
+  {
+   "id": "S32",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: frosted glass door, laugh rings bounce off"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 30,
+   "note": "Wide: timer ticks, both walking the aisle happy"
+  },
+  {
+   "id": "S34",
+   "size": "close",
+   "key": 24,
+   "note": "Close-up: Survivron happy, challenge forgotten"
+  },
+  {
+   "id": "S35",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: a lonely 50 lb rice sack"
+  },
+  {
+   "id": "S36",
+   "size": "wide",
+   "key": 30,
+   "note": "The stocker with a box, far off"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 24,
+   "note": "Stocker leaning round the shelf, whispering"
+  },
+  {
+   "id": "S38",
+   "size": "close",
+   "key": 20,
+   "note": "Close-up: stocker, Bro, it's working, thumbs up"
+  },
+  {
+   "id": "S39",
+   "size": "medium",
+   "key": 24,
+   "note": "Over the shoulder: Emma side-eyeing the belly"
+  },
+  {
+   "id": "S40",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: belly with eye-line arrows"
+  },
+  {
+   "id": "S41",
+   "size": "close",
+   "key": 20,
+   "note": "Close-up: Emma, heart crossed out, not romantic"
+  },
+  {
+   "id": "S42",
+   "size": "insert",
+   "key": 34,
+   "note": "Insert: tape measure around the belly"
+  },
+  {
+   "id": "S43",
+   "size": "medium",
+   "key": 24,
+   "note": "Medium: Emma asks, is that shirt tight"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 24,
+   "note": "Medium: Survivron, it's the style"
+  },
+  {
+   "id": "S45",
+   "size": "wide",
+   "key": 34,
+   "note": "Wide: sucking in, belly shrinks"
+  },
+  {
+   "id": "S46",
+   "size": "close",
+   "key": 20,
+   "note": "Close-up: ears pop"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.95"
+  },
+  {
+   "shot": "S3",
+   "at": "s:3.26"
+  },
+  {
+   "shot": "S4",
+   "at": "s:4.05"
+  },
+  {
+   "shot": "S5",
+   "at": "s:4.57"
+  },
+  {
+   "shot": "S6",
+   "at": "s:6.25"
+  },
+  {
+   "shot": "S7",
+   "at": "s:6.77"
+  },
+  {
+   "shot": "S8",
+   "at": "s:7.88"
+  },
+  {
+   "shot": "S9",
+   "at": "s:9.9"
+  },
+  {
+   "shot": "S10",
+   "at": "s:10.7"
+  },
+  {
+   "shot": "S11",
+   "at": "s:11.62"
+  },
+  {
+   "shot": "S12",
+   "at": "s:13.78"
+  },
+  {
+   "shot": "S13",
+   "at": "s:14.83"
+  },
+  {
+   "shot": "S14",
+   "at": "s:15.95"
+  },
+  {
+   "shot": "S15",
+   "at": "s:16.6"
+  },
+  {
+   "shot": "S16",
+   "at": "s:18.24"
+  },
+  {
+   "shot": "S17",
+   "at": "s:19.95"
+  },
+  {
+   "shot": "S18",
+   "at": "s:21.0"
+  },
+  {
+   "shot": "S19",
+   "at": "s:21.94"
+  },
+  {
+   "shot": "S20",
+   "at": "s:23.57"
+  },
+  {
+   "shot": "S21",
+   "at": "s:24.66"
+  },
+  {
+   "shot": "S22",
+   "at": "s:25.75"
+  },
+  {
+   "shot": "S23",
+   "at": "s:27.2"
+  },
+  {
+   "shot": "S24",
+   "at": "s:28.38"
+  },
+  {
+   "shot": "S25",
+   "at": "s:29.75"
+  },
+  {
+   "shot": "S26",
+   "at": "s:31.62"
+  },
+  {
+   "shot": "S27",
+   "at": "s:32.6"
+  },
+  {
+   "shot": "S28",
+   "at": "s:34.19"
+  },
+  {
+   "shot": "S29",
+   "at": "s:35.2"
+  },
+  {
+   "shot": "S30",
+   "at": "s:35.93"
+  },
+  {
+   "shot": "S31",
+   "at": "s:36.83"
+  },
+  {
+   "shot": "S32",
+   "at": "s:38.28"
+  },
+  {
+   "shot": "S33",
+   "at": "s:39.43"
+  },
+  {
+   "shot": "S34",
+   "at": "s:40.63"
+  },
+  {
+   "shot": "S35",
+   "at": "s:42.98"
+  },
+  {
+   "shot": "S36",
+   "at": "s:43.57"
+  },
+  {
+   "shot": "S37",
+   "at": "s:45.56"
+  },
+  {
+   "shot": "S38",
+   "at": "s:46.62"
+  },
+  {
+   "shot": "S39",
+   "at": "s:48.3"
+  },
+  {
+   "shot": "S40",
+   "at": "s:49.68"
+  },
+  {
+   "shot": "S41",
+   "at": "s:50.48"
+  },
+  {
+   "shot": "S42",
+   "at": "s:52.03"
+  },
+  {
+   "shot": "S43",
+   "at": "s:53.46"
+  },
+  {
+   "shot": "S44",
+   "at": "s:54.62"
+  },
+  {
+   "shot": "S45",
+   "at": "s:56.2"
+  },
+  {
+   "shot": "S46",
+   "at": "s:58.1"
+  }
+ ],
+ "fx": [],
+ "cast": [
+  "survivron",
+  "crush",
+  "suit",
+  "mom",
+  "sis"
+ ]
 }

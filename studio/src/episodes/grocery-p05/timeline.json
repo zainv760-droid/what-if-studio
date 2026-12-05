@@ -1,0 +1,796 @@
+{
+ "slug": "grocery-p05",
+ "title": "",
+ "fps": 30,
+ "total": 1783,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 58,
+   "t0": 0,
+   "t1": 58,
+   "line": "No, sweetie,\" she says."
+  },
+  {
+   "shot": "S2",
+   "a": 58,
+   "b": 98,
+   "t0": 0,
+   "t1": 40,
+   "line": "He's in love.\""
+  },
+  {
+   "shot": "S3",
+   "a": 98,
+   "b": 122,
+   "t0": 0,
+   "t1": 24,
+   "line": "You step on the"
+  },
+  {
+   "shot": "S4",
+   "a": 122,
+   "b": 137,
+   "t0": 0,
+   "t1": 15,
+   "line": "scale."
+  },
+  {
+   "shot": "S5",
+   "a": 137,
+   "b": 188,
+   "t0": 0,
+   "t1": 51,
+   "line": "One hundred sixty- eight"
+  },
+  {
+   "shot": "S6",
+   "a": 188,
+   "b": 203,
+   "t0": 0,
+   "t1": 15,
+   "line": "pounds."
+  },
+  {
+   "shot": "S7",
+   "a": 203,
+   "b": 236,
+   "t0": 0,
+   "t1": 33,
+   "line": "Your jeans are getting"
+  },
+  {
+   "shot": "S8",
+   "a": 236,
+   "b": 297,
+   "t0": 0,
+   "t1": 61,
+   "line": "a little snug. Just a little."
+  },
+  {
+   "shot": "S9",
+   "a": 297,
+   "b": 321,
+   "t0": 0,
+   "t1": 24,
+   "line": "You tell yourself"
+  },
+  {
+   "shot": "S10",
+   "a": 321,
+   "b": 349,
+   "t0": 0,
+   "t1": 28,
+   "line": "it's the dryer."
+  },
+  {
+   "shot": "S11",
+   "a": 349,
+   "b": 413,
+   "t0": 0,
+   "t1": 64,
+   "line": "Four: the first reward."
+  },
+  {
+   "shot": "S12",
+   "a": 413,
+   "b": 445,
+   "t0": 0,
+   "t1": 32,
+   "line": "Day five."
+  },
+  {
+   "shot": "S13",
+   "a": 445,
+   "b": 478,
+   "t0": 0,
+   "t1": 33,
+   "line": "You wake up before your"
+  },
+  {
+   "shot": "S14",
+   "a": 478,
+   "b": 498,
+   "t0": 0,
+   "t1": 20,
+   "line": "alarm."
+  },
+  {
+   "shot": "S15",
+   "a": 498,
+   "b": 547,
+   "t0": 0,
+   "t1": 49,
+   "line": "Today is the day."
+  },
+  {
+   "shot": "S16",
+   "a": 547,
+   "b": 598,
+   "t0": 0,
+   "t1": 51,
+   "line": "Emma walks into Fairmart wearing"
+  },
+  {
+   "shot": "S17",
+   "a": 598,
+   "b": 630,
+   "t0": 0,
+   "t1": 32,
+   "line": "a yellow jacket"
+  },
+  {
+   "shot": "S18",
+   "a": 630,
+   "b": 658,
+   "t0": 0,
+   "t1": 28,
+   "line": "and sunglasses."
+  },
+  {
+   "shot": "S19",
+   "a": 658,
+   "b": 707,
+   "t0": 0,
+   "t1": 49,
+   "line": "She looks like a movie star."
+  },
+  {
+   "shot": "S20",
+   "a": 707,
+   "b": 740,
+   "t0": 0,
+   "t1": 33,
+   "line": "You look like someone who"
+  },
+  {
+   "shot": "S21",
+   "a": 740,
+   "b": 772,
+   "t0": 0,
+   "t1": 32,
+   "line": "ate a bakery."
+  },
+  {
+   "shot": "S22",
+   "a": 772,
+   "b": 816,
+   "t0": 0,
+   "t1": 44,
+   "line": "One hour,\" she says."
+  },
+  {
+   "shot": "S23",
+   "a": 816,
+   "b": 851,
+   "t0": 0,
+   "t1": 35,
+   "line": "Starting now.\""
+  },
+  {
+   "shot": "S24",
+   "a": 851,
+   "b": 892,
+   "t0": 0,
+   "t1": 41,
+   "line": "You grab two carts."
+  },
+  {
+   "shot": "S25",
+   "a": 892,
+   "b": 949,
+   "t0": 0,
+   "t1": 57,
+   "line": "You race her down the cereal aisle."
+  },
+  {
+   "shot": "S26",
+   "a": 949,
+   "b": 978,
+   "t0": 0,
+   "t1": 29,
+   "line": "She wins."
+  },
+  {
+   "shot": "S27",
+   "a": 978,
+   "b": 1026,
+   "t0": 0,
+   "t1": 48,
+   "line": "She always wins."
+  },
+  {
+   "shot": "S28",
+   "a": 1026,
+   "b": 1056,
+   "t0": 0,
+   "t1": 30,
+   "line": "You share an ice cream"
+  },
+  {
+   "shot": "S29",
+   "a": 1056,
+   "b": 1078,
+   "t0": 0,
+   "t1": 22,
+   "line": "sandwich in the"
+  },
+  {
+   "shot": "S30",
+   "a": 1078,
+   "b": 1105,
+   "t0": 0,
+   "t1": 27,
+   "line": "freezer section."
+  },
+  {
+   "shot": "S31",
+   "a": 1105,
+   "b": 1148,
+   "t0": 0,
+   "t1": 43,
+   "line": "Her laugh echoes off"
+  },
+  {
+   "shot": "S32",
+   "a": 1148,
+   "b": 1183,
+   "t0": 0,
+   "t1": 35,
+   "line": "the cold glass."
+  },
+  {
+   "shot": "S33",
+   "a": 1183,
+   "b": 1219,
+   "t0": 0,
+   "t1": 36,
+   "line": "For a whole hour, you"
+  },
+  {
+   "shot": "S34",
+   "a": 1219,
+   "b": 1289,
+   "t0": 0,
+   "t1": 70,
+   "line": "forget about the challenge. You forget about"
+  },
+  {
+   "shot": "S35",
+   "a": 1289,
+   "b": 1307,
+   "t0": 0,
+   "t1": 18,
+   "line": "the rice."
+  },
+  {
+   "shot": "S36",
+   "a": 1307,
+   "b": 1367,
+   "t0": 0,
+   "t1": 60,
+   "line": "You forget about the guy stocking shelves,"
+  },
+  {
+   "shot": "S37",
+   "a": 1367,
+   "b": 1399,
+   "t0": 0,
+   "t1": 32,
+   "line": "who keeps whispering,"
+  },
+  {
+   "shot": "S38",
+   "a": 1399,
+   "b": 1449,
+   "t0": 0,
+   "t1": 50,
+   "line": "Bro, it's working.\""
+  },
+  {
+   "shot": "S39",
+   "a": 1449,
+   "b": 1490,
+   "t0": 0,
+   "t1": 41,
+   "line": "But Emma keeps glancing at"
+  },
+  {
+   "shot": "S40",
+   "a": 1490,
+   "b": 1514,
+   "t0": 0,
+   "t1": 24,
+   "line": "your stomach."
+  },
+  {
+   "shot": "S41",
+   "a": 1514,
+   "b": 1561,
+   "t0": 0,
+   "t1": 47,
+   "line": "Not in a romantic way."
+  },
+  {
+   "shot": "S42",
+   "a": 1561,
+   "b": 1604,
+   "t0": 0,
+   "t1": 43,
+   "line": "In a measuring way."
+  },
+  {
+   "shot": "S43",
+   "a": 1604,
+   "b": 1639,
+   "t0": 0,
+   "t1": 35,
+   "line": "Is that shirt tight?\" she asks."
+  },
+  {
+   "shot": "S44",
+   "a": 1639,
+   "b": 1686,
+   "t0": 0,
+   "t1": 47,
+   "line": "It's the style,\" you say,"
+  },
+  {
+   "shot": "S45",
+   "a": 1686,
+   "b": 1743,
+   "t0": 0,
+   "t1": 57,
+   "line": "sucking in your gut so"
+  },
+  {
+   "shot": "S46",
+   "a": 1743,
+   "b": 1783,
+   "t0": 0,
+   "t1": 40,
+   "line": "hard your ears pop."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 24,
+   "len": 58,
+   "first": 0,
+   "line": "No, sweetie,\" she says.",
+   "note": "Mom and the kid at the end of aisle six, Survivron lying far behind them, Mom: No sweetie"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 20,
+   "len": 40,
+   "first": 58,
+   "line": "He's in love.\"",
+   "note": "Close-up: Mom, gentle, He's in love"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 30,
+   "len": 24,
+   "first": 98,
+   "line": "You step on the",
+   "note": "Pharmacy: Survivron walks to the scale, belly bigger"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 30,
+   "len": 15,
+   "first": 122,
+   "line": "scale.",
+   "note": "Insert: boots on the scale platform, readout wakes"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 40,
+   "len": 51,
+   "first": 137,
+   "line": "One hundred sixty- eight",
+   "note": "Readout counts up to 168 LB"
+  },
+  {
+   "id": "S6",
+   "size": "close",
+   "key": 14,
+   "len": 15,
+   "first": 188,
+   "line": "pounds.",
+   "note": "Close-up: Survivron reads 168, deadpan, crow stares"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 36,
+   "len": 33,
+   "first": 203,
+   "line": "Your jeans are getting",
+   "note": "Insert: jeans on a table, the button strains"
+  },
+  {
+   "id": "S8",
+   "size": "close",
+   "key": 16,
+   "len": 61,
+   "first": 236,
+   "line": "a little snug. Just a little.",
+   "note": "Close-up: Survivron wincing, tugging at the waist, belly in frame"
+  },
+  {
+   "id": "S9",
+   "size": "medium",
+   "key": 24,
+   "len": 24,
+   "first": 297,
+   "line": "You tell yourself",
+   "note": "Survivron lying to himself, crow suspicious"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 36,
+   "len": 28,
+   "first": 321,
+   "line": "it's the dryer.",
+   "note": "Insert: dryer door, jeans tumbling, DRYER label"
+  },
+  {
+   "id": "S11",
+   "size": "schematic",
+   "key": 30,
+   "len": 64,
+   "first": 349,
+   "line": "Four: the first reward.",
+   "note": "Chapter card 4: THE FIRST REWARD"
+  },
+  {
+   "id": "S12",
+   "size": "schematic",
+   "key": 24,
+   "len": 32,
+   "first": 413,
+   "line": "Day five.",
+   "note": "Calendar: DAY 5 big"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 30,
+   "len": 33,
+   "first": 445,
+   "line": "You wake up before your",
+   "note": "Bedroom, morning: Survivron sits up before the alarm"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 28,
+   "len": 20,
+   "first": 478,
+   "line": "alarm.",
+   "note": "Insert: alarm clock 06:58, hand not yet ringing"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 20,
+   "len": 49,
+   "first": 498,
+   "line": "Today is the day.",
+   "note": "Close-up: Survivron determined, crow happy, Today is the day"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 36,
+   "len": 51,
+   "first": 547,
+   "line": "Emma walks into Fairmart wearing",
+   "note": "Fairmart entrance: Emma walks in through sliding doors"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 24,
+   "len": 32,
+   "first": 598,
+   "line": "a yellow jacket",
+   "note": "Medium: Emma in the pale lemon jacket"
+  },
+  {
+   "id": "S18",
+   "size": "close",
+   "key": 24,
+   "len": 28,
+   "first": 630,
+   "line": "and sunglasses.",
+   "note": "Close-up: Emma in sunglasses"
+  },
+  {
+   "id": "S19",
+   "size": "low",
+   "key": 30,
+   "len": 49,
+   "first": 658,
+   "line": "She looks like a movie star.",
+   "note": "Low angle: Emma, movie star, sparkles"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 24,
+   "len": 33,
+   "first": 707,
+   "line": "You look like someone who",
+   "note": "Medium: Survivron with belly, crumbs on the coat"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "key": 30,
+   "len": 32,
+   "first": 740,
+   "line": "ate a bakery.",
+   "note": "Insert: crumbs and a croissant stuck to the coat belly"
+  },
+  {
+   "id": "S22",
+   "size": "medium",
+   "key": 28,
+   "len": 44,
+   "first": 772,
+   "line": "One hour,\" she says.",
+   "note": "Medium: Emma points up one finger, ONE HOUR"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "key": 34,
+   "len": 35,
+   "first": 816,
+   "line": "Starting now.\"",
+   "note": "Insert: timer 60:00 starts"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 30,
+   "len": 41,
+   "first": 851,
+   "line": "You grab two carts.",
+   "note": "Survivron grabs two carts"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "key": 30,
+   "len": 57,
+   "first": 892,
+   "line": "You race her down the cereal aisle.",
+   "note": "Cereal aisle: the cart race"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "key": 30,
+   "len": 29,
+   "first": 949,
+   "line": "She wins.",
+   "note": "Emma at the end of the aisle, arms up; Survivron far behind"
+  },
+  {
+   "id": "S27",
+   "size": "close",
+   "key": 20,
+   "len": 48,
+   "first": 978,
+   "line": "She always wins.",
+   "note": "Close-up: Survivron panting, crow hanging on"
+  },
+  {
+   "id": "S28",
+   "size": "medium",
+   "key": 26,
+   "len": 30,
+   "first": 1026,
+   "line": "You share an ice cream",
+   "note": "Freezer aisle: they share an ice cream sandwich"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 24,
+   "len": 22,
+   "first": 1056,
+   "line": "sandwich in the",
+   "note": "Insert: sandwich snapped in two"
+  },
+  {
+   "id": "S30",
+   "size": "wide",
+   "key": 30,
+   "len": 27,
+   "first": 1078,
+   "line": "freezer section.",
+   "note": "Freezer aisle wide, both small, cold glass"
+  },
+  {
+   "id": "S31",
+   "size": "close",
+   "key": 20,
+   "len": 43,
+   "first": 1105,
+   "line": "Her laugh echoes off",
+   "note": "Close-up: Emma laughing"
+  },
+  {
+   "id": "S32",
+   "size": "insert",
+   "key": 30,
+   "len": 35,
+   "first": 1148,
+   "line": "the cold glass.",
+   "note": "Insert: frosted glass door, laugh rings bounce off"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 30,
+   "len": 36,
+   "first": 1183,
+   "line": "For a whole hour, you",
+   "note": "Wide: timer ticks, both walking the aisle happy"
+  },
+  {
+   "id": "S34",
+   "size": "close",
+   "key": 24,
+   "len": 70,
+   "first": 1219,
+   "line": "forget about the challenge. You forget about",
+   "note": "Close-up: Survivron happy, challenge forgotten"
+  },
+  {
+   "id": "S35",
+   "size": "insert",
+   "key": 30,
+   "len": 18,
+   "first": 1289,
+   "line": "the rice.",
+   "note": "Insert: a lonely 50 lb rice sack"
+  },
+  {
+   "id": "S36",
+   "size": "wide",
+   "key": 30,
+   "len": 60,
+   "first": 1307,
+   "line": "You forget about the guy stocking shelves,",
+   "note": "The stocker with a box, far off"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 24,
+   "len": 32,
+   "first": 1367,
+   "line": "who keeps whispering,",
+   "note": "Stocker leaning round the shelf, whispering"
+  },
+  {
+   "id": "S38",
+   "size": "close",
+   "key": 20,
+   "len": 50,
+   "first": 1399,
+   "line": "Bro, it's working.\"",
+   "note": "Close-up: stocker, Bro, it's working, thumbs up"
+  },
+  {
+   "id": "S39",
+   "size": "medium",
+   "key": 24,
+   "len": 41,
+   "first": 1449,
+   "line": "But Emma keeps glancing at",
+   "note": "Over the shoulder: Emma side-eyeing the belly"
+  },
+  {
+   "id": "S40",
+   "size": "insert",
+   "key": 30,
+   "len": 24,
+   "first": 1490,
+   "line": "your stomach.",
+   "note": "Insert: belly with eye-line arrows"
+  },
+  {
+   "id": "S41",
+   "size": "close",
+   "key": 20,
+   "len": 47,
+   "first": 1514,
+   "line": "Not in a romantic way.",
+   "note": "Close-up: Emma, heart crossed out, not romantic"
+  },
+  {
+   "id": "S42",
+   "size": "insert",
+   "key": 34,
+   "len": 43,
+   "first": 1561,
+   "line": "In a measuring way.",
+   "note": "Insert: tape measure around the belly"
+  },
+  {
+   "id": "S43",
+   "size": "medium",
+   "key": 24,
+   "len": 35,
+   "first": 1604,
+   "line": "Is that shirt tight?\" she asks.",
+   "note": "Medium: Emma asks, is that shirt tight"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 24,
+   "len": 47,
+   "first": 1639,
+   "line": "It's the style,\" you say,",
+   "note": "Medium: Survivron, it's the style"
+  },
+  {
+   "id": "S45",
+   "size": "wide",
+   "key": 34,
+   "len": 57,
+   "first": 1686,
+   "line": "sucking in your gut so",
+   "note": "Wide: sucking in, belly shrinks"
+  },
+  {
+   "id": "S46",
+   "size": "close",
+   "key": 20,
+   "len": 40,
+   "first": 1743,
+   "line": "hard your ears pop.",
+   "note": "Close-up: ears pop"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "grocery-p05/voice.wav"
+ }
+}
