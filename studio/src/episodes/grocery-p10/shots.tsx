@@ -96,6 +96,21 @@ const Mic: React.FC<{ x: number; y: number; s?: number; rot?: number }> = ({ x, 
   </g>
 );
 
+/** A mic gripped at its handle: (h) is the hand, the handle is held 60 units below the mic head, along the mic's tilt. */
+const HeldMic: React.FC<{ h: { x: number; y: number }; s?: number; rot?: number }> = ({ h, s = 1, rot = 0 }) => {
+  const r = (rot * Math.PI) / 180;
+  return <Mic x={h.x + 62 * s * Math.sin(r)} y={h.y - 62 * s * Math.cos(r)} s={s} rot={rot} />;
+};
+
+/** A reporter's arm reaching in from off-screen to a hand at (hx, hy): sleeve + white mitten. */
+const MicArm: React.FC<{ fromX: number; fromY: number; hx: number; hy: number; w?: number }> = ({ fromX, fromY, hx, hy, w = 64 }) => (
+  <g>
+    <path d={`M ${fromX} ${fromY} Q ${(fromX + hx) / 2} ${fromY + 40} ${hx} ${hy}`} stroke={INK} strokeWidth={w + 12} strokeLinecap="round" fill="none" />
+    <path d={`M ${fromX} ${fromY} Q ${(fromX + hx) / 2} ${fromY + 40} ${hx} ${hy}`} stroke="#C4423A" strokeWidth={w} strokeLinecap="round" fill="none" />
+    <circle cx={hx} cy={hy} r={w * 0.56} fill="#FFFFFF" stroke={INK} strokeWidth={6} />
+  </g>
+);
+
 const Chair: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <Shadow2 x={0} y={4} rx={170} />
@@ -295,13 +310,15 @@ const S9: React.FC<ShotProps> = ({ t, len }) => (
 // "A kid brings you a handmade medal."
 const S10: React.FC<ShotProps> = ({ t, len }) => {
   const reach = easeOut(seg(t, 6, 28));
+  const kidPose = P(1240 - 80 * reach, groundY(1.6, 960), 1.6, { yaw: -0.8, look: -0.8, armL: { a: 70 + 20 * reach, b: 40 }, armR: { a: 20, b: -6 } });
+  const kh = handOf(kidPose, 'L');
   return (
     <g>
       <Front id="p10f10" blur={3} dim={0.08} />
       <Cam z={1.06 + 0.03 * clamp(t / len)} y={640}>
         <Pip pose={{ ...P(660, groundY(1.8, 960), 1.8, { yaw: 0.8, look: 0.8, armL: ARMS.armL, armR: ARMS.armR }), ...faceAt(t, [[0, 'neutral'], [30, 'happy']]) }} k={K} />
-        <Hero look={KID} pose={{ ...P(1240 - 80 * reach, groundY(1.6, 960), 1.6, { yaw: -0.8, look: -0.8, armR: { a: 70 + 20 * reach, b: 40 }, armL: { a: 20, b: -6 } }), ...faceAt(t, [[0, 'happy']]) }} rimId="rimSoft" />
-        <Medal x={1010 - 70 * reach} y={780} s={0.5} rot={Math.sin(t * 0.2) * 6} />
+        <Hero look={KID} pose={{ ...kidPose, ...faceAt(t, [[0, 'happy']]) }} rimId="rimSoft" />
+        <Medal x={kh.x} y={kh.y + 112} s={0.46} rot={Math.sin(t * 0.2) * 5} />
       </Cam>
       <Vignette id="p10s10" o={0.3} />
     </g>
@@ -380,7 +397,7 @@ const S15: React.FC<ShotProps> = ({ t, len }) => {
     <g>
       <Front id="p10f15" />
       <Cam z={1.04 + 0.03 * clamp(t / len)} y={640}>
-        <Pip pose={{ ...walkPose(x, t / 3.4, 940, 1.6, { look: 0.6, tilt: sw, legL: undefined, legR: undefined }, 1), ...faceAt(t, [[0, 'worried'], [22, 'scared']]) } as any} k={K} wob={Math.sin(t * 0.4) * 0.03} />
+        <Pip pose={{ ...walkPose(x, t / 3.4, 940, 1.6, { look: 0.6, tilt: sw }, 1), ...faceAt(t, [[0, 'worried'], [22, 'scared']]) } as any} k={K} wob={Math.sin(t * 0.4) * 0.03} />
         <Sweat x={x + 70} y={420} t={t} s={1.6} />
         <Puff x={x} y={940} t={t} at={24} c="#D8CFC0" r={110} />
       </Cam>
@@ -412,7 +429,7 @@ const S17: React.FC<ShotProps> = ({ t, len }) => {
       <Front id="p10f17" />
       <Cam z={1.02} y={620}>
         <Chair x={1420} y={950} s={1.3} />
-        <Pip pose={{ ...P(1420, 800, 1.5, { yaw: -0.8, look: -0.6, ...ARMS, legL: { a: 84, b: -86 }, legR: { a: 78, b: -80 } } as any), ...faceAt(t, [[0, 'tired'], [30, 'happy']]) }} k={K} wob={Math.sin(t * 0.3) * 0.02} />
+        <Pip pose={{ ...P(1420, 800, 1.5, { yaw: -0.8, look: -0.6, ...ARMS, legL: { a: 84, b: -86 }, legR: { a: 78, b: -80 } } as any), ...faceAt(t, [[0, 'tired'], [30, 'happy']]) }} k={K} shadow={0} wob={Math.sin(t * 0.3) * 0.02} />
         <Dunkley pose={{ ...walkPose(cx - 230, t / 3.2, GRD, 1.5, { look: 0.5, armL: { a: 70, b: 30 }, armR: { a: 70, b: 30 } }, 1), ...faceAt(t, [[0, 'smug']]) } as any} />
         <Cart x={cx} y={GRD + 4} s={1.4} spin={t * 14} load={6} />
         <Cloche x={cx + 10} y={GRD - 300} s={0.55} />
@@ -428,8 +445,9 @@ const S18: React.FC<ShotProps> = ({ t, len }) => (
     <Front id="p10f18" blur={9} dim={0.22} />
     <Cam z={1 + 0.04 * clamp(t / len)} y={600}>
       <Dunkley pose={{ ...close(760, 470, 3.0, { yaw: 0.35, look: 0.5, armL: { a: 20, b: -6 }, armR: { a: 70, b: 80 }, headTilt: kf(t, [[0, 0], [20, 8]]) }), ...faceAt(t, [[0, 'smug']]) } as any} shadow={0} />
-      <Cloche x={1330} y={900} s={1.5} lift={easeOut(seg(t, 22, 36)) * 70} />
-      {t > 24 ? <Puff x={1330} y={760} t={t} at={24} c="#FFF4CC" r={120} /> : null}
+      <Cart x={1400} y={GRD + 6} s={2.0} spin={0} load={6} />
+      <Cloche x={1410} y={GRD + 6 - 214 * 2.0} s={0.78} lift={easeOut(seg(t, 22, 36)) * 70} />
+      {t > 24 ? <Puff x={1410} y={GRD - 440} t={t} at={24} c="#FFF4CC" r={110} /> : null}
     </Cam>
     <Vignette id="p10s18" o={0.38} />
   </g>
@@ -442,7 +460,7 @@ const S19: React.FC<ShotProps> = ({ t, len }) => (
     <Cam z={1.02 + 0.03 * clamp(t / len)} y={620}>
       {[220, 420, 620, 1220, 1420, 1640].map((x, i) => <g key={i}><Person i={i} x={x} s={1.3 + (i % 2) * 0.1} t={t} mode="clap" yaw={x < 960 ? 0.5 : -0.5} /><ClapLines x={x + (x < 960 ? 40 : -40)} y={600} t={t + i * 3} /></g>)}
       <Chair x={960} y={960} s={1.2} />
-      <Pip pose={{ ...P(960, 810, 1.4, { yaw: 0, look: 0, ...ARMS, legL: { a: 84, b: -86 }, legR: { a: 78, b: -80 } } as any), ...faceAt(t, [[0, 'happy']]) }} k={K} />
+      <Pip pose={{ ...P(960, 810, 1.4, { yaw: 0, look: 0, ...ARMS, legL: { a: 84, b: -86 }, legR: { a: 78, b: -80 } } as any), ...faceAt(t, [[0, 'happy']]) }} k={K} shadow={0} />
     </Cam>
     <Vignette id="p10s19" o={0.32} />
   </g>
@@ -456,7 +474,7 @@ const S20: React.FC<ShotProps> = ({ t, len }) => {
       <Front id="p10f20" blur={9} dim={0.24} />
       <Cam z={1.04 + 0.03 * clamp(t / len)} y={600}>
         <Chair x={960} y={960} s={1.5} />
-        <Pip pose={{ ...P(960, 780 - 16 * up, 1.7, { yaw: 0.2, look: 0.2, tilt: -6 * up, armL: { a: 40, b: 70 }, armR: { a: 40, b: 70 }, legL: { a: 84, b: -86 }, legR: { a: 78, b: -80 } } as any), ...faceAt(t, [[0, 'worried'], [26, 'oops']]) }} k={K} wob={0.02 * up} />
+        <Pip pose={{ ...P(960, 780 - 16 * up, 1.7, { yaw: 0.2, look: 0.2, tilt: -6 * up, armL: { a: 40, b: 70 }, armR: { a: 40, b: 70 }, legL: { a: 84, b: -86 }, legR: { a: 78, b: -80 } } as any), ...faceAt(t, [[0, 'worried'], [26, 'oops']]) }} k={K} shadow={0} wob={0.02 * up} />
         <Sweat x={1040} y={420} t={t} s={1.5} />
       </Cam>
       <Vignette id="p10s20" o={0.36} />
@@ -483,24 +501,28 @@ const S21: React.FC<ShotProps> = ({ t, len }) => {
 };
 
 // "Why are you doing this?"
-const S22: React.FC<ShotProps> = ({ t, len }) => (
-  <g>
-    <Front id="p10f22" blur={12} dim={0.24} />
-    <Cam z={1 + 0.05 * clamp(t / len)}>
-      <Hero look={REPORTER} pose={{ ...close(780, 500, 3.3, { yaw: 0.25, look: 0.5, ...ARMS, headTilt: kf(t, [[0, 0], [20, -5]]) }), ...faceAt(t, [[0, 'neutral'], [18, 'suspicious']]) } as any} rimId="rimSoft" shadow={0} />
-      <Mic x={1250} y={800} s={1.7} rot={78 - 6 * easeOut(seg(t, 0, 12))} />
-    </Cam>
-    <Tv t={t} />
-    <Vignette id="p10s22" o={0.4} />
-  </g>
-);
+const S22: React.FC<ShotProps> = ({ t, len }) => {
+  const pose = close(780, 500, 3.3, { yaw: 0.25, look: 0.5, ...ARMS, armR: { a: 76, b: 74 }, headTilt: kf(t, [[0, 0], [20, -5]]) } as any);
+  const h = handOf(pose, 'R');
+  return (
+    <g>
+      <Front id="p10f22" blur={12} dim={0.24} />
+      <Cam z={1 + 0.05 * clamp(t / len)}>
+        <Hero look={REPORTER} pose={{ ...pose, ...faceAt(t, [[0, 'neutral'], [18, 'suspicious']]) } as any} rimId="rimSoft" shadow={0} />
+        <HeldMic h={h} s={1.5} rot={78 - 6 * easeOut(seg(t, 0, 12))} />
+      </Cam>
+      <Tv t={t} />
+      <Vignette id="p10s22" o={0.4} />
+    </g>
+  );
+};
 
 // "You look into the camera."
 const S23: React.FC<ShotProps> = ({ t, len }) => (
   <g>
     <Front id="p10f23" blur={12} dim={0.26} />
     <Cam z={1 + 0.06 * clamp(t / len)}>
-      <Pip pose={{ ...close(940, 500, 3.3, { yaw: 0, look: 0, ...ARMS }), ...faceAt(t, [[0, 'tired'], [20, 'neutral']]) }} k={K} shadow={0} />
+      <Pip pose={{ ...close(940, 500, 3.3, { yaw: 0, look: 0, ...ARMS }), ...faceAt(t, [[0, 'neutral'], [34, 'tired']]) }} k={K} shadow={0} />
     </Cam>
     <Tv t={t} />
     <Vignette id="p10s23" o={0.42} />
@@ -513,7 +535,8 @@ const S24: React.FC<ShotProps> = ({ t, len }) => (
     <Front id="p10f24" blur={12} dim={0.26} />
     <Cam z={1 + 0.04 * clamp(t / len)}>
       <Pip pose={{ ...close(900, 500, 3.3, { yaw: -0.15, look: -0.4, ...ARMS, headTilt: kf(t, [[0, 0], [30, 5], [54, -3]]) }), ...faceAt(t, [[0, 'neutral'], [16, 'happy'], [48, 'tired']]) }} k={K} shadow={0} />
-      <Mic x={1500} y={820} s={1.5} rot={70} />
+      <MicArm fromX={2120} fromY={960} hx={1470} hy={800} />
+      <HeldMic h={{ x: 1470, y: 800 }} s={1.5} rot={-78} />
       {[0, 1].map((i) => <Heart key={i} x={1180 + i * 150} y={340 - ((t * 1.4 + i * 22) % 60)} s={0.6} />)}
     </Cam>
     <Tv t={t} />
@@ -522,32 +545,40 @@ const S24: React.FC<ShotProps> = ({ t, len }) => (
 );
 
 // "The reporter pauses."
-const S25: React.FC<ShotProps> = ({ t, len }) => (
+const S25: React.FC<ShotProps> = ({ t, len }) => {
+  const pose = P(960, groundY(2.1, 1000), 2.1, { yaw: 0.1, look: 0, armL: { a: 20, b: -6 }, armR: { a: 26, b: 8 } });
+  const h = handOf(pose, 'R');
+  return (
   <g>
     <Front id="p10f25" blur={10} dim={0.22} />
     <Cam z={1 + 0.04 * clamp(t / len)} y={600}>
-      <Hero look={REPORTER} pose={{ ...P(960, groundY(2.1, 1000), 2.1, { yaw: 0.1, look: 0, armL: { a: 20, b: -6 }, armR: { a: 20, b: -6 } }), ...faceAt(t, [[0, 'neutral'], [14, 'oops']]) } as any} rimId="rimSoft" />
-      <Mic x={1180} y={860} s={1.1} rot={10} />
+      <Hero look={REPORTER} pose={{ ...pose, ...faceAt(t, [[0, 'neutral'], [14, 'oops']]) } as any} rimId="rimSoft" />
+      <HeldMic h={h} s={1.1} rot={-6} />
       <g opacity={pop(t, 8, 6)}><Dots x={1060} y={380} t={t} /></g>
       <Sweat x={800} y={380} t={t} s={1.5} />
     </Cam>
     <Tv t={t} />
     <Vignette id="p10s25" o={0.36} />
   </g>
-);
+  );
+};
 
 // "Who's the lucky girl?"
-const S26: React.FC<ShotProps> = ({ t, len }) => (
-  <g>
-    <Front id="p10f26" blur={12} dim={0.24} />
-    <Cam z={1 + 0.05 * clamp(t / len)}>
-      <Hero look={REPORTER} pose={{ ...close(780, 500, 3.3, { yaw: 0.25, look: 0.5, ...ARMS, headTilt: kf(t, [[0, 0], [20, -5]]) }), ...faceAt(t, [[0, 'smug'], [20, 'happy']]) } as any} rimId="rimSoft" shadow={0} />
-      <Mic x={1210} y={790} s={1.7} rot={78} />
-    </Cam>
-    <Tv t={t} />
-    <Vignette id="p10s26" o={0.4} />
-  </g>
-);
+const S26: React.FC<ShotProps> = ({ t, len }) => {
+  const pose = close(780, 500, 3.3, { yaw: 0.25, look: 0.5, ...ARMS, armR: { a: 76, b: 74 }, headTilt: kf(t, [[0, 0], [20, -5]]) } as any);
+  const h = handOf(pose, 'R');
+  return (
+    <g>
+      <Front id="p10f26" blur={12} dim={0.24} />
+      <Cam z={1 + 0.05 * clamp(t / len)}>
+        <Hero look={REPORTER} pose={{ ...pose, ...faceAt(t, [[0, 'smug'], [20, 'happy']]) } as any} rimId="rimSoft" shadow={0} />
+        <HeldMic h={h} s={1.5} rot={78} />
+      </Cam>
+      <Tv t={t} />
+      <Vignette id="p10s26" o={0.4} />
+    </g>
+  );
+};
 
 // "Emma."
 const S27: React.FC<ShotProps> = ({ t }) => (
@@ -627,9 +658,9 @@ const S32: React.FC<ShotProps> = ({ t, len }) => (
     <Night id="p10n32" />
     <Cam z={1.02 + 0.04 * clamp(t / len)} y={620}>
       <Chair x={1180} y={950} s={1.3} />
-      <Pip pose={{ ...P(1180, 800, 1.5, { yaw: -0.8, look: -0.6, ...ARMS, legL: { a: 84, b: -86 }, legR: { a: 78, b: -80 } } as any), ...faceAt(t, [[0, 'tired']]) }} k={K} wob={Math.sin(t * 0.25) * 0.03} />
+      <Pip pose={{ ...P(1180, 800, 1.5, { yaw: -0.8, look: -0.6, ...ARMS, legL: { a: 84, b: -86 }, legR: { a: 78, b: -80 } } as any), ...faceAt(t, [[0, 'tired']]) }} k={K} shadow={0} wob={Math.sin(t * 0.25) * 0.03} />
       <Chair x={760} y={950} s={1.3} />
-      <Hero look={DYLAN} pose={{ ...P(760, 800, 1.5, { yaw: 0.8, look: 0.6, ...ARMS, legL: { a: 84, b: -86 }, legR: { a: 78, b: -80 } } as any), ...faceAt(t, [[0, 'worried']]) } as any} rimId="rimSoft" />
+      <Hero look={DYLAN} pose={{ ...P(760, 800, 1.5, { yaw: 0.8, look: 0.6, ...ARMS, legL: { a: 84, b: -86 }, legR: { a: 78, b: -80 } } as any), ...faceAt(t, [[0, 'worried']]) } as any} rimId="rimSoft" shadow={0} />
     </Cam>
     <Vignette id="p10s32" o={0.46} />
   </g>
@@ -649,14 +680,17 @@ const S33: React.FC<ShotProps> = ({ t, len }) => (
 // "You can barely breathe."
 const S34: React.FC<ShotProps> = ({ t, len }) => {
   const b = Math.sin(t * 0.55);
+  const SIT = { legL: { a: 84, b: -86 }, legR: { a: 78, b: -80 } };
   return (
     <g>
       <Night id="p10n34" blur={6} />
-      <Cam z={1.04 + 0.03 * clamp(t / len)} y={620}>
-        <Pip pose={{ ...P(1130, groundY(1.9, 980), 1.9, { yaw: -0.5, look: -0.4, ...ARMS, tilt: b * 1.5 }), ...faceAt(t, [[0, 'tired'], [20, 'scared']]) }} k={K} wob={0.045 * b} />
-        <Hero look={DYLAN} pose={{ ...P(700, groundY(1.8, 980), 1.8, { yaw: 0.5, look: 0.5, ...ARMS }), ...faceAt(t, [[0, 'worried']]) } as any} rimId="rimSoft" />
-        <Puff x={1000} y={560} t={t} at={6} c="#DDE6F0" r={60} /><Puff x={1000} y={560} t={t} at={30} c="#DDE6F0" r={60} />
-        <Sweat x={1230} y={470} t={t} s={1.5} />
+      <Cam x={1020} y={620} z={1.3 + 0.04 * clamp(t / len)}>
+        <Chair x={760} y={950} s={1.3} />
+        <Hero look={DYLAN} pose={{ ...P(760, 800, 1.5, { yaw: 0.8, look: 0.6, ...ARMS, ...SIT } as any), ...faceAt(t, [[0, 'worried']]) } as any} rimId="rimSoft" shadow={0} />
+        <Chair x={1180} y={950} s={1.3} />
+        <Pip pose={{ ...P(1180, 800, 1.5, { yaw: -0.8, look: -0.6, ...ARMS, ...SIT, tilt: b * 1.5 } as any), ...faceAt(t, [[0, 'tired'], [20, 'scared']]) }} k={K} shadow={0} wob={0.045 * b} />
+        <Puff x={1030} y={585} t={t} at={6} c="#DDE6F0" r={55} /><Puff x={1030} y={585} t={t} at={30} c="#DDE6F0" r={55} />
+        <Sweat x={1250} y={470} t={t} s={1.5} />
       </Cam>
       <Vignette id="p10s34" o={0.46} />
     </g>
