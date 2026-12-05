@@ -714,7 +714,7 @@
   ],
   "levels": {
    "sfx_lu": -11,
-   "music_lu": -14
+   "music_lu": -14.8
   },
   "music": {
    "clip": "music",
