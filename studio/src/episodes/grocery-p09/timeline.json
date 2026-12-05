@@ -1,0 +1,694 @@
+{
+ "slug": "grocery-p09",
+ "title": "",
+ "fps": 30,
+ "total": 1778,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 50,
+   "t0": 0,
+   "t1": 50,
+   "line": "Your life changes."
+  },
+  {
+   "shot": "S2",
+   "a": 50,
+   "b": 104,
+   "t0": 0,
+   "t1": 54,
+   "line": "You sit on a chair at school."
+  },
+  {
+   "shot": "S3",
+   "a": 104,
+   "b": 125,
+   "t0": 0,
+   "t1": 21,
+   "line": "The chair"
+  },
+  {
+   "shot": "S4",
+   "a": 125,
+   "b": 140,
+   "t0": 0,
+   "t1": 15,
+   "line": "breaks."
+  },
+  {
+   "shot": "S5",
+   "a": 140,
+   "b": 178,
+   "t0": 0,
+   "t1": 38,
+   "line": "You step on the bus."
+  },
+  {
+   "shot": "S6",
+   "a": 178,
+   "b": 206,
+   "t0": 0,
+   "t1": 28,
+   "line": "The driver says,"
+  },
+  {
+   "shot": "S7",
+   "a": 206,
+   "b": 255,
+   "t0": 0,
+   "t1": 49,
+   "line": "Maybe wait for the next one.\""
+  },
+  {
+   "shot": "S8",
+   "a": 255,
+   "b": 342,
+   "t0": 0,
+   "t1": 87,
+   "line": "You try to squeeze through the store door sideways."
+  },
+  {
+   "shot": "S9",
+   "a": 342,
+   "b": 374,
+   "t0": 0,
+   "t1": 32,
+   "line": "You get stuck."
+  },
+  {
+   "shot": "S10",
+   "a": 374,
+   "b": 434,
+   "t0": 0,
+   "t1": 60,
+   "line": "Three people have to pull you out."
+  },
+  {
+   "shot": "S11",
+   "a": 434,
+   "b": 498,
+   "t0": 0,
+   "t1": 64,
+   "line": "It sounds like a cork leaving a bottle."
+  },
+  {
+   "shot": "S12",
+   "a": 498,
+   "b": 561,
+   "t0": 0,
+   "t1": 63,
+   "line": "Mr. Dunkley puts up a new sign:"
+  },
+  {
+   "shot": "S13",
+   "a": 561,
+   "b": 627,
+   "t0": 0,
+   "t1": 66,
+   "line": "Door widening in progress.\""
+  },
+  {
+   "shot": "S14",
+   "a": 627,
+   "b": 670,
+   "t0": 0,
+   "t1": 43,
+   "line": "Then your doctor calls."
+  },
+  {
+   "shot": "S15",
+   "a": 670,
+   "b": 710,
+   "t0": 0,
+   "t1": 40,
+   "line": "You go in for a checkup."
+  },
+  {
+   "shot": "S16",
+   "a": 710,
+   "b": 750,
+   "t0": 0,
+   "t1": 40,
+   "line": "She reads the numbers."
+  },
+  {
+   "shot": "S17",
+   "a": 750,
+   "b": 808,
+   "t0": 0,
+   "t1": 58,
+   "line": "She looks at you over her glasses."
+  },
+  {
+   "shot": "S18",
+   "a": 808,
+   "b": 837,
+   "t0": 0,
+   "t1": 29,
+   "line": "Your blood pressure"
+  },
+  {
+   "shot": "S19",
+   "a": 837,
+   "b": 885,
+   "t0": 0,
+   "t1": 48,
+   "line": "is very high,\" she says."
+  },
+  {
+   "shot": "S20",
+   "a": 885,
+   "b": 934,
+   "t0": 0,
+   "t1": 49,
+   "line": "How much salt are you eating?\""
+  },
+  {
+   "shot": "S21",
+   "a": 934,
+   "b": 966,
+   "t0": 0,
+   "t1": 32,
+   "line": "You think about the"
+  },
+  {
+   "shot": "S22",
+   "a": 966,
+   "b": 986,
+   "t0": 0,
+   "t1": 20,
+   "line": "chips. The"
+  },
+  {
+   "shot": "S23",
+   "a": 986,
+   "b": 1014,
+   "t0": 0,
+   "t1": 28,
+   "line": "soup. The"
+  },
+  {
+   "shot": "S24",
+   "a": 1014,
+   "b": 1034,
+   "t0": 0,
+   "t1": 20,
+   "line": "pickles. The"
+  },
+  {
+   "shot": "S25",
+   "a": 1034,
+   "b": 1071,
+   "t0": 0,
+   "t1": 37,
+   "line": "salty crackers."
+  },
+  {
+   "shot": "S26",
+   "a": 1071,
+   "b": 1128,
+   "t0": 0,
+   "t1": 57,
+   "line": "Experts say most adults should stay under"
+  },
+  {
+   "shot": "S27",
+   "a": 1128,
+   "b": 1182,
+   "t0": 0,
+   "t1": 54,
+   "line": "twenty- three hundred milligrams of"
+  },
+  {
+   "shot": "S28",
+   "a": 1182,
+   "b": 1212,
+   "t0": 0,
+   "t1": 30,
+   "line": "sodium a day."
+  },
+  {
+   "shot": "S29",
+   "a": 1212,
+   "b": 1239,
+   "t0": 0,
+   "t1": 27,
+   "line": "That's real."
+  },
+  {
+   "shot": "S30",
+   "a": 1239,
+   "b": 1286,
+   "t0": 0,
+   "t1": 47,
+   "line": "One can of soup can have"
+  },
+  {
+   "shot": "S31",
+   "a": 1286,
+   "b": 1335,
+   "t0": 0,
+   "t1": 49,
+   "line": "close to a whole day's worth."
+  },
+  {
+   "shot": "S32",
+   "a": 1335,
+   "b": 1404,
+   "t0": 0,
+   "t1": 69,
+   "line": "You've eaten forty cans this week."
+  },
+  {
+   "shot": "S33",
+   "a": 1404,
+   "b": 1443,
+   "t0": 0,
+   "t1": 39,
+   "line": "I'm fine,\" you say."
+  },
+  {
+   "shot": "S34",
+   "a": 1443,
+   "b": 1476,
+   "t0": 0,
+   "t1": 33,
+   "line": "I'm in love.\""
+  },
+  {
+   "shot": "S35",
+   "a": 1476,
+   "b": 1509,
+   "t0": 0,
+   "t1": 33,
+   "line": "She sighs."
+  },
+  {
+   "shot": "S36",
+   "a": 1509,
+   "b": 1572,
+   "t0": 0,
+   "t1": 63,
+   "line": "Love isn't a medical condition.\""
+  },
+  {
+   "shot": "S37",
+   "a": 1572,
+   "b": 1629,
+   "t0": 0,
+   "t1": 57,
+   "line": "Tell that to my heart,\" you say."
+  },
+  {
+   "shot": "S38",
+   "a": 1629,
+   "b": 1672,
+   "t0": 0,
+   "t1": 43,
+   "line": "She hands you a pamphlet."
+  },
+  {
+   "shot": "S39",
+   "a": 1672,
+   "b": 1707,
+   "t0": 0,
+   "t1": 35,
+   "line": "You use it as a napkin."
+  },
+  {
+   "shot": "S40",
+   "a": 1707,
+   "b": 1778,
+   "t0": 0,
+   "t1": 71,
+   "line": "Eight: the viral store guy."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 20,
+   "len": 50,
+   "first": 0,
+   "line": "Your life changes.",
+   "note": "Your life changes: Survivron in a school corridor, belly big"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "key": 26,
+   "len": 54,
+   "first": 50,
+   "line": "You sit on a chair at school.",
+   "note": "He sits on a classroom chair, desk behind"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 20,
+   "len": 21,
+   "first": 104,
+   "line": "The chair",
+   "note": "The chair leg snaps, crack"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 30,
+   "len": 15,
+   "first": 125,
+   "line": "breaks.",
+   "note": "Survivron flat on the floor, class staring"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 22,
+   "len": 38,
+   "first": 140,
+   "line": "You step on the bus.",
+   "note": "School bus stop, he steps on the bus"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "key": 20,
+   "len": 28,
+   "first": 178,
+   "line": "The driver says,",
+   "note": "The bus driver at the wheel"
+  },
+  {
+   "id": "S7",
+   "size": "close",
+   "key": 22,
+   "len": 49,
+   "first": 206,
+   "line": "Maybe wait for the next one.\"",
+   "note": "Driver: Maybe wait for the next one"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 26,
+   "len": 87,
+   "first": 255,
+   "line": "You try to squeeze through the store door sideways.",
+   "note": "Fairmart door, he squeezes sideways"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 20,
+   "len": 32,
+   "first": 342,
+   "line": "You get stuck.",
+   "note": "Stuck in the door frame, crow panics"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 24,
+   "len": 60,
+   "first": 374,
+   "line": "Three people have to pull you out.",
+   "note": "Three people pull him out"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 24,
+   "len": 64,
+   "first": 434,
+   "line": "It sounds like a cork leaving a bottle.",
+   "note": "A cork pops out of a bottle"
+  },
+  {
+   "id": "S12",
+   "size": "medium",
+   "key": 22,
+   "len": 63,
+   "first": 498,
+   "line": "Mr. Dunkley puts up a new sign:",
+   "note": "Mr. Dunkley with a marker"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "key": 26,
+   "len": 66,
+   "first": 561,
+   "line": "Door widening in progress.\"",
+   "note": "Sign: DOOR WIDENING IN PROGRESS"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 20,
+   "len": 43,
+   "first": 627,
+   "line": "Then your doctor calls.",
+   "note": "Phone rings: Doctor calling"
+  },
+  {
+   "id": "S15",
+   "size": "medium",
+   "key": 22,
+   "len": 40,
+   "first": 670,
+   "line": "You go in for a checkup.",
+   "note": "Survivron walks into the clinic"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 20,
+   "len": 40,
+   "first": 710,
+   "line": "She reads the numbers.",
+   "note": "The doctor reads a clipboard"
+  },
+  {
+   "id": "S17",
+   "size": "close",
+   "key": 24,
+   "len": 58,
+   "first": 750,
+   "line": "She looks at you over her glasses.",
+   "note": "Doctor looks over her glasses"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "key": 26,
+   "len": 29,
+   "first": 808,
+   "line": "Your blood pressure",
+   "note": "Blood pressure cuff on his arm, gauge high"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 30,
+   "len": 48,
+   "first": 837,
+   "line": "is very high,\" she says.",
+   "note": "Gauge needle swings to HIGH"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 24,
+   "len": 49,
+   "first": 885,
+   "line": "How much salt are you eating?\"",
+   "note": "Doctor: How much salt are you eating?"
+  },
+  {
+   "id": "S21",
+   "size": "close",
+   "key": 20,
+   "len": 32,
+   "first": 934,
+   "line": "You think about the",
+   "note": "Survivron thinks, thought bubble"
+  },
+  {
+   "id": "S22",
+   "size": "insert",
+   "key": 22,
+   "len": 20,
+   "first": 966,
+   "line": "chips. The",
+   "note": "Chips bag"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "key": 22,
+   "len": 28,
+   "first": 986,
+   "line": "soup. The",
+   "note": "Soup can"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "key": 24,
+   "len": 20,
+   "first": 1014,
+   "line": "pickles. The",
+   "note": "Pickle jar"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 22,
+   "len": 37,
+   "first": 1034,
+   "line": "salty crackers.",
+   "note": "Salty crackers"
+  },
+  {
+   "id": "S26",
+   "size": "close",
+   "key": 20,
+   "len": 57,
+   "first": 1071,
+   "line": "Experts say most adults should stay under",
+   "note": "Doctor with a poster of the salt shaker"
+  },
+  {
+   "id": "S27",
+   "size": "schematic",
+   "key": 36,
+   "len": 54,
+   "first": 1128,
+   "line": "twenty- three hundred milligrams of",
+   "note": "2300 mg sodium limit bar"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "key": 24,
+   "len": 30,
+   "first": 1182,
+   "line": "sodium a day.",
+   "note": "Salt shaker pouring a mountain"
+  },
+  {
+   "id": "S29",
+   "size": "medium",
+   "key": 20,
+   "len": 27,
+   "first": 1212,
+   "line": "That's real.",
+   "note": "Doctor: That's real"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 30,
+   "len": 47,
+   "first": 1239,
+   "line": "One can of soup can have",
+   "note": "One soup can, label says 2000 mg"
+  },
+  {
+   "id": "S31",
+   "size": "schematic",
+   "key": 40,
+   "len": 49,
+   "first": 1286,
+   "line": "close to a whole day's worth.",
+   "note": "Soup can vs whole day bar"
+  },
+  {
+   "id": "S32",
+   "size": "wide",
+   "key": 30,
+   "len": 69,
+   "first": 1335,
+   "line": "You've eaten forty cans this week.",
+   "note": "Forty cans stacked beside him"
+  },
+  {
+   "id": "S33",
+   "size": "close",
+   "key": 20,
+   "len": 39,
+   "first": 1404,
+   "line": "I'm fine,\" you say.",
+   "note": "Survivron: I'm fine"
+  },
+  {
+   "id": "S34",
+   "size": "close",
+   "key": 20,
+   "len": 33,
+   "first": 1443,
+   "line": "I'm in love.\"",
+   "note": "I'm in love, hearts"
+  },
+  {
+   "id": "S35",
+   "size": "medium",
+   "key": 18,
+   "len": 33,
+   "first": 1476,
+   "line": "She sighs.",
+   "note": "Doctor sighs"
+  },
+  {
+   "id": "S36",
+   "size": "close",
+   "key": 20,
+   "len": 63,
+   "first": 1509,
+   "line": "Love isn't a medical condition.\"",
+   "note": "Love isn't a medical condition"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 20,
+   "len": 57,
+   "first": 1572,
+   "line": "Tell that to my heart,\" you say.",
+   "note": "Tell that to my heart: hand on belly"
+  },
+  {
+   "id": "S38",
+   "size": "insert",
+   "key": 24,
+   "len": 43,
+   "first": 1629,
+   "line": "She hands you a pamphlet.",
+   "note": "Doctor hands a pamphlet"
+  },
+  {
+   "id": "S39",
+   "size": "insert",
+   "key": 26,
+   "len": 35,
+   "first": 1672,
+   "line": "You use it as a napkin.",
+   "note": "Pamphlet used as a napkin"
+  },
+  {
+   "id": "S40",
+   "size": "wide",
+   "key": 20,
+   "len": 71,
+   "first": 1707,
+   "line": "Eight: the viral store guy.",
+   "note": "Chapter card Eight: the viral store guy"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "grocery-p09/voice.wav"
+ }
+}

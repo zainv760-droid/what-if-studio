@@ -199,7 +199,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | grocery-p06 | 58.4 s | hour ends, 171 lb, Five: frozen aisle, chips salt | done (43) | done | pc | claude-dost |
 | grocery-p07 | 61.0 s | water, fat math, 183 lb, Six: day-ten kiss | done (44) | done | pc | claude-dost |
 | grocery-p08 | 59.0 s | knees buckle, button cracks camera, 194 lb, Seven: pantry grind | done (44) | done | pc | claude-dost |
-| grocery-p09 | 59.3 s | chair breaks, door stuck, doctor, sodium fact | todo | todo | pc | claude-dost (claimed) |
+| grocery-p09 | 59.3 s | chair breaks, door stuck, doctor, sodium fact | in progress (40 shots written, storyboard next) | todo | pc | claude-dost |
 | grocery-p10 | 60.1 s | Eight: Dylan's video, crowd, reporter, Emma typing | todo | todo | pc | claude-dost (claimed) |
 | grocery-p11 | 57.7 s | why, hot-dog fact, scale says Error, Nine: baby food | in progress | todo | pc | claude-sis (backward) |
 | grocery-p12 | 54.8 s | pet aisle, dog biscuits, the last lemon candy | in progress | todo | pc | claude-sis (backward) |

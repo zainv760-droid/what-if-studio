@@ -13,5 +13,415 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 20,
+   "note": "Your life changes: Survivron in a school corridor, belly big"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "key": 26,
+   "note": "He sits on a classroom chair, desk behind"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 20,
+   "note": "The chair leg snaps, crack"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 30,
+   "note": "Survivron flat on the floor, class staring"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 22,
+   "note": "School bus stop, he steps on the bus"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "key": 20,
+   "note": "The bus driver at the wheel"
+  },
+  {
+   "id": "S7",
+   "size": "close",
+   "key": 22,
+   "note": "Driver: Maybe wait for the next one"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 26,
+   "note": "Fairmart door, he squeezes sideways"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 20,
+   "note": "Stuck in the door frame, crow panics"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 24,
+   "note": "Three people pull him out"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 24,
+   "note": "A cork pops out of a bottle"
+  },
+  {
+   "id": "S12",
+   "size": "medium",
+   "key": 22,
+   "note": "Mr. Dunkley with a marker"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "key": 26,
+   "note": "Sign: DOOR WIDENING IN PROGRESS"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 20,
+   "note": "Phone rings: Doctor calling"
+  },
+  {
+   "id": "S15",
+   "size": "medium",
+   "key": 22,
+   "note": "Survivron walks into the clinic"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 20,
+   "note": "The doctor reads a clipboard"
+  },
+  {
+   "id": "S17",
+   "size": "close",
+   "key": 24,
+   "note": "Doctor looks over her glasses"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "key": 26,
+   "note": "Blood pressure cuff on his arm, gauge high"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 30,
+   "note": "Gauge needle swings to HIGH"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 24,
+   "note": "Doctor: How much salt are you eating?"
+  },
+  {
+   "id": "S21",
+   "size": "close",
+   "key": 20,
+   "note": "Survivron thinks, thought bubble"
+  },
+  {
+   "id": "S22",
+   "size": "insert",
+   "key": 22,
+   "note": "Chips bag"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "key": 22,
+   "note": "Soup can"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "key": 24,
+   "note": "Pickle jar"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 22,
+   "note": "Salty crackers"
+  },
+  {
+   "id": "S26",
+   "size": "close",
+   "key": 20,
+   "note": "Doctor with a poster of the salt shaker"
+  },
+  {
+   "id": "S27",
+   "size": "schematic",
+   "key": 36,
+   "note": "2300 mg sodium limit bar"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "key": 24,
+   "note": "Salt shaker pouring a mountain"
+  },
+  {
+   "id": "S29",
+   "size": "medium",
+   "key": 20,
+   "note": "Doctor: That's real"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 30,
+   "note": "One soup can, label says 2000 mg"
+  },
+  {
+   "id": "S31",
+   "size": "schematic",
+   "key": 40,
+   "note": "Soup can vs whole day bar"
+  },
+  {
+   "id": "S32",
+   "size": "wide",
+   "key": 30,
+   "note": "Forty cans stacked beside him"
+  },
+  {
+   "id": "S33",
+   "size": "close",
+   "key": 20,
+   "note": "Survivron: I'm fine"
+  },
+  {
+   "id": "S34",
+   "size": "close",
+   "key": 20,
+   "note": "I'm in love, hearts"
+  },
+  {
+   "id": "S35",
+   "size": "medium",
+   "key": 18,
+   "note": "Doctor sighs"
+  },
+  {
+   "id": "S36",
+   "size": "close",
+   "key": 20,
+   "note": "Love isn't a medical condition"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 20,
+   "note": "Tell that to my heart: hand on belly"
+  },
+  {
+   "id": "S38",
+   "size": "insert",
+   "key": 24,
+   "note": "Doctor hands a pamphlet"
+  },
+  {
+   "id": "S39",
+   "size": "insert",
+   "key": 26,
+   "note": "Pamphlet used as a napkin"
+  },
+  {
+   "id": "S40",
+   "size": "wide",
+   "key": 20,
+   "note": "Chapter card Eight: the viral store guy"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.65"
+  },
+  {
+   "shot": "S3",
+   "at": "s:3.45"
+  },
+  {
+   "shot": "S4",
+   "at": "s:4.15"
+  },
+  {
+   "shot": "S5",
+   "at": "s:4.65"
+  },
+  {
+   "shot": "S6",
+   "at": "s:5.95"
+  },
+  {
+   "shot": "S7",
+   "at": "s:6.85"
+  },
+  {
+   "shot": "S8",
+   "at": "s:8.5"
+  },
+  {
+   "shot": "S9",
+   "at": "s:11.4"
+  },
+  {
+   "shot": "S10",
+   "at": "s:12.45"
+  },
+  {
+   "shot": "S11",
+   "at": "s:14.45"
+  },
+  {
+   "shot": "S12",
+   "at": "s:16.6"
+  },
+  {
+   "shot": "S13",
+   "at": "s:18.7"
+  },
+  {
+   "shot": "S14",
+   "at": "s:20.9"
+  },
+  {
+   "shot": "S15",
+   "at": "s:22.35"
+  },
+  {
+   "shot": "S16",
+   "at": "s:23.65"
+  },
+  {
+   "shot": "S17",
+   "at": "s:25.0"
+  },
+  {
+   "shot": "S18",
+   "at": "s:26.95"
+  },
+  {
+   "shot": "S19",
+   "at": "s:27.9"
+  },
+  {
+   "shot": "S20",
+   "at": "s:29.5"
+  },
+  {
+   "shot": "S21",
+   "at": "s:31.15"
+  },
+  {
+   "shot": "S22",
+   "at": "s:32.2"
+  },
+  {
+   "shot": "S23",
+   "at": "s:32.85"
+  },
+  {
+   "shot": "S24",
+   "at": "s:33.8"
+  },
+  {
+   "shot": "S25",
+   "at": "s:34.45"
+  },
+  {
+   "shot": "S26",
+   "at": "s:35.7"
+  },
+  {
+   "shot": "S27",
+   "at": "s:37.6"
+  },
+  {
+   "shot": "S28",
+   "at": "s:39.4"
+  },
+  {
+   "shot": "S29",
+   "at": "s:40.4"
+  },
+  {
+   "shot": "S30",
+   "at": "s:41.3"
+  },
+  {
+   "shot": "S31",
+   "at": "s:42.85"
+  },
+  {
+   "shot": "S32",
+   "at": "s:44.5"
+  },
+  {
+   "shot": "S33",
+   "at": "s:46.8"
+  },
+  {
+   "shot": "S34",
+   "at": "s:48.1"
+  },
+  {
+   "shot": "S35",
+   "at": "s:49.2"
+  },
+  {
+   "shot": "S36",
+   "at": "s:50.3"
+  },
+  {
+   "shot": "S37",
+   "at": "s:52.4"
+  },
+  {
+   "shot": "S38",
+   "at": "s:54.3"
+  },
+  {
+   "shot": "S39",
+   "at": "s:55.75"
+  },
+  {
+   "shot": "S40",
+   "at": "s:56.9"
+  }
+ ],
+ "fx": [],
+ "cast": [
+  "survivron",
+  "mom",
+  "suit"
+ ]
 }
