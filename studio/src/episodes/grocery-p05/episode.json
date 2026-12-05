@@ -485,5 +485,171 @@
   "suit",
   "mom",
   "sis"
- ]
+ ],
+ "sound": {
+  "clips": {
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "blip": [
+    "a small handheld game console bleeping one short electronic note, cartoon, soft, short",
+    0.6
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "switch_off": [
+    "a heavy electrical breaker switching off with a dull clunk",
+    0.5
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "shades": [
+    "cool sunglasses sliding on with a swoosh and a bright metallic glint",
+    0.9
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "cookie_crunch": [
+    "one crunchy bite into a chocolate chip cookie, close up",
+    0.6
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "rewind_start": [
+    "a quick reverse swoosh, like a sound being sucked backwards",
+    0.7
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "S3+6",
+    "step",
+    0.05
+   ],
+   [
+    "S3+16",
+    "step",
+    0.05
+   ],
+   [
+    "S4+10",
+    "blip",
+    0.05
+   ],
+   [
+    "S5+6",
+    "counter_tick",
+    0.04,
+    "onset",
+    "S6"
+   ],
+   [
+    "S6+10",
+    "gulp",
+    0.04
+   ],
+   [
+    "S8+45",
+    "gulp",
+    0.04
+   ],
+   [
+    "S10+20",
+    "switch_off",
+    0.04
+   ],
+   [
+    "S12+22",
+    "pop",
+    0.03
+   ],
+   [
+    "S16+10",
+    "step",
+    0.04
+   ],
+   [
+    "S16+24",
+    "step",
+    0.04
+   ],
+   [
+    "S16+38",
+    "step",
+    0.04
+   ],
+   [
+    "S18+22",
+    "shades",
+    0.05
+   ],
+   [
+    "S19+36",
+    "sparkle",
+    0.03
+   ],
+   [
+    "S21+24",
+    "cookie_crunch",
+    0.03
+   ],
+   [
+    "S25+44",
+    "rewind_start",
+    0.04,
+    "peak"
+   ],
+   [
+    "S26+19",
+    "ding",
+    0.04
+   ],
+   [
+    "S41+34",
+    "buzzer",
+    0.03,
+    "onset",
+    "S42"
+   ],
+   [
+    "S43+27",
+    "gulp",
+    0.04
+   ],
+   [
+    "S46+31",
+    "pop",
+    0.03
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -11,
+   "music_lu": -14
+  },
+  "music": {
+   "clip": "music",
+   "from": "S11"
+  }
+ }
 }

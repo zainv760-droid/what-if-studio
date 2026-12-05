@@ -183,10 +183,44 @@ const BedSoft: React.FC<{ t: number; id: string; z?: number; x?: number; y?: num
   </g>
 );
 
+const FreezerBank: React.FC<{ t: number; id: string }> = ({ t, id }) => (
+  <g>
+    <defs>
+      <linearGradient id={`${id}fg`} x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stopColor="#CFE8F6" stopOpacity={0.62} />
+        <stop offset="1" stopColor="#7FB0CC" stopOpacity={0.36} />
+      </linearGradient>
+    </defs>
+    <rect x={250} y={440} width={1420} height={470} rx={10} fill="#16293C" stroke={INK} strokeWidth={8} />
+    <rect x={250} y={440} width={1420} height={26} fill="#E8F4FF" opacity={0.9} />
+    <rect x={250} y={466} width={1420} height={20} fill="#000" opacity={0.25} />
+    {[0, 1, 2, 3, 4, 5].map((i) => (
+      <g key={i} transform={`translate(${268 + i * 232} 490)`}>
+        <rect width={214} height={400} rx={6} fill="#0E1A28" stroke={INK} strokeWidth={5} />
+        {[0, 1, 2].map((r) => (
+          <g key={r}>
+            <rect x={6} y={14 + r * 128 + 104} width={202} height={8} fill="#5A7A92" />
+            {[0, 1, 2, 3].map((c) => (
+              <rect key={c} x={12 + c * 48} y={14 + r * 128 + 30 + rnd(i * 12 + r * 4 + c, 5) * 18} width={40} height={74 - rnd(i * 12 + r * 4 + c, 5) * 18} rx={4} fill={['#F2F4F6', '#8FC3E8', '#E98AA8', '#6AA4D8', '#F2C94A'][Math.floor(rnd(i * 12 + r * 4 + c, 6) * 5)]} stroke={INK} strokeWidth={2.5} />
+            ))}
+          </g>
+        ))}
+        <rect width={214} height={400} rx={6} fill={`url(#${id}fg)`} />
+        <path d="M 14 20 L 60 20 L 14 120 Z" fill="#FFFFFF" opacity={0.22} />
+        {[[20, 330, 70], [140, 360, 50], [90, 20, 40]].map(([fx, fy, fr], k) => <ellipse key={k} cx={fx} cy={fy} rx={fr} ry={fr * 0.5} fill="#FFFFFF" opacity={0.2} />)}
+        <rect x={190} y={150} width={8} height={110} rx={4} fill="#C9D0D6" stroke={INK} strokeWidth={3} />
+      </g>
+    ))}
+    <rect x={760} y={372} width={400} height={64} rx={10} fill="#2E6AA8" stroke={INK} strokeWidth={6} />
+    <text x={960} y={420} textAnchor="middle" fontFamily={FONT.ui} fontSize={44} fontWeight={800} letterSpacing={8} fill={CREAM}>FROZEN</text>
+    <rect x={250} y={900} width={1420} height={40} fill="#B8D8EA" opacity={0.2} />
+  </g>
+);
+
 const FreezerWide: React.FC<{ t: number; id: string; z?: number; x?: number; y?: number; children?: React.ReactNode }> = ({ t, id, z = 1, x = 960, y = 540, children }) => (
   <Cam x={x} y={y} z={z}>
     <Grocery t={t + 60} id={id} />
-    <GroceryAisle u={[0.06, 0.94]} freezer front={0.5} />
+    <FreezerBank t={t} id={id} />
     <rect x={-200} y={-200} width={2320} height={1480} fill="#0E2438" opacity={0.18} />
     {children}
   </Cam>
@@ -480,7 +514,7 @@ const S20: React.FC<ShotProps> = ({ t, len }) => (
     <Cam z={1 + 0.05 * clamp(t / len)} y={560}>
       <Pip pose={{ ...P(900, groundY(1.8, 1010), 1.8, { yaw: 0.2, look: 0.3, armL: { a: 20, b: 30 }, armR: { a: 20, b: 30 }, headTilt: kf(t, [[0, 0], [16, 4]]) }), ...faceAt(t, [[0, 'tired'], [14, 'neutral']]) }} k={K} />
       {[0, 1, 2, 3, 4, 5].map((i) => (
-        <circle key={i} cx={840 + rnd(31, i) * 150} cy={760 + rnd(32, i) * 90} r={4 + rnd(33, i) * 5} fill={['#E8B86A', '#C98A3E', '#F2D9A0'][i % 3]} stroke={INK} strokeWidth={2} />
+        <circle key={i} cx={850 + rnd(31, i) * 120} cy={620 + rnd(32, i) * 90} r={4 + rnd(33, i) * 5} fill={['#E8B86A', '#C98A3E', '#F2D9A0'][i % 3]} stroke={INK} strokeWidth={2} />
       ))}
     </Cam>
   </g>
@@ -491,7 +525,7 @@ const S21: React.FC<ShotProps> = ({ t, len }) => (
   <InsertStage t={t} id="p5s21" top="#4A3F4E" edge="#2E2832">
     <Cam z={1 + 0.05 * clamp(t / len)} y={600}>
       <BellyBig x={960} y={640} s={1.1} crumbs={20} />
-      <Croissant x={760} y={640} s={1.1} rot={-12} />
+      <Croissant x={700} y={560} s={2.1} rot={-14} />
       <g transform={`translate(1190 ${700 + Math.max(0, (t - 20) * 3)}) rotate(${(t - 20) * 2})`} opacity={1 - seg(t, 24, 32)}>
         <circle r={10} fill="#E8B86A" stroke={INK} strokeWidth={3} />
       </g>
@@ -564,7 +598,7 @@ const S25: React.FC<ShotProps> = ({ t, len }) => {
 
 // "She wins." : Emma at the end of the aisle, arms up
 const S26: React.FC<ShotProps> = ({ t, len }) => (
-  <StoreWide t={t} id="p5s26" z={1.3 + 0.05 * clamp(t / len)} y={680} x={1180}>
+  <StoreWide t={t} id="p5s26" z={1.15 + 0.04 * clamp(t / len)} y={600} x={1120}>
     <Cart x={1520} y={940} s={1.3} spin={0} load={5} flip={-1} />
     <Hero look={LEMON} pose={{ ...P(1330, groundY(1.45, 960), 1.45, { yaw: -0.2, look: -0.4, armL: { a: 150, b: 10 }, armR: { a: 150, b: 10 }, headTilt: kf(t, [[0, 0], [8, -4]]), squash: -0.05, glasses: 1 }), ...faceAt(t, [[0, 'happy']]) }} rimId="rimSoft" shadow={0.7} />
     <Pip pose={{ ...walkPose(kf(t, [[0, 360], [28, 720]]), t / 2, 940, 0.9, { look: 0.7 }, 1), ...faceAt(t, [[0, 'tired']]) }} k={K} />
@@ -631,9 +665,9 @@ const S32: React.FC<ShotProps> = ({ t, len }) => (
           <stop offset="1" stopColor="#7FA6BE" stopOpacity={0.3} />
         </linearGradient>
       </defs>
-      <rect x={380} y={140} width={1160} height={800} rx={20} fill="url(#p5s32g)" stroke={INK} strokeWidth={10} />
-      <rect x={380} y={140} width={1160} height={800} rx={20} fill="none" stroke="#FFFFFF" strokeWidth={4} opacity={0.4} />
-      <path d="M 1480 220 L 1480 860" stroke="#B8C0CA" strokeWidth={22} strokeLinecap="round" />
+      <rect x={240} y={90} width={1440} height={900} rx={20} fill="url(#p5s32g)" stroke={INK} strokeWidth={12} />
+      <rect x={240} y={90} width={1440} height={900} rx={20} fill="#BFE0F0" opacity={0.28} />
+      <path d="M 1600 200 L 1600 880" stroke="#B8C0CA" strokeWidth={22} strokeLinecap="round" />
       {[[460, 230, 120], [1360, 700, 150], [520, 760, 90], [1200, 220, 80]].map(([fx, fy, fr], i) => (
         <ellipse key={i} cx={fx} cy={fy} rx={fr} ry={fr * 0.6} fill="#FFFFFF" opacity={0.2} />
       ))}
@@ -688,7 +722,7 @@ const S35: React.FC<ShotProps> = ({ t, len }) => (
 
 // "the guy stocking shelves" : the stocker, far off, stacking cans
 const S36: React.FC<ShotProps> = ({ t, len }) => (
-  <StoreWide t={t} id="p5s36" z={1.5 + 0.05 * clamp(t / len)} y={680} x={760}>
+  <StoreWide t={t} id="p5s36" z={1.25 + 0.05 * clamp(t / len)} y={620} x={900}>
     <Hero look={STOCK} pose={{ ...P(700, groundY(1.45, 960), 1.45, { yaw: 0.4, look: 0.6, armL: { a: 70 + 12 * Math.sin(t * 0.3), b: 20 }, armR: { a: 70 - 12 * Math.sin(t * 0.3), b: 20 }, headTilt: -2 }), ...faceAt(t, [[0, 'neutral']]) }} rimId="rimSoft" shadow={0.7} />
     {[0, 1, 2].map((i) => (
       <g key={i} transform={`translate(${900 + i * 20} ${930 - i * 34})`}>
@@ -729,8 +763,8 @@ const S39: React.FC<ShotProps> = ({ t, len }) => (
     <Cam z={1 + 0.04 * clamp(t / len)} y={580}>
       <Hero look={LEMON} pose={{ ...P(1260, groundY(1.9, 1020), 1.9, { yaw: -0.35, look: kf(t, [[0, -0.6], [12, -0.9]]), armL: { a: 20, b: 34 }, armR: { a: 20, b: 34 }, headTilt: kf(t, [[0, 0], [12, 7]]) }), ...faceAt(t, [[0, 'neutral'], [12, 'suspicious']]) }} rimId="rimSoft" shadow={0.6} />
     </Cam>
-    <g style={{ filter: 'blur(10px)' }} opacity={0.96}>
-      <Pip pose={{ ...close(300, 760, 4.2, { yaw: 0.1, look: 0.3, back: true, ...ARMS }) }} k={0} shadow={0} />
+    <g style={{ filter: 'blur(5px)' }} opacity={0.96}>
+      <Pip pose={{ ...close(330, 640, 3.4, { yaw: 0, look: 0, back: true, ...ARMS }) }} k={0} shadow={0} />
     </g>
     <Vignette id="p5s39v" o={0.45} />
   </g>
@@ -798,7 +832,7 @@ const S44: React.FC<ShotProps> = ({ t, len }) => (
   <g>
     <StoreSoft t={t} id="p5s44" x={900} z={1.6} dim={0.26} />
     <Cam z={1 + 0.05 * clamp(t / len)} y={580}>
-      <Pip pose={{ ...P(840, groundY(1.9, 1020), 1.9, { yaw: 0.3, look: 0.6, armL: { a: 30, b: 40 }, armR: { a: 30, b: 40 }, headTilt: kf(t, [[0, 0], [10, 5], [24, 0]]) }), ...faceAt(t, [[0, 'neutral'], [18, 'scared']]) }} k={K} wob={Math.sin(t * 0.5) * 0.02} />
+      <Pip pose={{ ...P(840, groundY(1.9, 1020), 1.9, { yaw: 0.3, look: 0.6, armL: { a: 30, b: 40 }, armR: { a: 30, b: 40 }, headTilt: kf(t, [[0, 0], [10, 5], [24, 0]]) }), ...faceAt(t, [[0, 'smug'], [20, 'worried']]) }} k={K} wob={Math.sin(t * 0.5) * 0.02} />
     </Cam>
   </g>
 );

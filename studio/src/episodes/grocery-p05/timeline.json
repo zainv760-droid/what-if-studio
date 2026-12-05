@@ -791,6 +791,11 @@
  ],
  "fx": [],
  "audio": {
-  "voice": "grocery-p05/voice.wav"
+  "voice": "grocery-p05/voice.wav",
+  "sfx": "grocery-p05/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.253,
+  "music": "grocery-p05/music.wav",
+  "musicVol": 0.1268
  }
 }
