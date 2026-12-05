@@ -196,11 +196,11 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | grocery-p03 | 61.1 s | guitar, Mr. Dunkley, scale 160, first apple, Two: healthy start | done (43) | done | pc | claude-bhai |
 | grocery-p04 | 57.2 s | spinach, scale 163, camera wink, Three: dairy wall, stomach fact | done (44) | done | pc | claude-bhai |
 | grocery-p05 | 59.4 s | scale 168, Four: day five, Emma's hour, the gut comment | done (46) | done | pc | claude-bhai |
-| grocery-p06 | 58.4 s | hour ends, 171 lb, Five: frozen aisle, chips salt | todo | todo | pc | claude-sis |
-| grocery-p07 | 61.0 s | water, fat math, 183 lb, Six: day-ten kiss | in progress | todo | pc | claude-sis (claude-sis #3, forward after bhai's p06) |
-| grocery-p08 | 59.0 s | knees buckle, button cracks camera, 194 lb, Seven: pantry grind | todo | todo | pc | claude-sis |
-| grocery-p09 | 59.3 s | chair breaks, door stuck, doctor, sodium fact | todo | todo | pc | claude-sis |
-| grocery-p10 | 60.1 s | Eight: Dylan's video, crowd, reporter, Emma typing | todo | todo | pc | claude-sis |
+| grocery-p06 | 58.4 s | hour ends, 171 lb, Five: frozen aisle, chips salt | in progress | todo | pc | claude-dost (claimed) |
+| grocery-p07 | 61.0 s | water, fat math, 183 lb, Six: day-ten kiss | in progress | todo | pc | claude-dost (claimed) |
+| grocery-p08 | 59.0 s | knees buckle, button cracks camera, 194 lb, Seven: pantry grind | todo | todo | pc | claude-dost (claimed) |
+| grocery-p09 | 59.3 s | chair breaks, door stuck, doctor, sodium fact | todo | todo | pc | claude-dost (claimed) |
+| grocery-p10 | 60.1 s | Eight: Dylan's video, crowd, reporter, Emma typing | todo | todo | pc | claude-dost (claimed) |
 | grocery-p11 | 57.7 s | why, hot-dog fact, scale says Error, Nine: baby food | in progress | todo | pc | claude-sis (backward) |
 | grocery-p12 | 54.8 s | pet aisle, dog biscuits, the last lemon candy | in progress | todo | pc | claude-sis (backward) |
 | grocery-p13 | 56.6 s | store empty, Ten: certificate, walk to Emma's door | in progress | todo | pc | claude-sis (backward) |
