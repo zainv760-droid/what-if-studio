@@ -16,21 +16,21 @@ import { sitBase, Morning } from '../wake-p01/shots';
 // Belly k: 0.66 at 168 lb, 0.7 from day five on. Emma's jacket is pale lemon, never the hero's mustard.
 
 const K = 0.7;
-const LEMON = { ...EMMA, jacket: '#F4EBA4', jacketShade: '#D8CC78', accent: '#FFFFFF' };
+export const LEMON = { ...EMMA, jacket: '#F4EBA4', jacketShade: '#D8CC78', accent: '#FFFFFF' };
 const MOM = { ...DOCTOR, jacket: '#8E7AB5', jacketShade: '#6E5C95', accent: CREAM, hair: '#4A3426' };
-const STOCK = { ...DYLAN, skin: '#E8C9A6', skinShade: '#D2AF8A', hand: '#E8C9A6', jacket: '#3F8A5E', jacketShade: '#2F6A47', accent: '#F2B33D', hair: '#6A4A2A' };
+export const STOCK = { ...DYLAN, skin: '#E8C9A6', skinShade: '#D2AF8A', hand: '#E8C9A6', jacket: '#3F8A5E', jacketShade: '#2F6A47', accent: '#F2B33D', hair: '#6A4A2A' };
 const EM_ARMS = { armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 } };
 
 // ---------- props ----------
 
-const Heart: React.FC<{ x: number; y: number; s?: number; c?: string; rot?: number }> = ({ x, y, s = 1, c = '#E98AA8', rot = 0 }) => (
+export const Heart: React.FC<{ x: number; y: number; s?: number; c?: string; rot?: number }> = ({ x, y, s = 1, c = '#E98AA8', rot = 0 }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
     <path d="M 0 -30 C 30 -70 80 -40 60 0 C 50 24 20 46 0 66 C -20 46 -50 24 -60 0 C -80 -40 -30 -70 0 -30 Z" fill={c} stroke={INK} strokeWidth={6} strokeLinejoin="round" transform="scale(0.8)" />
     <path d="M -34 -34 Q -52 -30 -50 -8" stroke="#FFFFFF" strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.5} />
   </g>
 );
 
-const Star4: React.FC<{ x: number; y: number; r: number; o?: number; c?: string }> = ({ x, y, r, o = 1, c = '#FFFFFF' }) => (
+export const Star4: React.FC<{ x: number; y: number; r: number; o?: number; c?: string }> = ({ x, y, r, o = 1, c = '#FFFFFF' }) => (
   <path d={`M ${x} ${y - r} Q ${x + r * 0.16} ${y - r * 0.16} ${x + r} ${y} Q ${x + r * 0.16} ${y + r * 0.16} ${x} ${y + r} Q ${x - r * 0.16} ${y + r * 0.16} ${x - r} ${y} Q ${x - r * 0.16} ${y - r * 0.16} ${x} ${y - r} Z`} fill={c} opacity={o} />
 );
 
@@ -89,7 +89,7 @@ const Alarm: React.FC<{ x: number; y: number; s?: number; t: number; time?: stri
   </g>
 );
 
-const CerealBox: React.FC<{ x: number; y: number; s?: number; c?: string; rot?: number }> = ({ x, y, s = 1, c = '#D9534F', rot = 0 }) => (
+export const CerealBox: React.FC<{ x: number; y: number; s?: number; c?: string; rot?: number }> = ({ x, y, s = 1, c = '#D9534F', rot = 0 }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
     <ellipse cx={0} cy={4} rx={80} ry={10} fill="#000" opacity={0.3} />
     <rect x={-64} y={-230} width={128} height={230} rx={6} fill={c} stroke={INK} strokeWidth={6} />
@@ -101,7 +101,7 @@ const CerealBox: React.FC<{ x: number; y: number; s?: number; c?: string; rot?: 
   </g>
 );
 
-const IceSandwich: React.FC<{ x: number; y: number; s?: number; split?: number; rot?: number }> = ({ x, y, s = 1, split = 0, rot = 0 }) => (
+export const IceSandwich: React.FC<{ x: number; y: number; s?: number; split?: number; rot?: number }> = ({ x, y, s = 1, split = 0, rot = 0 }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
     <ellipse cx={0} cy={90} rx={170} ry={14} fill="#000" opacity={0.26} />
     <g transform={`translate(${-split * 70} ${split * 14}) rotate(${-split * 8})`}>
@@ -133,7 +133,7 @@ const RiceSack: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 
 );
 
 /** The mustard coat belly seen huge: the base of the belly inserts. */
-const BellyBig: React.FC<{ x: number; y: number; s?: number; crumbs?: number }> = ({ x, y, s = 1, crumbs = 0 }) => (
+export const BellyBig: React.FC<{ x: number; y: number; s?: number; crumbs?: number }> = ({ x, y, s = 1, crumbs = 0 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <ellipse cx={0} cy={420} rx={640} ry={30} fill="#000" opacity={0.3} />
     <ellipse cx={0} cy={140} rx={620} ry={420} fill={HERO.jacket} stroke={INK} strokeWidth={12} />
@@ -154,7 +154,7 @@ const Croissant: React.FC<{ x: number; y: number; s?: number; rot?: number }> = 
   </g>
 );
 
-const Stopwatch: React.FC<{ x: number; y: number; s?: number; text: string; run?: number }> = ({ x, y, s = 1, text, run = 0 }) => (
+export const Stopwatch: React.FC<{ x: number; y: number; s?: number; text: string; run?: number }> = ({ x, y, s = 1, text, run = 0 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <ellipse cx={0} cy={250} rx={250} ry={20} fill="#000" opacity={0.34} />
     <rect x={-26} y={-250} width={52} height={50} rx={8} fill="#8A929C" stroke={INK} strokeWidth={7} />
@@ -183,7 +183,7 @@ const BedSoft: React.FC<{ t: number; id: string; z?: number; x?: number; y?: num
   </g>
 );
 
-const FreezerBank: React.FC<{ t: number; id: string }> = ({ t, id }) => (
+export const FreezerBank: React.FC<{ t: number; id: string }> = ({ t, id }) => (
   <g>
     <defs>
       <linearGradient id={`${id}fg`} x1="0" y1="0" x2="0" y2="1">
@@ -217,7 +217,7 @@ const FreezerBank: React.FC<{ t: number; id: string }> = ({ t, id }) => (
   </g>
 );
 
-const FreezerWide: React.FC<{ t: number; id: string; z?: number; x?: number; y?: number; children?: React.ReactNode }> = ({ t, id, z = 1, x = 960, y = 540, children }) => (
+export const FreezerWide: React.FC<{ t: number; id: string; z?: number; x?: number; y?: number; children?: React.ReactNode }> = ({ t, id, z = 1, x = 960, y = 540, children }) => (
   <Cam x={x} y={y} z={z}>
     <Grocery t={t + 60} id={id} />
     <FreezerBank t={t} id={id} />
@@ -226,7 +226,7 @@ const FreezerWide: React.FC<{ t: number; id: string; z?: number; x?: number; y?:
   </Cam>
 );
 
-const FreezerSoft: React.FC<{ t: number; id: string; x?: number; z?: number; dim?: number }> = ({ t, id, x = 960, z = 1.8, dim = 0.24 }) => (
+export const FreezerSoft: React.FC<{ t: number; id: string; x?: number; z?: number; dim?: number }> = ({ t, id, x = 960, z = 1.8, dim = 0.24 }) => (
   <g>
     <g style={{ filter: 'blur(9px)' }}><FreezerWide t={t} id={id} z={z} x={x} y={560} /></g>
     <rect width={1920} height={1080} fill="#14101E" opacity={dim} />

@@ -13,5 +13,447 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 20,
+   "note": "Emma smiles, soft, pale lemon jacket"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 20,
+   "note": "Close-up: Emma, Sure it is"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: stopwatch hits 00:00"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 30,
+   "note": "Emma walks away down the aisle"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 36,
+   "note": "Fairmart door: Emma at the doors"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "key": 24,
+   "note": "Emma turns back at the door"
+  },
+  {
+   "id": "S7",
+   "size": "close",
+   "key": 20,
+   "note": "Close-up: Emma points, Don't stop"
+  },
+  {
+   "id": "S8",
+   "size": "close",
+   "key": 20,
+   "note": "Close-up: Emma softer, I'm counting on you"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 24,
+   "note": "Close-up: Survivron smiling like an idiot, crow unimpressed"
+  },
+  {
+   "id": "S10",
+   "size": "schematic",
+   "key": 40,
+   "note": "Calendar: 25 days left"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 40,
+   "note": "Scale readout 171 LB"
+  },
+  {
+   "id": "S12",
+   "size": "schematic",
+   "key": 30,
+   "note": "Chapter card 5: THE FROZEN AISLE"
+  },
+  {
+   "id": "S13",
+   "size": "schematic",
+   "key": 30,
+   "note": "Days six and seven card"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 20,
+   "note": "Insert: chicken nuggets"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 20,
+   "note": "Insert: pizza box and slice"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 20,
+   "note": "Insert: waffles"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: fish sticks"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 50,
+   "note": "Freezer aisle: tubs of ice cream in every flavor, Survivron walking"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: weird flavors on the shelf"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 30,
+   "note": "Survivron reads a weird tub, crow recoils"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: pickle ice cream scoop"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 30,
+   "note": "Close-up: regret, instantly"
+  },
+  {
+   "id": "S23",
+   "size": "medium",
+   "key": 30,
+   "note": "Medium: Survivron on a stool with a full tub"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "key": 24,
+   "note": "Insert: cookie dough tub, spoon"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "key": 40,
+   "note": "Wide: pile of empty tubs, one sitting"
+  },
+  {
+   "id": "S26",
+   "size": "close",
+   "key": 30,
+   "note": "Close-up: brain freeze, ice stars"
+  },
+  {
+   "id": "S27",
+   "size": "close",
+   "key": 40,
+   "note": "Close-up: vision goes white"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 30,
+   "note": "Wide: falling off the stool"
+  },
+  {
+   "id": "S29",
+   "size": "medium",
+   "key": 24,
+   "note": "Lying on the floor whispering"
+  },
+  {
+   "id": "S30",
+   "size": "close",
+   "key": 20,
+   "note": "Close-up: My wedding"
+  },
+  {
+   "id": "S31",
+   "size": "close",
+   "key": 20,
+   "note": "Close-up: crow, My wedding again"
+  },
+  {
+   "id": "S32",
+   "size": "wide",
+   "key": 30,
+   "note": "Dunkley kneels beside him"
+  },
+  {
+   "id": "S33",
+   "size": "medium",
+   "key": 24,
+   "note": "Dunkley: Son, do you want me to call someone"
+  },
+  {
+   "id": "S34",
+   "size": "close",
+   "key": 20,
+   "note": "Close-up: Call Emma"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 20,
+   "note": "Close-up: Tell her I'm still alive"
+  },
+  {
+   "id": "S36",
+   "size": "medium",
+   "key": 24,
+   "note": "Dunkley does not call Emma"
+  },
+  {
+   "id": "S37",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: Dunkley's blanket on his chest"
+  },
+  {
+   "id": "S38",
+   "size": "close",
+   "key": 24,
+   "note": "Close-up: Dunkley, kind man"
+  },
+  {
+   "id": "S39",
+   "size": "schematic",
+   "key": 24,
+   "note": "Day eight card"
+  },
+  {
+   "id": "S40",
+   "size": "wide",
+   "key": 30,
+   "note": "Chips aisle wide"
+  },
+  {
+   "id": "S41",
+   "size": "insert",
+   "key": 20,
+   "note": "Insert: salt shaker"
+  },
+  {
+   "id": "S42",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: salt pouring, piles of chips bags"
+  },
+  {
+   "id": "S43",
+   "size": "close",
+   "key": 24,
+   "note": "Close-up: lips burning"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.19"
+  },
+  {
+   "shot": "S3",
+   "at": "s:2.33"
+  },
+  {
+   "shot": "S4",
+   "at": "s:3.47"
+  },
+  {
+   "shot": "S5",
+   "at": "s:4.54"
+  },
+  {
+   "shot": "S6",
+   "at": "s:5.37"
+  },
+  {
+   "shot": "S7",
+   "at": "s:6.15"
+  },
+  {
+   "shot": "S8",
+   "at": "s:7.06"
+  },
+  {
+   "shot": "S9",
+   "at": "s:8.36"
+  },
+  {
+   "shot": "S10",
+   "at": "s:9.44"
+  },
+  {
+   "shot": "S11",
+   "at": "s:11.77"
+  },
+  {
+   "shot": "S12",
+   "at": "s:13.57"
+  },
+  {
+   "shot": "S13",
+   "at": "s:15.0"
+  },
+  {
+   "shot": "S14",
+   "at": "s:16.18"
+  },
+  {
+   "shot": "S15",
+   "at": "s:16.6"
+  },
+  {
+   "shot": "S16",
+   "at": "s:17.0"
+  },
+  {
+   "shot": "S17",
+   "at": "s:17.68"
+  },
+  {
+   "shot": "S18",
+   "at": "s:18.5"
+  },
+  {
+   "shot": "S19",
+   "at": "s:21.67"
+  },
+  {
+   "shot": "S20",
+   "at": "s:24.5"
+  },
+  {
+   "shot": "S21",
+   "at": "s:26.28"
+  },
+  {
+   "shot": "S22",
+   "at": "s:27.57"
+  },
+  {
+   "shot": "S23",
+   "at": "s:29.2"
+  },
+  {
+   "shot": "S24",
+   "at": "s:30.58"
+  },
+  {
+   "shot": "S25",
+   "at": "s:31.72"
+  },
+  {
+   "shot": "S26",
+   "at": "s:32.55"
+  },
+  {
+   "shot": "S27",
+   "at": "s:34.1"
+  },
+  {
+   "shot": "S28",
+   "at": "s:35.63"
+  },
+  {
+   "shot": "S29",
+   "at": "s:37.19"
+  },
+  {
+   "shot": "S30",
+   "at": "s:38.59"
+  },
+  {
+   "shot": "S31",
+   "at": "s:39.46"
+  },
+  {
+   "shot": "S32",
+   "at": "s:40.42"
+  },
+  {
+   "shot": "S33",
+   "at": "s:42.57"
+  },
+  {
+   "shot": "S34",
+   "at": "s:44.68"
+  },
+  {
+   "shot": "S35",
+   "at": "s:46.46"
+  },
+  {
+   "shot": "S36",
+   "at": "s:48.14"
+  },
+  {
+   "shot": "S37",
+   "at": "s:49.5"
+  },
+  {
+   "shot": "S38",
+   "at": "s:50.8"
+  },
+  {
+   "shot": "S39",
+   "at": "s:52.44"
+  },
+  {
+   "shot": "S40",
+   "at": "s:53.47"
+  },
+  {
+   "shot": "S41",
+   "at": "s:54.59"
+  },
+  {
+   "shot": "S42",
+   "at": "s:55.47"
+  },
+  {
+   "shot": "S43",
+   "at": "s:57.25"
+  }
+ ],
+ "fx": [],
+ "cast": [
+  "survivron",
+  "crush",
+  "suit",
+  "mom",
+  "sis"
+ ]
 }

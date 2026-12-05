@@ -1,0 +1,745 @@
+{
+ "slug": "grocery-p06",
+ "title": "",
+ "fps": 30,
+ "total": 1751,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 36,
+   "t0": 0,
+   "t1": 36,
+   "line": "She smiles."
+  },
+  {
+   "shot": "S2",
+   "a": 36,
+   "b": 70,
+   "t0": 0,
+   "t1": 34,
+   "line": "Sure it is.\""
+  },
+  {
+   "shot": "S3",
+   "a": 70,
+   "b": 104,
+   "t0": 0,
+   "t1": 34,
+   "line": "The hour ends."
+  },
+  {
+   "shot": "S4",
+   "a": 104,
+   "b": 136,
+   "t0": 0,
+   "t1": 32,
+   "line": "She leaves."
+  },
+  {
+   "shot": "S5",
+   "a": 136,
+   "b": 161,
+   "t0": 0,
+   "t1": 25,
+   "line": "At the door,"
+  },
+  {
+   "shot": "S6",
+   "a": 161,
+   "b": 184,
+   "t0": 0,
+   "t1": 23,
+   "line": "she turns."
+  },
+  {
+   "shot": "S7",
+   "a": 184,
+   "b": 212,
+   "t0": 0,
+   "t1": 28,
+   "line": "Don't stop."
+  },
+  {
+   "shot": "S8",
+   "a": 212,
+   "b": 251,
+   "t0": 0,
+   "t1": 39,
+   "line": "I'm counting on you.\""
+  },
+  {
+   "shot": "S9",
+   "a": 251,
+   "b": 283,
+   "t0": 0,
+   "t1": 32,
+   "line": "You smile like an idiot."
+  },
+  {
+   "shot": "S10",
+   "a": 283,
+   "b": 353,
+   "t0": 0,
+   "t1": 70,
+   "line": "Twenty- five days left."
+  },
+  {
+   "shot": "S11",
+   "a": 353,
+   "b": 407,
+   "t0": 0,
+   "t1": 54,
+   "line": "One hundred seventy- one pounds."
+  },
+  {
+   "shot": "S12",
+   "a": 407,
+   "b": 450,
+   "t0": 0,
+   "t1": 43,
+   "line": "Five: the frozen aisle."
+  },
+  {
+   "shot": "S13",
+   "a": 450,
+   "b": 485,
+   "t0": 0,
+   "t1": 35,
+   "line": "Days six and seven."
+  },
+  {
+   "shot": "S14",
+   "a": 485,
+   "b": 498,
+   "t0": 0,
+   "t1": 13,
+   "line": "Nuggets."
+  },
+  {
+   "shot": "S15",
+   "a": 498,
+   "b": 510,
+   "t0": 0,
+   "t1": 12,
+   "line": "Pizza."
+  },
+  {
+   "shot": "S16",
+   "a": 510,
+   "b": 530,
+   "t0": 0,
+   "t1": 20,
+   "line": "Waffles."
+  },
+  {
+   "shot": "S17",
+   "a": 530,
+   "b": 555,
+   "t0": 0,
+   "t1": 25,
+   "line": "Fish sticks."
+  },
+  {
+   "shot": "S18",
+   "a": 555,
+   "b": 650,
+   "t0": 0,
+   "t1": 95,
+   "line": "Ice cream in every flavor ever invented."
+  },
+  {
+   "shot": "S19",
+   "a": 650,
+   "b": 735,
+   "t0": 0,
+   "t1": 85,
+   "line": "And some flavors that should never"
+  },
+  {
+   "shot": "S20",
+   "a": 735,
+   "b": 788,
+   "t0": 0,
+   "t1": 53,
+   "line": "have been invented."
+  },
+  {
+   "shot": "S21",
+   "a": 788,
+   "b": 827,
+   "t0": 0,
+   "t1": 39,
+   "line": "Pickle ice cream."
+  },
+  {
+   "shot": "S22",
+   "a": 827,
+   "b": 876,
+   "t0": 0,
+   "t1": 49,
+   "line": "You regret it instantly."
+  },
+  {
+   "shot": "S23",
+   "a": 876,
+   "b": 917,
+   "t0": 0,
+   "t1": 41,
+   "line": "You eat a full tub of"
+  },
+  {
+   "shot": "S24",
+   "a": 917,
+   "b": 952,
+   "t0": 0,
+   "t1": 35,
+   "line": "cookie dough ice cream in"
+  },
+  {
+   "shot": "S25",
+   "a": 952,
+   "b": 976,
+   "t0": 0,
+   "t1": 24,
+   "line": "one sitting."
+  },
+  {
+   "shot": "S26",
+   "a": 976,
+   "b": 1023,
+   "t0": 0,
+   "t1": 47,
+   "line": "Your brain freezes."
+  },
+  {
+   "shot": "S27",
+   "a": 1023,
+   "b": 1069,
+   "t0": 0,
+   "t1": 46,
+   "line": "Your vision goes white."
+  },
+  {
+   "shot": "S28",
+   "a": 1069,
+   "b": 1116,
+   "t0": 0,
+   "t1": 47,
+   "line": "You fall off the stool."
+  },
+  {
+   "shot": "S29",
+   "a": 1116,
+   "b": 1158,
+   "t0": 0,
+   "t1": 42,
+   "line": "You lie there whispering,"
+  },
+  {
+   "shot": "S30",
+   "a": 1158,
+   "b": 1184,
+   "t0": 0,
+   "t1": 26,
+   "line": "My wedding."
+  },
+  {
+   "shot": "S31",
+   "a": 1184,
+   "b": 1213,
+   "t0": 0,
+   "t1": 29,
+   "line": "My wedding.\""
+  },
+  {
+   "shot": "S32",
+   "a": 1213,
+   "b": 1277,
+   "t0": 0,
+   "t1": 64,
+   "line": "Mr. Dunkley kneels down beside you."
+  },
+  {
+   "shot": "S33",
+   "a": 1277,
+   "b": 1340,
+   "t0": 0,
+   "t1": 63,
+   "line": "Son, do you want me to call someone?\""
+  },
+  {
+   "shot": "S34",
+   "a": 1340,
+   "b": 1394,
+   "t0": 0,
+   "t1": 54,
+   "line": "Call Emma,\" you whisper."
+  },
+  {
+   "shot": "S35",
+   "a": 1394,
+   "b": 1444,
+   "t0": 0,
+   "t1": 50,
+   "line": "Tell her I'm still alive.\""
+  },
+  {
+   "shot": "S36",
+   "a": 1444,
+   "b": 1485,
+   "t0": 0,
+   "t1": 41,
+   "line": "He does not call Emma."
+  },
+  {
+   "shot": "S37",
+   "a": 1485,
+   "b": 1524,
+   "t0": 0,
+   "t1": 39,
+   "line": "He brings you a blanket."
+  },
+  {
+   "shot": "S38",
+   "a": 1524,
+   "b": 1573,
+   "t0": 0,
+   "t1": 49,
+   "line": "A very kind man."
+  },
+  {
+   "shot": "S39",
+   "a": 1573,
+   "b": 1604,
+   "t0": 0,
+   "t1": 31,
+   "line": "Day eight."
+  },
+  {
+   "shot": "S40",
+   "a": 1604,
+   "b": 1638,
+   "t0": 0,
+   "t1": 34,
+   "line": "The chips aisle."
+  },
+  {
+   "shot": "S41",
+   "a": 1638,
+   "b": 1664,
+   "t0": 0,
+   "t1": 26,
+   "line": "Salt."
+  },
+  {
+   "shot": "S42",
+   "a": 1664,
+   "b": 1718,
+   "t0": 0,
+   "t1": 54,
+   "line": "So much salt."
+  },
+  {
+   "shot": "S43",
+   "a": 1718,
+   "b": 1751,
+   "t0": 0,
+   "t1": 33,
+   "line": "Your lips burn."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 20,
+   "len": 36,
+   "first": 0,
+   "line": "She smiles.",
+   "note": "Emma smiles, soft, pale lemon jacket"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 20,
+   "len": 34,
+   "first": 36,
+   "line": "Sure it is.\"",
+   "note": "Close-up: Emma, Sure it is"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 30,
+   "len": 34,
+   "first": 70,
+   "line": "The hour ends.",
+   "note": "Insert: stopwatch hits 00:00"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 30,
+   "len": 32,
+   "first": 104,
+   "line": "She leaves.",
+   "note": "Emma walks away down the aisle"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 36,
+   "len": 25,
+   "first": 136,
+   "line": "At the door,",
+   "note": "Fairmart door: Emma at the doors"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "key": 24,
+   "len": 23,
+   "first": 161,
+   "line": "she turns.",
+   "note": "Emma turns back at the door"
+  },
+  {
+   "id": "S7",
+   "size": "close",
+   "key": 20,
+   "len": 28,
+   "first": 184,
+   "line": "Don't stop.",
+   "note": "Close-up: Emma points, Don't stop"
+  },
+  {
+   "id": "S8",
+   "size": "close",
+   "key": 20,
+   "len": 39,
+   "first": 212,
+   "line": "I'm counting on you.\"",
+   "note": "Close-up: Emma softer, I'm counting on you"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 24,
+   "len": 32,
+   "first": 251,
+   "line": "You smile like an idiot.",
+   "note": "Close-up: Survivron smiling like an idiot, crow unimpressed"
+  },
+  {
+   "id": "S10",
+   "size": "schematic",
+   "key": 40,
+   "len": 70,
+   "first": 283,
+   "line": "Twenty- five days left.",
+   "note": "Calendar: 25 days left"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 40,
+   "len": 54,
+   "first": 353,
+   "line": "One hundred seventy- one pounds.",
+   "note": "Scale readout 171 LB"
+  },
+  {
+   "id": "S12",
+   "size": "schematic",
+   "key": 30,
+   "len": 43,
+   "first": 407,
+   "line": "Five: the frozen aisle.",
+   "note": "Chapter card 5: THE FROZEN AISLE"
+  },
+  {
+   "id": "S13",
+   "size": "schematic",
+   "key": 30,
+   "len": 35,
+   "first": 450,
+   "line": "Days six and seven.",
+   "note": "Days six and seven card"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 20,
+   "len": 13,
+   "first": 485,
+   "line": "Nuggets.",
+   "note": "Insert: chicken nuggets"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 20,
+   "len": 12,
+   "first": 498,
+   "line": "Pizza.",
+   "note": "Insert: pizza box and slice"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 20,
+   "len": 20,
+   "first": 510,
+   "line": "Waffles.",
+   "note": "Insert: waffles"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "key": 30,
+   "len": 25,
+   "first": 530,
+   "line": "Fish sticks.",
+   "note": "Insert: fish sticks"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 50,
+   "len": 95,
+   "first": 555,
+   "line": "Ice cream in every flavor ever invented.",
+   "note": "Freezer aisle: tubs of ice cream in every flavor, Survivron walking"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 30,
+   "len": 85,
+   "first": 650,
+   "line": "And some flavors that should never",
+   "note": "Insert: weird flavors on the shelf"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 30,
+   "len": 53,
+   "first": 735,
+   "line": "have been invented.",
+   "note": "Survivron reads a weird tub, crow recoils"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "key": 30,
+   "len": 39,
+   "first": 788,
+   "line": "Pickle ice cream.",
+   "note": "Insert: pickle ice cream scoop"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 30,
+   "len": 49,
+   "first": 827,
+   "line": "You regret it instantly.",
+   "note": "Close-up: regret, instantly"
+  },
+  {
+   "id": "S23",
+   "size": "medium",
+   "key": 30,
+   "len": 41,
+   "first": 876,
+   "line": "You eat a full tub of",
+   "note": "Medium: Survivron on a stool with a full tub"
+  },
+  {
+   "id": "S24",
+   "size": "insert",
+   "key": 24,
+   "len": 35,
+   "first": 917,
+   "line": "cookie dough ice cream in",
+   "note": "Insert: cookie dough tub, spoon"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "key": 40,
+   "len": 24,
+   "first": 952,
+   "line": "one sitting.",
+   "note": "Wide: pile of empty tubs, one sitting"
+  },
+  {
+   "id": "S26",
+   "size": "close",
+   "key": 30,
+   "len": 47,
+   "first": 976,
+   "line": "Your brain freezes.",
+   "note": "Close-up: brain freeze, ice stars"
+  },
+  {
+   "id": "S27",
+   "size": "close",
+   "key": 40,
+   "len": 46,
+   "first": 1023,
+   "line": "Your vision goes white.",
+   "note": "Close-up: vision goes white"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 30,
+   "len": 47,
+   "first": 1069,
+   "line": "You fall off the stool.",
+   "note": "Wide: falling off the stool"
+  },
+  {
+   "id": "S29",
+   "size": "medium",
+   "key": 24,
+   "len": 42,
+   "first": 1116,
+   "line": "You lie there whispering,",
+   "note": "Lying on the floor whispering"
+  },
+  {
+   "id": "S30",
+   "size": "close",
+   "key": 20,
+   "len": 26,
+   "first": 1158,
+   "line": "My wedding.",
+   "note": "Close-up: My wedding"
+  },
+  {
+   "id": "S31",
+   "size": "close",
+   "key": 20,
+   "len": 29,
+   "first": 1184,
+   "line": "My wedding.\"",
+   "note": "Close-up: crow, My wedding again"
+  },
+  {
+   "id": "S32",
+   "size": "wide",
+   "key": 30,
+   "len": 64,
+   "first": 1213,
+   "line": "Mr. Dunkley kneels down beside you.",
+   "note": "Dunkley kneels beside him"
+  },
+  {
+   "id": "S33",
+   "size": "medium",
+   "key": 24,
+   "len": 63,
+   "first": 1277,
+   "line": "Son, do you want me to call someone?\"",
+   "note": "Dunkley: Son, do you want me to call someone"
+  },
+  {
+   "id": "S34",
+   "size": "close",
+   "key": 20,
+   "len": 54,
+   "first": 1340,
+   "line": "Call Emma,\" you whisper.",
+   "note": "Close-up: Call Emma"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 20,
+   "len": 50,
+   "first": 1394,
+   "line": "Tell her I'm still alive.\"",
+   "note": "Close-up: Tell her I'm still alive"
+  },
+  {
+   "id": "S36",
+   "size": "medium",
+   "key": 24,
+   "len": 41,
+   "first": 1444,
+   "line": "He does not call Emma.",
+   "note": "Dunkley does not call Emma"
+  },
+  {
+   "id": "S37",
+   "size": "insert",
+   "key": 30,
+   "len": 39,
+   "first": 1485,
+   "line": "He brings you a blanket.",
+   "note": "Insert: Dunkley's blanket on his chest"
+  },
+  {
+   "id": "S38",
+   "size": "close",
+   "key": 24,
+   "len": 49,
+   "first": 1524,
+   "line": "A very kind man.",
+   "note": "Close-up: Dunkley, kind man"
+  },
+  {
+   "id": "S39",
+   "size": "schematic",
+   "key": 24,
+   "len": 31,
+   "first": 1573,
+   "line": "Day eight.",
+   "note": "Day eight card"
+  },
+  {
+   "id": "S40",
+   "size": "wide",
+   "key": 30,
+   "len": 34,
+   "first": 1604,
+   "line": "The chips aisle.",
+   "note": "Chips aisle wide"
+  },
+  {
+   "id": "S41",
+   "size": "insert",
+   "key": 20,
+   "len": 26,
+   "first": 1638,
+   "line": "Salt.",
+   "note": "Insert: salt shaker"
+  },
+  {
+   "id": "S42",
+   "size": "insert",
+   "key": 30,
+   "len": 54,
+   "first": 1664,
+   "line": "So much salt.",
+   "note": "Insert: salt pouring, piles of chips bags"
+  },
+  {
+   "id": "S43",
+   "size": "close",
+   "key": 24,
+   "len": 33,
+   "first": 1718,
+   "line": "Your lips burn.",
+   "note": "Close-up: lips burning"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "grocery-p06/voice.wav"
+ }
+}
