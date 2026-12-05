@@ -462,5 +462,263 @@
  "cast": [
   "survivron",
   "crush"
- ]
+ ],
+ "sound": {
+  "clips": {
+   "blip": [
+    "a small handheld game console bleeping one short electronic note, cartoon, soft, short",
+    0.6
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "paste_pop": [
+    "a bright magical pop as an object appears out of thin air, a soft shimmering whoosh into a pop",
+    0.7
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "sleep_breath": [
+    "a child breathing slowly and softly in deep sleep, one quiet breath in and out, close, no voice",
+    1.4
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "S1+30",
+    "gulp",
+    0.04
+   ],
+   [
+    "S2+26",
+    "select_draw",
+    0.03
+   ],
+   [
+    "S3+22",
+    "gulp",
+    0.05
+   ],
+   [
+    "S4+20",
+    "gulp",
+    0.04
+   ],
+   [
+    "S5+26",
+    "gulp",
+    0.045
+   ],
+   [
+    "S6+30",
+    "gulp",
+    0.03
+   ],
+   [
+    "S7+24",
+    "pop",
+    0.03
+   ],
+   [
+    "S8+26",
+    "pop",
+    0.03
+   ],
+   [
+    "S9+24",
+    "select_draw",
+    0.025
+   ],
+   [
+    "S10+89",
+    "point_chime",
+    0.04
+   ],
+   [
+    "S11+30",
+    "ding",
+    0.03
+   ],
+   [
+    "S12+52",
+    "counter_tick",
+    0.03
+   ],
+   [
+    "S13+12",
+    "land",
+    0.03
+   ],
+   [
+    "S13+28",
+    "pop",
+    0.03
+   ],
+   [
+    "S14+24",
+    "blip",
+    0.03
+   ],
+   [
+    "S15+34",
+    "buzzer",
+    0.02
+   ],
+   [
+    "S16+30",
+    "blip",
+    0.04
+   ],
+   [
+    "S17+6",
+    "counter_tick",
+    0.03
+   ],
+   [
+    "S18+24",
+    "step",
+    0.05
+   ],
+   [
+    "S19+40",
+    "point_chime",
+    0.035
+   ],
+   [
+    "S22+30",
+    "sparkle",
+    0.035
+   ],
+   [
+    "S23+34",
+    "sparkle",
+    0.025
+   ],
+   [
+    "S25+30",
+    "select_draw",
+    0.02
+   ],
+   [
+    "S27+18",
+    "paste_pop",
+    0.03
+   ],
+   [
+    "S29+27",
+    "pop",
+    0.05
+   ],
+   [
+    "S31+35",
+    "pop",
+    0.05
+   ],
+   [
+    "S32+36",
+    "gulp",
+    0.03
+   ],
+   [
+    "S33+30",
+    "ding",
+    0.025
+   ],
+   [
+    "S34+14",
+    "step",
+    0.05
+   ],
+   [
+    "S34+28",
+    "step",
+    0.05
+   ],
+   [
+    "S36+28",
+    "scan_beep",
+    0.025
+   ],
+   [
+    "S40+27",
+    "sleep_breath",
+    0.03
+   ],
+   [
+    "S42+40",
+    "pop",
+    0.04
+   ],
+   [
+    "S43+46",
+    "ding",
+    0.035
+   ],
+   [
+    "S44+18",
+    "sparkle",
+    0.04
+   ],
+   [
+    "S44+40",
+    "title_boom",
+    0.02
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -11,
+   "music_lu": -14
+  },
+  "music": {
+   "clip": "music",
+   "from": "S20"
+  }
+ }
 }

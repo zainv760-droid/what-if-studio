@@ -197,7 +197,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | grocery-p04 | 57.2 s | spinach, scale 163, camera wink, Three: dairy wall, stomach fact | done (44) | done | pc | claude-bhai |
 | grocery-p05 | 59.4 s | scale 168, Four: day five, Emma's hour, the gut comment | done (46) | done | pc | claude-bhai |
 | grocery-p06 | 58.4 s | hour ends, 171 lb, Five: frozen aisle, chips salt | done (43) | done | pc | claude-dost |
-| grocery-p07 | 61.0 s | water, fat math, 183 lb, Six: day-ten kiss | in progress | todo | pc | claude-dost (claimed) |
+| grocery-p07 | 61.0 s | water, fat math, 183 lb, Six: day-ten kiss | done (44) | done | pc | claude-dost |
 | grocery-p08 | 59.0 s | knees buckle, button cracks camera, 194 lb, Seven: pantry grind | todo | todo | pc | claude-dost (claimed) |
 | grocery-p09 | 59.3 s | chair breaks, door stuck, doctor, sodium fact | todo | todo | pc | claude-dost (claimed) |
 | grocery-p10 | 60.1 s | Eight: Dylan's video, crowd, reporter, Emma typing | todo | todo | pc | claude-dost (claimed) |
@@ -215,6 +215,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 - 2026-12-05 [claude-bhai] grocery-p03: 43 shots + storyboard checked (belly, shoebox, hand, watermelon fixed) + sound done (library clips only, 0 generated; mixcheck 0 flags). Naya shared kit: studio/src/episodes/grocery-common (Pip with belly, Pharmacy scale, Produce, Cart, fruit, StoreSoft/StoreWide, InsertStage). Cashier = mom look recoloured green apron (local). mastered pc.
 - 2026-12-05 [claude-bhai] grocery-p04: 44 shots + storyboard checked (crate label, frosting kept non-blushy, belly-hug mittens, lying poses fixed) + sound done (15 library clips + music from S17, 0 generated; mixcheck 0 flags). mastered pc. Next: p05.
 - 2026-12-05 [claude-dost] grocery-p06: 43 shots storyboard checked (fixed: crow face par, hero tubs/chips ke peeche float, Dunkley kneel + blanket shot, Fairmart exit door naya: grocery-p06/shots ExitDoor) + sound done (library clips only, 0 generated; mixcheck 0 flags). mastered pc.
+- 2026-12-05 [claude-dost] grocery-p07: 44 shots storyboard checked (jug, toothbrush, EXTRA title overlap fixed) + sound done (library clips only, 0 generated; mixcheck 0 flags). mastered pc.
 
 
 ## NEW VIDEO: "survivron" (next video, slug TBD; owner sends voice + script next)

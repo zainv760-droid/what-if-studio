@@ -316,7 +316,7 @@ const S3: React.FC<ShotProps> = ({ t, len }) => {
       <StoreSoft t={t} id="p7s3" x={960} z={1.5} dim={0.24} />
       <Cam z={1 + 0.05 * clamp(t / len)} y={580}>
         <Pip pose={{ ...pose, ...faceAt(t, [[0, 'neutral'], [8, 'tired']]) }} k={K} shadow={0.6} />
-        <Jug x={h.x - 215} y={h.y - 4 + Math.sin(t * 0.5) * 4} s={0.95} lvl={kf(t, [[0, 1], [26, 0.7]])} rot={kf(t, [[0, 40], [10, 104]])} t={t} bubbles />
+        <Jug x={h.x - 262} y={h.y + 34 + Math.sin(t * 0.5) * 4} s={0.9} lvl={kf(t, [[0, 1], [26, 0.7]])} rot={kf(t, [[0, 40], [10, 104]])} t={t} bubbles />
       </Cam>
       <Vignette id="p7s3v" o={0.4} />
     </g>
@@ -342,7 +342,7 @@ const S5: React.FC<ShotProps> = ({ t, len }) => {
       <Jug x={470} y={960} s={0.85} lvl={0} rot={-8} />
       <Jug x={640} y={985} s={0.85} lvl={0} rot={84} />
       <Pip pose={{ ...pose, ...faceAt(t, [[0, 'tired'], [20, 'tired']]) }} k={K} />
-      <Jug x={h.x - 172} y={h.y + 2} s={0.78} lvl={kf(t, [[0, 1], [len, 0.55]])} rot={kf(t, [[0, 60], [8, 104]])} t={t} bubbles />
+      <Jug x={h.x - 212} y={h.y + 28} s={0.74} lvl={kf(t, [[0, 1], [len, 0.55]])} rot={kf(t, [[0, 60], [8, 104]])} t={t} bubbles />
     </StoreWide>
   );
 };
@@ -433,7 +433,7 @@ const S12: React.FC<ShotProps> = ({ t }) => {
     <g>
       <Schematic t={t} id="p7ten" />
       <g transform="translate(960 540)">
-        <text y={-120} textAnchor="middle" fontFamily={FONT.ui} fontSize={90} fontWeight={800} letterSpacing={10} fill={SCH.line} opacity={pop(t, 0, 8)}>EXTRA</text>
+        <text y={-185} textAnchor="middle" fontFamily={FONT.ui} fontSize={90} fontWeight={800} letterSpacing={10} fill={SCH.line} opacity={pop(t, 0, 8)}>EXTRA</text>
         <text y={110} textAnchor="middle" fontFamily={FONT.ui} fontSize={300} fontWeight={800} fill={SCH.live}>+{fmt(n)}</text>
         <text y={230} textAnchor="middle" fontFamily={FONT.ui} fontSize={90} fontWeight={800} letterSpacing={10} fill={SCH.line} opacity={pop(t, 30, 8)}>CALORIES A DAY</text>
       </g>
@@ -623,7 +623,7 @@ const S25: React.FC<ShotProps> = ({ t, len }) => (
 
 // "three times.": the mirror, third round
 const S26: React.FC<ShotProps> = ({ t, len }) => {
-  const pose = P(900, groundY(1.9, 1020), 1.9, { yaw: 0.55, look: 0.7, ...ARMS, armR: { a: 62 + Math.sin(t * 1.3) * 6, b: -70 }, headTilt: Math.sin(t * 0.8) * 2 });
+  const pose = P(900, groundY(1.9, 1020), 1.9, { yaw: 0.18, look: 0.6, ...ARMS, armR: { a: 62 + Math.sin(t * 1.3) * 6, b: -70 }, headTilt: Math.sin(t * 0.8) * 2 });
   const h = headOf(pose);
   return (
     <g>
@@ -633,7 +633,7 @@ const S26: React.FC<ShotProps> = ({ t, len }) => {
         <ellipse cx={1300} cy={400} rx={118} ry={168} fill="#B9D0E0" opacity={0.7} />
         <path d="M 1240 300 L 1280 250 M 1260 340 L 1330 260" stroke="#FFFFFF" strokeWidth={10} strokeLinecap="round" opacity={0.6} />
         <Pip pose={{ ...pose, ...faceAt(t, [[0, 'neutral'], [12, 'happy']]) }} k={K} shadow={0.6} />
-        <g transform={`translate(${h.x + 62 + Math.sin(t * 1.3) * 10} ${h.y + 46}) rotate(-20) scale(0.28)`}>
+        <g transform={`translate(${h.x - 8 + Math.sin(t * 1.3) * 10} ${h.y + 56}) rotate(164) scale(0.3)`}>
           <Brush x={0} y={0} foam={1} />
         </g>
       </Cam>
