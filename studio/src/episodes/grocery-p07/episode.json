@@ -13,5 +13,454 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close",
+   "key": 20,
+   "note": "Close-up: Survivron's dry mouth, tongue out, crow wincing"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 24,
+   "note": "Insert: tongue like sandpaper, rough texture"
+  },
+  {
+   "id": "S3",
+   "size": "medium",
+   "key": 30,
+   "note": "Survivron chugs a gallon jug"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: jug emptying, water level drops"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 40,
+   "note": "Second jug, two empty jugs at his feet"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "key": 30,
+   "note": "Side view: belly sloshes with water"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: sponge soaking up water"
+  },
+  {
+   "id": "S8",
+   "size": "schematic",
+   "key": 24,
+   "note": "Card: DAY 9"
+  },
+  {
+   "id": "S9",
+   "size": "medium",
+   "key": 30,
+   "note": "Survivron scribbles math on a pad, crow checks it"
+  },
+  {
+   "id": "S10",
+   "size": "schematic",
+   "key": 50,
+   "note": "1 LB FAT = 3,500 CAL"
+  },
+  {
+   "id": "S11",
+   "size": "schematic",
+   "key": 30,
+   "note": "Most experts: three lab-coat icons nod"
+  },
+  {
+   "id": "S12",
+   "size": "schematic",
+   "key": 60,
+   "note": "10,000 CAL / DAY = 2.9 LB / DAY"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: three lard blocks on a scale"
+  },
+  {
+   "id": "S14",
+   "size": "close",
+   "key": 20,
+   "note": "Close-up: IN THEORY, one raised brow"
+  },
+  {
+   "id": "S15",
+   "size": "schematic",
+   "key": 50,
+   "note": "Graph: neat theory line vs messy real line"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: the scale, grumpy, does not care"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "key": 50,
+   "note": "Scale readout 183 LB"
+  },
+  {
+   "id": "S18",
+   "size": "medium",
+   "key": 30,
+   "note": "Survivron steps off the scale, thumbs up, crow sweats"
+  },
+  {
+   "id": "S19",
+   "size": "schematic",
+   "key": 40,
+   "note": "Progress bar 30 percent done"
+  },
+  {
+   "id": "S20",
+   "size": "schematic",
+   "key": 40,
+   "note": "Chapter card 6: THE KISS"
+  },
+  {
+   "id": "S21",
+   "size": "schematic",
+   "key": 24,
+   "note": "Card: DAY 10"
+  },
+  {
+   "id": "S22",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: golden ticket REWARD 2 with lips"
+  },
+  {
+   "id": "S23",
+   "size": "medium",
+   "key": 40,
+   "note": "Survivron daydreams, hearts, crow rolls its eye"
+  },
+  {
+   "id": "S24",
+   "size": "schematic",
+   "key": 30,
+   "note": "Calendar: five days crossed off"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: toothbrush and foam, three tally marks"
+  },
+  {
+   "id": "S26",
+   "size": "medium",
+   "key": 30,
+   "note": "Mirror: Survivron brushes, third round"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: cologne spray, cloud"
+  },
+  {
+   "id": "S28",
+   "size": "medium",
+   "key": 30,
+   "note": "Survivron holds up the best shirt"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 36,
+   "note": "Insert: shirt buttons strain, one pops"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 30,
+   "note": "Second-best shirt on a hanger, blue"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "key": 36,
+   "note": "Insert: second shirt does not button either"
+  },
+  {
+   "id": "S32",
+   "size": "medium",
+   "key": 40,
+   "note": "Survivron in the coat in summer, sweating"
+  },
+  {
+   "id": "S33",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: thermometer, summer sun"
+  },
+  {
+   "id": "S34",
+   "size": "wide",
+   "key": 40,
+   "note": "Emma arrives through the store, pale lemon jacket"
+  },
+  {
+   "id": "S35",
+   "size": "medium",
+   "key": 24,
+   "note": "Emma stops, over the shoulder of Survivron"
+  },
+  {
+   "id": "S36",
+   "size": "close",
+   "key": 30,
+   "note": "Close-up: Emma looks him up and down"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 30,
+   "note": "Survivron under the look, sweat, belly in the coat"
+  },
+  {
+   "id": "S38",
+   "size": "close",
+   "key": 30,
+   "note": "Close-up: Emma, You've changed"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 30,
+   "note": "Close-up: Survivron smug, Love does that"
+  },
+  {
+   "id": "S40",
+   "size": "close",
+   "key": 36,
+   "note": "Close-up: wheezing slightly, puffs, crow rolls its eye"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 30,
+   "note": "Side view: Emma leans in"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 30,
+   "note": "Close-up: the kiss on the cheek, hearts"
+  },
+  {
+   "id": "S43",
+   "size": "insert",
+   "key": 30,
+   "note": "Insert: stopwatch 00:01"
+  },
+  {
+   "id": "S44",
+   "size": "wide",
+   "key": 50,
+   "note": "Fireworks over the aisle, Survivron melting"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.19"
+  },
+  {
+   "shot": "S3",
+   "at": "s:2.19"
+  },
+  {
+   "shot": "S4",
+   "at": "s:3.05"
+  },
+  {
+   "shot": "S5",
+   "at": "s:3.84"
+  },
+  {
+   "shot": "S6",
+   "at": "s:4.77"
+  },
+  {
+   "shot": "S7",
+   "at": "s:5.85"
+  },
+  {
+   "shot": "S8",
+   "at": "s:6.93"
+  },
+  {
+   "shot": "S9",
+   "at": "s:8.05"
+  },
+  {
+   "shot": "S10",
+   "at": "s:9.12"
+  },
+  {
+   "shot": "S11",
+   "at": "s:12.63"
+  },
+  {
+   "shot": "S12",
+   "at": "s:14.65"
+  },
+  {
+   "shot": "S13",
+   "at": "s:17.57"
+  },
+  {
+   "shot": "S14",
+   "at": "s:19.33"
+  },
+  {
+   "shot": "S15",
+   "at": "s:20.21"
+  },
+  {
+   "shot": "S16",
+   "at": "s:21.77"
+  },
+  {
+   "shot": "S17",
+   "at": "s:23.24"
+  },
+  {
+   "shot": "S18",
+   "at": "s:25.29"
+  },
+  {
+   "shot": "S19",
+   "at": "s:26.19"
+  },
+  {
+   "shot": "S20",
+   "at": "s:27.85"
+  },
+  {
+   "shot": "S21",
+   "at": "s:29.73"
+  },
+  {
+   "shot": "S22",
+   "at": "s:30.73"
+  },
+  {
+   "shot": "S23",
+   "at": "s:32.0"
+  },
+  {
+   "shot": "S24",
+   "at": "s:33.7"
+  },
+  {
+   "shot": "S25",
+   "at": "s:34.58"
+  },
+  {
+   "shot": "S26",
+   "at": "s:35.8"
+  },
+  {
+   "shot": "S27",
+   "at": "s:36.69"
+  },
+  {
+   "shot": "S28",
+   "at": "s:37.92"
+  },
+  {
+   "shot": "S29",
+   "at": "s:39.57"
+  },
+  {
+   "shot": "S30",
+   "at": "s:40.81"
+  },
+  {
+   "shot": "S31",
+   "at": "s:42.54"
+  },
+  {
+   "shot": "S32",
+   "at": "s:43.9"
+  },
+  {
+   "shot": "S33",
+   "at": "s:45.35"
+  },
+  {
+   "shot": "S34",
+   "at": "s:46.08"
+  },
+  {
+   "shot": "S35",
+   "at": "s:47.29"
+  },
+  {
+   "shot": "S36",
+   "at": "s:48.31"
+  },
+  {
+   "shot": "S37",
+   "at": "s:49.4"
+  },
+  {
+   "shot": "S38",
+   "at": "s:50.04"
+  },
+  {
+   "shot": "S39",
+   "at": "s:52.04"
+  },
+  {
+   "shot": "S40",
+   "at": "s:53.69"
+  },
+  {
+   "shot": "S41",
+   "at": "s:54.97"
+  },
+  {
+   "shot": "S42",
+   "at": "s:56.11"
+  },
+  {
+   "shot": "S43",
+   "at": "s:57.75"
+  },
+  {
+   "shot": "S44",
+   "at": "s:59.46"
+  }
+ ],
+ "fx": [],
+ "cast": [
+  "survivron",
+  "crush"
+ ]
 }
