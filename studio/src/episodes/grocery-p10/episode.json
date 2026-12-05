@@ -13,5 +13,368 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "schematic",
+   "key": 20,
+   "note": "Title card: DAYS 21-26"
+  },
+  {
+   "id": "S2",
+   "size": "medium",
+   "key": 20,
+   "note": "Dylan finds out, staring at his phone in Fairmart"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 20,
+   "note": "Phone: Dylan hits POST on the video"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 20,
+   "note": "Phone: views counter explodes"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 20,
+   "note": "Video thumbnail: Guy eating entire grocery store for a girl"
+  },
+  {
+   "id": "S6",
+   "size": "schematic",
+   "key": 20,
+   "note": "Big counter: millions of views"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "key": 20,
+   "note": "Strangers with signs outside Fairmart"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 20,
+   "note": "Sign: EAT IT FOR LOVE!"
+  },
+  {
+   "id": "S9",
+   "size": "medium",
+   "key": 20,
+   "note": "Shopper waving a DON'T GIVE UP sign"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 20,
+   "note": "A kid hands Survivron a handmade medal"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 20,
+   "note": "The tinfoil medal"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 20,
+   "note": "Survivron cries a little, crow comforts"
+  },
+  {
+   "id": "S13",
+   "size": "close",
+   "key": 20,
+   "note": "Medal on his chest, he looks down at his belly"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 20,
+   "note": "Belly grumbles, begging to stop"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 20,
+   "note": "He tries to walk, wobbling"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 20,
+   "note": "Boots wobble, he gives up"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 20,
+   "note": "Mr. Dunkley rolls a cart over"
+  },
+  {
+   "id": "S18",
+   "size": "medium",
+   "key": 20,
+   "note": "Dunkley: Sir, your dinner has arrived"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 20,
+   "note": "Standing ovation, crowd clapping"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 20,
+   "note": "He strains to stand and cannot"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 20,
+   "note": "News reporter with a mic"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 20,
+   "note": "Reporter: Why are you doing this?"
+  },
+  {
+   "id": "S23",
+   "size": "close",
+   "key": 20,
+   "note": "Survivron looks into the camera"
+  },
+  {
+   "id": "S24",
+   "size": "close",
+   "key": 20,
+   "note": "Because she said I could marry her"
+  },
+  {
+   "id": "S25",
+   "size": "medium",
+   "key": 20,
+   "note": "The reporter pauses"
+  },
+  {
+   "id": "S26",
+   "size": "close",
+   "key": 20,
+   "note": "Reporter: Who's the lucky girl?"
+  },
+  {
+   "id": "S27",
+   "size": "close",
+   "key": 20,
+   "note": "Survivron: Emma"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 20,
+   "note": "Crowd, a girl in a yellow jacket at the back"
+  },
+  {
+   "id": "S29",
+   "size": "medium",
+   "key": 20,
+   "note": "Emma watches from the back"
+  },
+  {
+   "id": "S30",
+   "size": "close",
+   "key": 20,
+   "note": "Emma isn't smiling"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "key": 20,
+   "note": "Emma typing on her phone"
+  },
+  {
+   "id": "S32",
+   "size": "wide",
+   "key": 20,
+   "note": "Night: Dylan sits beside him outside Fairmart"
+  },
+  {
+   "id": "S33",
+   "size": "close",
+   "key": 20,
+   "note": "Dylan: Dude, please stop"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 20,
+   "note": "Survivron barely breathing, Dylan worried"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 20,
+   "note": "Survivron: I'm almost there"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:2.3"
+  },
+  {
+   "shot": "S3",
+   "at": "s:4.02"
+  },
+  {
+   "shot": "S4",
+   "at": "s:5.28"
+  },
+  {
+   "shot": "S5",
+   "at": "s:7.18"
+  },
+  {
+   "shot": "S6",
+   "at": "s:10.26"
+  },
+  {
+   "shot": "S7",
+   "at": "s:11.78"
+  },
+  {
+   "shot": "S8",
+   "at": "s:14.4"
+  },
+  {
+   "shot": "S9",
+   "at": "s:15.68"
+  },
+  {
+   "shot": "S10",
+   "at": "s:16.8"
+  },
+  {
+   "shot": "S11",
+   "at": "s:18.85"
+  },
+  {
+   "shot": "S12",
+   "at": "s:20.26"
+  },
+  {
+   "shot": "S13",
+   "at": "s:21.37"
+  },
+  {
+   "shot": "S14",
+   "at": "s:22.65"
+  },
+  {
+   "shot": "S15",
+   "at": "s:25.2"
+  },
+  {
+   "shot": "S16",
+   "at": "s:26.64"
+  },
+  {
+   "shot": "S17",
+   "at": "s:27.56"
+  },
+  {
+   "shot": "S18",
+   "at": "s:29.9"
+  },
+  {
+   "shot": "S19",
+   "at": "s:31.95"
+  },
+  {
+   "shot": "S20",
+   "at": "s:33.67"
+  },
+  {
+   "shot": "S21",
+   "at": "s:35.47"
+  },
+  {
+   "shot": "S22",
+   "at": "s:36.9"
+  },
+  {
+   "shot": "S23",
+   "at": "s:38.39"
+  },
+  {
+   "shot": "S24",
+   "at": "s:39.71"
+  },
+  {
+   "shot": "S25",
+   "at": "s:41.63"
+  },
+  {
+   "shot": "S26",
+   "at": "s:43.08"
+  },
+  {
+   "shot": "S27",
+   "at": "s:44.45"
+  },
+  {
+   "shot": "S28",
+   "at": "s:45.18"
+  },
+  {
+   "shot": "S29",
+   "at": "s:47.95"
+  },
+  {
+   "shot": "S30",
+   "at": "s:49.5"
+  },
+  {
+   "shot": "S31",
+   "at": "s:50.79"
+  },
+  {
+   "shot": "S32",
+   "at": "s:52.76"
+  },
+  {
+   "shot": "S33",
+   "at": "s:54.68"
+  },
+  {
+   "shot": "S34",
+   "at": "s:56.91"
+  },
+  {
+   "shot": "S35",
+   "at": "s:58.55"
+  }
+ ],
+ "fx": [],
+ "cast": [
+  "survivron",
+  "mo",
+  "suit",
+  "crush",
+  "sis",
+  "mom"
+ ]
 }

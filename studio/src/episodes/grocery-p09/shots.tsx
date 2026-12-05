@@ -146,7 +146,7 @@ const BusSide: React.FC<{ id: string; t: number }> = ({ id, t }) => (
   </g>
 );
 
-const Entrance: React.FC<{ id: string; gap?: number; blur?: number }> = ({ id, gap = 300, blur = 0 }) => (
+export const Entrance: React.FC<{ id: string; gap?: number; blur?: number }> = ({ id, gap = 300, blur = 0 }) => (
   <g style={blur ? { filter: `blur(${blur}px)` } : undefined}>
     <defs>
       <linearGradient id={`${id}s`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8AA8C4" /><stop offset="1" stopColor="#D9DCD0" /></linearGradient>

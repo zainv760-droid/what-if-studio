@@ -1,0 +1,609 @@
+{
+ "slug": "grocery-p10",
+ "title": "",
+ "fps": 30,
+ "total": 1802,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 69,
+   "t0": 0,
+   "t1": 69,
+   "line": "Days twenty- one to twenty- six."
+  },
+  {
+   "shot": "S2",
+   "a": 69,
+   "b": 121,
+   "t0": 0,
+   "t1": 52,
+   "line": "Your friend Dylan finds out."
+  },
+  {
+   "shot": "S3",
+   "a": 121,
+   "b": 158,
+   "t0": 0,
+   "t1": 37,
+   "line": "He posts a video."
+  },
+  {
+   "shot": "S4",
+   "a": 158,
+   "b": 215,
+   "t0": 0,
+   "t1": 57,
+   "line": "The video explodes."
+  },
+  {
+   "shot": "S5",
+   "a": 215,
+   "b": 308,
+   "t0": 0,
+   "t1": 93,
+   "line": "Guy eating entire grocery store for a girl.\""
+  },
+  {
+   "shot": "S6",
+   "a": 308,
+   "b": 353,
+   "t0": 0,
+   "t1": 45,
+   "line": "Millions of views."
+  },
+  {
+   "shot": "S7",
+   "a": 353,
+   "b": 432,
+   "t0": 0,
+   "t1": 79,
+   "line": "Strangers show up at Fairmart with signs."
+  },
+  {
+   "shot": "S8",
+   "a": 432,
+   "b": 470,
+   "t0": 0,
+   "t1": 38,
+   "line": "Eat it for love!\""
+  },
+  {
+   "shot": "S9",
+   "a": 470,
+   "b": 504,
+   "t0": 0,
+   "t1": 34,
+   "line": "Don't give up!\""
+  },
+  {
+   "shot": "S10",
+   "a": 504,
+   "b": 566,
+   "t0": 0,
+   "t1": 62,
+   "line": "A kid brings you a handmade medal."
+  },
+  {
+   "shot": "S11",
+   "a": 566,
+   "b": 608,
+   "t0": 0,
+   "t1": 42,
+   "line": "It's made of tinfoil."
+  },
+  {
+   "shot": "S12",
+   "a": 608,
+   "b": 641,
+   "t0": 0,
+   "t1": 33,
+   "line": "You cry a little."
+  },
+  {
+   "shot": "S13",
+   "a": 641,
+   "b": 680,
+   "t0": 0,
+   "t1": 39,
+   "line": "Not because of the medal."
+  },
+  {
+   "shot": "S14",
+   "a": 680,
+   "b": 756,
+   "t0": 0,
+   "t1": 76,
+   "line": "Because your stomach is begging you to stop."
+  },
+  {
+   "shot": "S15",
+   "a": 756,
+   "b": 799,
+   "t0": 0,
+   "t1": 43,
+   "line": "You can't walk anymore."
+  },
+  {
+   "shot": "S16",
+   "a": 799,
+   "b": 827,
+   "t0": 0,
+   "t1": 28,
+   "line": "Not really."
+  },
+  {
+   "shot": "S17",
+   "a": 827,
+   "b": 897,
+   "t0": 0,
+   "t1": 70,
+   "line": "Mr. Dunkley rolls a cart over and says,"
+  },
+  {
+   "shot": "S18",
+   "a": 897,
+   "b": 958,
+   "t0": 0,
+   "t1": 61,
+   "line": "Sir, your dinner has arrived.\""
+  },
+  {
+   "shot": "S19",
+   "a": 958,
+   "b": 1010,
+   "t0": 0,
+   "t1": 52,
+   "line": "You get a standing ovation."
+  },
+  {
+   "shot": "S20",
+   "a": 1010,
+   "b": 1064,
+   "t0": 0,
+   "t1": 54,
+   "line": "You can't stand up to thank them."
+  },
+  {
+   "shot": "S21",
+   "a": 1064,
+   "b": 1107,
+   "t0": 0,
+   "t1": 43,
+   "line": "A news reporter asks,"
+  },
+  {
+   "shot": "S22",
+   "a": 1107,
+   "b": 1152,
+   "t0": 0,
+   "t1": 45,
+   "line": "Why are you doing this?\""
+  },
+  {
+   "shot": "S23",
+   "a": 1152,
+   "b": 1191,
+   "t0": 0,
+   "t1": 39,
+   "line": "You look into the camera."
+  },
+  {
+   "shot": "S24",
+   "a": 1191,
+   "b": 1249,
+   "t0": 0,
+   "t1": 58,
+   "line": "Because she said I could marry her.\""
+  },
+  {
+   "shot": "S25",
+   "a": 1249,
+   "b": 1292,
+   "t0": 0,
+   "t1": 43,
+   "line": "The reporter pauses."
+  },
+  {
+   "shot": "S26",
+   "a": 1292,
+   "b": 1334,
+   "t0": 0,
+   "t1": 42,
+   "line": "Who's the lucky girl?\""
+  },
+  {
+   "shot": "S27",
+   "a": 1334,
+   "b": 1355,
+   "t0": 0,
+   "t1": 21,
+   "line": "Emma.\""
+  },
+  {
+   "shot": "S28",
+   "a": 1355,
+   "b": 1438,
+   "t0": 0,
+   "t1": 83,
+   "line": "In the crowd, you spot a girl in a yellow jacket."
+  },
+  {
+   "shot": "S29",
+   "a": 1438,
+   "b": 1485,
+   "t0": 0,
+   "t1": 47,
+   "line": "She's watching from the back."
+  },
+  {
+   "shot": "S30",
+   "a": 1485,
+   "b": 1524,
+   "t0": 0,
+   "t1": 39,
+   "line": "She isn't smiling."
+  },
+  {
+   "shot": "S31",
+   "a": 1524,
+   "b": 1583,
+   "t0": 0,
+   "t1": 59,
+   "line": "She's typing something on her phone."
+  },
+  {
+   "shot": "S32",
+   "a": 1583,
+   "b": 1640,
+   "t0": 0,
+   "t1": 57,
+   "line": "Dylan sits beside you at night."
+  },
+  {
+   "shot": "S33",
+   "a": 1640,
+   "b": 1707,
+   "t0": 0,
+   "t1": 67,
+   "line": "Dude, please stop,\" he says."
+  },
+  {
+   "shot": "S34",
+   "a": 1707,
+   "b": 1756,
+   "t0": 0,
+   "t1": 49,
+   "line": "You can barely breathe.\""
+  },
+  {
+   "shot": "S35",
+   "a": 1756,
+   "b": 1802,
+   "t0": 0,
+   "t1": 46,
+   "line": "I'm almost there,\" you say."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "schematic",
+   "key": 20,
+   "len": 69,
+   "first": 0,
+   "line": "Days twenty- one to twenty- six.",
+   "note": "Title card: DAYS 21-26"
+  },
+  {
+   "id": "S2",
+   "size": "medium",
+   "key": 20,
+   "len": 52,
+   "first": 69,
+   "line": "Your friend Dylan finds out.",
+   "note": "Dylan finds out, staring at his phone in Fairmart"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 20,
+   "len": 37,
+   "first": 121,
+   "line": "He posts a video.",
+   "note": "Phone: Dylan hits POST on the video"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 20,
+   "len": 57,
+   "first": 158,
+   "line": "The video explodes.",
+   "note": "Phone: views counter explodes"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 20,
+   "len": 93,
+   "first": 215,
+   "line": "Guy eating entire grocery store for a girl.\"",
+   "note": "Video thumbnail: Guy eating entire grocery store for a girl"
+  },
+  {
+   "id": "S6",
+   "size": "schematic",
+   "key": 20,
+   "len": 45,
+   "first": 308,
+   "line": "Millions of views.",
+   "note": "Big counter: millions of views"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "key": 20,
+   "len": 79,
+   "first": 353,
+   "line": "Strangers show up at Fairmart with signs.",
+   "note": "Strangers with signs outside Fairmart"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 20,
+   "len": 38,
+   "first": 432,
+   "line": "Eat it for love!\"",
+   "note": "Sign: EAT IT FOR LOVE!"
+  },
+  {
+   "id": "S9",
+   "size": "medium",
+   "key": 20,
+   "len": 34,
+   "first": 470,
+   "line": "Don't give up!\"",
+   "note": "Shopper waving a DON'T GIVE UP sign"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 20,
+   "len": 62,
+   "first": 504,
+   "line": "A kid brings you a handmade medal.",
+   "note": "A kid hands Survivron a handmade medal"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 20,
+   "len": 42,
+   "first": 566,
+   "line": "It's made of tinfoil.",
+   "note": "The tinfoil medal"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 20,
+   "len": 33,
+   "first": 608,
+   "line": "You cry a little.",
+   "note": "Survivron cries a little, crow comforts"
+  },
+  {
+   "id": "S13",
+   "size": "close",
+   "key": 20,
+   "len": 39,
+   "first": 641,
+   "line": "Not because of the medal.",
+   "note": "Medal on his chest, he looks down at his belly"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 20,
+   "len": 76,
+   "first": 680,
+   "line": "Because your stomach is begging you to stop.",
+   "note": "Belly grumbles, begging to stop"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 20,
+   "len": 43,
+   "first": 756,
+   "line": "You can't walk anymore.",
+   "note": "He tries to walk, wobbling"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 20,
+   "len": 28,
+   "first": 799,
+   "line": "Not really.",
+   "note": "Boots wobble, he gives up"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 20,
+   "len": 70,
+   "first": 827,
+   "line": "Mr. Dunkley rolls a cart over and says,",
+   "note": "Mr. Dunkley rolls a cart over"
+  },
+  {
+   "id": "S18",
+   "size": "medium",
+   "key": 20,
+   "len": 61,
+   "first": 897,
+   "line": "Sir, your dinner has arrived.\"",
+   "note": "Dunkley: Sir, your dinner has arrived"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 20,
+   "len": 52,
+   "first": 958,
+   "line": "You get a standing ovation.",
+   "note": "Standing ovation, crowd clapping"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 20,
+   "len": 54,
+   "first": 1010,
+   "line": "You can't stand up to thank them.",
+   "note": "He strains to stand and cannot"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 20,
+   "len": 43,
+   "first": 1064,
+   "line": "A news reporter asks,",
+   "note": "News reporter with a mic"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 20,
+   "len": 45,
+   "first": 1107,
+   "line": "Why are you doing this?\"",
+   "note": "Reporter: Why are you doing this?"
+  },
+  {
+   "id": "S23",
+   "size": "close",
+   "key": 20,
+   "len": 39,
+   "first": 1152,
+   "line": "You look into the camera.",
+   "note": "Survivron looks into the camera"
+  },
+  {
+   "id": "S24",
+   "size": "close",
+   "key": 20,
+   "len": 58,
+   "first": 1191,
+   "line": "Because she said I could marry her.\"",
+   "note": "Because she said I could marry her"
+  },
+  {
+   "id": "S25",
+   "size": "medium",
+   "key": 20,
+   "len": 43,
+   "first": 1249,
+   "line": "The reporter pauses.",
+   "note": "The reporter pauses"
+  },
+  {
+   "id": "S26",
+   "size": "close",
+   "key": 20,
+   "len": 42,
+   "first": 1292,
+   "line": "Who's the lucky girl?\"",
+   "note": "Reporter: Who's the lucky girl?"
+  },
+  {
+   "id": "S27",
+   "size": "close",
+   "key": 20,
+   "len": 21,
+   "first": 1334,
+   "line": "Emma.\"",
+   "note": "Survivron: Emma"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 20,
+   "len": 83,
+   "first": 1355,
+   "line": "In the crowd, you spot a girl in a yellow jacket.",
+   "note": "Crowd, a girl in a yellow jacket at the back"
+  },
+  {
+   "id": "S29",
+   "size": "medium",
+   "key": 20,
+   "len": 47,
+   "first": 1438,
+   "line": "She's watching from the back.",
+   "note": "Emma watches from the back"
+  },
+  {
+   "id": "S30",
+   "size": "close",
+   "key": 20,
+   "len": 39,
+   "first": 1485,
+   "line": "She isn't smiling.",
+   "note": "Emma isn't smiling"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "key": 20,
+   "len": 59,
+   "first": 1524,
+   "line": "She's typing something on her phone.",
+   "note": "Emma typing on her phone"
+  },
+  {
+   "id": "S32",
+   "size": "wide",
+   "key": 20,
+   "len": 57,
+   "first": 1583,
+   "line": "Dylan sits beside you at night.",
+   "note": "Night: Dylan sits beside him outside Fairmart"
+  },
+  {
+   "id": "S33",
+   "size": "close",
+   "key": 20,
+   "len": 67,
+   "first": 1640,
+   "line": "Dude, please stop,\" he says.",
+   "note": "Dylan: Dude, please stop"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 20,
+   "len": 49,
+   "first": 1707,
+   "line": "You can barely breathe.\"",
+   "note": "Survivron barely breathing, Dylan worried"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 20,
+   "len": 46,
+   "first": 1756,
+   "line": "I'm almost there,\" you say.",
+   "note": "Survivron: I'm almost there"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "grocery-p10/voice.wav"
+ }
+}
