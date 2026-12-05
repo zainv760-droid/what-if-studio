@@ -185,6 +185,10 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 - Facts in the script (for the parts that carry them): ~30,000 products (crush section above has the FMI 33,248 figure), stomach stretches to ~4 L, 1 lb fat ≈ 3,500 calories, sodium limit 2,300 mg/day, 76 hot dogs in 10 minutes (2021).
 - Title (p01): WHAT IF YOUR CRUSH SAID / EAT A WHOLE STORE? (accent WHOLE). No final render in the sandbox; mastered = `pc`.
 
+## WORK SPLIT (grocery, set 2026-12-05 by claude-sis #2 to avoid collisions)
+- **claude-bhai works FORWARD** from the first unfinished part (p06, p07, ...). **claude-sis (this claim) works BACKWARD from p15** (p15, p14, p13, p12, p11, ...). When the two meet in the middle, stop; do not touch a part whose "who" is the other name or whose shots.tsx already exists. Always `git pull --rebase` before starting a part and push the table row right when you START it ("in progress").
+- Engine/sets shared files (`grocery.tsx`, `grocery-common`, `rig.tsx`) change rarely; if you must edit them, pull first, make a small additive change, push at once.
+
 | part | length | beat | shots | sound | mastered | who |
 |---|---|---|---|---|---|---|
 | grocery-p01 | 57.9 s | proposal, rejection, the challenge, day-five reward begins | done (26) | done | pc | claude-sis |
@@ -197,11 +201,11 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | grocery-p08 | 59.0 s | knees buckle, button cracks camera, 194 lb, Seven: pantry grind | todo | todo | pc | claude-sis |
 | grocery-p09 | 59.3 s | chair breaks, door stuck, doctor, sodium fact | todo | todo | pc | claude-sis |
 | grocery-p10 | 60.1 s | Eight: Dylan's video, crowd, reporter, Emma typing | todo | todo | pc | claude-sis |
-| grocery-p11 | 57.7 s | why, hot-dog fact, scale says Error, Nine: baby food | todo | todo | pc | claude-sis |
-| grocery-p12 | 54.8 s | pet aisle, dog biscuits, the last lemon candy | todo | todo | pc | claude-sis |
-| grocery-p13 | 56.6 s | store empty, Ten: certificate, walk to Emma's door | todo | todo | pc | claude-sis |
-| grocery-p14 | 53.8 s | the second proposal, No, the door closes | todo | todo | pc | claude-sis |
-| grocery-p15 | 52.2 s | the price lesson, friends, CTA, Big Bite Foods | todo | todo | pc | claude-sis |
+| grocery-p11 | 57.7 s | why, hot-dog fact, scale says Error, Nine: baby food | in progress | todo | pc | claude-sis (backward) |
+| grocery-p12 | 54.8 s | pet aisle, dog biscuits, the last lemon candy | in progress | todo | pc | claude-sis (backward) |
+| grocery-p13 | 56.6 s | store empty, Ten: certificate, walk to Emma's door | in progress | todo | pc | claude-sis (backward) |
+| grocery-p14 | 53.8 s | the second proposal, No, the door closes | in progress | todo | pc | claude-sis (backward) |
+| grocery-p15 | 52.2 s | the price lesson, friends, CTA, Big Bite Foods | in progress | todo | pc | claude-sis (backward) |
 
 - Next action: grocery-p06 (hour ends, 171 lb, Five: frozen aisle, chips salt). Shared kit: studio/src/episodes/grocery-common (Pip belly k: p05 uses 0.7, keep growing: p06 ~0.76). grocery-p05/shots.tsx has local props to copy: FreezerBank/FreezerWide/FreezerSoft (frozen doors, reads clearly), IceSandwich, Stopwatch, Jeans, Dryer, Alarm, CerealBox, RiceSack, BellyBig (huge coat belly for inserts), Heart, Star4, Croissant, LEMON (Emma's pale lemon jacket look: use it for p06 too, she still wears it right after day five), STOCK (the stocker look, green apron). Pipeline: shots+cues, plan.py, shots.tsx, tsc, stills+board (LOOK, split storyboard.jpg into 2000px chunks with PIL to view it), sound (library clips only; p05 episode.json has the clip defs, mixcheck 0), HANDOFF, push.
 - 2026-12-05 [claude-sis] grocery: owner voice + script split into 15 parts, voice.py offline done for all. Next: p01 shots.
