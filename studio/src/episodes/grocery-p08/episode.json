@@ -13,5 +13,755 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 28,
+   "note": "Survivron's knees buckle after the kiss"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 25,
+   "note": "A can of beans tips off the shelf"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 30,
+   "note": "The can falls behind him"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 14,
+   "note": "Two tiny doodle angels sing"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 55,
+   "note": "The store radio on a shelf, notes"
+  },
+  {
+   "id": "S6",
+   "size": "close",
+   "key": 20,
+   "note": "But still, Survivron dreamy"
+  },
+  {
+   "id": "S7",
+   "size": "close",
+   "key": 21,
+   "note": "Emma: twenty more days"
+  },
+  {
+   "id": "S8",
+   "size": "schematic",
+   "key": 23,
+   "note": "Calendar: 20 days left"
+  },
+  {
+   "id": "S9",
+   "size": "medium",
+   "key": 26,
+   "note": "Emma: I believe in you"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 27,
+   "note": "Emma walks out the exit"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 21,
+   "note": "Survivron stands alone in the aisle"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 18,
+   "note": "Frozen"
+  },
+  {
+   "id": "S13",
+   "size": "close",
+   "key": 21,
+   "note": "Smiling"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 37,
+   "note": "A button flies off the coat"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 34,
+   "note": "Button hits the security camera"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 23,
+   "note": "The lens cracks"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 24,
+   "note": "He walks to the pharmacy scale"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "key": 46,
+   "note": "Readout counts to 194 LB"
+  },
+  {
+   "id": "S19",
+   "size": "schematic",
+   "key": 41,
+   "note": "Halfway to the finish"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "key": 49,
+   "note": "Pants seam splitting"
+  },
+  {
+   "id": "S21",
+   "size": "close",
+   "key": 18,
+   "note": "Again, deadpan"
+  },
+  {
+   "id": "S22",
+   "size": "schematic",
+   "key": 45,
+   "note": "Chapter card 7: THE PANTRY GRIND"
+  },
+  {
+   "id": "S23",
+   "size": "schematic",
+   "key": 33,
+   "note": "Days 11 to 20"
+  },
+  {
+   "id": "S24",
+   "size": "close",
+   "key": 38,
+   "note": "Serious: headband on"
+  },
+  {
+   "id": "S25",
+   "size": "insert",
+   "key": 16,
+   "note": "Rice sack"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 15,
+   "note": "Pasta"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "key": 11,
+   "note": "Flour with a puff"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "key": 21,
+   "note": "Sugar"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 13,
+   "note": "Oil bottle"
+  },
+  {
+   "id": "S30",
+   "size": "wide",
+   "key": 31,
+   "note": "A mountain of cans"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "key": 14,
+   "note": "Soup can"
+  },
+  {
+   "id": "S32",
+   "size": "insert",
+   "key": 11,
+   "note": "Beans can"
+  },
+  {
+   "id": "S33",
+   "size": "insert",
+   "key": 11,
+   "note": "Corn can"
+  },
+  {
+   "id": "S34",
+   "size": "insert",
+   "key": 21,
+   "note": "Tuna can"
+  },
+  {
+   "id": "S35",
+   "size": "insert",
+   "key": 46,
+   "note": "Cans you did not know existed"
+  },
+  {
+   "id": "S36",
+   "size": "schematic",
+   "key": 35,
+   "note": "The simple schedule clipboard"
+  },
+  {
+   "id": "S37",
+   "size": "insert",
+   "key": 60,
+   "note": "Thirty eggs and ten pancakes"
+  },
+  {
+   "id": "S38",
+   "size": "insert",
+   "key": 47,
+   "note": "Five pounds of pasta"
+  },
+  {
+   "id": "S39",
+   "size": "wide",
+   "key": 38,
+   "note": "Dinner: whatever is left"
+  },
+  {
+   "id": "S40",
+   "size": "wide",
+   "key": 37,
+   "note": "Every day you open the store"
+  },
+  {
+   "id": "S41",
+   "size": "close",
+   "key": 11,
+   "note": "You eat"
+  },
+  {
+   "id": "S42",
+   "size": "wide",
+   "key": 18,
+   "note": "You go home at night"
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "key": 15,
+   "note": "You sleep"
+  },
+  {
+   "id": "S44",
+   "size": "schematic",
+   "key": 36,
+   "note": "And you repeat"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.38"
+  },
+  {
+   "shot": "S3",
+   "at": "s:2.6"
+  },
+  {
+   "shot": "S4",
+   "at": "s:4.1"
+  },
+  {
+   "shot": "S5",
+   "at": "s:4.77"
+  },
+  {
+   "shot": "S6",
+   "at": "s:7.42"
+  },
+  {
+   "shot": "S7",
+   "at": "s:8.4"
+  },
+  {
+   "shot": "S8",
+   "at": "s:9.4"
+  },
+  {
+   "shot": "S9",
+   "at": "s:10.55"
+  },
+  {
+   "shot": "S10",
+   "at": "s:11.85"
+  },
+  {
+   "shot": "S11",
+   "at": "s:13.15"
+  },
+  {
+   "shot": "S12",
+   "at": "s:14.18"
+  },
+  {
+   "shot": "S13",
+   "at": "s:15.06"
+  },
+  {
+   "shot": "S14",
+   "at": "s:16.1"
+  },
+  {
+   "shot": "S15",
+   "at": "s:17.9"
+  },
+  {
+   "shot": "S16",
+   "at": "s:19.55"
+  },
+  {
+   "shot": "S17",
+   "at": "s:20.7"
+  },
+  {
+   "shot": "S18",
+   "at": "s:21.9"
+  },
+  {
+   "shot": "S19",
+   "at": "s:24.1"
+  },
+  {
+   "shot": "S20",
+   "at": "s:26.08"
+  },
+  {
+   "shot": "S21",
+   "at": "s:28.45"
+  },
+  {
+   "shot": "S22",
+   "at": "s:29.32"
+  },
+  {
+   "shot": "S23",
+   "at": "s:31.5"
+  },
+  {
+   "shot": "S24",
+   "at": "s:33.12"
+  },
+  {
+   "shot": "S25",
+   "at": "s:34.96"
+  },
+  {
+   "shot": "S26",
+   "at": "s:35.77"
+  },
+  {
+   "shot": "S27",
+   "at": "s:36.53"
+  },
+  {
+   "shot": "S28",
+   "at": "s:37.08"
+  },
+  {
+   "shot": "S29",
+   "at": "s:38.1"
+  },
+  {
+   "shot": "S30",
+   "at": "s:38.74"
+  },
+  {
+   "shot": "S31",
+   "at": "s:40.25"
+  },
+  {
+   "shot": "S32",
+   "at": "s:40.98"
+  },
+  {
+   "shot": "S33",
+   "at": "s:41.55"
+  },
+  {
+   "shot": "S34",
+   "at": "s:42.1"
+  },
+  {
+   "shot": "S35",
+   "at": "s:43.15"
+  },
+  {
+   "shot": "S36",
+   "at": "s:45.36"
+  },
+  {
+   "shot": "S37",
+   "at": "s:47.07"
+  },
+  {
+   "shot": "S38",
+   "at": "s:49.97"
+  },
+  {
+   "shot": "S39",
+   "at": "s:52.24"
+  },
+  {
+   "shot": "S40",
+   "at": "s:54.1"
+  },
+  {
+   "shot": "S41",
+   "at": "s:55.92"
+  },
+  {
+   "shot": "S42",
+   "at": "s:56.5"
+  },
+  {
+   "shot": "S43",
+   "at": "s:57.4"
+  },
+  {
+   "shot": "S44",
+   "at": "s:58.15"
+  }
+ ],
+ "fx": [],
+ "cast": [
+  "survivron",
+  "crush",
+  "suit",
+  "mo",
+  "mom",
+  "sis"
+ ],
+ "sound": {
+  "clips": {
+   "blip": [
+    "a small handheld game console bleeping one short electronic note, cartoon, soft, short",
+    0.6
+   ],
+   "clink": [
+    "a ceramic coffee mug knocked by a hand on a wooden desk, short clink and scrape",
+    0.7
+   ],
+   "cookie_crunch": [
+    "one crunchy bite into a chocolate chip cookie, close up",
+    0.6
+   ],
+   "copy_click": [
+    "a crisp satisfying computer copy click with a tiny soft digital chime, short",
+    0.5
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "crack": [
+    "glass cracking sharply, the crack spreading across a pane",
+    1.1
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "paper_land": [
+    "a thick stack of paper sheets dropped flat on a wooden desk, a soft slap and rustle",
+    0.7
+   ],
+   "paste_pop": [
+    "a bright magical pop as an object appears out of thin air, a soft shimmering whoosh into a pop",
+    0.7
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "rewind_start": [
+    "a quick reverse swoosh, like a sound being sucked backwards",
+    0.7
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "shatter": [
+    "a ceramic coffee mug smashing on a wooden floor, shards scattering and liquid splash",
+    1.3
+   ],
+   "sleep_breath": [
+    "a child breathing slowly and softly in deep sleep, one quiet breath in and out, close, no voice",
+    1.4
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "tumble": [
+    "a cartoon character tumbling down wooden stairs, a quick series of bumps and thuds",
+    1.3
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "S1+8",
+    "tumble",
+    0.04
+   ],
+   [
+    "S2+8",
+    "clink",
+    0.05
+   ],
+   [
+    "S3+24",
+    "land",
+    0.07
+   ],
+   [
+    "S4+2",
+    "sparkle",
+    0.05
+   ],
+   [
+    "S5+1",
+    "blip",
+    0.04
+   ],
+   [
+    "S8+6",
+    "paper_land",
+    0.05
+   ],
+   [
+    "S9+14",
+    "point_chime",
+    0.05
+   ],
+   [
+    "S10+6",
+    "select_draw",
+    0.04
+   ],
+   [
+    "S12+1",
+    "crack",
+    0.03
+   ],
+   [
+    "S14+24",
+    "pop",
+    0.09
+   ],
+   [
+    "S15+30",
+    "clink",
+    0.07
+   ],
+   [
+    "S16+4",
+    "shatter",
+    0.07
+   ],
+   [
+    "S18+4",
+    "counter_tick",
+    0.04
+   ],
+   [
+    "S18+44",
+    "ding",
+    0.05
+   ],
+   [
+    "S19+24",
+    "point_chime",
+    0.05
+   ],
+   [
+    "S20+36",
+    "crack",
+    0.06
+   ],
+   [
+    "S22+0",
+    "title_boom",
+    0.06
+   ],
+   [
+    "S23+4",
+    "drone_hit",
+    0.05
+   ],
+   [
+    "S24+16",
+    "paste_pop",
+    0.05
+   ],
+   [
+    "S25+1",
+    "land",
+    0.05
+   ],
+   [
+    "S26+1",
+    "land",
+    0.05
+   ],
+   [
+    "S27+1",
+    "land",
+    0.05
+   ],
+   [
+    "S28+1",
+    "sparkle",
+    0.04
+   ],
+   [
+    "S29+1",
+    "clink",
+    0.05
+   ],
+   [
+    "S30+1",
+    "tumble",
+    0.05
+   ],
+   [
+    "S31+1",
+    "pop",
+    0.05
+   ],
+   [
+    "S32+1",
+    "pop",
+    0.05
+   ],
+   [
+    "S33+1",
+    "pop",
+    0.05
+   ],
+   [
+    "S34+1",
+    "pop",
+    0.05
+   ],
+   [
+    "S35+2",
+    "blip",
+    0.05
+   ],
+   [
+    "S36+18",
+    "copy_click",
+    0.05
+   ],
+   [
+    "S37+4",
+    "paste_pop",
+    0.05
+   ],
+   [
+    "S37+56",
+    "ding",
+    0.05
+   ],
+   [
+    "S38+20",
+    "ding",
+    0.05
+   ],
+   [
+    "S40+4",
+    "select_draw",
+    0.04
+   ],
+   [
+    "S41+4",
+    "cookie_crunch",
+    0.06
+   ],
+   [
+    "S42+2",
+    "step",
+    0.05
+   ],
+   [
+    "S43+2",
+    "sleep_breath",
+    0.035
+   ],
+   [
+    "S44+0",
+    "rewind_start",
+    0.05
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -11,
+   "music_lu": -14.8
+  },
+  "music": {
+   "clip": "music",
+   "from": "S22"
+  }
+ }
 }

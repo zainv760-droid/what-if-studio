@@ -164,7 +164,7 @@ const DoorWide: React.FC<{ t: number; open?: number; children?: React.ReactNode 
 );
 
 /** The Fairmart exit seen from inside: a frame with sliding glass doors onto the dusk car park. open 0..1. */
-export const ExitDoor: React.FC<{ t: number; id: string; open?: number; z?: number; x?: number; y?: number; children?: React.ReactNode }> = ({ t, id, open = 0, z = 1, x = 960, y = 540, children }) => (
+export const ExitDoor: React.FC<{ t: number; id: string; label?: string; open?: number; z?: number; x?: number; y?: number; children?: React.ReactNode }> = ({ t, id, label = 'EXIT', open = 0, z = 1, x = 960, y = 540, children }) => (
   <Cam x={x} y={y} z={z}>
     <Grocery t={t + 40} id={id} />
     <defs>
@@ -198,7 +198,7 @@ export const ExitDoor: React.FC<{ t: number; id: string; open?: number; z?: numb
       );
     })}
     <rect x={1180} y={268} width={240} height={66} rx={10} fill="#2E7A5E" stroke={INK} strokeWidth={5} />
-    <text x={1300} y={316} textAnchor="middle" fontFamily={FONT.ui} fontSize={44} fontWeight={800} letterSpacing={8} fill={CREAM}>EXIT</text>
+    <text x={1300} y={316} textAnchor="middle" fontFamily={FONT.ui} fontSize={44} fontWeight={800} letterSpacing={8} fill={CREAM}>{label}</text>
     <rect x={1050} y={908} width={500} height={34} rx={8} fill="#5A3A3A" stroke={INK} strokeWidth={4} />
     {children}
     <Vignette id={`${id}ex`} o={0.35} />
