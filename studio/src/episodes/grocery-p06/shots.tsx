@@ -4,7 +4,7 @@ import {
 } from '../../engine';
 import {
   P, groundY, close, seg, pop, ARMS, Cam, Pip, Vignette, StoreSoft, StoreWide, InsertStage, Shadow, Chip,
-  ChapterCard, Pharmacy, SCALE, Dunkley, HERO, INK, GOLD, RED, CREAM,
+  ChapterCard, Pharmacy, SCALE, Dunkley, HERO, handOf, INK, GOLD, RED, CREAM,
 } from '../grocery-common';
 import { Courtyard, Storefront } from '../grocery-p01/shots';
 import { LEMON, Stopwatch, FreezerWide, FreezerSoft, IceSandwich, Star4, Heart } from '../grocery-p05/shots';
@@ -163,6 +163,52 @@ const DoorWide: React.FC<{ t: number; open?: number; children?: React.ReactNode 
   </g>
 );
 
+/** The Fairmart exit seen from inside: a frame with sliding glass doors onto the dusk car park. open 0..1. */
+export const ExitDoor: React.FC<{ t: number; id: string; open?: number; z?: number; x?: number; y?: number; children?: React.ReactNode }> = ({ t, id, open = 0, z = 1, x = 960, y = 540, children }) => (
+  <Cam x={x} y={y} z={z}>
+    <Grocery t={t + 40} id={id} />
+    <defs>
+      <linearGradient id={`${id}sky`} x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stopColor="#4A4A7A" />
+        <stop offset="0.65" stopColor="#B9788A" />
+        <stop offset="1" stopColor="#E0A070" />
+      </linearGradient>
+    </defs>
+    <Shadow x={1300} y={918} rx={380} ry={24} o={0.4} />
+    <rect x={990} y={250} width={620} height={665} rx={12} fill="#3A404C" stroke={INK} strokeWidth={8} />
+    <rect x={1030} y={350} width={540} height={560} fill={`url(#${id}sky)`} stroke={INK} strokeWidth={5} />
+    <path d="M 1030 700 h 70 v -50 h 90 v 34 h 80 v -74 h 100 v 56 h 90 v -36 h 110 v 70 L 1570 760 L 1030 760 Z" fill="#4A3E5A" />
+    <rect x={1030} y={752} width={540} height={158} fill="#4C4652" />
+    {[1090, 1230, 1370, 1510].map((a) => <path key={a} d={`M ${a} 790 l ${(a - 1300) * 0.28} 110`} stroke="#D9D2C0" strokeWidth={6} opacity={0.5} />)}
+    <g transform="translate(1160 790)">
+      <path d="M -90 0 L -80 -32 L -50 -34 L -30 -60 L 40 -60 L 62 -34 L 92 -28 L 94 0 Z" fill="#6A7FA6" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+      {[-54, 56].map((a) => <circle key={a} cx={a} cy={2} r={17} fill="#22222A" stroke={INK} strokeWidth={4} />)}
+    </g>
+    <path d="M 1500 760 V 520 h -40" stroke={INK} strokeWidth={10} fill="none" />
+    <ellipse cx={1452} cy={526} rx={20} ry={9} fill="#F2D9A0" />
+    {[0, 1].map((side) => {
+      const gx = side ? 1300 + 232 * open : 1030 - 0;
+      const w = 270 - 232 * open;
+      return (
+        <g key={side}>
+          <rect x={gx} y={350} width={w} height={560} fill="#BFE0F0" fillOpacity={0.2} stroke={INK} strokeWidth={7} />
+          <path d={`M ${gx + w * 0.2} 380 l ${w * 0.35} 0 l ${-w * 0.35} 170 Z`} fill="#FFFFFF" opacity={0.18} />
+          <rect x={side ? gx + 14 : gx + w - 24} y={600} width={10} height={90} rx={5} fill="#C9D0D6" stroke={INK} strokeWidth={3} />
+        </g>
+      );
+    })}
+    <rect x={1180} y={268} width={240} height={66} rx={10} fill="#2E7A5E" stroke={INK} strokeWidth={5} />
+    <text x={1300} y={316} textAnchor="middle" fontFamily={FONT.ui} fontSize={44} fontWeight={800} letterSpacing={8} fill={CREAM}>EXIT</text>
+    <rect x={1050} y={908} width={500} height={34} rx={8} fill="#5A3A3A" stroke={INK} strokeWidth={4} />
+    {children}
+    <Vignette id={`${id}ex`} o={0.35} />
+  </Cam>
+);
+
+/** Mr. Dunkley down on one knee, facing left. hip sits low: ground - 86 * scale. */
+const kneel = (x: number, ground: number, sc: number, extra: Record<string, unknown> = {}) =>
+  P(x, ground - 96 * sc, sc, { yaw: -0.35, look: -0.7, facing: -1, legL: { a: 86, b: -86 }, legR: { a: -4, b: -86 }, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 }, ...extra } as any);
+
 // ---------- shots ----------
 
 // "She smiles."
@@ -201,15 +247,15 @@ const S3: React.FC<ShotProps> = ({ t, len }) => (
 const S4: React.FC<ShotProps> = ({ t, len }) => (
   <StoreWide t={t} id="p6s4" z={1.15 + 0.03 * clamp(t / len)} y={620}>
     <Hero look={LEMON} pose={{ ...walkPose(kf(t, [[0, 900], [40, 1500]]), t / 3.4, 940, 1.2 - 0.003 * t, { look: 0.7 }, 1), ...faceAt(t, [[0, 'neutral']]) }} rimId="rimSoft" shadow={0.7} />
-    <Pip pose={{ ...P(560, groundY(1.35, 960), 1.35, { yaw: 0.5, look: 0.7, ...ARMS }), ...faceAt(t, [[0, 'neutral'], [16, 'happy']]) }} k={K} />
+    <Pip pose={{ ...P(560, groundY(1.35, 960), 1.35, { yaw: 0.28, look: 0.7, ...ARMS }), ...faceAt(t, [[0, 'neutral'], [16, 'happy']]) }} k={K} />
   </StoreWide>
 );
 
 // "At the door," : Fairmart doors, Emma stops
 const S5: React.FC<ShotProps> = ({ t, len }) => (
-  <DoorWide t={t}>
-    <Hero look={LEMON} pose={{ ...walkPose(kf(t, [[0, 1000], [30, 1290]]), t / 3.2, 880, 1.4, { look: 0.7 }, 1), ...faceAt(t, [[0, 'neutral']]) }} rimId="rimSoft" shadow={0.7} />
-  </DoorWide>
+  <ExitDoor t={t} id="p6s5" open={easeOut(seg(t, 8, 24))} z={1.12 + 0.04 * clamp(t / len)} x={1080} y={620}>
+    <Hero look={LEMON} pose={{ ...walkPose(kf(t, [[0, 760], [30, 1180]]), t / 3.2, 950, 1.5, { look: 0.7 }, 1), ...faceAt(t, [[0, 'neutral']]) }} rimId="rimSoft" shadow={0.7} />
+  </ExitDoor>
 );
 
 // "she turns." : over the shoulder, she turns back
@@ -353,8 +399,8 @@ const S17: React.FC<ShotProps> = ({ t, len }) => <FoodInsert t={t} len={len} id=
 const FLAVORS: [string, string][] = [['#F2C94A', 'VANILLA'], ['#6A4A3A', 'CHOC'], ['#E98AA8', 'BERRY'], ['#8FC3E8', 'MINT'], ['#F29A4A', 'MANGO'], ['#9A7AC8', 'GRAPE'], ['#6AA454', 'PISTA'], ['#D9534F', 'CHERRY']];
 const S18: React.FC<ShotProps> = ({ t, len }) => (
   <FreezerWide t={t} id="p6s18" z={1.1 + 0.07 * clamp(t / len)} y={600}>
-    {FLAVORS.map(([c, l], i) => <Tub key={i} x={380 + i * 165} y={1010 - (i % 2) * 40} s={0.95} c={c} label={l} />)}
-    <Pip pose={{ ...walkPose(kf(t, [[0, 500], [50, 1100]]), t / 3.4, 880, 1.25, { look: 0.7 }, 1), ...faceAt(t, [[0, 'neutral'], [20, 'happy']]) }} k={K} />
+    {FLAVORS.map(([c, l], i) => <Tub key={i} x={380 + i * 165} y={930 - (i % 2) * 22} s={0.85} c={c} label={l} />)}
+    <Pip pose={{ ...walkPose(kf(t, [[0, 500], [50, 1100]]), t / 3.4, 1040, 1.45, { look: 0.7 }, 1), ...faceAt(t, [[0, 'neutral'], [20, 'happy']]) }} k={K} />
   </FreezerWide>
 );
 
@@ -367,15 +413,20 @@ const S19: React.FC<ShotProps> = ({ t, len }) => (
 );
 
 // "that should never have been invented." : he reads a tub, the crow recoils
-const S20: React.FC<ShotProps> = ({ t, len }) => (
-  <g>
-    <FreezerSoft t={t} id="p6s20" x={900} z={1.5} dim={0.26} />
-    <Cam z={1 + 0.05 * clamp(t / len)} y={580}>
-      <Pip pose={{ ...P(840, groundY(1.9, 1020), 1.9, { yaw: 0.3, look: 0.6, armL: { a: 20, b: 30 }, armR: { a: 70, b: 60 }, headTilt: kf(t, [[0, 0], [14, 5]]) }), ...faceAt(t, [[0, 'neutral'], [10, 'suspicious'], [22, 'scared']]) }} k={K} />
-      <Tub x={1130} y={900} s={1.1} c="#C9B890" label="ANCHOVY" rot={-6} />
-    </Cam>
-  </g>
-);
+const S20: React.FC<ShotProps> = ({ t, len }) => {
+  const pose = { ...P(840, groundY(1.9, 1020), 1.9, { yaw: 0.22, look: 0.6, armL: { a: 20, b: 30 }, armR: { a: 62, b: 50 }, headTilt: kf(t, [[0, 0], [14, 5]]) }), ...faceAt(t, [[0, 'neutral'], [10, 'suspicious'], [22, 'scared']]) };
+  const h = handOf(pose, 'R');
+  return (
+    <g>
+      <FreezerSoft t={t} id="p6s20" x={900} z={1.5} dim={0.26} />
+      <Cam z={1 + 0.05 * clamp(t / len)} y={580}>
+        <Pip pose={pose} k={K} />
+        <Tub x={h.x + 60} y={h.y + 80} s={0.95} c="#C9B890" label="ANCHOVY" rot={-6} />
+        <circle cx={h.x + 2} cy={h.y} r={24} fill="#FFFFFF" stroke={INK} strokeWidth={6} />
+      </Cam>
+    </g>
+  );
+};
 
 // "Pickle ice cream." : the green scoop
 const S21: React.FC<ShotProps> = ({ t, len }) => (
@@ -396,7 +447,7 @@ const S22: React.FC<ShotProps> = ({ t, len }) => (
 const S23: React.FC<ShotProps> = ({ t, len }) => (
   <FreezerWide t={t} id="p6s23" z={1.5 + 0.05 * clamp(t / len)} y={680} x={960}>
     <Stool x={960} y={1010} s={1.4} />
-    <Pip pose={{ ...P(960, 1010 - 240 * 1.0, 1.1, { yaw: 0.5, look: 0.6, legL: { a: 80, b: -80 }, legR: { a: 84, b: -84 }, armL: { a: 70, b: 70 }, armR: { a: 60 + 14 * Math.sin(t * 0.4), b: 80 } }), ...faceAt(t, [[0, 'happy']]) }} k={K} />
+    <Pip pose={{ ...P(960, 1010 - 240 * 1.0, 1.1, { yaw: 0.2, look: 0.5, legL: { a: 80, b: -80 }, legR: { a: 84, b: -84 }, armL: { a: 70, b: 70 }, armR: { a: 60 + 14 * Math.sin(t * 0.4), b: 80 } }), ...faceAt(t, [[0, 'happy']]) }} k={K} />
     <Tub x={1130} y={870} s={0.9} c="#C99A6A" label="COOKIE DOUGH" />
   </FreezerWide>
 );
@@ -421,7 +472,7 @@ const S25: React.FC<ShotProps> = ({ t, len }) => (
       <Tub key={i} x={x} y={y} s={1.0} c={['#C99A6A', '#E98AA8', '#8FC3E8'][i % 3]} label="COOKIE" rot={r} empty />
     ))}
     <Stool x={960} y={1010} s={1.4} />
-    <Pip pose={{ ...P(960, 1010 - 240, 1.1, { yaw: 0.5, look: 0.6, legL: { a: 80, b: -80 }, legR: { a: 84, b: -84 }, armL: { a: 30, b: 30 }, armR: { a: 30, b: 30 } }), ...faceAt(t, [[0, 'happy'], [26, 'neutral']]) }} k={K + 0.04} wob={Math.sin(t * 0.3) * 0.02} />
+    <Pip pose={{ ...P(960, 1010 - 240, 1.1, { yaw: 0.2, look: 0.5, legL: { a: 80, b: -80 }, legR: { a: 84, b: -84 }, armL: { a: 30, b: 30 }, armR: { a: 30, b: 30 } }), ...faceAt(t, [[0, 'happy'], [26, 'neutral']]) }} k={K + 0.04} wob={Math.sin(t * 0.3) * 0.02} />
   </FreezerWide>
 );
 
@@ -444,7 +495,7 @@ const S27: React.FC<ShotProps> = ({ t, len }) => (
     <Cam z={1.05 + 0.1 * clamp(t / len)}>
       <Pip pose={{ ...close(960, 480, 3.3, { yaw: 0, look: 0, ...ARMS, headTilt: kf(t, [[0, 0], [20, 4]]) }), ...faceAt(t, [[0, 'shocked'], [24, 'tired']]) }} k={K} shadow={0} />
     </Cam>
-    <rect width={1920} height={1080} fill="#FFFFFF" opacity={0.15 + 0.85 * easeOut(seg(t, 4, 38))} />
+    <rect width={1920} height={1080} fill="#FFFFFF" opacity={0.12 + 0.8 * easeOut(seg(t, 8, 44))} />
   </g>
 );
 
@@ -493,12 +544,15 @@ const S31: React.FC<ShotProps> = ({ t, len }) => (
 
 // "Mr. Dunkley kneels down beside you." : wide
 const S32: React.FC<ShotProps> = ({ t, len }) => {
-  const kn = easeOut(seg(t, 14, 40));
+  const kn = easeOut(seg(t, 18, 34));
+  const x = kf(t, [[0, 1520], [18, 1220]]);
+  const pose = kn > 0.5 ? kneel(1200, 1030, 1.45, { headTilt: -6 }) : walkPose(x, t / 2.6, 1020, 1.45, { look: -0.7, yaw: -1 }, -1);
   return (
     <FreezerWide t={t} id="p6s32" z={1.25 + 0.04 * clamp(t / len)} y={700} x={1000}>
       <Shadow x={780} y={1030} rx={300} ry={24} o={0.45} />
       <Pip pose={{ ...lying(780, 968, 1.3), ...faceAt(t, [[0, 'tired']]) }} k={K + 0.04} shadow={0} />
-      <Dunkley pose={{ ...P(kf(t, [[0, 1500], [14, 1240]]), groundY(1.45, 990) + 150 * kn, 1.45, { yaw: -0.4, look: -0.7, ...ARMS, squash: 0.28 * kn }), ...faceAt(t, [[0, 'neutral'], [20, 'worried']]) }} shadow={0.7} />
+      <Shadow x={1180} y={1032} rx={150} ry={16} o={0.4} />
+      <Dunkley pose={{ ...pose, ...faceAt(t, [[0, 'neutral'], [24, 'worried']]) }} shadow={0} />
     </FreezerWide>
   );
 };
@@ -507,8 +561,8 @@ const S32: React.FC<ShotProps> = ({ t, len }) => {
 const S33: React.FC<ShotProps> = ({ t, len }) => (
   <g>
     <FreezerSoft t={t} id="p6s33" x={1000} z={1.7} dim={0.28} />
-    <Cam z={1 + 0.05 * clamp(t / len)} y={580}>
-      <Dunkley pose={{ ...P(1060, groundY(1.9, 1020), 1.9, { yaw: -0.3, look: -0.7, armR: { a: 80, b: 90 }, handR: 'open', armL: { a: 14, b: -6 }, headTilt: kf(t, [[0, 4], [20, -3]]) }), ...faceAt(t, [[0, 'worried']]) }} shadow={0.6} />
+    <Cam z={1 + 0.05 * clamp(t / len)}>
+      <Dunkley pose={{ ...close(1020, 430, 2.7, { yaw: -0.3, look: -0.7, armR: { a: 80, b: 90 }, handR: 'open', armL: { a: 14, b: -6 }, headTilt: kf(t, [[0, 8], [20, -2]]) }), ...faceAt(t, [[0, 'worried']]) }} shadow={0} />
     </Cam>
   </g>
 );
@@ -537,11 +591,13 @@ const S35: React.FC<ShotProps> = ({ t, len }) => (
 const S36: React.FC<ShotProps> = ({ t, len }) => (
   <g>
     <FreezerSoft t={t} id="p6s36" x={1000} z={1.7} dim={0.28} />
-    <Cam z={1 + 0.05 * clamp(t / len)} y={580}>
-      <Dunkley pose={{ ...P(1000, groundY(1.9, 1020), 1.9, { yaw: -0.2, look: -0.5, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 }, headTilt: Math.sin(t * 0.7) * 6 }), ...faceAt(t, [[0, 'neutral'], [12, 'smug']]) }} shadow={0.6} />
-      <g transform={`translate(1240 ${900 + seg(t, 8, 20) * 40})`} opacity={1 - seg(t, 16, 24)}>
-        <rect x={-30} y={-52} width={60} height={104} rx={10} fill="#2A2A32" stroke={INK} strokeWidth={5} />
-        <rect x={-22} y={-42} width={44} height={74} rx={4} fill="#4A6A9A" />
+    <Cam z={1 + 0.05 * clamp(t / len)}>
+      <Dunkley pose={{ ...close(880, 430, 2.7, { yaw: -0.15, look: -0.5, armL: { a: 14, b: -6 }, armR: { a: 40, b: 60 }, headTilt: Math.sin(t * 0.7) * 7 }), ...faceAt(t, [[0, 'neutral'], [12, 'smug']]) }} shadow={0} />
+      <g transform={`translate(1330 ${700 + easeOut(seg(t, 10, 30)) * 220}) rotate(${12 + seg(t, 10, 30) * 30})`} opacity={1 - seg(t, 34, 44)}>
+        <rect x={-62} y={-104} width={124} height={208} rx={20} fill="#2A2A32" stroke={INK} strokeWidth={8} />
+        <rect x={-46} y={-84} width={92} height={150} rx={8} fill="#4A6A9A" />
+        <text y={4} textAnchor="middle" fontFamily={FONT.ui} fontSize={26} fontWeight={800} fill={CREAM}>EMMA</text>
+        <path d="M -26 34 L 26 86 M 26 34 L -26 86" stroke={RED} strokeWidth={12} strokeLinecap="round" opacity={seg(t, 12, 16)} />
       </g>
     </Cam>
   </g>
@@ -549,15 +605,15 @@ const S36: React.FC<ShotProps> = ({ t, len }) => (
 
 // "He brings you a blanket." : the blanket over the belly
 const S37: React.FC<ShotProps> = ({ t, len }) => {
-  const f = easeOut(seg(t, 4, 24));
+  const f = easeOut(seg(t, 3, 20));
   return (
-    <InsertStage t={t} id="p6s37" top="#7A6A7A" edge="#4A3E4A">
-      <Cam z={1 + 0.05 * clamp(t / len)} y={600}>
-        <ellipse cx={960} cy={830} rx={620} ry={30} fill="#000" opacity={0.3} />
-        <ellipse cx={960} cy={640} rx={520} ry={190} fill={HERO.jacket} stroke={INK} strokeWidth={10} />
-        <g transform={`translate(0 ${-480 * (1 - f)})`}><Blanket x={960} y={650} s={1.5} /></g>
-      </Cam>
-    </InsertStage>
+    <FreezerWide t={t} id="p6s37" z={1.6 + 0.06 * clamp(t / len)} y={800} x={960}>
+      <Shadow x={780} y={1030} rx={300} ry={24} o={0.45} />
+      <Pip pose={{ ...lying(780, 968, 1.3), ...faceAt(t, [[0, 'tired'], [24, 'happy']]) }} k={K + 0.04} shadow={0} />
+      <g transform={`translate(0 ${-230 * (1 - f)})`}><Blanket x={915} y={955} s={0.68} rot={-3} /></g>
+      <Shadow x={1250} y={1032} rx={150} ry={16} o={0.4} />
+      <Dunkley pose={{ ...kneel(1270, 1030, 1.45, { armL: { a: 40 + 30 * f, b: 20 }, armR: { a: 40 + 30 * f, b: 20 }, headTilt: -6 }), ...faceAt(t, [[0, 'neutral'], [20, 'happy']]) }} shadow={0} />
+    </FreezerWide>
   );
 };
 
@@ -591,8 +647,8 @@ const S39: React.FC<ShotProps> = ({ t }) => {
 const CHIPC = ['#E9C46A', '#D9534F', '#5B86B8', '#6AA454', '#F29A4A'];
 const S40: React.FC<ShotProps> = ({ t, len }) => (
   <StoreWide t={t} id="p6s40" z={1.1 + 0.05 * clamp(t / len)} y={640}>
-    {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => <ChipsBag key={i} x={300 + i * 150} y={1050 - (i % 3) * 22} s={0.9} c={CHIPC[i % 5]} rot={(i % 4) * 3 - 5} />)}
-    <Pip pose={{ ...walkPose(kf(t, [[0, 600], [30, 900]]), t / 3.4, 880, 1.2, { look: 0.7 }, 1), ...faceAt(t, [[0, 'neutral'], [20, 'worried']]) }} k={K + 0.04} />
+    {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => <ChipsBag key={i} x={300 + i * 150} y={935 - (i % 3) * 16} s={0.8} c={CHIPC[i % 5]} rot={(i % 4) * 3 - 5} />)}
+    <Pip pose={{ ...walkPose(kf(t, [[0, 600], [30, 900]]), t / 3.4, 1050, 1.45, { look: 0.7 }, 1), ...faceAt(t, [[0, 'neutral'], [20, 'worried']]) }} k={K + 0.04} />
   </StoreWide>
 );
 

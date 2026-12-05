@@ -455,5 +455,250 @@
   "suit",
   "mom",
   "sis"
- ]
+ ],
+ "sound": {
+  "clips": {
+   "blip": [
+    "a small handheld game console bleeping one short electronic note, cartoon, soft, short",
+    0.6
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "cat_chirp": [
+    "a cat making a short curious chirp meow",
+    0.6
+   ],
+   "clink": [
+    "a ceramic coffee mug knocked by a hand on a wooden desk, short clink and scrape",
+    0.7
+   ],
+   "cookie_crunch": [
+    "one crunchy bite into a chocolate chip cookie, close up",
+    0.6
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "gasp": [
+    "two young people gasping in surprise at the same moment, cartoon, short",
+    0.8
+   ],
+   "glitch": [
+    "a short digital glitch, an electric buzz and crackle flickering like an unstable hologram",
+    1.5
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "paper_land": [
+    "a thick stack of paper sheets dropped flat on a wooden desk, a soft slap and rustle",
+    0.7
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "power_down": [
+    "a whole city losing power, a deep electrical power-down whine dropping in pitch into silence",
+    2.5
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ]
+  },
+  "events": [
+   [
+    "S1+30",
+    "sparkle",
+    0.03
+   ],
+   [
+    "S3+22",
+    "ding",
+    0.04
+   ],
+   [
+    "S4+14",
+    "step",
+    0.05
+   ],
+   [
+    "S4+26",
+    "step",
+    0.04
+   ],
+   [
+    "S5+12",
+    "select_draw",
+    0.04
+   ],
+   [
+    "S8+24",
+    "pop",
+    0.03
+   ],
+   [
+    "S9+30",
+    "cat_chirp",
+    0.03
+   ],
+   [
+    "S10+36",
+    "pop",
+    0.03
+   ],
+   [
+    "S11+30",
+    "counter_tick",
+    0.035
+   ],
+   [
+    "S14+14",
+    "pop",
+    0.04
+   ],
+   [
+    "S15+16",
+    "pop",
+    0.04
+   ],
+   [
+    "S16+14",
+    "pop",
+    0.04
+   ],
+   [
+    "S17+18",
+    "pop",
+    0.04
+   ],
+   [
+    "S18+44",
+    "sparkle",
+    0.03
+   ],
+   [
+    "S21+30",
+    "blip",
+    0.04
+   ],
+   [
+    "S22+30",
+    "gulp",
+    0.05
+   ],
+   [
+    "S24+30",
+    "cookie_crunch",
+    0.04
+   ],
+   [
+    "S25+20",
+    "gulp",
+    0.04
+   ],
+   [
+    "S26+32",
+    "glitch",
+    0.025
+   ],
+   [
+    "S27+40",
+    "power_down",
+    0.0125
+   ],
+   [
+    "S28+18",
+    "land",
+    0.06
+   ],
+   [
+    "S30+23",
+    "heartbeat",
+    0.04
+   ],
+   [
+    "S32+26",
+    "step",
+    0.05
+   ],
+   [
+    "S35+40",
+    "gulp",
+    0.035
+   ],
+   [
+    "S36+36",
+    "buzzer",
+    0.025
+   ],
+   [
+    "S37+20",
+    "paper_land",
+    0.04
+   ],
+   [
+    "S38+40",
+    "ding",
+    0.03
+   ],
+   [
+    "S40+28",
+    "cookie_crunch",
+    0.03
+   ],
+   [
+    "S41+20",
+    "clink",
+    0.04
+   ],
+   [
+    "S42+40",
+    "counter_tick",
+    0.025
+   ],
+   [
+    "S43+26",
+    "gasp",
+    0.035
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -11,
+   "music_lu": -14
+  },
+  "music": {
+   "clip": "music",
+   "from": "S12"
+  }
+ }
 }
