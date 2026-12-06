@@ -130,7 +130,7 @@ export const S09: React.FC<ShotProps> = ({ t, len }) => {
       <line x1={160} y1={top} x2={1760} y2={top} stroke={DP.cyan} strokeWidth={5} opacity={fill < 0.98 ? 0.8 : 0} />
       <rect x={0} y={880} width={1920} height={200} fill="#0B121B" />
       {[640, 780, 900, 1030, 1150, 1290].map((px, i) => (
-        <Person key={i} x={px} y={1020} s={0.26} />
+        <Person key={i} x={px} y={1030} s={0.26} fill="#22344A" />
       ))}
       <DpLabelChip x={960} y={440} text="MILLIONS OF GALLONS" t={t - ev(33.41, s0)} size={68} accent />
       <Vig />
@@ -145,7 +145,7 @@ export const S10: React.FC<ShotProps> = ({ t, len }) => {
     <g>
       <DpFootageSlot slug={SLUG} id="S10" want="Georgia Aquarium style giant tank wall with whale shark and fish (real place, real footage is fine), dark teal grade" search="Georgia Aquarium Atlanta" t={t} len={len} />
       <DpLabelChip x={960} y={120} text="GEORGIA AQUARIUM" t={t - ev(36.19, s0)} size={54} />
-      <DpLabelChip x={960} y={900} text="ABOUT 6 MILLION GALLONS" t={t - ev(37.38, s0)} size={64} accent />
+      <DpLabelChip x={960} y={850} text="ABOUT 6 MILLION GALLONS" t={t - ev(37.38, s0)} size={64} accent />
     </g>
   );
 };
@@ -166,8 +166,8 @@ export const S12: React.FC<ShotProps> = ({ t, len }) => {
       <g transform={`translate(960 680) scale(${sc}) translate(-960 -680)`}>
         <DpOcean t={t} tone="deep" bubbles={14} />
         {/* far shores so the water reads as a lake */}
-        <path d="M -200 130 C 200 60 500 150 900 90 C 1300 40 1700 140 2100 70 L 2100 -200 L -200 -200 Z" fill="#02060B" stroke={DP.ink} strokeWidth={6} />
-        <path d="M -200 960 C 300 1010 700 940 1100 990 C 1500 1030 1800 960 2100 1000 L 2100 1300 L -200 1300 Z" fill="#02060B" stroke={DP.ink} strokeWidth={6} />
+        <path d="M -200 130 C 200 60 500 150 900 90 C 1300 40 1700 140 2100 70 L 2100 -200 L -200 -200 Z" fill="#0B1824" stroke={DP.ink} strokeWidth={6} />
+        <path d="M -200 960 C 300 1010 700 940 1100 990 C 1500 1030 1800 960 2100 1000 L 2100 1300 L -200 1300 Z" fill="#0B1824" stroke={DP.ink} strokeWidth={6} />
         <g opacity={1 - tub}>
           <DpTankWindow x={870} y={620} w={180} h={100} t={t} tone="mid" frame={6} id="p5s12" />
         </g>
@@ -215,13 +215,12 @@ export const S14: React.FC<ShotProps> = ({ t, len }) => {
 export const S15: React.FC<ShotProps> = ({ t, len }) => {
   const s0 = 50.13;
   const c1 = ev(51.02, s0);
-  const c2 = ev(51.98, s0);
   const c3 = ev(53.2, s0);
   return (
     <Cam t={t} len={len} from={1} to={1.05}>
       <DpOcean t={t} tone="mid" floor />
       <DpShark kind="meg" uid="m" x={960} y={460} scale={1.1} t={t} />
-      {t < c2 ? <DpGhostCompare kind="bus" x={816} y={930} scale={1.5} tag="CITY BUS" t={t - c1} tagDy={80} /> : <DpGhostCompare kind="semi" x={1050} y={930} scale={1.9} tag="ABOUT A SEMI TRAILER" t={t - c3} tagDy={80} />}
+      {t < c3 - 4 ? <DpGhostCompare kind="bus" x={816} y={930} scale={1.5} tag="CITY BUS" t={t - c1} tagDy={80} /> : <DpGhostCompare kind="semi" x={1050} y={930} scale={1.9} tag="ABOUT A SEMI TRAILER" t={t - (c3 - 4)} tagDy={80} />}
       <Vig />
     </Cam>
   );
@@ -234,7 +233,7 @@ export const S16: React.FC<ShotProps> = ({ t, len }) => (
 
 /** 59.37 "And a shark that long needs room to turn around." ANIM: top down, a long narrow tank, the shark tries to turn and hits the walls (they flash orange). PUSH_IN. */
 export const S17: React.FC<ShotProps> = ({ t, len }) => {
-  const turn = Math.sin(t / 11) * (8 + clamp(t / 60) * 30);
+  const turn = Math.sin(t / 11) * (6 + clamp(t / 60) * 14);
   const hits = [28, 52, 74, 96, 116];
   const flash = (at: number) => Math.max(0, 1 - Math.abs(t - at) / 9) * (t >= at - 2 ? 1 : 0);
   const f = Math.max(...hits.map(flash));
@@ -244,12 +243,12 @@ export const S17: React.FC<ShotProps> = ({ t, len }) => {
     <Cam t={t} len={len} from={1} to={1.08}>
       <Dark c="#04080E" />
       {/* long narrow tank seen from above */}
-      <rect x={200} y={400} width={1520} height={290} rx={10} fill="#0B2A44" stroke={DP.ink} strokeWidth={12} />
-      <rect x={200} y={400} width={1520} height={290} rx={10} fill="url(#dpOcean-deep)" opacity={0.7} />
-      <DpShark kind="meg" uid="m" x={920 + 8 * Math.sin(t / 15)} y={545} scale={0.78} rot={turn} t={t} />
-      <rect x={188} y={394} width={1544} height={14} fill={DP.orange} opacity={wall(0)} />
-      <rect x={188} y={682} width={1544} height={14} fill={DP.orange} opacity={wall(1)} />
-      <rect x={1712} y={394} width={14} height={302} fill={DP.orange} opacity={wall(2)} />
+      <rect x={200} y={370} width={1520} height={340} rx={10} fill="#0B2A44" stroke={DP.ink} strokeWidth={12} />
+      <rect x={200} y={370} width={1520} height={340} rx={10} fill="url(#dpOcean-deep)" opacity={0.7} />
+      <DpShark kind="meg" uid="m" x={940 + 8 * Math.sin(t / 15)} y={540} scale={0.6} rot={turn} t={t} />
+      <rect x={188} y={364} width={1544} height={14} fill={DP.orange} opacity={wall(0)} />
+      <rect x={188} y={702} width={1544} height={14} fill={DP.orange} opacity={wall(1)} />
+      <rect x={1712} y={364} width={14} height={352} fill={DP.orange} opacity={wall(2)} />
       <Vig />
     </Cam>
   );

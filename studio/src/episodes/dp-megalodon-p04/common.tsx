@@ -34,10 +34,12 @@ export const Dust: React.FC<{ t: number; n?: number; seed?: number; opacity?: nu
 export const Caption: React.FC<{ x: number; y: number; text: string; t: number; size?: number }> = ({ x, y, text, t, size = 54 }) => {
   if (t < 0) return null;
   const k = easeOut(clamp(t / 10));
+  const common = { x, y: y + (1 - k) * 14, textAnchor: 'middle' as const, fontFamily: DPFONT, fontWeight: 800, fontSize: size, letterSpacing: 4 };
   return (
-    <text x={x} y={y + (1 - k) * 14} textAnchor="middle" fontFamily={DPFONT} fontWeight={800} fontSize={size} letterSpacing={4} fill={DP.yellow} stroke={DP.ink} strokeWidth={9} paintOrder="stroke" opacity={k}>
-      {text}
-    </text>
+    <g opacity={k}>
+      <text {...common} fill={DP.ink} stroke={DP.ink} strokeWidth={9} strokeLinejoin="round">{text}</text>
+      <text {...common} fill={DP.yellow}>{text}</text>
+    </g>
   );
 };
 
@@ -121,11 +123,11 @@ export const QuizCard: React.FC<{ t: number; at: [number, number, number]; title
         const y = 470 + i * 190;
         return (
           <g key={i} opacity={op} transform={`translate(${(1 - a) * -60} 0)`}>
-            <rect x={460} y={y - 70} width={1000} height={140} rx={34} fill={DP.chip} fillOpacity={0.9} stroke={col} strokeWidth={rv > 0 && right ? 8 : 4} strokeOpacity={0.9} />
-            <text x={520} y={y + 30} fontFamily={DPFONT} fontWeight={900} fontSize={84} fill={col} letterSpacing={3}>
+            <rect x={400} y={y - 70} width={1120} height={140} rx={34} fill={DP.chip} fillOpacity={0.9} stroke={col} strokeWidth={rv > 0 && right ? 8 : 4} strokeOpacity={0.9} />
+            <text x={460} y={y + 30} fontFamily={DPFONT} fontWeight={900} fontSize={84} fill={col} letterSpacing={3}>
               {String.fromCharCode(65 + i)}
             </text>
-            <text x={680} y={y + 28} fontFamily={DPFONT} fontWeight={900} fontSize={76} fill={col} letterSpacing={3}>
+            <text x={610} y={y + 26} fontFamily={DPFONT} fontWeight={900} fontSize={72} fill={col} letterSpacing={3}>
               {label}
             </text>
           </g>

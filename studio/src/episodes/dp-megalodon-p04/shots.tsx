@@ -149,7 +149,7 @@ export const S11: React.FC<ShotProps> = ({ t, len }) => {
         <circle r={120} stroke="#fff" strokeOpacity={0.2} strokeWidth={26} />
         <circle r={120} stroke={DP.cyan} strokeWidth={26} strokeLinecap="round" strokeDasharray={`${c * p} ${c}`} transform="rotate(-90)" />
       </g>
-      <DpLabelChip x={1590} y={250} text="ROUGHLY HALF A YEAR" t={t - ev(38.52, s0)} size={40} accent />
+      <DpLabelChip x={1300} y={95} text="ROUGHLY HALF A YEAR" t={t - ev(38.52, s0)} size={44} accent />
       <Vig />
     </Cam>
   );
@@ -248,15 +248,15 @@ export const S18: React.FC<ShotProps> = ({ t, len }) => {
   const hit = t >= tap ? Math.max(0, 1 - (t - tap) / 16) : 0;
   const ripple = (i: number) => {
     const k = (((t * 2.4 + i * 90) % 540) / 540);
-    return <circle key={i} cx={720 + k * 760} cy={600} r={10 + 70 * k} fill="none" stroke={DP.cyan} strokeWidth={4} opacity={0.8 * (1 - k)} />;
+    return <circle key={i} cx={860 + k * 540} cy={620} r={10 + 70 * k} fill="none" stroke={DP.cyan} strokeWidth={4} opacity={0.8 * (1 - k)} />;
   };
   return (
     <Cam t={t} len={len} from={1.05} to={1.0} dx={-70} cx={960} cy={560}>
       <DpOcean t={t} tone="deep" floor />
-      <DpShark kind="white" uid="w" x={260} y={600} scale={0.7} t={t} />
+      <DpShark kind="white" uid="w" x={470} y={620} scale={0.7} t={t} />
       {[0, 1, 2, 3, 4, 5].map(ripple)}
       <DpDirector x={1480} y={900} scale={1.1} t={t} pose="stand" flip />
-      <GhostHand x={1480 + 150 + (1 - reach) * 190} y={900 - 209} s={0.42} rot={-90} opacity={reach} />
+      <GhostHand x={1480 + 210 + (1 - reach) * 220} y={900 - 209} s={0.6} rot={-90} opacity={reach} />
       {hit > 0 ? <circle cx={1480} cy={900 - 209} r={20 + (1 - hit) * 60} fill="none" stroke={DP.yellow} strokeWidth={6} opacity={hit} /> : null}
       <Vig />
     </Cam>
