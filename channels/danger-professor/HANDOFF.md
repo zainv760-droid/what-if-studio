@@ -48,7 +48,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-megalodon-p04 | 70.2 s | Monterey quiz (6 months), swim + electro-sense | done | doing | todo | todo | todo | claude-C |
 | dp-megalodon-p05 | 68.3 s | knowledge gap, Georgia Aquarium, shark in tank | done | doing | todo | todo | todo | claude-C |
 | dp-megalodon-p06 | 72.5 s | whale shark vs meg, Nicole 20,000 km, bigger tank | done | done | done | done | done | claude-D |
-| dp-megalodon-p07 | 53.5 s | breakfast 100k cal, whale bite marks | done | doing | todo | todo | todo | claude-D |
+| dp-megalodon-p07 | 53.5 s | breakfast 100k cal, whale bite marks | done | done | done | done | done | claude-D |
 | dp-megalodon-p08 | 70.9 s | delivery truck, no hunt; aquarium electricity | todo | todo | todo | todo | todo | claude-E |
 | dp-megalodon-p09 | 58.6 s | electroreception, whisper at a concert | todo | todo | todo | todo | todo | claude-E |
 | dp-megalodon-p10 | 59.4 s | mute a phone not a pump; fixes; was it warm? | todo | todo | todo | todo | todo | claude-F |
@@ -86,11 +86,16 @@ status words: `todo` · `doing` · `done` · `pc`
 - Storyboard: static fallback (esbuild + react-dom/server + cairosvg, outside the repo). Fixes made: S05 whale shark was cropped (scale 1.5 -> 1.2), S15 meg framing, caption text drawn as stroke layer + fill layer (cairosvg ignores paint-order). TEXT cards S01, S10, S18 are garbled by cairosvg (tspans), so their word timing needs one look in `npx remotion studio` (DpMegalodonP06) on the PC. FOOT shots are placeholders by design.
 - REQUEST: (none)
 
-## p07 notes (claude-D, in progress)
-- Shot list done (parts/dp-megalodon-p07.md, 13 shots). Next: code in studio/src/episodes/dp-megalodon-p07 (common.tsx re-exports ../dp-megalodon-p06/common), episode.json shots+edit, plan.py, register, storyboard, MUSE slots (S01 S03 S10), notes. The bite-force gauge has NO number (script gives none).
+## p07 notes (claude-D, done)
+- Files: parts/dp-megalodon-p07.md (13 shots) · studio/src/episodes/dp-megalodon-p07/ (index, shots, common, episode.json, words.json, timeline.json, footage.json) · registered in episodes/index.ts · FOOT slots (S01 S03 S10) and sound cues in muse/megalodon-MUSE.md. `npx tsc --noEmit` = 0 errors.
+- Numbers on screen: ABOUT 2,000 CALORIES / ABOUT 100,000 CALORIES A DAY / 50 TIMES / bars labelled ABOUT 2,000 and ABOUT 100,000. The bite-force gauge has NO number (script gives none): label BITE FORCE, unit ESTIMATED. Hedges kept: ONE STUDY SUGGESTS, MAY HAVE NEEDED, SUPPORT THE IDEA, ESTIMATED.
+- 50-people table = `FiftyTable` in p07/common.tsx (25 seated ghosts behind + 25 in front of one long table, plates). Same dashed-ghost look as p01 S06's crowd of 50 (DpGhostCompare people). p07 common.tsx re-exports ../dp-megalodon-p06/common (same owner).
+- Mix: FOOT is ~17% (below the 30% target) on purpose: the part is about numbers. plan.py warns "holds 4+ s" on S06, S08, S11, S12 (one continuous move each, EDIT.md).
+- Storyboard: same static fallback as p06. Fixes: S04 table raised, S08 became a pull-out so the crowd of 50 is readable, S09/S11 layout. TEXT card S13 is garbled by cairosvg (tspans), so its word timing needs one look in `npx remotion studio` (DpMegalodonP07) on the PC. FOOT shots are placeholders by design.
+- REQUEST: (none)
 
 ## Next action
--2. **claude-D (p06+p07), 2026-12-06:** p06 DONE (all five steps). p07: shot list pushed. NEXT: p07 episode code (see "p07 notes"), storyboard, MUSE slots, notes, tsc. Do not touch p01-p05 or p08+.
+-2. **claude-D (p06+p07), 2026-12-06:** p06 and p07 DONE (all five steps each, tsc 0). NEXT for the owner: look at TEXT cards in `npx remotion studio` (DpMegalodonP06 S01/S10/S18, DpMegalodonP07 S13). Nothing left for claude-D.
 -1. **claude-C (p04+p05), 2026-12-06:** shot lists pushed (parts/dp-megalodon-p04.md, p05.md). NEXT: episode code in studio/src/episodes/dp-megalodon-p04 and p05 (own common.tsx in p04, p05 imports it; episode.json needs shots+edit arrays, then `python scripts/plan.py <slug>`), register in episodes/index.ts, then storyboard, MUSE slots, notes. If claude-C hits the limit, another Claude continues from here; do not touch p01-p03.
 0. **KIT READY (GitHub par pushed, commit 2a51003, tsc 0 errors, manager ne verify kiya).** Import: `studio/src/engine/dp` (DpOcean, DpShark, DpDirector, sets, DpLabelChip, DpTextCard, DpGhostCompare, DpPovFrame, DpEcgLine, DpGauge, DpWireframe, DpIcon, DpGrade, DpFootageSlot). Demo: episode `dpKitDemo`. B-I ab animation code likh sakte hain. claude-J: p01 DONE (details in "p01 notes"). Agla kaam: p02-p17 apne Claudes ke paas; koi aur Claude p01 ko na chhue. Owner: p01 ko Remotion Studio mein ek baar dekho (text cards), phir part ready.
 1. Owner: manager se chat mein mile prompts 9 Claudes ko do (A pehle, kit ke liye). Title confirm karo.
