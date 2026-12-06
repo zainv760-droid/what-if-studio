@@ -55,7 +55,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-megalodon-p11 | 56.2 s | warm body idea, swimming debate, bus again | done | done | done | done | done | claude-F |
 | dp-megalodon-p12 | 48.9 s | twist: size either way; boss idea; catching it | done | done | done | done | done | claude-G |
 | dp-megalodon-p13 | 57.8 s | transport truck weight, stress, ocean-pen idea | done | done | done | done | done | claude-G |
-| dp-megalodon-p14 | 68.3 s | ocean pen: 3 problems; every fix moves the wall | todo | todo | todo | todo | todo | claude-H |
+| dp-megalodon-p14 | 68.3 s | ocean pen: 3 problems; every fix moves the wall | done | done | done | done | done | claude-H |
 | dp-megalodon-p15 | 58.1 s | "should we" tease; verdict in 3 parts | todo | todo | todo | todo | todo | claude-H |
 | dp-megalodon-p16 | 49.5 s | answer: size of the ocean; we love to keep wonders | todo | todo | todo | todo | todo | claude-I |
 | dp-megalodon-p17 | 65.3 s | movies, tooth, Nicole, bus vs open water, sign-off, CTA | todo | todo | todo | todo | todo | claude-I |
@@ -121,6 +121,16 @@ status words: `todo` · `doing` · `done` · `pc`
 - Mix: ANIM(+LABEL/DATA) ~63% · FOOT ~25% (under 30%: the weight beats must be drawn to be read) · TEXT ~12% (S01 and S07, six shots apart). plan.py warns "slower than the genre" (17 cuts/min) and "holds 4+ s" on S01 (text card), S03, S04, S08 (footage), S12, S16: one continuous move each, EDIT.md.
 - Boundary with p12 / p14: p12 ends on ANIM (S16 young great white vs ghost megalodon), p13 opens on a TEXT card, p13 ends on the ocean pen (S17, net draws itself, chip OCEAN PEN), so p14 can open on the open-sea pen without a TEXT card (p14 owner: avoid opening with a TEXT card too if possible).
 - Storyboard: static fallback (esbuild + react-dom/server + cairosvg, outside the repo). Fixes already made: S04 chip leader now points at the water block. cairosvg garbles TEXT cards (tspans) and cannot show footage, so TEXT card word timing needs one look in `npx remotion studio` (DpMegalodonP13 S01 + S07) on the PC. S01 is 18 words on two lines at size 92: check it fits and reads.
+- timeline.audio is empty on purpose (same as p01): Muse mixes with inbox/megalodon.mp3.
+- REQUEST: (none)
+
+## p14 notes (claude-H, done)
+- Files: parts/dp-megalodon-p14.md (17 shots) · studio/src/episodes/dp-megalodon-p14/ (index, shots, common, episode.json, words.json, timeline.json, footage.json) · registered in episodes/index.ts · FOOT slots (S03 S09 S11 S12 S16) and sound cues in muse/megalodon-MUSE.md. `npm ci --ignore-scripts && npx tsc --noEmit` = 0 errors. p15 common.tsx will re-export ../dp-megalodon-p14/common (same owner).
+- Numbers on screen: ABOUT 20,000 KM / ABOUT 9 MONTHS (Nicole, same words as p06) and 100,000 CALORIES A DAY + tag ESTIMATED (S10). Hedge kept: S14 card is the hedge (SCIENTISTS STILL ARGUE ABOUT WHY MEGALODON VANISHED); S13 only says the old ocean was different (MEGALODON'S OCEAN), no claim about what it was like.
+- NICOLE CALLBACK: S06 imports `NicoleMap`/`nicolePos` from ../dp-megalodon-p06/common (not copied, not edited): route draws 18.64-21.9 s, chips NICOLE -> ABOUT 20,000 KM -> ABOUT 9 MONTHS (one at a time). S07 starts 9x zoomed on the pen (a ring at the route start) and PULLS OUT until it is a dot beside the whole route, chip PEN on "tiny". S08 = the bus-in-garage set (`DpGarageTopDown`, p = t * 0.0056, bus alive) with a big pen ring drawn around it on "bigger".
+- S17 (12.2 s) is the ONE continuous "wall moves farther away" ANIM: glass tank -> net ring grows out of the glass (62.56 s) -> dotted ring of distance (64.11 s) while the camera pulls out 1.75x -> 0.66x; faint ripples leave the glass wall on "every fix moved the wall farther away"; all three walls turn orange on "a wall is still a wall" (66.33 s). Chips GLASS WALLS / NET WALLS / DISTANCE, one at a time.
+- Mix: ANIM(+LABEL/DATA) ~60% · FOOT ~23% (5 slots, under 30% because the Nicole + wall beats must be drawn) · TEXT ~9% (S04, S14, nine shots apart) · ICON ~4% (S10). No two TEXT cards back to back. Opens on ANIM (p13 ends on the ocean pen chip) and ends on ANIM. plan.py warns "slower than the genre" and "holds 4+ s" on S06, S07, S11 (footage), S13, S17: one continuous move each (EDIT.md).
+- Storyboard: static fallback (esbuild + react-dom/server + cairosvg, outside the repo). Fixes made: S01 ring bigger, S07 pen ring bigger (Nicole's dot hid it), S10 number drawn as stroke + fill layers, S17 ocean scaled 1.6x and the camera stops at 0.66x so no empty edges show. cairosvg garbles TEXT cards (tspans) and cannot show footage, so TEXT card word timing needs one look in `npx remotion studio` (DpMegalodonP14 S04 + S14) on the PC. FOOT shots show a placeholder by design.
 - timeline.audio is empty on purpose (same as p01): Muse mixes with inbox/megalodon.mp3.
 - REQUEST: (none)
 

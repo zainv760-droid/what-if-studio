@@ -13,5 +13,196 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "ocean pen drawn on the open sea from above",
+   "key": 40
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "side view: floats, collar, net, chips NET / WALL",
+   "key": 40
+  },
+  {
+   "id": "S03",
+   "size": "footage",
+   "set": "",
+   "note": "real ocean waves, tide",
+   "key": 40
+  },
+  {
+   "id": "S04",
+   "size": "card",
+   "set": "",
+   "note": "black card SO WHAT COULD GO WRONG? QUITE A LOT.",
+   "key": 40
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "top view, megalodon circles inside the pen ring, wall flashes",
+   "key": 40
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "Nicole route map, chips NICOLE / ABOUT 20,000 KM / ABOUT 9 MONTHS",
+   "key": 40
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "pull out from the pen to the whole Nicole route, chip PEN",
+   "key": 40
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "set": "",
+   "note": "bus in garage top view, bigger pen ring around it",
+   "key": 40
+  },
+  {
+   "id": "S09",
+   "size": "footage",
+   "set": "",
+   "note": "fish crates / trays",
+   "key": 40
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "flame icon, counter to 100,000, CALORIES A DAY",
+   "key": 40
+  },
+  {
+   "id": "S11",
+   "size": "footage",
+   "set": "",
+   "note": "supply boat in rough sea",
+   "key": 40
+  },
+  {
+   "id": "S12",
+   "size": "footage",
+   "set": "",
+   "note": "storm at sea",
+   "key": 40
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "this ocean vs megalodon's ocean wipe",
+   "key": 40
+  },
+  {
+   "id": "S14",
+   "size": "card",
+   "set": "",
+   "note": "black card SCIENTISTS STILL ARGUE ABOUT WHY MEGALODON VANISHED.",
+   "key": 40
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "warm sea fades to deep sea, time line, chip MILLIONS OF YEARS",
+   "key": 40
+  },
+  {
+   "id": "S16",
+   "size": "footage",
+   "set": "",
+   "note": "modern marine animals",
+   "key": 40
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "",
+   "note": "glass -> net -> distance, one continuous pull-out",
+   "key": 40
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "Honestly"
+  },
+  {
+   "shot": "S02",
+   "at": "Strong"
+  },
+  {
+   "shot": "S03",
+   "at": "Lots"
+  },
+  {
+   "shot": "S04",
+   "at": "So"
+  },
+  {
+   "shot": "S05",
+   "at": "First"
+  },
+  {
+   "shot": "S06",
+   "at": "Remember"
+  },
+  {
+   "shot": "S07",
+   "at": "Any"
+  },
+  {
+   "shot": "S08",
+   "at": "It"
+  },
+  {
+   "shot": "S09",
+   "at": "Second"
+  },
+  {
+   "shot": "S10",
+   "at": "One"
+  },
+  {
+   "shot": "S11",
+   "at": "You"
+  },
+  {
+   "shot": "S12",
+   "at": "Storms"
+  },
+  {
+   "shot": "S13",
+   "at": "Third"
+  },
+  {
+   "shot": "S14",
+   "at": "Scientists"
+  },
+  {
+   "shot": "S15",
+   "at": "But"
+  },
+  {
+   "shot": "S16",
+   "at": "and"
+  },
+  {
+   "shot": "S17",
+   "at": "Notice"
+  }
+ ]
 }

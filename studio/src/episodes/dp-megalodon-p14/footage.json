@@ -1,0 +1,52 @@
+[
+ {
+  "id": "S03",
+  "kind": "video",
+  "want": "Open ocean from above, waves rolling, tide and swell, dark grade",
+  "search": "ocean waves aerial drone",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 3.9,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S09",
+  "kind": "video",
+  "want": "Crates and trays of fish on ice, a fish market or loading dock, dark grade",
+  "search": "fish market crates",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 2.8,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S11",
+  "kind": "video",
+  "want": "Supply or fishing boat pushing through rough grey sea, dark grade",
+  "search": "supply boat at sea waves",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 4.2,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S12",
+  "kind": "video",
+  "want": "Storm at sea, big waves under dark clouds, dark grade",
+  "search": "ocean storm waves",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 2.5,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S16",
+  "kind": "video",
+  "want": "Modern marine animals underwater: orca, whale or dolphins, dark teal grade",
+  "search": "orca underwater",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 2.0,
+  "license": "free to use / CC"
+ }
+]

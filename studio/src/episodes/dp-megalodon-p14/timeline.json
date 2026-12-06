@@ -1,0 +1,301 @@
+{
+ "slug": "dp-megalodon-p14",
+ "title": "",
+ "fps": 30,
+ "total": 2041,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 120,
+   "t0": 0,
+   "t1": 120,
+   "line": "Honestly, that is a smart idea. An ocean pen."
+  },
+  {
+   "shot": "S02",
+   "a": 120,
+   "b": 226,
+   "t0": 0,
+   "t1": 106,
+   "line": "Strong nets and walls, set in the open sea."
+  },
+  {
+   "shot": "S03",
+   "a": 226,
+   "b": 343,
+   "t0": 0,
+   "t1": 117,
+   "line": "Lots of water. Real waves. Real tides."
+  },
+  {
+   "shot": "S04",
+   "a": 343,
+   "b": 429,
+   "t0": 0,
+   "t1": 86,
+   "line": "So what could go wrong? Quite a lot."
+  },
+  {
+   "shot": "S05",
+   "a": 429,
+   "b": 511,
+   "t0": 0,
+   "t1": 82,
+   "line": "First, a pen is still a pen."
+  },
+  {
+   "shot": "S06",
+   "a": 511,
+   "b": 659,
+   "t0": 0,
+   "t1": 148,
+   "line": "Remember Nicole. She swam about twenty thousand kilometers in nine months."
+  },
+  {
+   "shot": "S07",
+   "a": 659,
+   "b": 786,
+   "t0": 0,
+   "t1": 127,
+   "line": "Any pen, even a giant one, is tiny next to that."
+  },
+  {
+   "shot": "S08",
+   "a": 786,
+   "b": 900,
+   "t0": 0,
+   "t1": 114,
+   "line": "It is a bigger parking garage, but it is still a garage."
+  },
+  {
+   "shot": "S09",
+   "a": 900,
+   "b": 984,
+   "t0": 0,
+   "t1": 84,
+   "line": "Second, the food bill does not go away."
+  },
+  {
+   "shot": "S10",
+   "a": 984,
+   "b": 1056,
+   "t0": 0,
+   "t1": 72,
+   "line": "One hundred thousand calories a day."
+  },
+  {
+   "shot": "S11",
+   "a": 1056,
+   "b": 1182,
+   "t0": 0,
+   "t1": 126,
+   "line": "You would still have to bring the meals, every day, in any weather."
+  },
+  {
+   "shot": "S12",
+   "a": 1182,
+   "b": 1257,
+   "t0": 0,
+   "t1": 75,
+   "line": "Storms do not care about your schedule."
+  },
+  {
+   "shot": "S13",
+   "a": 1257,
+   "b": 1409,
+   "t0": 0,
+   "t1": 152,
+   "line": "Third, the ocean you build this pen in is not the ocean megalodon knew."
+  },
+  {
+   "shot": "S14",
+   "a": 1409,
+   "b": 1516,
+   "t0": 0,
+   "t1": 107,
+   "line": "Scientists still argue about why megalodon vanished."
+  },
+  {
+   "shot": "S15",
+   "a": 1516,
+   "b": 1614,
+   "t0": 0,
+   "t1": 98,
+   "line": "But the seas have changed in millions of years,"
+  },
+  {
+   "shot": "S16",
+   "a": 1614,
+   "b": 1674,
+   "t0": 0,
+   "t1": 60,
+   "line": "and so have the animals in them."
+  },
+  {
+   "shot": "S17",
+   "a": 1674,
+   "b": 2041,
+   "t0": 0,
+   "t1": 367,
+   "line": "Notice what happened. Every fix only moved the wall farther away. First glass walls. Then net walls. Then walls made of distance. But a wall is still a wall."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 40,
+   "len": 120,
+   "first": 0,
+   "line": "Honestly, that is a smart idea. An ocean pen.",
+   "note": "ocean pen drawn on the open sea from above"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 40,
+   "len": 106,
+   "first": 120,
+   "line": "Strong nets and walls, set in the open sea.",
+   "note": "side view: floats, collar, net, chips NET / WALL"
+  },
+  {
+   "id": "S03",
+   "size": "footage",
+   "key": 40,
+   "len": 117,
+   "first": 226,
+   "line": "Lots of water. Real waves. Real tides.",
+   "note": "real ocean waves, tide"
+  },
+  {
+   "id": "S04",
+   "size": "card",
+   "key": 40,
+   "len": 86,
+   "first": 343,
+   "line": "So what could go wrong? Quite a lot.",
+   "note": "black card SO WHAT COULD GO WRONG? QUITE A LOT."
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 40,
+   "len": 82,
+   "first": 429,
+   "line": "First, a pen is still a pen.",
+   "note": "top view, megalodon circles inside the pen ring, wall flashes"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 40,
+   "len": 148,
+   "first": 511,
+   "line": "Remember Nicole. She swam about twenty thousand kilometers in nine months.",
+   "note": "Nicole route map, chips NICOLE / ABOUT 20,000 KM / ABOUT 9 MONTHS"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 40,
+   "len": 127,
+   "first": 659,
+   "line": "Any pen, even a giant one, is tiny next to that.",
+   "note": "pull out from the pen to the whole Nicole route, chip PEN"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 40,
+   "len": 114,
+   "first": 786,
+   "line": "It is a bigger parking garage, but it is still a garage.",
+   "note": "bus in garage top view, bigger pen ring around it"
+  },
+  {
+   "id": "S09",
+   "size": "footage",
+   "key": 40,
+   "len": 84,
+   "first": 900,
+   "line": "Second, the food bill does not go away.",
+   "note": "fish crates / trays"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 40,
+   "len": 72,
+   "first": 984,
+   "line": "One hundred thousand calories a day.",
+   "note": "flame icon, counter to 100,000, CALORIES A DAY"
+  },
+  {
+   "id": "S11",
+   "size": "footage",
+   "key": 40,
+   "len": 126,
+   "first": 1056,
+   "line": "You would still have to bring the meals, every day, in any weather.",
+   "note": "supply boat in rough sea"
+  },
+  {
+   "id": "S12",
+   "size": "footage",
+   "key": 40,
+   "len": 75,
+   "first": 1182,
+   "line": "Storms do not care about your schedule.",
+   "note": "storm at sea"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 40,
+   "len": 152,
+   "first": 1257,
+   "line": "Third, the ocean you build this pen in is not the ocean megalodon knew.",
+   "note": "this ocean vs megalodon's ocean wipe"
+  },
+  {
+   "id": "S14",
+   "size": "card",
+   "key": 40,
+   "len": 107,
+   "first": 1409,
+   "line": "Scientists still argue about why megalodon vanished.",
+   "note": "black card SCIENTISTS STILL ARGUE ABOUT WHY MEGALODON VANISHED."
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 40,
+   "len": 98,
+   "first": 1516,
+   "line": "But the seas have changed in millions of years,",
+   "note": "warm sea fades to deep sea, time line, chip MILLIONS OF YEARS"
+  },
+  {
+   "id": "S16",
+   "size": "footage",
+   "key": 40,
+   "len": 60,
+   "first": 1614,
+   "line": "and so have the animals in them.",
+   "note": "modern marine animals"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 40,
+   "len": 367,
+   "first": 1674,
+   "line": "Notice what happened. Every fix only moved the wall farther away. First glass walls. Then net walls. Then walls made of distance. But a wall is still a wall.",
+   "note": "glass -> net -> distance, one continuous pull-out"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

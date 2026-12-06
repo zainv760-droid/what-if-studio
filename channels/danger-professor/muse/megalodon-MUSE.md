@@ -68,6 +68,11 @@ STATUS: NOT READY. Muse ko tab do jab channels/danger-professor/HANDOFF.md mein 
 | p13 | S08 | FOOT | Wild animal being caught and loaded into a transport crate (stand-in, not a shark). | wildlife capture transport crate; animal relocation rescue; tranquilized animal loaded truck | wildlife rescue team with net | 24.73-29.17 | dark teal grade, vignette, slow PUSH_IN |
 | p13 | S13 | FOOT | Heavy harbour crane lifting a huge load. | harbour crane lifting heavy load; port crane container; heavy lift crane construction | crane lifting glass panel | 43.67-46.07 | dark teal grade, vignette, slow PUSH_IN |
 | p13 | S15 | FOOT | Crowd clapping and cheering in front of a big aquarium window or a dark stage. | crowd cheering clapping; audience applauding dark; aquarium visitors crowd tank | aquarium visitors silhouette fish window | 47.73-49.27 | dark teal grade, vignette, slow PUSH_IN |
+| p14 | S03 | FOOT | Open ocean from above, waves and swell rolling (real waves, real tides). | ocean waves aerial drone; open sea swell waves; ocean tide rolling waves | dark ocean waves | 7.53-11.43 | dark teal grade, vignette, slow PUSH_IN |
+| p14 | S09 | FOOT | Crates and trays of fish on ice, fish market or loading dock (the food bill). | fish market crates; frozen fish trays warehouse; fish on ice trays | fish on ice | 30.00-32.80 | dark teal grade, vignette, slow PUSH_IN |
+| p14 | S11 | FOOT | Supply or fishing boat pushing through rough grey sea (bringing the meals in any weather). | supply boat at sea waves; fishing boat rough sea; fish farm feeding boat | ship in rough sea | 35.20-39.40 | dark teal grade, vignette, slow PUSH_IN |
+| p14 | S12 | FOOT | Storm at sea, big waves under dark clouds. | ocean storm waves; storm at sea ship; stormy sea waves crashing | dark storm clouds over sea | 39.40-41.90 | dark teal grade, vignette, PUSH_FAST |
+| p14 | S16 | FOOT | Modern marine animals underwater (orca, whale, dolphins) = the animals have changed. | orca underwater; humpback whale swimming; dolphins underwater | whale tail | 53.80-55.80 | dark teal grade, vignette, slow PUSH_IN |
 
 
 ## Sound cue summary (parts ke Claudes jodte hain)
@@ -222,3 +227,23 @@ Slots in studio/src/episodes/dp-megalodon-p13/footage.json (S02, S06, S08, S13, 
 - 0:47.7-0:49.3 S15 (FOOT): crowd cheer, applause
 - 0:49.3-0:53.5 S16 (ANIM): cheer fades, footsteps, bulb click on "idea." (52.85 s)
 - 0:53.5-0:57.5 S17 (ANIM+LABEL): wave ambience, whoosh as the net line draws, low swell to p14
+
+### p14 (13:36-14:44), full cue column is in channels/danger-professor/parts/dp-megalodon-p14.md
+Slots in studio/src/episodes/dp-megalodon-p14/footage.json (S03, S09, S11, S12, S16 -> `public/footage/dp-megalodon-p14/<shot>.mp4`, then `python scripts/footage.py scan`).
+- 0:00.0-0:04.0 S01 (ANIM): low drone, soft whoosh as the pen ring draws (2.73 s)
+- 0:04.0-0:07.5 S02 (ANIM+LABEL): sub tick per chip (4.42 / 5.17 s), water ambience
+- 0:07.5-0:11.4 S03 (FOOT): open-sea wind, big swell
+- 0:11.4-0:14.3 S04 (TEXT): word-in ticks, bed drops to near silence on "wrong?" (12.56 s), low hit on "lot." (13.69 s)
+- 0:14.3-0:17.0 S05 (ANIM): dull net thump on each orange flash, low swell
+- 0:17.0-0:22.0 S06 (ANIM+DATA+LABEL): soft pulse under the dot, sonar tick on each chip (17.10 / 19.71 / 21.10 s)
+- 0:22.0-0:26.2 S07 (ANIM+LABEL): long whoosh on the pull-out, then a thin quiet tone, tick on chip PEN (24.77 s)
+- 0:26.2-0:30.0 S08 (ANIM): soft tyre squeal, wall thud on "garage." (29.27 s)
+- 0:30.0-0:32.8 S09 (FOOT): market clatter, ice
+- 0:32.8-0:35.2 S10 (ICON+DATA): heartbeat-like pulse, counter tick, soft hit when 100,000 lands (34.56 s)
+- 0:35.2-0:39.4 S11 (FOOT): engine, waves slap, wind rising
+- 0:39.4-0:41.9 S12 (FOOT): low thunder, wind roar
+- 0:41.9-0:47.0 S13 (ANIM+LABEL): tonal change and low whoosh at the wipe (45.78 s)
+- 0:47.0-0:50.5 S14 (TEXT): word-in ticks, bed swells softly
+- 0:50.5-0:53.8 S15 (ANIM+LABEL): slow tone shift, distant drone
+- 0:53.8-0:55.8 S16 (FOOT): far whale song, water ambience
+- 0:55.8-1:08.0 S17 (ANIM+LABEL): rising drone across the pull-out, soft hit per wall (61.31 / 62.95 / 65.33 s), music drops to near silence before "But a wall is still a wall." (66.33 s), low boom on "wall." (67.81 s)
