@@ -443,10 +443,6 @@
     "a cartoon speech bubble pop, short and bright",
     0.5
    ],
-   "power_down": [
-    "a whole city losing power, a deep electrical power-down whine dropping in pitch into silence",
-    2.5
-   ],
    "roof_wind": [
     "a gentle evening breeze on a city rooftop, distant traffic",
     7.0
@@ -510,8 +506,8 @@
     0.04
    ],
    [
-    "S12+10",
-    "buzzer",
+    "S12+1",
+    "blip",
     0.03
    ],
    [
@@ -525,9 +521,9 @@
     0.05
    ],
    [
-    "S16+2",
-    "power_down",
-    0.04
+    "S16+12",
+    "sparkle",
+    0.02
    ],
    [
     "S17+6",
@@ -597,19 +593,14 @@
    [
     "S35+0",
     "roof_wind",
-    0.06,
+    0.02,
     "onset",
     "S37"
    ],
    [
-    "S37+8",
+    "S37+50",
     "switch_off",
-    0.08
-   ],
-   [
-    "S37+14",
-    "power_down",
-    0.04
+    0.06
    ]
   ],
   "levels": {

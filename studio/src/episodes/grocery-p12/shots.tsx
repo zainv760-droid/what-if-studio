@@ -43,8 +43,8 @@ const BiscuitBox: React.FC<{ x: number; y: number; s?: number; rot?: number; ope
     <path d="M -230 0 L -210 -380 L 210 -380 L 230 0 Z" fill="#3E7CB8" stroke={INK} strokeWidth={9} strokeLinejoin="round" />
     <path d="M 120 -380 L 210 -380 L 230 0 L 140 0 Z" fill="#000" opacity={0.16} />
     <path d="M -210 -380 L -190 -420 L 190 -420 L 210 -380 Z" fill="#6AA4D6" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
-    <rect x={-170} y={-350} width={340} height={70} rx={14} fill="#F2C230" stroke={INK} strokeWidth={6} />
-    <text y={-298} textAnchor="middle" fontFamily={FONT.ui} fontSize={48} fontWeight={800} letterSpacing={3} fill={INK}>DOG BISCUITS</text>
+    <rect x={-196} y={-350} width={392} height={70} rx={14} fill="#F2C230" stroke={INK} strokeWidth={6} />
+    <text y={-303} textAnchor="middle" fontFamily={FONT.ui} fontSize={40} fontWeight={800} letterSpacing={1} fill={INK}>DOG BISCUITS</text>
     <DogFace x={0} y={-168} s={1.15} />
     <Bone x={-120} y={-52} s={0.5} rot={-12} /><Bone x={120} y={-52} s={0.5} rot={12} />
     <path d="M -190 -300 Q -200 -160 -190 -20" stroke="#FFFFFF" strokeWidth={9} fill="none" strokeLinecap="round" opacity={0.3} />
@@ -53,13 +53,13 @@ const BiscuitBox: React.FC<{ x: number; y: number; s?: number; rot?: number; ope
   </g>
 );
 
-const Rack: React.FC<{ x: number; w: number; top?: number; items?: 'food' | 'toy' | 'bag'; seed?: number }> = ({ x, w, top = 150, items = 'bag', seed = 3 }) => (
+const Rack: React.FC<{ x: number; w: number; top?: number; items?: 'food' | 'toy' | 'bag'; seed?: number; stock?: number[] }> = ({ x, w, top = 150, items = 'bag', seed = 3, stock = [0, 1, 2, 3] }) => (
   <g>
     <rect x={x} y={top} width={w} height={860 - top + 90} fill="#2A323A" stroke={INK} strokeWidth={7} />
     {[top + 150, top + 330, top + 510, top + 690].map((yy, r) => (
       <g key={yy}>
         <rect x={x - 6} y={yy} width={w + 12} height={16} fill="#8E98A0" stroke={INK} strokeWidth={4} />
-        {Array.from({ length: Math.max(2, Math.floor(w / 100)) }).map((_, i) => {
+        {(stock.includes(r) ? Array.from({ length: Math.max(2, Math.floor(w / 100)) }) : []).map((_, i) => {
           const px = x + 18 + i * ((w - 36) / Math.max(2, Math.floor(w / 100)));
           const c = ['#C9473F', '#3E7CB8', '#E9C46A', '#6BAA75'][(i + r + seed) % 4];
           return items === 'toy'
@@ -279,7 +279,7 @@ const S4: React.FC<ShotProps> = ({ t, len }) => (
     <PetBack t={t + 30} id="p12c" dim={0.24} />
     <Cam z={1.14 + 0.04 * clamp(t / len)} x={1000} y={560}>
       <Pip pose={{ ...standing(880, 1.9, 1010, { yaw: 0.4, look: 0.5, headTilt: -5 }), ...faceAt(t, [[0, 'neutral'], [16, 'worried']]) } as any} k={K} wob={Math.sin(t * 0.2) * 0.02} />
-      <ThinkRule x={1230} y={340} t={t} at={8} s={1.25} />
+      <ThinkRule x={1330} y={330} t={t} at={8} s={1.25} />
     </Cam>
     <Faint id="p12s4" o={0.4} />
   </g>
@@ -426,7 +426,7 @@ const S16: React.FC<ShotProps> = ({ t, len }) => (
     <PetBack t={t + 210} id="p12m" dim={0.3} />
     <Cam z={1 + 0.04 * clamp(t / len)}>
       <Pip pose={{ ...close(960, 640, 3.1, { yaw: 0, look: 0, ...ARMS }), ...faceAt(t, [[0, 'neutral'], [6, 'shocked'], [16, 'tired']]) } as any} k={K} shadow={0} />
-      <Soul x={960} y={400} t={t} at={6} />
+      <g transform="translate(640 560) scale(2) translate(-640 -560)"><Soul x={640} y={560} t={t} at={6} /></g>
     </Cam>
     <Faint id="p12s16" o={0.5} />
   </g>
@@ -447,7 +447,7 @@ const S18: React.FC<ShotProps> = ({ t, len }) => (
     <PetBack t={t + 230} id="p12n" dim={0.38} />
     <Cam z={1.05 + 0.05 * clamp(t / len)}>
       <Pip pose={{ ...close(960, 600, 3.3, { yaw: 0.05, look: 0, ...ARMS, headTilt: Math.sin(t * 0.9) * 2 }), ...faceAt(t, [[0, 'neutral'], [12, 'worried'], [24, 'tired']]) } as any} k={K} shadow={0} />
-      <RainCloud x={960} y={150} t={t} s={1.5} />
+      <RainCloud x={960} y={190} t={t} s={1.25} />
       <g opacity={1 - seg(t, 10, 18)}><Bone x={1230} y={760} s={0.9} rot={20} /></g>
     </Cam>
     <Faint id="p12s18" o={0.55} />
@@ -462,11 +462,11 @@ const S19: React.FC<ShotProps> = ({ t, len }) => {
       <g transform={`translate(960 700)`}>
         <ellipse cx={0} cy={140} rx={280} ry={22} fill="#000" opacity={0.3} />
         <g transform={`translate(${-30 * u} 0) rotate(${-8 * u})`}>
-          <Bone x={-60} y={0} s={2.4} />
+          <Bone x={-80} y={0} s={3.6} />
         </g>
         <g transform={`translate(${30 * u} 0) rotate(${8 * u})`} opacity={u}>
-          <path d="M -80 -100 L 100 -100 L 120 80 L -70 100 Z" fill="#C9A06A" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
-          {[-60, -20, 20, 60].map((cx, i) => <path key={i} d={`M ${cx} -90 Q ${cx + 20} -20 ${cx} 80`} stroke="#A67E48" strokeWidth={7} fill="none" />)}
+          <g transform="translate(150 0) scale(1.6)"><path d="M -80 -100 L 100 -100 L 120 80 L -70 100 Z" fill="#C9A06A" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+          {[-60, -20, 20, 60].map((cx, i) => <path key={i} d={`M ${cx} -90 Q ${cx + 20} -20 ${cx} 80`} stroke="#A67E48" strokeWidth={7} fill="none" />)}</g>
         </g>
         {Array.from({ length: 10 }).map((_, i) => <circle key={i} cx={-150 + rnd(81, i) * 330} cy={-130 + rnd(82, i) * 40 + u * 30} r={7 + rnd(83, i) * 6} fill={i % 2 ? BISC : '#C9A06A'} stroke={INK} strokeWidth={3} opacity={u} />)}
       </g>
@@ -494,7 +494,7 @@ const S21: React.FC<ShotProps> = ({ t, len }) => (
     <PetBack t={t + 270} id="p12p" dim={0.3} />
     <Cam z={1 + 0.04 * clamp(t / len)}>
       <Pip pose={{ ...close(900, 540, 3.3, { yaw: 0.35, look: 0.8, ...ARMS }), ...faceAt(t, [[0, 'tired'], [12, 'suspicious']]) } as any} k={K} shadow={0} />
-      <Zipper x={1050} y={640} t={t} at={14} s={1.0} />
+      <Zipper x={940} y={636} t={t} at={14} s={0.55} />
     </Cam>
     <Faint id="p12s21" o={0.5} />
   </g>
@@ -508,8 +508,7 @@ const S23: React.FC<ShotProps> = ({ t, len }) => (
   <g>
     <PetBack t={t + 290} id="p12q" dim={0.3} />
     <Cam z={1.08 + 0.03 * clamp(t / len)} y={600}>
-      <Rack x={1150} w={560} top={220} items="bag" seed={9} />
-      <rect x={1160} y={228} width={540} height={150} fill="#1A2026" opacity={0.8} />
+      <Rack x={1150} w={560} top={220} items="bag" seed={9} stock={[1]} />
       <Pip pose={{ ...standing(640, 1.9, 1010, { yaw: 0.4, look: 0.6, armR: { a: 50, b: 20 } }), ...faceAt(t, [[0, 'tired'], [14, 'worried']]) } as any} k={K} wob={Math.sin(t * 0.2) * 0.02} />
       <Chip x={1430} y={150} t={t - 8} text="ONE SHELF LEFT" size={56} bg={GOLD} rot={-3} />
     </Cam>
@@ -548,9 +547,11 @@ const S25: React.FC<ShotProps> = ({ t, len }) => {
 const S26: React.FC<ShotProps> = ({ t, len }) => (
   <Item t={t} len={len} id="p12i26" top="#7A6A5A" edge="#4A3E34">
     <g>
-      <rect x={160} y={610} width={1600} height={26} fill="#8E98A0" stroke={INK} strokeWidth={6} />
-      <rect x={160} y={330} width={1600} height={280} fill="#1A2026" opacity={0.75} />
-      {[0, 1, 2, 3].map((i) => <path key={i} d={`M ${300 + i * 350} 600 q 20 -10 40 0`} stroke="#4B535B" strokeWidth={6} fill="none" opacity={0.7} />)}
+      <rect x={160} y={300} width={1600} height={330} fill="#2A323A" stroke={INK} strokeWidth={7} />
+      <rect x={176} y={316} width={1568} height={286} fill="#12171C" opacity={0.85} />
+      <rect x={140} y={610} width={1640} height={30} fill="#8E98A0" stroke={INK} strokeWidth={6} />
+      {[0, 1, 2, 3, 4, 5].map((i) => <g key={i}><rect x={250 + i * 250} y={648} width={120} height={46} rx={5} fill={CREAM} stroke={INK} strokeWidth={4} /><path d={`M ${270 + i * 250} 672 H ${350 + i * 250}`} stroke={INK} strokeWidth={5} opacity={0.4} /></g>)}
+      {[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M ${320 + i * 300} 600 q 24 -12 48 0`} stroke="#4B535B" strokeWidth={6} fill="none" opacity={0.8} />)}
       <g opacity={pop(t, 6, 10)}><Chip x={960} y={250} t={t - 6} text="ALL THAT'S LEFT..." size={72} bg={CREAM} rot={-2} /></g>
     </g>
   </Item>
@@ -680,7 +681,7 @@ const S36: React.FC<ShotProps> = ({ t, len }) => (
 
 // "Mr. Dunkley turns off half the lights."
 const S37: React.FC<ShotProps> = ({ t, len }) => {
-  const off = easeOut(seg(t, 18, 30));
+  const off = easeOut(seg(t, 32, 52));
   return (
     <g>
       <StoreWide t={t + 60} id="p12s37" z={1.0 + 0.03 * clamp(t / len)} y={580} night>
