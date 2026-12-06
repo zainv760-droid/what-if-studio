@@ -1,0 +1,98 @@
+[
+ {
+  "id": "S02",
+  "kind": "video",
+  "want": "Huge glass or acrylic tank panel lifted by a crane, construction site, dark grade",
+  "search": "aquarium tank construction",
+  "keywords": [
+   "aquarium tank construction",
+   "acrylic panel aquarium installation",
+   "crane lifting glass panel"
+  ],
+  "fallback": "construction crane lifting glass panel",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 2.4,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S03",
+  "kind": "video",
+  "want": "A large shark circling inside an aquarium tank, turning at the glass (modern stand-in)",
+  "search": "shark in aquarium tank",
+  "keywords": [
+   "shark in aquarium tank",
+   "shark swimming aquarium glass",
+   "large shark tank dark"
+  ],
+  "fallback": "large fish circling aquarium tank",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 4.1,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S08",
+  "kind": "video",
+  "want": "Divers working inside a very large aquarium tank, dark teal grade",
+  "search": "aquarium divers cleaning large tank",
+  "keywords": [
+   "aquarium divers cleaning large tank",
+   "diver inside big aquarium",
+   "aquarium staff diver tank"
+  ],
+  "fallback": "diver underwater feeding fish aquarium",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 2.3,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S10",
+  "kind": "video",
+  "want": "Georgia Aquarium style giant tank wall with whale shark and fish (real place, real footage is fine), dark teal grade",
+  "search": "Georgia Aquarium Atlanta",
+  "keywords": [
+   "Georgia Aquarium Atlanta",
+   "Georgia Aquarium Ocean Voyager tunnel",
+   "Georgia Aquarium whale shark tank"
+  ],
+  "fallback": "huge aquarium tank visitors silhouette",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 2.9,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S11",
+  "kind": "video",
+  "want": "Visitors tiny in front of a giant aquarium window, dark grade",
+  "search": "giant aquarium window visitors",
+  "keywords": [
+   "giant aquarium window visitors",
+   "largest aquarium tank wall people",
+   "aquarium glass wall people silhouette"
+  ],
+  "fallback": "aquarium visitors silhouette fish window",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 2.4,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S16",
+  "kind": "video",
+  "want": "Long dark aquarium tunnel or corridor with glass tanks along the walls (stand-in for \"a hallway\")",
+  "search": "aquarium tunnel corridor",
+  "keywords": [
+   "aquarium tunnel corridor",
+   "long aquarium hallway tank",
+   "underwater tunnel aquarium walkway"
+  ],
+  "fallback": "dark museum corridor with display cases",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 4.8,
+  "license": "free to use / CC"
+ }
+]

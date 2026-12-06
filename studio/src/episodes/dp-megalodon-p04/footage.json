@@ -1,0 +1,98 @@
+[
+ {
+  "id": "S02",
+  "kind": "video",
+  "want": "Empty aquarium tank, no fish, cold light through the glass, dark grade",
+  "search": "empty aquarium tank",
+  "keywords": [
+   "empty aquarium tank",
+   "aquarium tank drained empty",
+   "empty fish tank glass dark"
+  ],
+  "fallback": "dark aquarium glass corridor",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 2.1,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S03",
+  "kind": "video",
+  "want": "California coast bay at dusk, waves on rocks (Monterey Bay stand-in, no fake footage)",
+  "search": "monterey bay california coast",
+  "keywords": [
+   "monterey bay california coast",
+   "california coast ocean dusk aerial",
+   "monterey bay waves rocks"
+  ],
+  "fallback": "california coastline waves",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 3.9,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S09",
+  "kind": "video",
+  "want": "A great white shark swimming away into open blue water, camera follows (real great white is fine here)",
+  "search": "great white shark swimming away",
+  "keywords": [
+   "great white shark swimming away",
+   "shark swimming open ocean blue",
+   "shark underwater dark teal"
+  ],
+  "fallback": "any large shark underwater, dark",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 2.5,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S10",
+  "kind": "video",
+  "want": "A visitor silhouette standing at aquarium glass, quiet moment, dark grade",
+  "search": "person watching aquarium glass",
+  "keywords": [
+   "person watching aquarium glass",
+   "aquarium visitor silhouette tank",
+   "child looking at fish tank"
+  ],
+  "fallback": "aquarium visitors silhouette fish window",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 2.0,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S12",
+  "kind": "video",
+  "want": "Crowd of visitors in front of a big aquarium window, backs to camera, dark grade",
+  "search": "aquarium visitors crowd tank",
+  "keywords": [
+   "aquarium visitors crowd tank",
+   "tourists aquarium big window",
+   "people watching shark tank aquarium"
+  ],
+  "fallback": "aquarium visitors silhouette fish window",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 4.5,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S15",
+  "kind": "video",
+  "want": "Real great white shark swimming steadily in open water, dark teal grade",
+  "search": "great white shark underwater",
+  "keywords": [
+   "great white shark underwater",
+   "great white shark swimming",
+   "shark open ocean dark"
+  ],
+  "fallback": "any large shark underwater, dark",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 2.5,
+  "license": "free to use / CC"
+ }
+]
