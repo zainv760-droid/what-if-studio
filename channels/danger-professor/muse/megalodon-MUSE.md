@@ -29,6 +29,11 @@ STATUS: NOT READY. Muse ko tab do jab channels/danger-professor/HANDOFF.md mein 
 | p03 | S14 | FOOT | Dry dusty ground, a brush sweeping an empty excavation bed, nothing left, dark grade | empty dusty excavation brush; dry cracked ground dust close up; desert sand dust wind dark | dust particles drifting dark background | 37.27-40.51 | dark teal grade, vignette, slow PUSH_IN |
 | p03 | S17 | FOOT | Coin held between fingers over a palm, macro, dark moody grade | coin fingers macro dark; hand holding coin close up; coins falling slow motion dark | stack of coins close up | 49.12-52.20 | dark teal grade, vignette, slow PUSH_IN |
 | p03 | S19 | FOOT | Real great white shark swimming in open water, dark teal grade | great white shark underwater; great white shark swimming; shark open ocean dark | any large shark underwater, dark | 55.96-59.64 | dark teal grade, vignette, slow PUSH_IN |
+| p06 | S02 | FOOT | Giant aquarium tank with a big fish (the "some aquariums already keep a giant" beat), visitors tiny in front of the glass, dark grade | giant aquarium tank visitors; large aquarium window crowd; aquarium glass wall people | aquarium visitors silhouette fish window | 2.23-4.60 | dark teal grade, vignette, slow PUSH_IN |
+| p06 | S04 | FOOT | Whale shark in an aquarium tank, visitors in front of the glass (real whale shark footage is right here) | whale shark aquarium tank; whale shark Georgia Aquarium; whale shark swimming tank visitors | any very large fish in a big aquarium tank | 9.90-12.13 | dark teal grade, vignette, slow PUSH_IN |
+| p06 | S06 | FOOT | Calm diver swimming beside a whale shark, or a whale shark feeding with its mouth open in plankton-rich water (gentle filter feeder) | diver swimming with whale shark; whale shark feeding plankton; whale shark underwater slow | manta ray or basking shark feeding underwater | 16.23-21.17 | dark teal grade, vignette, slow PUSH_IN |
+| p06 | S13 | FOOT | Wide open ocean from above, vast empty water, one small dark shape ("one shark, on one trip") | open ocean aerial shark; aerial view shark ocean; drone ocean wide dark water | dark ocean waves aerial | 48.30-51.60 | dark teal grade, vignette, slow PUSH_IN (PULL_OUT feel: start zoomed 114%, ease out to 100%) |
+| p06 | S14 | FOOT | Real great white shark swimming steadily in open water (modern stand-in is correct: the line is about the great white) | great white shark swimming open ocean; great white shark underwater dark; great white shark cruising | any large shark swimming underwater, dark | 51.60-55.53 | dark teal grade, vignette, slow PUSH_IN |
 
 ## Sound cue summary (parts ke Claudes jodte hain)
 ### p01 (0:00-1:16), full cue column is in channels/danger-professor/parts/dp-megalodon-p01.md
@@ -59,3 +64,15 @@ Slots in studio/src/episodes/dp-megalodon-p03/footage.json (S02, S04, S06, S14, 
 - 0:37-0:40.5: wind, long low tone, silence-drop on "left"; 0:40.5 THOUGHT EXPERIMENT card: word ticks, sub hit on WHAT IF
 - 0:44-0:49 office hum, one dull paper thud (boss shrug); 0:49 coin ring + whoosh; 0:56-0:65 tension riser builds (low strings, bubbles ambience), glass tap + muffled water at 1:02, riser peaks
 - 1:05.5 "So here is what happened": riser cuts to silence, one deep boom, then p04
+
+### p06 (5:38-6:51), full cue column is in channels/danger-professor/parts/dp-megalodon-p06.md
+Slots in studio/src/episodes/dp-megalodon-p06/footage.json (S02, S04, S06, S13, S14 -> `public/footage/dp-megalodon-p06/<shot>.mp4`, then `python scripts/footage.py scan`).
+- Bed: low dark drone continues from p05; word-in ticks on the first card (0:00-0:02), soft water ambience under the aquarium footage 0:02-0:12
+- 0:04.6-0:12: gentle low tone for the whale shark (no hits), soft whoosh when the ghost bus appears (0:09); calm bubbles under 0:12-0:21 (no tension: the whale shark is gentle)
+- 0:21 "Megalodon ate whales": reveal swell into a low boom; bone crack on "bite" (0:23.5), then quiet
+- 0:26-0:30: low string note, wide ocean tone; 0:30.7 text card: word-in ticks, drone starts under "travel"
+- 0:34-0:42 Nicole map: sonar ping at the start, soft tick while the route line draws (0:36-0:40), quiet beat on 2003 (0:41)
+- 0:42-0:48: rising tone with a soft tick per US outline (0:45-0:47); 0:48-0:55: wide ocean tone, low drone, bubbles
+- 0:55-0:58 riser, silence-drop at the end of "do?" (0:58); 0:58-1:05 dull thud at each tank wall (every ~5 s), low tone
+- 1:05.8-1:10: office hum, small hopeful note on "bigger" (1:08), flat on "Sure." (1:09)
+- 1:10 last card: word-in ticks (9 words), music resolves, small sting on "ocean." (outro-style, shorter), then p07
