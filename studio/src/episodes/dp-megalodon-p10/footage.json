@@ -1,0 +1,62 @@
+[
+ {
+  "id": "S02",
+  "kind": "video",
+  "want": "Loud industrial pump room: big pumps, pipes, humming machinery, dark moody grade",
+  "search": "industrial pump room machinery",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 4.3,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S05",
+  "kind": "video",
+  "want": "Engineer inspecting a machine or holding plans, hands on equipment, dark moody grade",
+  "search": "engineer inspecting machinery",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 1.8,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S07",
+  "kind": "video",
+  "want": "Clean modern machinery running smoothly, sleek equipment, dark moody grade",
+  "search": "modern industrial machine clean",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 3.0,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S08",
+  "kind": "video",
+  "want": "Team of engineers at a laptop or whiteboard, problem solving, dark moody grade",
+  "search": "engineers team meeting laptop",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 3.4,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S12",
+  "kind": "video",
+  "want": "Dark deep ocean, light fading to blue-black, mysterious mood",
+  "search": "deep ocean dark blue underwater",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 3.6,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S15",
+  "kind": "video",
+  "want": "Fast tuna or big fish swimming underwater (warm-bodied stand-in, no fake megalodon), dark teal grade",
+  "search": "bluefin tuna swimming underwater",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 3.3,
+  "license": "free to use / CC"
+ }
+]

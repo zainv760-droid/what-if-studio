@@ -1,0 +1,318 @@
+{
+ "slug": "dp-megalodon-p10",
+ "title": "",
+ "fps": 30,
+ "total": 1775,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 149,
+   "t0": 0,
+   "t1": 149,
+   "line": "So here is the picture. A hunter with a very sensitive sense,"
+  },
+  {
+   "shot": "S02",
+   "a": 149,
+   "b": 272,
+   "t0": 0,
+   "t1": 123,
+   "line": "living inside the loudest electrical room it could imagine."
+  },
+  {
+   "shot": "S03",
+   "a": 272,
+   "b": 322,
+   "t0": 0,
+   "t1": 50,
+   "line": "You can mute your phone."
+  },
+  {
+   "shot": "S04",
+   "a": 322,
+   "b": 408,
+   "t0": 0,
+   "t1": 86,
+   "line": "A shark cannot mute a pump."
+  },
+  {
+   "shot": "S05",
+   "a": 408,
+   "b": 455,
+   "t0": 0,
+   "t1": 47,
+   "line": "Maybe you can fix it."
+  },
+  {
+   "shot": "S06",
+   "a": 455,
+   "b": 548,
+   "t0": 0,
+   "t1": 93,
+   "line": "Cover the cables. Move the pumps far away."
+  },
+  {
+   "shot": "S07",
+   "a": 548,
+   "b": 630,
+   "t0": 0,
+   "t1": 82,
+   "line": "Buy the quietest machines on Earth."
+  },
+  {
+   "shot": "S08",
+   "a": 630,
+   "b": 727,
+   "t0": 0,
+   "t1": 97,
+   "line": "Engineers are clever, and some of this might help."
+  },
+  {
+   "shot": "S09",
+   "a": 727,
+   "b": 863,
+   "t0": 0,
+   "t1": 136,
+   "line": "But a tank for a fifteen meter shark would need more of everything."
+  },
+  {
+   "shot": "S10",
+   "a": 863,
+   "b": 958,
+   "t0": 0,
+   "t1": 95,
+   "line": "More pumps, more lights, more power."
+  },
+  {
+   "shot": "S11",
+   "a": 958,
+   "b": 1109,
+   "t0": 0,
+   "t1": 151,
+   "line": "It is like trying to keep a library quiet while you run a rock concert in the basement."
+  },
+  {
+   "shot": "S12",
+   "a": 1109,
+   "b": 1212,
+   "t0": 0,
+   "t1": 103,
+   "line": "And we have not even reached the strangest question yet."
+  },
+  {
+   "shot": "S13",
+   "a": 1212,
+   "b": 1274,
+   "t0": 0,
+   "t1": 62,
+   "line": "Was your shark warm?"
+  },
+  {
+   "shot": "S14",
+   "a": 1274,
+   "b": 1418,
+   "t0": 0,
+   "t1": 144,
+   "line": "Let me explain. Most fish match the temperature of the water around them."
+  },
+  {
+   "shot": "S15",
+   "a": 1418,
+   "b": 1512,
+   "t0": 0,
+   "t1": 94,
+   "line": "A few animals keep their bodies warmer than the water."
+  },
+  {
+   "shot": "S16",
+   "a": 1512,
+   "b": 1574,
+   "t0": 0,
+   "t1": 62,
+   "line": "That takes a lot of energy."
+  },
+  {
+   "shot": "S17",
+   "a": 1574,
+   "b": 1717,
+   "t0": 0,
+   "t1": 143,
+   "line": "One study suggests megalodon may have been warmer than the water around it."
+  },
+  {
+   "shot": "S18",
+   "a": 1717,
+   "b": 1775,
+   "t0": 0,
+   "t1": 58,
+   "line": "Scientists still argue about that."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 83,
+   "len": 149,
+   "first": 0,
+   "line": "So here is the picture. A hunter with a very sensitive sense,",
+   "note": "deep dark water, megalodon cruises; fine cyan sense-rings sp"
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "key": 74,
+   "len": 123,
+   "first": 149,
+   "line": "living inside the loudest electrical room it could imagine.",
+   "note": "loud industrial pump room: big pumps, pipes, humming machine"
+  },
+  {
+   "id": "S03",
+   "size": "icon",
+   "key": 30,
+   "len": 50,
+   "first": 272,
+   "line": "You can mute your phone.",
+   "note": "phone with a bell; on \"mute\" the switch flips and a slash cu"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 52,
+   "len": 86,
+   "first": 322,
+   "line": "A shark cannot mute a pump.",
+   "note": "pump room: big pump left, tank window right with a small meg"
+  },
+  {
+   "id": "S05",
+   "size": "footage",
+   "key": 28,
+   "len": 47,
+   "first": 408,
+   "line": "Maybe you can fix it.",
+   "note": "engineer inspecting a machine / holding plans, dark teal gra"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 55,
+   "len": 93,
+   "first": 455,
+   "line": "Cover the cables. Move the pumps far away.",
+   "note": "pump room wall: cables run along the tray; on \"Cover\" a grey"
+  },
+  {
+   "id": "S07",
+   "size": "footage",
+   "key": 50,
+   "len": 82,
+   "first": 548,
+   "line": "Buy the quietest machines on Earth.",
+   "note": "clean modern machinery running smoothly, dark teal grade"
+  },
+  {
+   "id": "S08",
+   "size": "footage",
+   "key": 58,
+   "len": 97,
+   "first": 630,
+   "line": "Engineers are clever, and some of this might help.",
+   "note": "team of engineers at a laptop / whiteboard, dark teal grade"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 82,
+   "len": 136,
+   "first": 727,
+   "line": "But a tank for a fifteen meter shark would need more of everything.",
+   "note": "huge tank window, megalodon fills it; a dashed length line d"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 57,
+   "len": 95,
+   "first": 863,
+   "line": "More pumps, more lights, more power.",
+   "note": "pump room fills up: pumps pop in one by one (\"pumps\"), the l"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 91,
+   "len": 151,
+   "first": 958,
+   "line": "It is like trying to keep a library quiet while you run a rock concert in the basement.",
+   "note": "cutaway building: quiet library on top (shelves, tiny figure"
+  },
+  {
+   "id": "S12",
+   "size": "footage",
+   "key": 62,
+   "len": 103,
+   "first": 1109,
+   "line": "And we have not even reached the strangest question yet.",
+   "note": "dark deep ocean, light fading to blue-black, mystery mood"
+  },
+  {
+   "id": "S13",
+   "size": "card",
+   "key": 37,
+   "len": 62,
+   "first": 1212,
+   "line": "Was your shark warm?",
+   "note": "black card"
+  },
+  {
+   "id": "S14",
+   "size": "data",
+   "key": 86,
+   "len": 144,
+   "first": 1274,
+   "line": "Let me explain. Most fish match the temperature of the water around them.",
+   "note": "ocean with small fish; two thin cyan thermometers rise toget"
+  },
+  {
+   "id": "S15",
+   "size": "footage",
+   "key": 56,
+   "len": 94,
+   "first": 1418,
+   "line": "A few animals keep their bodies warmer than the water.",
+   "note": "a fast open-water fish or shark swimming (warm-bodied stand-"
+  },
+  {
+   "id": "S16",
+   "size": "icon",
+   "key": 38,
+   "len": 62,
+   "first": 1512,
+   "line": "That takes a lot of energy.",
+   "note": "flame icon, embers drift (same flame as p07: energy)"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 85,
+   "len": 143,
+   "first": 1574,
+   "line": "One study suggests megalodon may have been warmer than the water around it.",
+   "note": "deep blue water, megalodon swims; an orange warm glow hugs i"
+  },
+  {
+   "id": "S18",
+   "size": "card",
+   "key": 34,
+   "len": 58,
+   "first": 1717,
+   "line": "Scientists still argue about that.",
+   "note": "black card, last card of the part"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

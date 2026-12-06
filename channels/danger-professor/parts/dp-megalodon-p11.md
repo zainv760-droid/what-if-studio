@@ -1,0 +1,30 @@
+# dp-megalodon-p11 — SHOT LIST (claude-F)
+Voice: inbox/megalodon.mp3 about 10:53-11:49 (part file 56.2 s). Script words are copied exactly. No numbers on screen (script gives none). Hedges stay hedged: MAY BURN MORE (gauge unit), AN IDEA / NOT A PROVEN FACT, SCIENTISTS STILL ARGUE (shown as two ghost outlines is NOT used: S07 is footage), SO WE CANNOT SAY FOR SURE. BUS CALLBACK: same set and settings as p01 S10-S12 (see HANDOFF "p01 notes").
+
+Mix (by seconds, ~56 s): ANIM(+LABEL) ~54% · FOOT ~27% · TEXT+ICON ~10% · DATA ~10%. No two TEXT cards back to back. Max 2 chips per shot. Times = start of the first spoken word of the shot (words_raw.json); plan.py cuts 2 frames earlier.
+
+| id | start-end (s) | script words (exact) | TYPE | on screen | camera | text / labels (*orange*) | sound cue |
+|---|---|---|---|---|---|---|---|
+| S01 | 0.22-4.36 | If that is true, it may help explain that giant food bill. | ANIM | deep ocean: megalodon with a warm glow on the left, on the right a long shop receipt unrolls with item lines and one big total bar (no numbers) | PUSH_IN, slow PAN right | none | low drone, paper unroll rustle from "giant" (3.12 s) |
+| S02 | 4.36-6.87 | A warm body may burn more fuel. | DATA | two fuel gauges: COOL BODY drains slowly, WARM BODY drains fast | PUSH_IN | gauge labels COOL BODY / WARM BODY, unit MAY BURN MORE on the warm one (hedge) | soft tick, needle sweep |
+| S03 | 6.87-8.58 | But I want to be careful here. | ANIM | dark room, small director with clipboard under one spot of light, being careful | PUSH_IN | none | quiet beat, low tone |
+| S04 | 8.58-11.85 | That link is an idea, not a proven fact. | TEXT | black card | PUSH_IN | THAT LINK IS AN IDEA, / NOT A PROVEN *FACT.* | word-in ticks, bed drops, near silence on "fact." (11.2 s) |
+| S05 | 11.85-15.80 | Now the swimming debate. Great whites need to keep swimming. | FOOT | real great white shark swimming steadily, dark teal grade | PUSH_IN | chip GREAT WHITE (13.54 s) | water ambience, soft tick on the chip |
+| S06 | 15.80-17.17 | Did megalodon? | ANIM | megalodon cruises in dark water under a big yellow question mark | PUSH_IN | yellow caption ? (16.05 s) | one questioning low note |
+| S07 | 17.17-21.33 | Scientists still argue about how it swam and how it lived. | FOOT | scientists examining fossils in a lab and talking, dark teal grade | PUSH_IN | none | quiet bed, soft room tone |
+| S08 | 21.33-25.22 | We have teeth, some bones, and clever estimates. | FOOT | fossil shark teeth and vertebrae in a museum case, slow slide, dark teal grade | PAN slow | none | soft tick per cut inside the clip |
+| S09 | 25.22-27.51 | We do not have a living one to watch. | ANIM | the tank window is empty: water, dust, light rays; a dashed ghost outline of the megalodon flickers in on "living" and fades on "watch" | PUSH_IN, slow | none | empty water tone, one low note fades |
+| S10 | 27.51-29.56 | So we cannot say for sure. | TEXT | black card | PUSH_IN | SO WE CANNOT / SAY FOR *SURE.* | word-in ticks, quiet beat |
+| S11 | 29.56-32.46 | But let us say it did need to keep moving. | FOOT | shark swimming steadily in open water, camera follows, dark teal grade | PUSH_IN | none | low swell, water ambience |
+| S12 | 32.46-37.37 | Go back to that bus from the start. A bus in a parking garage, no exit. | ANIM+LABEL | THE BUS: top-down parking garage (same set and settings as p01 S10), city bus circles | PUSH_IN (1.0 to 1.12) | chip CITY BUS (33.31 s), chip *NO EXIT* (36.33 s) | garage echo, engine hum, dull thud at every turn |
+| S13 | 37.37-40.18 | Wall. Turn. Wall. Turn. | ANIM | THE BUS: side-view garage (same set as p01 S11), bus bounces wall to wall; the wall flashes orange on each hit (Wall. Turn. Wall. Turn.) | PUSH_IN, slight pan | none | dull thud on each "Wall." (37.37 s, 38.71 s) |
+| S14 | 40.18-45.11 | Now make it alive. A body built to cover distance, with nowhere to go. | ANIM+DATA | top-down garage again; on "alive" the bus gets eyes and teeth and a thin cyan ECG line starts under the garage; on "body built" it stretches | PUSH_IN | none (ECG line is the data) | heartbeat starts on "alive" (40.85 s), low drone |
+| S15 | 45.11-47.84 | If megalodon needed to keep moving, | ANIM | megalodon swims its tank window, reaches the glass, turns, comes back | PUSH_IN | none | thud at the glass, bubbles |
+| S16 | 47.84-52.82 | a tank could feel like that garage. Every few seconds, another wall. | ANIM | the side-view garage again, but the megalodon is in it: it swims wall to wall, wall flashes orange on every turn | PUSH_IN, slight pan | none | dull thud at every wall, heartbeat low under it |
+| S17 | 52.82-56.02 | I will be honest. This is the part that gets to me. | DATA | big cyan ECG line over a faint ghost megalodon, dark room, slow push-in; steady heartbeat to the last word | PUSH_IN, slow | none | heartbeat louder, bed thins to one note, silence after "me." |
+
+## FOOT slots (3 search keywords + fallback; modern stand-ins only)
+- S05 (11.85-15.80): Real great white shark swimming steadily in open water (real footage is right here), dark teal grade. Keywords: great white shark underwater; great white shark swimming; shark open ocean dark. Fallback: any large shark underwater, dark.
+- S07 (17.17-21.33): Scientists examining fossils or bones in a lab and talking, dark moody grade. Keywords: paleontologist examining fossil lab; scientists discussing fossil bones; museum scientists shark fossil. Fallback: museum worker with fossil display.
+- S08 (21.33-25.22): Fossil shark teeth and vertebrae in a museum case, slow slide, dark background. Keywords: fossil shark teeth museum case; megalodon tooth fossil close up; fossil vertebrae museum display. Fallback: museum display case close up.
+- S11 (29.56-32.46): Shark swimming steadily in open blue water, camera follows (never fake megalodon footage), dark teal grade. Keywords: tiger shark swimming open ocean; reef shark cruising underwater; shark swimming steadily blue. Fallback: ocean current underwater blue.

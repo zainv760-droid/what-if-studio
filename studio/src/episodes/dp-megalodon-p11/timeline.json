@@ -1,0 +1,301 @@
+{
+ "slug": "dp-megalodon-p11",
+ "title": "",
+ "fps": 30,
+ "total": 1680,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 129,
+   "t0": 0,
+   "t1": 129,
+   "line": "If that is true, it may help explain that giant food bill."
+  },
+  {
+   "shot": "S02",
+   "a": 129,
+   "b": 204,
+   "t0": 0,
+   "t1": 75,
+   "line": "A warm body may burn more fuel."
+  },
+  {
+   "shot": "S03",
+   "a": 204,
+   "b": 255,
+   "t0": 0,
+   "t1": 51,
+   "line": "But I want to be careful here."
+  },
+  {
+   "shot": "S04",
+   "a": 255,
+   "b": 353,
+   "t0": 0,
+   "t1": 98,
+   "line": "That link is an idea, not a proven fact."
+  },
+  {
+   "shot": "S05",
+   "a": 353,
+   "b": 472,
+   "t0": 0,
+   "t1": 119,
+   "line": "Now the swimming debate. Great whites need to keep swimming."
+  },
+  {
+   "shot": "S06",
+   "a": 472,
+   "b": 513,
+   "t0": 0,
+   "t1": 41,
+   "line": "Did megalodon?"
+  },
+  {
+   "shot": "S07",
+   "a": 513,
+   "b": 638,
+   "t0": 0,
+   "t1": 125,
+   "line": "Scientists still argue about how it swam and how it lived."
+  },
+  {
+   "shot": "S08",
+   "a": 638,
+   "b": 755,
+   "t0": 0,
+   "t1": 117,
+   "line": "We have teeth, some bones, and clever estimates."
+  },
+  {
+   "shot": "S09",
+   "a": 755,
+   "b": 823,
+   "t0": 0,
+   "t1": 68,
+   "line": "We do not have a living one to watch."
+  },
+  {
+   "shot": "S10",
+   "a": 823,
+   "b": 885,
+   "t0": 0,
+   "t1": 62,
+   "line": "So we cannot say for sure."
+  },
+  {
+   "shot": "S11",
+   "a": 885,
+   "b": 972,
+   "t0": 0,
+   "t1": 87,
+   "line": "But let us say it did need to keep moving."
+  },
+  {
+   "shot": "S12",
+   "a": 972,
+   "b": 1119,
+   "t0": 0,
+   "t1": 147,
+   "line": "Go back to that bus from the start. A bus in a parking garage, no exit."
+  },
+  {
+   "shot": "S13",
+   "a": 1119,
+   "b": 1203,
+   "t0": 0,
+   "t1": 84,
+   "line": "Wall. Turn. Wall. Turn."
+  },
+  {
+   "shot": "S14",
+   "a": 1203,
+   "b": 1351,
+   "t0": 0,
+   "t1": 148,
+   "line": "Now make it alive. A body built to cover distance, with nowhere to go."
+  },
+  {
+   "shot": "S15",
+   "a": 1351,
+   "b": 1433,
+   "t0": 0,
+   "t1": 82,
+   "line": "If megalodon needed to keep moving,"
+  },
+  {
+   "shot": "S16",
+   "a": 1433,
+   "b": 1583,
+   "t0": 0,
+   "t1": 150,
+   "line": "a tank could feel like that garage. Every few seconds, another wall."
+  },
+  {
+   "shot": "S17",
+   "a": 1583,
+   "b": 1680,
+   "t0": 0,
+   "t1": 97,
+   "line": "I will be honest. This is the part that gets to me."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 74,
+   "len": 129,
+   "first": 0,
+   "line": "If that is true, it may help explain that giant food bill.",
+   "note": "deep ocean: megalodon with a warm glow on the left, on the r"
+  },
+  {
+   "id": "S02",
+   "size": "data",
+   "key": 45,
+   "len": 75,
+   "first": 129,
+   "line": "A warm body may burn more fuel.",
+   "note": "two fuel gauges: COOL BODY drains slowly, WARM BODY drains f"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 31,
+   "len": 51,
+   "first": 204,
+   "line": "But I want to be careful here.",
+   "note": "dark room, small director with clipboard under one spot of l"
+  },
+  {
+   "id": "S04",
+   "size": "card",
+   "key": 59,
+   "len": 98,
+   "first": 255,
+   "line": "That link is an idea, not a proven fact.",
+   "note": "black card"
+  },
+  {
+   "id": "S05",
+   "size": "footage",
+   "key": 71,
+   "len": 119,
+   "first": 353,
+   "line": "Now the swimming debate. Great whites need to keep swimming.",
+   "note": "real great white shark swimming steadily, dark teal grade"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 25,
+   "len": 41,
+   "first": 472,
+   "line": "Did megalodon?",
+   "note": "megalodon cruises in dark water under a big yellow question "
+  },
+  {
+   "id": "S07",
+   "size": "footage",
+   "key": 75,
+   "len": 125,
+   "first": 513,
+   "line": "Scientists still argue about how it swam and how it lived.",
+   "note": "scientists examining fossils in a lab and talking, dark teal"
+  },
+  {
+   "id": "S08",
+   "size": "footage",
+   "key": 70,
+   "len": 117,
+   "first": 638,
+   "line": "We have teeth, some bones, and clever estimates.",
+   "note": "fossil shark teeth and vertebrae in a museum case, slow slid"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 41,
+   "len": 68,
+   "first": 755,
+   "line": "We do not have a living one to watch.",
+   "note": "the tank window is empty: water, dust, light rays; a dashed "
+  },
+  {
+   "id": "S10",
+   "size": "card",
+   "key": 37,
+   "len": 62,
+   "first": 823,
+   "line": "So we cannot say for sure.",
+   "note": "black card"
+  },
+  {
+   "id": "S11",
+   "size": "footage",
+   "key": 52,
+   "len": 87,
+   "first": 885,
+   "line": "But let us say it did need to keep moving.",
+   "note": "shark swimming steadily in open water, camera follows, dark "
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 88,
+   "len": 147,
+   "first": 972,
+   "line": "Go back to that bus from the start. A bus in a parking garage, no exit.",
+   "note": "THE BUS: top-down parking garage (same set and settings as p"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 50,
+   "len": 84,
+   "first": 1119,
+   "line": "Wall. Turn. Wall. Turn.",
+   "note": "THE BUS: side-view garage (same set as p01 S11), bus bounces"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 89,
+   "len": 148,
+   "first": 1203,
+   "line": "Now make it alive. A body built to cover distance, with nowhere to go.",
+   "note": "top-down garage again; on \"alive\" the bus gets eyes and teet"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 49,
+   "len": 82,
+   "first": 1351,
+   "line": "If megalodon needed to keep moving,",
+   "note": "megalodon swims its tank window, reaches the glass, turns, c"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 89,
+   "len": 150,
+   "first": 1433,
+   "line": "a tank could feel like that garage. Every few seconds, another wall.",
+   "note": "the side-view garage again, but the megalodon is in it: it s"
+  },
+  {
+   "id": "S17",
+   "size": "data",
+   "key": 58,
+   "len": 97,
+   "first": 1583,
+   "line": "I will be honest. This is the part that gets to me.",
+   "note": "big cyan ECG line over a faint ghost megalodon, dark room, s"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

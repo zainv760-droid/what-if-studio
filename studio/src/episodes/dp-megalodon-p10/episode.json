@@ -13,5 +13,208 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "deep dark water, megalodon cruises; fine cyan sense-rings sp",
+   "key": 83
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "set": "",
+   "note": "loud industrial pump room: big pumps, pipes, humming machine",
+   "key": 74
+  },
+  {
+   "id": "S03",
+   "size": "icon",
+   "set": "",
+   "note": "phone with a bell; on \"mute\" the switch flips and a slash cu",
+   "key": 30
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "pump room: big pump left, tank window right with a small meg",
+   "key": 52
+  },
+  {
+   "id": "S05",
+   "size": "footage",
+   "set": "",
+   "note": "engineer inspecting a machine / holding plans, dark teal gra",
+   "key": 28
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "pump room wall: cables run along the tray; on \"Cover\" a grey",
+   "key": 55
+  },
+  {
+   "id": "S07",
+   "size": "footage",
+   "set": "",
+   "note": "clean modern machinery running smoothly, dark teal grade",
+   "key": 50
+  },
+  {
+   "id": "S08",
+   "size": "footage",
+   "set": "",
+   "note": "team of engineers at a laptop / whiteboard, dark teal grade",
+   "key": 58
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "huge tank window, megalodon fills it; a dashed length line d",
+   "key": 82
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "pump room fills up: pumps pop in one by one (\"pumps\"), the l",
+   "key": 57
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "cutaway building: quiet library on top (shelves, tiny figure",
+   "key": 91
+  },
+  {
+   "id": "S12",
+   "size": "footage",
+   "set": "",
+   "note": "dark deep ocean, light fading to blue-black, mystery mood",
+   "key": 62
+  },
+  {
+   "id": "S13",
+   "size": "card",
+   "set": "",
+   "note": "black card",
+   "key": 37
+  },
+  {
+   "id": "S14",
+   "size": "data",
+   "set": "",
+   "note": "ocean with small fish; two thin cyan thermometers rise toget",
+   "key": 86
+  },
+  {
+   "id": "S15",
+   "size": "footage",
+   "set": "",
+   "note": "a fast open-water fish or shark swimming (warm-bodied stand-",
+   "key": 56
+  },
+  {
+   "id": "S16",
+   "size": "icon",
+   "set": "",
+   "note": "flame icon, embers drift (same flame as p07: energy)",
+   "key": 38
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "",
+   "note": "deep blue water, megalodon swims; an orange warm glow hugs i",
+   "key": 85
+  },
+  {
+   "id": "S18",
+   "size": "card",
+   "set": "",
+   "note": "black card, last card of the part",
+   "key": 34
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "So"
+  },
+  {
+   "shot": "S02",
+   "at": "living"
+  },
+  {
+   "shot": "S03",
+   "at": "You"
+  },
+  {
+   "shot": "S04",
+   "at": "A"
+  },
+  {
+   "shot": "S05",
+   "at": "Maybe"
+  },
+  {
+   "shot": "S06",
+   "at": "Cover"
+  },
+  {
+   "shot": "S07",
+   "at": "Buy"
+  },
+  {
+   "shot": "S08",
+   "at": "Engineers"
+  },
+  {
+   "shot": "S09",
+   "at": "But"
+  },
+  {
+   "shot": "S10",
+   "at": "more#2"
+  },
+  {
+   "shot": "S11",
+   "at": "It"
+  },
+  {
+   "shot": "S12",
+   "at": "And"
+  },
+  {
+   "shot": "S13",
+   "at": "Was"
+  },
+  {
+   "shot": "S14",
+   "at": "Let"
+  },
+  {
+   "shot": "S15",
+   "at": "A#1"
+  },
+  {
+   "shot": "S16",
+   "at": "That"
+  },
+  {
+   "shot": "S17",
+   "at": "One"
+  },
+  {
+   "shot": "S18",
+   "at": "Scientists"
+  }
+ ],
+ "fx": []
 }

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "S05",
+  "kind": "video",
+  "want": "Real great white shark swimming steadily in open water (real footage is right here), dark teal grade",
+  "search": "great white shark underwater",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 4.1,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S07",
+  "kind": "video",
+  "want": "Scientists examining fossils or bones in a lab and talking, dark moody grade",
+  "search": "paleontologist examining fossil lab",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 4.4,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S08",
+  "kind": "video",
+  "want": "Fossil shark teeth and vertebrae in a museum case, slow slide, dark background",
+  "search": "fossil shark teeth museum case",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 4.1,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S11",
+  "kind": "video",
+  "want": "Shark swimming steadily in open blue water, camera follows (never fake megalodon footage), dark teal grade",
+  "search": "tiger shark swimming open ocean",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 3.1,
+  "license": "free to use / CC"
+ }
+]
