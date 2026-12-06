@@ -13,5 +13,734 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "insert",
+   "key": 20,
+   "note": "Candy raised to your mouth"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 20,
+   "note": "Sour: face scrunches"
+  },
+  {
+   "id": "S3",
+   "size": "close",
+   "key": 20,
+   "note": "Perfect: eyes closed, happy, sparkles"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 20,
+   "note": "You lie down on the empty store floor"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 20,
+   "note": "You cry: tears"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "key": 20,
+   "note": "The store is empty: tiny hero on the floor"
+  },
+  {
+   "id": "S7",
+   "size": "close",
+   "key": 20,
+   "note": "You did it: tearful smile"
+  },
+  {
+   "id": "S8",
+   "size": "schematic",
+   "key": 20,
+   "note": "TEN: THE ANSWER"
+  },
+  {
+   "id": "S9",
+   "size": "schematic",
+   "key": 20,
+   "note": "DAY 30"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 20,
+   "note": "You wake up in a store with no food: sit up, look around"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 20,
+   "note": "Not one grain of rice: bare rice shelf, one grain"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 20,
+   "note": "Not one bag of chips: bare clip strip"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 20,
+   "note": "The shelves are bare: aisle"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 20,
+   "note": "The fridge hums with nothing inside"
+  },
+  {
+   "id": "S15",
+   "size": "medium",
+   "key": 20,
+   "note": "Mr. Dunkley hands you a certificate"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 20,
+   "note": "Rolled certificate with a ribbon"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "key": 20,
+   "note": "Certificate: FAIRMART MOST DEDICATED CUSTOMER"
+  },
+  {
+   "id": "S18",
+   "size": "medium",
+   "key": 20,
+   "note": "You hug him"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 20,
+   "note": "You almost break him: squeezed"
+  },
+  {
+   "id": "S20",
+   "size": "close",
+   "key": 20,
+   "note": "He survives. Barely."
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 20,
+   "note": "You cannot fit in your car"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 20,
+   "note": "So you walk: out of the store"
+  },
+  {
+   "id": "S23",
+   "size": "schematic",
+   "key": 20,
+   "note": "It takes two hours: clock"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 20,
+   "note": "Past the school"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "key": 20,
+   "note": "Past the park"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "key": 20,
+   "note": "Past the courtyard where it all began"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "key": 20,
+   "note": "Each step: heavy boot, dust"
+  },
+  {
+   "id": "S28",
+   "size": "medium",
+   "key": 20,
+   "note": "Like carrying a refrigerator"
+  },
+  {
+   "id": "S29",
+   "size": "wide",
+   "key": 20,
+   "note": "Emma house: you stop"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 20,
+   "note": "You hold flowers in one hand"
+  },
+  {
+   "id": "S31",
+   "size": "wide",
+   "key": 20,
+   "note": "A crowd follows from a distance"
+  },
+  {
+   "id": "S32",
+   "size": "insert",
+   "key": 20,
+   "note": "Phones filming: REC"
+  },
+  {
+   "id": "S33",
+   "size": "insert",
+   "key": 20,
+   "note": "You knock"
+  },
+  {
+   "id": "S34",
+   "size": "insert",
+   "key": 20,
+   "note": "Once"
+  },
+  {
+   "id": "S35",
+   "size": "insert",
+   "key": 20,
+   "note": "Twice"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 20,
+   "note": "Three times"
+  },
+  {
+   "id": "S37",
+   "size": "wide",
+   "key": 20,
+   "note": "The door opens"
+  },
+  {
+   "id": "S38",
+   "size": "medium",
+   "key": 20,
+   "note": "Emma looks at you"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 20,
+   "note": "Her jaw drops"
+  },
+  {
+   "id": "S40",
+   "size": "close",
+   "key": 20,
+   "note": "Oh my gosh, she says"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 20,
+   "note": "What happened to you?"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 20,
+   "note": "You smile"
+  },
+  {
+   "id": "S43",
+   "size": "close",
+   "key": 20,
+   "note": "A proud, exhausted smile"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.35"
+  },
+  {
+   "shot": "S3",
+   "at": "s:2.45"
+  },
+  {
+   "shot": "S4",
+   "at": "s:3.65"
+  },
+  {
+   "shot": "S5",
+   "at": "s:5.1"
+  },
+  {
+   "shot": "S6",
+   "at": "s:5.85"
+  },
+  {
+   "shot": "S7",
+   "at": "s:7.0"
+  },
+  {
+   "shot": "S8",
+   "at": "s:7.85"
+  },
+  {
+   "shot": "S9",
+   "at": "s:9.35"
+  },
+  {
+   "shot": "S10",
+   "at": "s:10.25"
+  },
+  {
+   "shot": "S11",
+   "at": "s:12.55"
+  },
+  {
+   "shot": "S12",
+   "at": "s:13.95"
+  },
+  {
+   "shot": "S13",
+   "at": "s:15.55"
+  },
+  {
+   "shot": "S14",
+   "at": "s:17.05"
+  },
+  {
+   "shot": "S15",
+   "at": "s:18.75"
+  },
+  {
+   "shot": "S16",
+   "at": "s:20.3"
+  },
+  {
+   "shot": "S17",
+   "at": "s:21.15"
+  },
+  {
+   "shot": "S18",
+   "at": "s:23.5"
+  },
+  {
+   "shot": "S19",
+   "at": "s:24.35"
+  },
+  {
+   "shot": "S20",
+   "at": "s:25.6"
+  },
+  {
+   "shot": "S21",
+   "at": "s:27.2"
+  },
+  {
+   "shot": "S22",
+   "at": "s:28.4"
+  },
+  {
+   "shot": "S23",
+   "at": "s:29.45"
+  },
+  {
+   "shot": "S24",
+   "at": "s:31.1"
+  },
+  {
+   "shot": "S25",
+   "at": "s:32.4"
+  },
+  {
+   "shot": "S26",
+   "at": "s:33.35"
+  },
+  {
+   "shot": "S27",
+   "at": "s:35.35"
+  },
+  {
+   "shot": "S28",
+   "at": "s:36.25"
+  },
+  {
+   "shot": "S29",
+   "at": "s:37.95"
+  },
+  {
+   "shot": "S30",
+   "at": "s:39.3"
+  },
+  {
+   "shot": "S31",
+   "at": "s:40.95"
+  },
+  {
+   "shot": "S32",
+   "at": "s:42.9"
+  },
+  {
+   "shot": "S33",
+   "at": "s:43.6"
+  },
+  {
+   "shot": "S34",
+   "at": "s:44.35"
+  },
+  {
+   "shot": "S35",
+   "at": "s:45.05"
+  },
+  {
+   "shot": "S36",
+   "at": "s:45.85"
+  },
+  {
+   "shot": "S37",
+   "at": "s:46.85"
+  },
+  {
+   "shot": "S38",
+   "at": "s:48.0"
+  },
+  {
+   "shot": "S39",
+   "at": "s:49.05"
+  },
+  {
+   "shot": "S40",
+   "at": "s:50.4"
+  },
+  {
+   "shot": "S41",
+   "at": "s:52.35"
+  },
+  {
+   "shot": "S42",
+   "at": "s:53.85"
+  },
+  {
+   "shot": "S43",
+   "at": "s:54.75"
+  }
+ ],
+ "fx": [],
+ "cast": [
+  "survivron",
+  "mo",
+  "suit",
+  "crush",
+  "sis",
+  "mom"
+ ],
+ "sound": {
+  "clips": {
+   "big_step": [
+    "a cartoon exaggerated careful tiptoe step, light airy whoosh",
+    0.7
+   ],
+   "blip": [
+    "a small handheld game console bleeping one short electronic note, cartoon, soft, short",
+    0.6
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "clink": [
+    "a ceramic coffee mug knocked by a hand on a wooden desk, short clink and scrape",
+    0.7
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "crack": [
+    "glass cracking sharply, the crack spreading across a pane",
+    1.1
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "gasp": [
+    "two young people gasping in surprise at the same moment, cartoon, short",
+    0.8
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "paper_land": [
+    "a thick stack of paper sheets dropped flat on a wooden desk, a soft slap and rustle",
+    0.7
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "sleep_breath": [
+    "a child breathing slowly and softly in deep sleep, one quiet breath in and out, close, no voice",
+    1.4
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ]
+  },
+  "events": [
+   [
+    "S1+8",
+    "blip",
+    0.03
+   ],
+   [
+    "S2+4",
+    "gulp",
+    0.04
+   ],
+   [
+    "S3+6",
+    "sparkle",
+    0.04
+   ],
+   [
+    "S4+14",
+    "land",
+    0.05
+   ],
+   [
+    "S5+8",
+    "pop",
+    0.03
+   ],
+   [
+    "S6+0",
+    "roof_wind",
+    0.02,
+    "onset",
+    "S8"
+   ],
+   [
+    "S8+4",
+    "ding",
+    0.04
+   ],
+   [
+    "S9+3",
+    "point_chime",
+    0.03
+   ],
+   [
+    "S10+10",
+    "sleep_breath",
+    0.03
+   ],
+   [
+    "S11+10",
+    "blip",
+    0.03
+   ],
+   [
+    "S13+12",
+    "pop",
+    0.03
+   ],
+   [
+    "S14+2",
+    "heartbeat",
+    0.04
+   ],
+   [
+    "S15+8",
+    "paper_land",
+    0.05
+   ],
+   [
+    "S16+4",
+    "paper_land",
+    0.04
+   ],
+   [
+    "S17+6",
+    "sparkle",
+    0.04
+   ],
+   [
+    "S18+6",
+    "land",
+    0.04
+   ],
+   [
+    "S19+6",
+    "crack",
+    0.05
+   ],
+   [
+    "S20+8",
+    "gulp",
+    0.04
+   ],
+   [
+    "S21+6",
+    "buzzer",
+    0.03
+   ],
+   [
+    "S22+6",
+    "step",
+    0.04
+   ],
+   [
+    "S22+20",
+    "step",
+    0.04
+   ],
+   [
+    "S23+6",
+    "counter_tick",
+    0.03
+   ],
+   [
+    "S24+6",
+    "step",
+    0.04
+   ],
+   [
+    "S25+6",
+    "step",
+    0.04
+   ],
+   [
+    "S26+6",
+    "step",
+    0.04
+   ],
+   [
+    "S27+4",
+    "big_step",
+    0.05
+   ],
+   [
+    "S28+10",
+    "land",
+    0.04
+   ],
+   [
+    "S29+4",
+    "step",
+    0.03
+   ],
+   [
+    "S31+4",
+    "step",
+    0.03
+   ],
+   [
+    "S32+6",
+    "scan_beep",
+    0.03
+   ],
+   [
+    "S33+8",
+    "clink",
+    0.05
+   ],
+   [
+    "S34+4",
+    "clink",
+    0.05
+   ],
+   [
+    "S35+4",
+    "clink",
+    0.05
+   ],
+   [
+    "S36+4",
+    "clink",
+    0.05
+   ],
+   [
+    "S37+8",
+    "land",
+    0.04
+   ],
+   [
+    "S38+10",
+    "gasp",
+    0.05
+   ],
+   [
+    "S39+6",
+    "pop",
+    0.04
+   ],
+   [
+    "S43+12",
+    "heartbeat",
+    0.04
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -11,
+   "music_lu": -14.8
+  },
+  "music": {
+   "clip": "music",
+   "from": "S15"
+  }
+ }
 }

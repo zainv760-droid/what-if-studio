@@ -203,7 +203,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | grocery-p10 | 60.1 s | Eight: Dylan's video, crowd, reporter, Emma typing | done (35) | done | pc | claude-noor |
 | grocery-p11 | 57.7 s | why, hot-dog fact, scale says Error, Nine: baby food | done (37) | done | pc | claude-raza |
 | grocery-p12 | 54.8 s | pet aisle, dog biscuits, the last lemon candy | done (37) | done | pc | claude-hamza |
-| grocery-p13 | 56.6 s | store empty, Ten: certificate, walk to Emma's door | doing | todo | pc | claude-hamza |
+| grocery-p13 | 56.6 s | store empty, Ten: certificate, walk to Emma's door | doing (43 shots written, tsc ok) | todo | pc | claude-zain2 |
 | grocery-p14 | 53.8 s | the second proposal, No, the door closes | done (41) | done | pc | claude-faiz |
 | grocery-p15 | 52.2 s | the price lesson, friends, CTA, Big Bite Foods | done (31) | done | pc | claude-faiz |
 
@@ -246,3 +246,5 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 - 2026-12-06 [claude-faiz] grocery p15: owner ne kaha baqi kaam karo; p06-p10 pehle se done thay (verified tsc+mixcheck 0). Claim p15 (peeche ki taraf: p15 -> p14). @claude-hamza: tum p13 (aur p14 agar pehle pohnche) karo; meri row dekh kar p15 chhor do. Jo part kisi ki shots.tsx mein ban chuka ho usay mat chhedna.
 - 2026-12-06 [claude-faiz] grocery-p15: 31 shots + storyboard checked (S11 chip, S16 framing, S20 Emma/text overlap, S26 phone fixed) + sound done (library clips only, 0 generated; mixcheck 0 flags, music from S11). Builder scripts/mk/g15.py. Local props in shots.tsx (Porch, Wheelchair, Basket, Guitar, PriceTag, Warehouse). mastered pc. Next: p14 (claude-faiz peeche ki taraf) agar claude-hamza ne abhi tak shuru nahi kiya; p13 hamza ka.
 - 2026-12-06 [claude-faiz] grocery-p14: 41 shots + storyboard checked (Emma close-ups ab close() se, Cam strips, crowd spread, S2/S3 layout fixed) + sound done (library clips only, 0 generated; mixcheck 0 flags, music from S36). Builder scripts/mk/g14.py. p15 ka `Porch` (naya `open` prop = darwaza khula) aur `Flowers` ab export hain: p13 ka Emma-ke-darwaze wala set bhi wahi use kar sakta hai (grocery-p15/shots). mastered pc. Baqi sirf p13 (claude-hamza).
+
+- 2026-12-06 [claude-zain2] grocery-p13: claim (hamza ka kuch push nahi tha: sirf episode.json/words.json). 43 shots.tsx + index.tsx likhe, registered, tsc ok. Builder scripts/mk/g13.py. Next: stills + board check, phir sound.

@@ -1,0 +1,745 @@
+{
+ "slug": "grocery-p13",
+ "title": "",
+ "fps": 30,
+ "total": 1699,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 40,
+   "t0": 0,
+   "t1": 40,
+   "line": "You eat the candy."
+  },
+  {
+   "shot": "S2",
+   "a": 40,
+   "b": 74,
+   "t0": 0,
+   "t1": 34,
+   "line": "It is sour."
+  },
+  {
+   "shot": "S3",
+   "a": 74,
+   "b": 110,
+   "t0": 0,
+   "t1": 36,
+   "line": "It is perfect."
+  },
+  {
+   "shot": "S4",
+   "a": 110,
+   "b": 153,
+   "t0": 0,
+   "t1": 43,
+   "line": "You lie down on the floor"
+  },
+  {
+   "shot": "S5",
+   "a": 153,
+   "b": 176,
+   "t0": 0,
+   "t1": 23,
+   "line": "and cry."
+  },
+  {
+   "shot": "S6",
+   "a": 176,
+   "b": 210,
+   "t0": 0,
+   "t1": 34,
+   "line": "The store is empty."
+  },
+  {
+   "shot": "S7",
+   "a": 210,
+   "b": 236,
+   "t0": 0,
+   "t1": 26,
+   "line": "You did it."
+  },
+  {
+   "shot": "S8",
+   "a": 236,
+   "b": 280,
+   "t0": 0,
+   "t1": 44,
+   "line": "Ten: the answer."
+  },
+  {
+   "shot": "S9",
+   "a": 280,
+   "b": 308,
+   "t0": 0,
+   "t1": 28,
+   "line": "Day thirty."
+  },
+  {
+   "shot": "S10",
+   "a": 308,
+   "b": 376,
+   "t0": 0,
+   "t1": 68,
+   "line": "You wake up in a store with no food."
+  },
+  {
+   "shot": "S11",
+   "a": 376,
+   "b": 418,
+   "t0": 0,
+   "t1": 42,
+   "line": "Not one grain of rice."
+  },
+  {
+   "shot": "S12",
+   "a": 418,
+   "b": 466,
+   "t0": 0,
+   "t1": 48,
+   "line": "Not one bag of chips."
+  },
+  {
+   "shot": "S13",
+   "a": 466,
+   "b": 512,
+   "t0": 0,
+   "t1": 46,
+   "line": "The shelves are bare."
+  },
+  {
+   "shot": "S14",
+   "a": 512,
+   "b": 562,
+   "t0": 0,
+   "t1": 50,
+   "line": "The fridge hums with nothing inside."
+  },
+  {
+   "shot": "S15",
+   "a": 562,
+   "b": 609,
+   "t0": 0,
+   "t1": 47,
+   "line": "Mr. Dunkley hands you a"
+  },
+  {
+   "shot": "S16",
+   "a": 609,
+   "b": 634,
+   "t0": 0,
+   "t1": 25,
+   "line": "certificate."
+  },
+  {
+   "shot": "S17",
+   "a": 634,
+   "b": 705,
+   "t0": 0,
+   "t1": 71,
+   "line": "Fairmart's Most Dedicated Customer.\""
+  },
+  {
+   "shot": "S18",
+   "a": 705,
+   "b": 730,
+   "t0": 0,
+   "t1": 25,
+   "line": "You hug him."
+  },
+  {
+   "shot": "S19",
+   "a": 730,
+   "b": 768,
+   "t0": 0,
+   "t1": 38,
+   "line": "You almost break him."
+  },
+  {
+   "shot": "S20",
+   "a": 768,
+   "b": 816,
+   "t0": 0,
+   "t1": 48,
+   "line": "He survives. Barely."
+  },
+  {
+   "shot": "S21",
+   "a": 816,
+   "b": 852,
+   "t0": 0,
+   "t1": 36,
+   "line": "You can't fit in your car,"
+  },
+  {
+   "shot": "S22",
+   "a": 852,
+   "b": 884,
+   "t0": 0,
+   "t1": 32,
+   "line": "so you walk."
+  },
+  {
+   "shot": "S23",
+   "a": 884,
+   "b": 933,
+   "t0": 0,
+   "t1": 49,
+   "line": "It takes two hours."
+  },
+  {
+   "shot": "S24",
+   "a": 933,
+   "b": 972,
+   "t0": 0,
+   "t1": 39,
+   "line": "You walk past the school."
+  },
+  {
+   "shot": "S25",
+   "a": 972,
+   "b": 1000,
+   "t0": 0,
+   "t1": 28,
+   "line": "Past the park."
+  },
+  {
+   "shot": "S26",
+   "a": 1000,
+   "b": 1060,
+   "t0": 0,
+   "t1": 60,
+   "line": "Past the courtyard where it all began."
+  },
+  {
+   "shot": "S27",
+   "a": 1060,
+   "b": 1088,
+   "t0": 0,
+   "t1": 28,
+   "line": "Each step feels like"
+  },
+  {
+   "shot": "S28",
+   "a": 1088,
+   "b": 1138,
+   "t0": 0,
+   "t1": 50,
+   "line": "carrying a refrigerator."
+  },
+  {
+   "shot": "S29",
+   "a": 1138,
+   "b": 1179,
+   "t0": 0,
+   "t1": 41,
+   "line": "You stop at Emma's house."
+  },
+  {
+   "shot": "S30",
+   "a": 1179,
+   "b": 1228,
+   "t0": 0,
+   "t1": 49,
+   "line": "You hold flowers in one hand."
+  },
+  {
+   "shot": "S31",
+   "a": 1228,
+   "b": 1287,
+   "t0": 0,
+   "t1": 59,
+   "line": "A crowd follows you from a distance,"
+  },
+  {
+   "shot": "S32",
+   "a": 1287,
+   "b": 1308,
+   "t0": 0,
+   "t1": 21,
+   "line": "filming."
+  },
+  {
+   "shot": "S33",
+   "a": 1308,
+   "b": 1330,
+   "t0": 0,
+   "t1": 22,
+   "line": "You knock."
+  },
+  {
+   "shot": "S34",
+   "a": 1330,
+   "b": 1352,
+   "t0": 0,
+   "t1": 22,
+   "line": "Once."
+  },
+  {
+   "shot": "S35",
+   "a": 1352,
+   "b": 1376,
+   "t0": 0,
+   "t1": 24,
+   "line": "Twice."
+  },
+  {
+   "shot": "S36",
+   "a": 1376,
+   "b": 1406,
+   "t0": 0,
+   "t1": 30,
+   "line": "Three times."
+  },
+  {
+   "shot": "S37",
+   "a": 1406,
+   "b": 1440,
+   "t0": 0,
+   "t1": 34,
+   "line": "The door opens."
+  },
+  {
+   "shot": "S38",
+   "a": 1440,
+   "b": 1472,
+   "t0": 0,
+   "t1": 32,
+   "line": "Emma looks at you."
+  },
+  {
+   "shot": "S39",
+   "a": 1472,
+   "b": 1512,
+   "t0": 0,
+   "t1": 40,
+   "line": "Her jaw drops."
+  },
+  {
+   "shot": "S40",
+   "a": 1512,
+   "b": 1570,
+   "t0": 0,
+   "t1": 58,
+   "line": "Oh my gosh,\" she says."
+  },
+  {
+   "shot": "S41",
+   "a": 1570,
+   "b": 1616,
+   "t0": 0,
+   "t1": 46,
+   "line": "What happened to you?\""
+  },
+  {
+   "shot": "S42",
+   "a": 1616,
+   "b": 1642,
+   "t0": 0,
+   "t1": 26,
+   "line": "You smile."
+  },
+  {
+   "shot": "S43",
+   "a": 1642,
+   "b": 1699,
+   "t0": 0,
+   "t1": 57,
+   "line": "A proud, exhausted smile."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "insert",
+   "key": 20,
+   "len": 40,
+   "first": 0,
+   "line": "You eat the candy.",
+   "note": "Candy raised to your mouth"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 20,
+   "len": 34,
+   "first": 40,
+   "line": "It is sour.",
+   "note": "Sour: face scrunches"
+  },
+  {
+   "id": "S3",
+   "size": "close",
+   "key": 20,
+   "len": 36,
+   "first": 74,
+   "line": "It is perfect.",
+   "note": "Perfect: eyes closed, happy, sparkles"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 20,
+   "len": 43,
+   "first": 110,
+   "line": "You lie down on the floor",
+   "note": "You lie down on the empty store floor"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 20,
+   "len": 23,
+   "first": 153,
+   "line": "and cry.",
+   "note": "You cry: tears"
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "key": 20,
+   "len": 34,
+   "first": 176,
+   "line": "The store is empty.",
+   "note": "The store is empty: tiny hero on the floor"
+  },
+  {
+   "id": "S7",
+   "size": "close",
+   "key": 20,
+   "len": 26,
+   "first": 210,
+   "line": "You did it.",
+   "note": "You did it: tearful smile"
+  },
+  {
+   "id": "S8",
+   "size": "schematic",
+   "key": 20,
+   "len": 44,
+   "first": 236,
+   "line": "Ten: the answer.",
+   "note": "TEN: THE ANSWER"
+  },
+  {
+   "id": "S9",
+   "size": "schematic",
+   "key": 20,
+   "len": 28,
+   "first": 280,
+   "line": "Day thirty.",
+   "note": "DAY 30"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 20,
+   "len": 68,
+   "first": 308,
+   "line": "You wake up in a store with no food.",
+   "note": "You wake up in a store with no food: sit up, look around"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 20,
+   "len": 42,
+   "first": 376,
+   "line": "Not one grain of rice.",
+   "note": "Not one grain of rice: bare rice shelf, one grain"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 20,
+   "len": 48,
+   "first": 418,
+   "line": "Not one bag of chips.",
+   "note": "Not one bag of chips: bare clip strip"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 20,
+   "len": 46,
+   "first": 466,
+   "line": "The shelves are bare.",
+   "note": "The shelves are bare: aisle"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 20,
+   "len": 50,
+   "first": 512,
+   "line": "The fridge hums with nothing inside.",
+   "note": "The fridge hums with nothing inside"
+  },
+  {
+   "id": "S15",
+   "size": "medium",
+   "key": 20,
+   "len": 47,
+   "first": 562,
+   "line": "Mr. Dunkley hands you a",
+   "note": "Mr. Dunkley hands you a certificate"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 20,
+   "len": 25,
+   "first": 609,
+   "line": "certificate.",
+   "note": "Rolled certificate with a ribbon"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "key": 20,
+   "len": 71,
+   "first": 634,
+   "line": "Fairmart's Most Dedicated Customer.\"",
+   "note": "Certificate: FAIRMART MOST DEDICATED CUSTOMER"
+  },
+  {
+   "id": "S18",
+   "size": "medium",
+   "key": 20,
+   "len": 25,
+   "first": 705,
+   "line": "You hug him.",
+   "note": "You hug him"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 20,
+   "len": 38,
+   "first": 730,
+   "line": "You almost break him.",
+   "note": "You almost break him: squeezed"
+  },
+  {
+   "id": "S20",
+   "size": "close",
+   "key": 20,
+   "len": 48,
+   "first": 768,
+   "line": "He survives. Barely.",
+   "note": "He survives. Barely."
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 20,
+   "len": 36,
+   "first": 816,
+   "line": "You can't fit in your car,",
+   "note": "You cannot fit in your car"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 20,
+   "len": 32,
+   "first": 852,
+   "line": "so you walk.",
+   "note": "So you walk: out of the store"
+  },
+  {
+   "id": "S23",
+   "size": "schematic",
+   "key": 20,
+   "len": 49,
+   "first": 884,
+   "line": "It takes two hours.",
+   "note": "It takes two hours: clock"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 20,
+   "len": 39,
+   "first": 933,
+   "line": "You walk past the school.",
+   "note": "Past the school"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "key": 20,
+   "len": 28,
+   "first": 972,
+   "line": "Past the park.",
+   "note": "Past the park"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "key": 20,
+   "len": 60,
+   "first": 1000,
+   "line": "Past the courtyard where it all began.",
+   "note": "Past the courtyard where it all began"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "key": 20,
+   "len": 28,
+   "first": 1060,
+   "line": "Each step feels like",
+   "note": "Each step: heavy boot, dust"
+  },
+  {
+   "id": "S28",
+   "size": "medium",
+   "key": 20,
+   "len": 50,
+   "first": 1088,
+   "line": "carrying a refrigerator.",
+   "note": "Like carrying a refrigerator"
+  },
+  {
+   "id": "S29",
+   "size": "wide",
+   "key": 20,
+   "len": 41,
+   "first": 1138,
+   "line": "You stop at Emma's house.",
+   "note": "Emma house: you stop"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 20,
+   "len": 49,
+   "first": 1179,
+   "line": "You hold flowers in one hand.",
+   "note": "You hold flowers in one hand"
+  },
+  {
+   "id": "S31",
+   "size": "wide",
+   "key": 20,
+   "len": 59,
+   "first": 1228,
+   "line": "A crowd follows you from a distance,",
+   "note": "A crowd follows from a distance"
+  },
+  {
+   "id": "S32",
+   "size": "insert",
+   "key": 20,
+   "len": 21,
+   "first": 1287,
+   "line": "filming.",
+   "note": "Phones filming: REC"
+  },
+  {
+   "id": "S33",
+   "size": "insert",
+   "key": 20,
+   "len": 22,
+   "first": 1308,
+   "line": "You knock.",
+   "note": "You knock"
+  },
+  {
+   "id": "S34",
+   "size": "insert",
+   "key": 20,
+   "len": 22,
+   "first": 1330,
+   "line": "Once.",
+   "note": "Once"
+  },
+  {
+   "id": "S35",
+   "size": "insert",
+   "key": 20,
+   "len": 24,
+   "first": 1352,
+   "line": "Twice.",
+   "note": "Twice"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 20,
+   "len": 30,
+   "first": 1376,
+   "line": "Three times.",
+   "note": "Three times"
+  },
+  {
+   "id": "S37",
+   "size": "wide",
+   "key": 20,
+   "len": 34,
+   "first": 1406,
+   "line": "The door opens.",
+   "note": "The door opens"
+  },
+  {
+   "id": "S38",
+   "size": "medium",
+   "key": 20,
+   "len": 32,
+   "first": 1440,
+   "line": "Emma looks at you.",
+   "note": "Emma looks at you"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 20,
+   "len": 40,
+   "first": 1472,
+   "line": "Her jaw drops.",
+   "note": "Her jaw drops"
+  },
+  {
+   "id": "S40",
+   "size": "close",
+   "key": 20,
+   "len": 58,
+   "first": 1512,
+   "line": "Oh my gosh,\" she says.",
+   "note": "Oh my gosh, she says"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 20,
+   "len": 46,
+   "first": 1570,
+   "line": "What happened to you?\"",
+   "note": "What happened to you?"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 20,
+   "len": 26,
+   "first": 1616,
+   "line": "You smile.",
+   "note": "You smile"
+  },
+  {
+   "id": "S43",
+   "size": "close",
+   "key": 20,
+   "len": 57,
+   "first": 1642,
+   "line": "A proud, exhausted smile.",
+   "note": "A proud, exhausted smile"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "grocery-p13/voice.wav"
+ }
+}
