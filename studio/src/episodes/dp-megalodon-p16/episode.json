@@ -13,5 +13,185 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "hallway + director + megalodon behind glass",
+   "key": 40
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "FOOT frozen fish crates",
+   "key": 40
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "TEXT WHAT IS?",
+   "key": 40
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "dark deep water, megalodon far",
+   "key": 40
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "ICON food / walls / pumps crossed out",
+   "key": 40
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "FOOT giant aquarium wall",
+   "key": 40
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "megalodon wall to wall in the tank",
+   "key": 40
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "set": "",
+   "note": "PULL_OUT from megalodon to the whole ocean + chip, building",
+   "key": 40
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "FOOT calm ocean at dusk",
+   "key": 40
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "megalodon turns to a ghost outline",
+   "key": 40
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "ocean from above + tiny director",
+   "key": 40
+  },
+  {
+   "id": "S12",
+   "size": "medium",
+   "set": "",
+   "note": "director holds the tooth in a spotlight",
+   "key": 40
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "FOOT museum fossil hall",
+   "key": 40
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "FOOT shark behind glass",
+   "key": 40
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "director at the glass, great white passing",
+   "key": 40
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "final pull-out, the speck vanishes",
+   "key": 40
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "Remember"
+  },
+  {
+   "shot": "S02",
+   "at": "If"
+  },
+  {
+   "shot": "S03",
+   "at": "what"
+  },
+  {
+   "shot": "S04",
+   "at": "Here"
+  },
+  {
+   "shot": "S05",
+   "at": "The"
+  },
+  {
+   "shot": "S06",
+   "at": "It"
+  },
+  {
+   "shot": "S07",
+   "at": "Megalodon"
+  },
+  {
+   "shot": "S08",
+   "at": "It"
+  },
+  {
+   "shot": "S09",
+   "at": "And"
+  },
+  {
+   "shot": "S10",
+   "at": "It"
+  },
+  {
+   "shot": "S11",
+   "at": "It"
+  },
+  {
+   "shot": "S12",
+   "at": "We"
+  },
+  {
+   "shot": "S13",
+   "at": "We"
+  },
+  {
+   "shot": "S14",
+   "at": "We"
+  },
+  {
+   "shot": "S15",
+   "at": "Wanting"
+  },
+  {
+   "shot": "S16",
+   "at": "But"
+  }
+ ]
 }

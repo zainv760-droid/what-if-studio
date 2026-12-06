@@ -1,0 +1,284 @@
+{
+ "slug": "dp-megalodon-p16",
+ "title": "",
+ "fps": 30,
+ "total": 1476,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 83,
+   "t0": 0,
+   "t1": 83,
+   "line": "Remember the question I asked you at the start."
+  },
+  {
+   "shot": "S02",
+   "a": 83,
+   "b": 158,
+   "t0": 0,
+   "t1": 75,
+   "line": "If feeding it is not the biggest problem,"
+  },
+  {
+   "shot": "S03",
+   "a": 158,
+   "b": 193,
+   "t0": 0,
+   "t1": 35,
+   "line": "what is?"
+  },
+  {
+   "shot": "S04",
+   "a": 193,
+   "b": 244,
+   "t0": 0,
+   "t1": 51,
+   "line": "Here is my answer."
+  },
+  {
+   "shot": "S05",
+   "a": 244,
+   "b": 415,
+   "t0": 0,
+   "t1": 171,
+   "line": "The biggest problem is not the food, or the walls, or even the hum of the pumps."
+  },
+  {
+   "shot": "S06",
+   "a": 415,
+   "b": 504,
+   "t0": 0,
+   "t1": 89,
+   "line": "It is the size of what we are trying to hold."
+  },
+  {
+   "shot": "S07",
+   "a": 504,
+   "b": 579,
+   "t0": 0,
+   "t1": 75,
+   "line": "Megalodon did not live in a tank."
+  },
+  {
+   "shot": "S08",
+   "a": 579,
+   "b": 730,
+   "t0": 0,
+   "t1": 151,
+   "line": "It lived in the whole ocean. We cannot fit that inside any building."
+  },
+  {
+   "shot": "S09",
+   "a": 730,
+   "b": 813,
+   "t0": 0,
+   "t1": 83,
+   "line": "And that is the last reason I promised you."
+  },
+  {
+   "shot": "S10",
+   "a": 813,
+   "b": 872,
+   "t0": 0,
+   "t1": 59,
+   "line": "It is not about the shark."
+  },
+  {
+   "shot": "S11",
+   "a": 872,
+   "b": 951,
+   "t0": 0,
+   "t1": 79,
+   "line": "It is about the ocean, and about us."
+  },
+  {
+   "shot": "S12",
+   "a": 951,
+   "b": 1046,
+   "t0": 0,
+   "t1": 95,
+   "line": "We are people who love to keep what amazes us."
+  },
+  {
+   "shot": "S13",
+   "a": 1046,
+   "b": 1105,
+   "t0": 0,
+   "t1": 59,
+   "line": "We put fossils in halls."
+  },
+  {
+   "shot": "S14",
+   "a": 1105,
+   "b": 1177,
+   "t0": 0,
+   "t1": 72,
+   "line": "We put sharks behind glass."
+  },
+  {
+   "shot": "S15",
+   "a": 1177,
+   "b": 1347,
+   "t0": 0,
+   "t1": 170,
+   "line": "Wanting to see something wonderful up close is not a bad thing. It is very human."
+  },
+  {
+   "shot": "S16",
+   "a": 1347,
+   "b": 1476,
+   "t0": 0,
+   "t1": 129,
+   "line": "But some things are wonderful because they are big, wild, and far away."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 40,
+   "len": 83,
+   "first": 0,
+   "line": "Remember the question I asked you at the start.",
+   "note": "hallway + director + megalodon behind glass"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 40,
+   "len": 75,
+   "first": 83,
+   "line": "If feeding it is not the biggest problem,",
+   "note": "FOOT frozen fish crates"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 40,
+   "len": 35,
+   "first": 158,
+   "line": "what is?",
+   "note": "TEXT WHAT IS?"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 40,
+   "len": 51,
+   "first": 193,
+   "line": "Here is my answer.",
+   "note": "dark deep water, megalodon far"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 40,
+   "len": 171,
+   "first": 244,
+   "line": "The biggest problem is not the food, or the walls, or even the hum of the pumps.",
+   "note": "ICON food / walls / pumps crossed out"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 40,
+   "len": 89,
+   "first": 415,
+   "line": "It is the size of what we are trying to hold.",
+   "note": "FOOT giant aquarium wall"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 40,
+   "len": 75,
+   "first": 504,
+   "line": "Megalodon did not live in a tank.",
+   "note": "megalodon wall to wall in the tank"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 40,
+   "len": 151,
+   "first": 579,
+   "line": "It lived in the whole ocean. We cannot fit that inside any building.",
+   "note": "PULL_OUT from megalodon to the whole ocean + chip, building"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 40,
+   "len": 83,
+   "first": 730,
+   "line": "And that is the last reason I promised you.",
+   "note": "FOOT calm ocean at dusk"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 40,
+   "len": 59,
+   "first": 813,
+   "line": "It is not about the shark.",
+   "note": "megalodon turns to a ghost outline"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 40,
+   "len": 79,
+   "first": 872,
+   "line": "It is about the ocean, and about us.",
+   "note": "ocean from above + tiny director"
+  },
+  {
+   "id": "S12",
+   "size": "medium",
+   "key": 40,
+   "len": 95,
+   "first": 951,
+   "line": "We are people who love to keep what amazes us.",
+   "note": "director holds the tooth in a spotlight"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 40,
+   "len": 59,
+   "first": 1046,
+   "line": "We put fossils in halls.",
+   "note": "FOOT museum fossil hall"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 40,
+   "len": 72,
+   "first": 1105,
+   "line": "We put sharks behind glass.",
+   "note": "FOOT shark behind glass"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 40,
+   "len": 170,
+   "first": 1177,
+   "line": "Wanting to see something wonderful up close is not a bad thing. It is very human.",
+   "note": "director at the glass, great white passing"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 40,
+   "len": 129,
+   "first": 1347,
+   "line": "But some things are wonderful because they are big, wild, and far away.",
+   "note": "final pull-out, the speck vanishes"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

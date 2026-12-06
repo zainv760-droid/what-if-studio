@@ -76,6 +76,11 @@ STATUS: NOT READY. Muse ko tab do jab channels/danger-professor/HANDOFF.md mein 
 | p15 | S07 | FOOT | Whale skeleton or whale bones in a museum hall (bite marks on whale bones). | whale skeleton museum; whale bones museum hall; blue whale skeleton hanging | museum skeleton | 21.33-24.90 | dark teal grade, vignette, slow PUSH_IN |
 | p15 | S08 | FOOT | A great white shark in a big aquarium tank, glass edge in frame (great whites are hard to keep). | great white shark aquarium; shark tank aquarium large; shark swimming aquarium glass | shark in aquarium tunnel | 24.90-28.03 | dark teal grade, vignette, slow PUSH_IN |
 | p15 | S09 | FOOT | A DNA lab: pipette, sequencer, test tubes. Generic stand-in only (no megalodon DNA exists, show no fossil). | DNA sequencing lab; scientist pipette dna; laboratory test tubes | lab microscope | 28.03-31.17 | dark teal grade, vignette, slow PUSH_IN |
+| p16 | S02 | FOOT | stacked crates of frozen fish on ice, cold storage | frozen fish crates ice; fish market ice trays; cold storage fish boxes | cold storage warehouse boxes | 2.77-5.27 | dark teal grade, vignette, slow PUSH_IN |
+| p16 | S06 | FOOT | giant aquarium tank wall, visitors tiny in front of the glass | giant aquarium tank visitors silhouette; largest aquarium window crowd; aquarium glass wall people | aquarium visitors silhouette fish window | 13.83-16.80 | dark teal grade, vignette, slow PUSH_IN |
+| p16 | S09 | FOOT | calm open ocean at dusk, empty horizon | open ocean dusk horizon; calm sea sunset aerial; empty ocean horizon dark | dark ocean waves | 24.33-27.10 | dark teal grade, vignette, slow PUSH_IN |
+| p16 | S13 | FOOT | museum hall with big fossil skeletons, dark | natural history museum fossil hall; museum fossil skeleton dark; prehistoric fossil museum display | dark museum corridor with display cases | 34.87-36.83 | dark teal grade, vignette, slow PUSH_IN |
+| p16 | S14 | FOOT | a big shark passing behind aquarium glass, visitors in front | aquarium shark glass visitors; shark swimming past aquarium window; aquarium tunnel shark dark | aquarium visitors silhouette fish window | 36.83-39.23 | dark teal grade, vignette, slow PUSH_IN |
 
 
 ## Sound cue summary (parts ke Claudes jodte hain)
@@ -270,3 +275,21 @@ Slots in studio/src/episodes/dp-megalodon-p15/footage.json (S07, S08, S09 -> `pu
 - 0:47.7-0:53.3 S15 (ANIM+LABEL): rising drone, glass creak on the orange flash (52.0 s)
 - 0:53.3-0:54.9 S16 (ICON): near silence, one thin tone
 - 0:54.9-0:57.8 S17 (TEXT): word-in ticks, bed swells, low boom after "could." (57.62 s); hold the ending, p16 follows
+### p16 (15:42-16:32), full cue column is in channels/danger-professor/parts/dp-megalodon-p16.md
+Slots in studio/src/episodes/dp-megalodon-p16/footage.json (S02, S06, S09, S13, S14 -> `public/footage/dp-megalodon-p16/<shot>.mp4`, then `python scripts/footage.py scan`).
+- 0:00.0-0:02.8 S01 (ANIM): low drone from the last part, soft tank ambience
+- 0:02.8-0:05.3 S02 (FOOT): cold-storage hum, ice clink
+- 0:05.3-0:06.4 S03 (TEXT): bed drops to near silence, soft word-in ticks, low hit on "is?"
+- 0:06.4-0:08.1 S04 (ANIM): single deep drone, near silence
+- 0:08.1-0:13.8 S05 (ICON): soft tick + pencil-scratch per X (10.01 food, 11.12 walls, 13.17 pumps), pump hum fades on the X
+- 0:13.8-0:16.8 S06 (FOOT): crowd murmur far, glass thud, low bed swell
+- 0:16.8-0:19.3 S07 (ANIM): muffled tank ambience, one soft knock on the glass
+- 0:19.3-0:24.3 S08 (ANIM+LABEL): rising whoosh over the whole move, wave ambience swells, low boom as the building outline lands (23.50)
+- 0:24.3-0:27.1 S09 (FOOT): gentle bed, wind over water
+- 0:27.1-0:29.1 S10 (ANIM): soft whoosh, tone drops on "shark" (28.32)
+- 0:29.1-0:31.7 S11 (ANIM): wide wave ambience, one soft low note on "us"
+- 0:31.7-0:34.9 S12 (ANIM): warm low strings enter, soft shimmer on "amazes" (33.72)
+- 0:34.9-0:36.8 S13 (FOOT): museum room tone, footsteps far
+- 0:36.8-0:39.2 S14 (FOOT): tank ambience, glass thump on "glass" (38.42)
+- 0:39.2-0:44.9 S15 (ANIM): warm bed, soft tank ambience, tiny breath on "human" (44.15)
+- 0:44.9-0:49.2 S16 (ANIM): long low swell, bed drops toward near silence on "away" (48.83), then DIP_BLACK into p17
