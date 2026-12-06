@@ -59,6 +59,11 @@ STATUS: NOT READY. Muse ko tab do jab channels/danger-professor/HANDOFF.md mein 
 | p11 | S07 | FOOT | Scientists examining fossils or bones in a lab and talking, dark moody grade. | paleontologist examining fossil lab; scientists discussing fossil bones; museum scientists shark fossil | museum worker with fossil display | 17.10-21.27 | dark teal grade, vignette, slow PUSH_IN |
 | p11 | S08 | FOOT | Fossil shark teeth and vertebrae in a museum case, slow slide, dark background. | fossil shark teeth museum case; megalodon tooth fossil close up; fossil vertebrae museum display | museum display case close up | 21.27-25.17 | dark teal grade, vignette, slow PUSH_IN |
 | p11 | S11 | FOOT | Shark swimming steadily in open blue water, camera follows (never fake megalodon footage), dark teal grade. | tiger shark swimming open ocean; reef shark cruising underwater; shark swimming steadily blue | ocean current underwater blue | 29.50-32.40 | dark teal grade, vignette, slow PUSH_IN |
+| p12 | S04 | FOOT | Giant aquarium glass wall, visitors tiny in front, dark grade. | giant aquarium tank wall visitors; aquarium glass wall people silhouette; largest aquarium window crowd | aquarium visitors silhouette fish window | 10.17-13.13 | dark teal grade, vignette, slow PUSH_IN |
+| p12 | S08 | FOOT | Fishing boat hauling nets or a harbour crane over water, dark teal grade. | fishing trawler hauling net; harbour crane lifting over water; boat crane at sea | dark ocean waves with a ship | 24.00-25.80 | dark teal grade, vignette, slow PUSH_IN |
+| p12 | S12 | FOOT | Real great white shark swimming steadily in open water. | great white shark underwater; great white shark swimming; shark open ocean dark | any large shark underwater, dark | 35.03-39.07 | dark teal grade, vignette, slow PUSH_IN |
+| p12 | S13 | FOOT | California coast bay at dusk, waves on rocks (Monterey Bay stand-in). | monterey bay california coast; california coast ocean dusk aerial; monterey bay waves rocks | california coastline waves | 39.07-41.90 | dark teal grade, vignette, slow PUSH_IN |
+
 
 ## Sound cue summary (parts ke Claudes jodte hain)
 ### p01 (0:00-1:16), full cue column is in channels/danger-professor/parts/dp-megalodon-p01.md
@@ -173,3 +178,22 @@ Slots in studio/src/episodes/dp-megalodon-p11/footage.json (S05, S07, S08, S11 -
 - 0:45.0-0:47.8 S15 (ANIM): thud at the glass, bubbles
 - 0:47.8-0:52.8 S16 (ANIM): dull thud at every wall, heartbeat low under it
 - 0:52.8-0:56.0 S17 (DATA): heartbeat louder, bed thins to one note, silence after "me."
+
+### p12 (11:49-12:38), full cue column is in channels/danger-professor/parts/dp-megalodon-p12.md
+Slots in studio/src/episodes/dp-megalodon-p12/footage.json (S04, S08, S12, S13 -> `public/footage/dp-megalodon-p12/<shot>.mp4`, then `python scripts/footage.py scan`).
+- 0:00.0-0:02.1 S01 (ANIM): low drone, soft whoosh on the cut
+- 0:02.1-0:06.8 S02 (ANIM): water tone, soft thud as the nose meets glass (~6.2 s "big")
+- 0:06.8-0:10.2 S03 (ANIM+LABEL): sub tick on the chip, dull scrape x2
+- 0:10.2-0:13.1 S04 (FOOT): far crowd murmur, hall echo
+- 0:13.1-0:15.7 S05 (TEXT): word-in ticks, bed drops, near silence on "out."
+- 0:15.7-0:19.5 S06 (ANIM): office hum, bulb click + soft glow tone on "idea" (18.69 s)
+- 0:19.5-0:24.0 S07 (ANIM+ICON): soft tick per check (21.55 / 22.28 / 23.36 s)
+- 0:24.0-0:25.8 S08 (FOOT): rope creak, wind, low swell
+- 0:25.8-0:30.4 S09 (TEXT): word-in ticks, music swells softly (text card)
+- 0:30.4-0:32.2 S10 (ANIM): tiny reel click, dull "no" thud on the X (31.66 s)
+- 0:32.2-0:35.0 S11 (ANIM+LABEL): chain rattle, heavy creak, choir-like pad swell on "miracle" (33.99 s)
+- 0:35.0-0:39.1 S12 (FOOT): water ambience, soft tick on the chip
+- 0:39.1-0:41.9 S13 (FOOT): waves on rocks, gulls far away
+- 0:41.9-0:44.7 S14 (ANIM): tank hum, whoosh as it swims out (43.76 s)
+- 0:44.7-0:47.2 S15 (ANIM): quiet bed, pencil scratch, one low note
+- 0:47.2-0:48.6 S16 (ANIM+LABEL): drone resolves into p13, low swell

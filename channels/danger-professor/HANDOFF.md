@@ -53,7 +53,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-megalodon-p09 | 58.6 s | electroreception, whisper at a concert | todo | todo | todo | todo | todo | claude-E |
 | dp-megalodon-p10 | 59.4 s | mute a phone not a pump; fixes; was it warm? | done | done | done | done | done | claude-F |
 | dp-megalodon-p11 | 56.2 s | warm body idea, swimming debate, bus again | done | done | done | done | done | claude-F |
-| dp-megalodon-p12 | 48.9 s | twist: size either way; boss idea; catching it | todo | todo | todo | todo | todo | claude-G |
+| dp-megalodon-p12 | 48.9 s | twist: size either way; boss idea; catching it | done | done | done | done | done | claude-G |
 | dp-megalodon-p13 | 57.8 s | transport truck weight, stress, ocean-pen idea | todo | todo | todo | todo | todo | claude-G |
 | dp-megalodon-p14 | 68.3 s | ocean pen: 3 problems; every fix moves the wall | todo | todo | todo | todo | todo | claude-H |
 | dp-megalodon-p15 | 58.1 s | "should we" tease; verdict in 3 parts | todo | todo | todo | todo | todo | claude-H |
@@ -101,6 +101,16 @@ status words: `todo` · `doing` · `done` · `pc`
 - Heartbeat: p11 S14 (under "alive") and S17 ("This is the part that gets to me.") use DpEcgLine; Muse can put the heartbeat SFX under both (cues in the part files).
 - Pace: no two TEXT cards back to back (p10: S13 and S18 apart; p11: S04 and S10 apart). p10 S18 is a TEXT card and p11 S01 is ANIM, so the part boundary is fine. p11 FOOT is ~4 of 17 shots (23%), a bit under 30% because the garage callback is deliberate long animation (EDIT.md).
 - Storyboard: static fallback (esbuild + react-dom/server + cairosvg, outside the repo). Fixes already made: p10 S04/S10 framing, p11 gauges bigger, p11 S16 shark bigger. cairosvg garbles TEXT cards (tspans) and cannot show footage, so TEXT card word timing needs one look in `npx remotion studio` on the PC: DpMegalodonP10 S13 + S18, DpMegalodonP11 S04 + S10. Also look once at p11 S12-S14 + S16 next to p01 S10-S12 to confirm they read as the same garage.
+- timeline.audio is empty on purpose (same as p01): Muse mixes with inbox/megalodon.mp3.
+- REQUEST: (none)
+
+## p12 notes (claude-G, done)
+- Files: parts/dp-megalodon-p12.md (16 shots) · studio/src/episodes/dp-megalodon-p12/ (index, shots, common, episode.json, words.json, timeline.json, footage.json) · registered in episodes/index.ts · FOOT slots (S04 S08 S12 S13) and sound cues in muse/megalodon-MUSE.md. `npm ci --ignore-scripts && npx tsc --noEmit` = 0 errors.
+- Numbers on screen: 15 METERS only (script: "Fifteen meters"). Hedges kept: MY GUESS: A BIG PROJECT (S15). No claim that a megalodon could really be caught; S09 card keeps "pure imagination".
+- Mix: ANIM ~52% · FOOT ~23% (a bit under 30%, the middle is a story beat with the boss) · TEXT ~16% (S05 and S09, four shots apart) · ICON ~9% (S07 three icons with check marks).
+- `common.tsx` (p12, re-exported by p13): Boss, Bulb, Check, Fish, TankIcon, TrayIcon, PumpIcon, Receipt, Crane + ev/Cam/Dark/Vig/Dust/Cap. Not imported from any other Claude.
+- Pace: plan.py warns "slower than genre" (19 cuts/min) and "holds 4+ s" on S02, S07, S09 (text card), S12 (footage). S02 is the deliberate "body that big" hold (slow push-in); S12 is a real great white clip.
+- Storyboard: static fallback (esbuild + react-dom/server + cairosvg, outside the repo). Fixes already made: S06 boss smaller so the bulb is inside the frame, S10 X moved onto the rod (was on the shark), S11 straps join the hook to the ghost shark, S15 sketch redrawn (boat, crane, net, arrow, tank), S16 chip moved to "sharks" (47.82 s) because "young" (48.38 s) is only 0.3 s before the end. cairosvg garbles TEXT cards (tspans) and cannot show footage, so TEXT card word timing needs one look in `npx remotion studio` (DpMegalodonP12 S05 + S09) on the PC.
 - timeline.audio is empty on purpose (same as p01): Muse mixes with inbox/megalodon.mp3.
 - REQUEST: (none)
 

@@ -20,7 +20,7 @@ Mix (by seconds, ~49.5 s): ANIM(+LABEL) ~52% · FOOT ~23% · TEXT ~16% · ICON ~
 | S13 | 39.12-41.98 | Those young sharks at Monterey Bay had to be brought in | FOOT | California coast bay at dusk, waves on rocks (stand-in, never fake footage) | PUSH_IN | chip MONTEREY BAY (40.05 s) | waves on rocks, gulls far away |
 | S14 | 41.98-44.78 | before they were kept for months and released. | ANIM | young great white in a tank window; on "released" the tank glass opens and it swims out into open water | PAN slow right | none | tank hum, whoosh as it swims out (43.76 s) |
 | S15 | 44.78-47.25 | I would guess even that was a big project, | ANIM | director with clipboard stands under a tangle of ropes, a small boat and a net drawn as a rough plan sketch | PUSH_IN | yellow caption MY GUESS: A BIG PROJECT (46.14 s) | quiet bed, pencil scratch, one low note |
-| S16 | 47.25-49.5 | and those sharks were young. | ANIM+LABEL | the young great white swims small in front of a faint ghost megalodon the size of the whole frame | PULL_OUT | chip YOUNG GREAT WHITE (48.38 s) | drone resolves into p13, low swell |
+| S16 | 47.25-49.5 | and those sharks were young. | ANIM+LABEL | the young great white swims small in front of a faint ghost megalodon the size of the whole frame | PULL_OUT | chip YOUNG GREAT WHITE (47.82 s, on "sharks", the shot ends at 48.6 s) | drone resolves into p13, low swell |
 
 ## FOOT slots (3 search keywords + fallback; modern stand-ins only)
 - S04 (10.24-13.21): Giant aquarium glass wall, visitors tiny in front, dark grade. Keywords: giant aquarium tank wall visitors; aquarium glass wall people silhouette; largest aquarium window crowd. Fallback: aquarium visitors silhouette fish window.

@@ -92,9 +92,9 @@ export const S06: React.FC<ShotProps> = ({ t, len }) => {
       <rect x={0} y={880} width={1920} height={200} fill="#0F1821" />
       <rect x={1180} y={140} width={420} height={420} fill="#0B1620" stroke={DP.ink} strokeWidth={8} />
       <polygon points="1180,140 1600,140 1500,560 1280,560" fill="#CFEFFF" opacity={0.05} style={{ mixBlendMode: 'screen' }} />
-      <Boss x={1300} y={900} scale={1.15} t={t} />
+      <Boss x={1300} y={900} scale={0.92} t={t} />
       <DpDirector x={640} y={900} scale={1.3} t={t} pose="stand" clipboard />
-      <Bulb x={1320} y={50 + (1 - k) * 8} k={k} size={0.9} />
+      <Bulb x={1300} y={130 + (1 - k) * 8} k={k} size={0.8} />
       <Dust t={t} n={14} seed={3} opacity={0.2} />
       <Vig />
     </Cam>
@@ -151,7 +151,7 @@ export const S10: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <Cam t={t} len={len} from={1} to={1.1} cx={900} cy={560}>
       <DpOcean t={t} tone="deep" />
-      <DpShark kind="meg" uid="m" x={1180} y={620} scale={1.15} t={t} flip />
+      <DpShark kind="meg" uid="m" x={1330} y={620} scale={1.15} t={t} flip />
       {/* the rod, line and hook */}
       <g strokeLinecap="round" strokeLinejoin="round">
         <path d="M 250 880 C 340 700 470 520 700 330" fill="none" stroke={DP.ink} strokeWidth={22} />
@@ -159,11 +159,11 @@ export const S10: React.FC<ShotProps> = ({ t, len }) => {
         <path d={`M 700 330 C ${760 + sway} 420 ${800 + sway} 520 ${780 + sway * 1.5} 700`} fill="none" stroke={DP.white} strokeWidth={3} opacity={0.9} />
         <path d={`M ${780 + sway * 1.5} 700 q 0 36 -18 40 q -16 -4 -6 -22`} fill="none" stroke={DP.white} strokeWidth={5} />
       </g>
-      <g opacity={x} transform={`translate(560 560) scale(${0.6 + 0.4 * x})`}>
-        <line x1={-190} y1={-190} x2={190} y2={190} stroke={DP.ink} strokeWidth={46} strokeLinecap="round" />
-        <line x1={190} y1={-190} x2={-190} y2={190} stroke={DP.ink} strokeWidth={46} strokeLinecap="round" />
-        <line x1={-190} y1={-190} x2={190} y2={190} stroke={DP.orange} strokeWidth={26} strokeLinecap="round" />
-        <line x1={190} y1={-190} x2={-190} y2={190} stroke={DP.orange} strokeWidth={26} strokeLinecap="round" />
+      <g opacity={x} transform={`translate(470 610) scale(${0.6 + 0.4 * x})`}>
+        <line x1={-130} y1={-130} x2={130} y2={130} stroke={DP.ink} strokeWidth={46} strokeLinecap="round" />
+        <line x1={130} y1={-130} x2={-130} y2={130} stroke={DP.ink} strokeWidth={46} strokeLinecap="round" />
+        <line x1={-130} y1={-130} x2={130} y2={130} stroke={DP.orange} strokeWidth={26} strokeLinecap="round" />
+        <line x1={130} y1={-130} x2={-130} y2={130} stroke={DP.orange} strokeWidth={26} strokeLinecap="round" />
       </g>
       <Vig />
     </Cam>
@@ -185,7 +185,8 @@ export const S11: React.FC<ShotProps> = ({ t, len }) => {
         <DpRays t={t} n={6} o={0.55} />
       </g>
       <Crane x={300} y={760} scale={0.7} hook={Math.max(0, hook - 0.15 * lift)}>
-        <DpShark kind="meg" uid="g" x={0} y={230} scale={0.5} t={t} ghost opacity={0.4 + 0.5 * m} rot={-4} />
+        <g stroke={DP.white} strokeWidth={5} opacity={0.8}><line x1={0} y1={40} x2={-150} y2={120} /><line x1={0} y1={40} x2={150} y2={120} /></g>
+        <DpShark kind="meg" uid="g" x={0} y={170} scale={0.5} t={t} ghost opacity={0.4 + 0.5 * m} rot={-4} />
       </Crane>
       <DpLabelChip x={560} y={220} tx={320} ty={330} text="CRANE" t={t - ev(32.95, s0)} size={46} />
       <Vig />
@@ -250,12 +251,22 @@ export const S15: React.FC<ShotProps> = ({ t, len }) => {
         <rect x={720} y={120} width={1100} height={640} rx={10} fill="#0A1A2A" stroke="#9FD8EA" strokeOpacity={0.5} strokeWidth={6} />
         {Array.from({ length: 10 }, (_, i) => <line key={i} x1={720 + i * 110} y1={120} x2={720 + i * 110} y2={760} stroke="#9FD8EA" strokeOpacity={0.12} strokeWidth={2} />)}
         {Array.from({ length: 6 }, (_, i) => <line key={i} x1={720} y1={120 + i * 107} x2={1820} y2={120 + i * 107} stroke="#9FD8EA" strokeOpacity={0.12} strokeWidth={2} />)}
-        <g fill="none" stroke={DP.white} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" opacity={0.85}>
-          <path d="M 800 560 L 1000 560 L 1060 620 L 820 620 Z" {...dash(700)} />
-          <path d="M 920 560 L 920 440 L 1020 440" {...dash(300)} />
-          <path d="M 1100 600 C 1260 640 1400 500 1560 420 C 1620 560 1700 640 1740 520" {...dash(1200)} />
-          <path d="M 1300 300 L 1700 300 L 1700 400 L 1300 400 Z" {...dash(1000)} strokeDasharray="14 12" />
-          <path d="M 1000 440 L 1040 520" {...dash(120)} />
+        <g fill="none" stroke={DP.white} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" opacity={0.9}>
+          {/* waves */}
+          <path d="M 740 560 q 40 -24 80 0 t 80 0 t 80 0 t 80 0 t 80 0 t 80 0 t 80 0 t 80 0 t 80 0 t 80 0 t 80 0 t 80 0 t 80 0" {...dash(1100)} opacity={0.5} />
+          {/* boat with a crane arm */}
+          <path d="M 800 540 L 1010 540 L 970 600 L 840 600 Z" {...dash(520)} />
+          <path d="M 860 540 L 860 470 L 930 470 L 930 540" {...dash(300)} />
+          <path d="M 960 540 L 960 380 L 1120 380" {...dash(420)} />
+          <path d="M 1120 380 L 1120 520" {...dash(160)} strokeDasharray="10 10" />
+          {/* the net / sling */}
+          <path d="M 1070 520 L 1170 520 L 1150 590 L 1090 590 Z" {...dash(340)} />
+          <path d="M 1100 520 L 1110 590 M 1140 520 L 1130 590 M 1080 555 L 1160 555" {...dash(200)} />
+          {/* arrow to the tank */}
+          <path d="M 1210 560 L 1420 560 M 1390 535 L 1420 560 L 1390 585" {...dash(280)} />
+          {/* the tank */}
+          <path d="M 1470 360 L 1750 360 L 1750 600 L 1470 600 Z" {...dash(1000)} />
+          <path d="M 1490 420 q 30 -22 60 0 t 60 0 t 60 0 t 60 0" {...dash(300)} opacity={0.6} />
         </g>
       </g>
       <DpDirector x={420} y={900} scale={1.35} t={t} pose="look" clipboard />
@@ -265,7 +276,7 @@ export const S15: React.FC<ShotProps> = ({ t, len }) => {
   );
 };
 
-/** 47.25 "and those sharks were young." ANIM+LABEL: a small young great white in front of a faint ghost megalodon the size of the frame; chip YOUNG GREAT WHITE (young 48.38). */
+/** 47.25 "and those sharks were young." ANIM+LABEL: a small young great white in front of a faint ghost megalodon the size of the frame; chip YOUNG GREAT WHITE (sharks 47.82). */
 export const S16: React.FC<ShotProps> = ({ t, len }) => {
   const s0 = 47.25;
   return (
@@ -273,7 +284,7 @@ export const S16: React.FC<ShotProps> = ({ t, len }) => {
       <DpOcean t={t} tone="deep" />
       <DpShark kind="meg" uid="g" x={1000} y={520} scale={1.7} t={t} ghost opacity={0.5} flip />
       <DpShark kind="white" uid="y" x={760 + t * 0.6} y={660} scale={0.3} t={t + 20} />
-      <DpLabelChip x={560} y={330} tx={780} ty={640} text="YOUNG GREAT WHITE" t={t - ev(48.38, s0)} size={44} />
+      <DpLabelChip x={560} y={330} tx={780} ty={640} text="YOUNG GREAT WHITE" t={t - ev(47.82, s0)} size={44} />
       <Vig />
     </Cam>
   );
