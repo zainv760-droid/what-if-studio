@@ -13,5 +13,186 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "great white in dark water",
+   "key": 40
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "white shark snout pores, ELECTRORECEPTION",
+   "key": 70
+  },
+  {
+   "id": "S03",
+   "size": "card",
+   "set": "",
+   "note": "TEXT: big word",
+   "key": 60
+  },
+  {
+   "id": "S04",
+   "size": "data",
+   "set": "",
+   "note": "faint field, billionths of a volt",
+   "key": 130
+  },
+  {
+   "id": "S05",
+   "size": "data",
+   "set": "",
+   "note": "gauge needle near zero",
+   "key": 50
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "tiniest whisper ripple",
+   "key": 40
+  },
+  {
+   "id": "S07",
+   "size": "footage",
+   "set": "",
+   "note": "shark finding food (FOOT)",
+   "key": 70
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "set": "",
+   "note": "shark tank beside noisy machine room",
+   "key": 110
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "whisper vs loud concert",
+   "key": 90
+  },
+  {
+   "id": "S10",
+   "size": "footage",
+   "set": "",
+   "note": "great white in tank (FOOT)",
+   "key": 90
+  },
+  {
+   "id": "S11",
+   "size": "icon",
+   "set": "",
+   "note": "part of the reason, hedged",
+   "key": 70
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "your megalodon silhouette",
+   "key": 40
+  },
+  {
+   "id": "S13",
+   "size": "footage",
+   "set": "",
+   "note": "fossil teeth (FOOT)",
+   "key": 70
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "ghost becomes shark",
+   "key": 30
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "dashed field around meg, a guess",
+   "key": 70
+  },
+  {
+   "id": "S16",
+   "size": "card",
+   "set": "",
+   "note": "TEXT: a guess, not a fact",
+   "key": 40
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "Now"
+  },
+  {
+   "shot": "S02",
+   "at": "Sharks"
+  },
+  {
+   "shot": "S03",
+   "at": "That"
+  },
+  {
+   "shot": "S04",
+   "at": "Sharks"
+  },
+  {
+   "shot": "S05",
+   "at": "A#3"
+  },
+  {
+   "shot": "S06",
+   "at": "It"
+  },
+  {
+   "shot": "S07",
+   "at": "Scientists"
+  },
+  {
+   "shot": "S08",
+   "at": "Now"
+  },
+  {
+   "shot": "S09",
+   "at": "It"
+  },
+  {
+   "shot": "S10",
+   "at": "Great"
+  },
+  {
+   "shot": "S11",
+   "at": "We#2"
+  },
+  {
+   "shot": "S12",
+   "at": "Now"
+  },
+  {
+   "shot": "S13",
+   "at": "We"
+  },
+  {
+   "shot": "S14",
+   "at": "But"
+  },
+  {
+   "shot": "S15",
+   "at": "It#2"
+  },
+  {
+   "shot": "S16",
+   "at": "That"
+  }
+ ],
+ "fx": []
 }

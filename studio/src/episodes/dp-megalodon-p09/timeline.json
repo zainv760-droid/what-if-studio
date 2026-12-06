@@ -1,0 +1,284 @@
+{
+ "slug": "dp-megalodon-p09",
+ "title": "",
+ "fps": 30,
+ "total": 1745,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 73,
+   "t0": 0,
+   "t1": 73,
+   "line": "Now think about the shark."
+  },
+  {
+   "shot": "S02",
+   "a": 73,
+   "b": 190,
+   "t0": 0,
+   "t1": 117,
+   "line": "Sharks have a special sense called electroreception."
+  },
+  {
+   "shot": "S03",
+   "a": 190,
+   "b": 294,
+   "t0": 0,
+   "t1": 104,
+   "line": "That is a big word for sensing electricity."
+  },
+  {
+   "shot": "S04",
+   "a": 294,
+   "b": 492,
+   "t0": 0,
+   "t1": 198,
+   "line": "Sharks can feel very faint electric fields, a few billionths of a volt for every centimeter."
+  },
+  {
+   "shot": "S05",
+   "a": 492,
+   "b": 565,
+   "t0": 0,
+   "t1": 73,
+   "line": "A billionth is almost nothing."
+  },
+  {
+   "shot": "S06",
+   "a": 565,
+   "b": 635,
+   "t0": 0,
+   "t1": 70,
+   "line": "It is the tiniest whisper."
+  },
+  {
+   "shot": "S07",
+   "a": 635,
+   "b": 748,
+   "t0": 0,
+   "t1": 113,
+   "line": "Scientists think this helps sharks find food."
+  },
+  {
+   "shot": "S08",
+   "a": 748,
+   "b": 912,
+   "t0": 0,
+   "t1": 164,
+   "line": "Now picture that same kind of animal in a building full of buzzing machines."
+  },
+  {
+   "shot": "S09",
+   "a": 912,
+   "b": 1052,
+   "t0": 0,
+   "t1": 140,
+   "line": "It is like trying to hear a whisper at a loud concert that never stops."
+  },
+  {
+   "shot": "S10",
+   "a": 1052,
+   "b": 1210,
+   "t0": 0,
+   "t1": 158,
+   "line": "Great whites have strong electrical sensing, and we saw how hard they were to keep."
+  },
+  {
+   "shot": "S11",
+   "a": 1210,
+   "b": 1334,
+   "t0": 0,
+   "t1": 124,
+   "line": "We cannot say that is the reason, but it may be part of it."
+  },
+  {
+   "shot": "S12",
+   "a": 1334,
+   "b": 1403,
+   "t0": 0,
+   "t1": 69,
+   "line": "Now think of your megalodon."
+  },
+  {
+   "shot": "S13",
+   "a": 1403,
+   "b": 1524,
+   "t0": 0,
+   "t1": 121,
+   "line": "We know it mostly from teeth, so we cannot test its senses."
+  },
+  {
+   "shot": "S14",
+   "a": 1524,
+   "b": 1580,
+   "t0": 0,
+   "t1": 56,
+   "line": "But it was a shark."
+  },
+  {
+   "shot": "S15",
+   "a": 1580,
+   "b": 1692,
+   "t0": 0,
+   "t1": 112,
+   "line": "It is fair to guess it had strong electrical sensing too."
+  },
+  {
+   "shot": "S16",
+   "a": 1692,
+   "b": 1745,
+   "t0": 0,
+   "t1": 53,
+   "line": "That is a guess, not a fact."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 40,
+   "len": 73,
+   "first": 0,
+   "line": "Now think about the shark.",
+   "note": "great white in dark water"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 70,
+   "len": 117,
+   "first": 73,
+   "line": "Sharks have a special sense called electroreception.",
+   "note": "white shark snout pores, ELECTRORECEPTION"
+  },
+  {
+   "id": "S03",
+   "size": "card",
+   "key": 60,
+   "len": 104,
+   "first": 190,
+   "line": "That is a big word for sensing electricity.",
+   "note": "TEXT: big word"
+  },
+  {
+   "id": "S04",
+   "size": "data",
+   "key": 130,
+   "len": 198,
+   "first": 294,
+   "line": "Sharks can feel very faint electric fields, a few billionths of a volt for every centimeter.",
+   "note": "faint field, billionths of a volt"
+  },
+  {
+   "id": "S05",
+   "size": "data",
+   "key": 50,
+   "len": 73,
+   "first": 492,
+   "line": "A billionth is almost nothing.",
+   "note": "gauge needle near zero"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 40,
+   "len": 70,
+   "first": 565,
+   "line": "It is the tiniest whisper.",
+   "note": "tiniest whisper ripple"
+  },
+  {
+   "id": "S07",
+   "size": "footage",
+   "key": 70,
+   "len": 113,
+   "first": 635,
+   "line": "Scientists think this helps sharks find food.",
+   "note": "shark finding food (FOOT)"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 110,
+   "len": 164,
+   "first": 748,
+   "line": "Now picture that same kind of animal in a building full of buzzing machines.",
+   "note": "shark tank beside noisy machine room"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 90,
+   "len": 140,
+   "first": 912,
+   "line": "It is like trying to hear a whisper at a loud concert that never stops.",
+   "note": "whisper vs loud concert"
+  },
+  {
+   "id": "S10",
+   "size": "footage",
+   "key": 90,
+   "len": 158,
+   "first": 1052,
+   "line": "Great whites have strong electrical sensing, and we saw how hard they were to keep.",
+   "note": "great white in tank (FOOT)"
+  },
+  {
+   "id": "S11",
+   "size": "icon",
+   "key": 70,
+   "len": 124,
+   "first": 1210,
+   "line": "We cannot say that is the reason, but it may be part of it.",
+   "note": "part of the reason, hedged"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 40,
+   "len": 69,
+   "first": 1334,
+   "line": "Now think of your megalodon.",
+   "note": "your megalodon silhouette"
+  },
+  {
+   "id": "S13",
+   "size": "footage",
+   "key": 70,
+   "len": 121,
+   "first": 1403,
+   "line": "We know it mostly from teeth, so we cannot test its senses.",
+   "note": "fossil teeth (FOOT)"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 30,
+   "len": 56,
+   "first": 1524,
+   "line": "But it was a shark.",
+   "note": "ghost becomes shark"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 70,
+   "len": 112,
+   "first": 1580,
+   "line": "It is fair to guess it had strong electrical sensing too.",
+   "note": "dashed field around meg, a guess"
+  },
+  {
+   "id": "S16",
+   "size": "card",
+   "key": 40,
+   "len": 53,
+   "first": 1692,
+   "line": "That is a guess, not a fact.",
+   "note": "TEXT: a guess, not a fact"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

@@ -13,5 +13,241 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "hallway, director before the tank",
+   "key": 40
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "set": "",
+   "note": "fish being fed in aquarium (FOOT)",
+   "key": 50
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "delivery truck, ghost whale crossed out",
+   "key": 60
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "crates pile up, day tiles, meg in tank",
+   "key": 130
+  },
+  {
+   "id": "S05",
+   "size": "icon",
+   "set": "",
+   "note": "menu board with question marks",
+   "key": 50
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "long grocery receipt",
+   "key": 50
+  },
+  {
+   "id": "S07",
+   "size": "footage",
+   "set": "",
+   "note": "fish supplier quits (FOOT)",
+   "key": 60
+  },
+  {
+   "id": "S08",
+   "size": "data",
+   "set": "",
+   "note": "tall bar, hedged number",
+   "key": 60
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "meg in open ocean, how it lived",
+   "key": 50
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "meg chases whales again and again",
+   "key": 100
+  },
+  {
+   "id": "S11",
+   "size": "card",
+   "set": "",
+   "note": "TEXT: no hunt",
+   "key": 40
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "crate lowered into tank",
+   "key": 40
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "meg in tank, hedge, ghost whale",
+   "key": 140
+  },
+  {
+   "id": "S14",
+   "size": "footage",
+   "set": "",
+   "note": "delivery signature (FOOT)",
+   "key": 60
+  },
+  {
+   "id": "S15",
+   "size": "footage",
+   "set": "",
+   "note": "money (FOOT)",
+   "key": 60
+  },
+  {
+   "id": "S16",
+   "size": "card",
+   "set": "",
+   "note": "TEXT: next problem different",
+   "key": 40
+  },
+  {
+   "id": "S17",
+   "size": "icon",
+   "set": "",
+   "note": "padlock, then invisible lock",
+   "key": 80
+  },
+  {
+   "id": "S18",
+   "size": "footage",
+   "set": "",
+   "note": "walk through aquarium (FOOT)",
+   "key": 60
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "",
+   "note": "cutaway: pumps lights heaters",
+   "key": 80
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "",
+   "note": "cutaway: cables",
+   "key": 60
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "set": "",
+   "note": "cutaway: all powered",
+   "key": 40
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "Now"
+  },
+  {
+   "shot": "S02",
+   "at": "Aquariums"
+  },
+  {
+   "shot": "S03",
+   "at": "Whales"
+  },
+  {
+   "shot": "S04",
+   "at": "A"
+  },
+  {
+   "shot": "S05",
+   "at": "We"
+  },
+  {
+   "shot": "S06",
+   "at": "But"
+  },
+  {
+   "shot": "S07",
+   "at": "Your"
+  },
+  {
+   "shot": "S08",
+   "at": "Here"
+  },
+  {
+   "shot": "S09",
+   "at": "It"
+  },
+  {
+   "shot": "S10",
+   "at": "A"
+  },
+  {
+   "shot": "S11",
+   "at": "In"
+  },
+  {
+   "shot": "S12",
+   "at": "There#2"
+  },
+  {
+   "shot": "S13",
+   "at": "Scientists"
+  },
+  {
+   "shot": "S14",
+   "at": "Honestly"
+  },
+  {
+   "shot": "S15",
+   "at": "But"
+  },
+  {
+   "shot": "S16",
+   "at": "The"
+  },
+  {
+   "shot": "S17",
+   "at": "You"
+  },
+  {
+   "shot": "S18",
+   "at": "Walk"
+  },
+  {
+   "shot": "S19",
+   "at": "Pumps"
+  },
+  {
+   "shot": "S20",
+   "at": "Cables"
+  },
+  {
+   "shot": "S21",
+   "at": "All"
+  }
+ ],
+ "fx": []
 }

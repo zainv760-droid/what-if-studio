@@ -1,0 +1,369 @@
+{
+ "slug": "dp-megalodon-p08",
+ "title": "",
+ "fps": 30,
+ "total": 2112,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 70,
+   "t0": 0,
+   "t1": 70,
+   "line": "Now think about your aquarium."
+  },
+  {
+   "shot": "S02",
+   "a": 70,
+   "b": 172,
+   "t0": 0,
+   "t1": 102,
+   "line": "Aquariums feed their animals fish and other sea food."
+  },
+  {
+   "shot": "S03",
+   "a": 172,
+   "b": 252,
+   "t0": 0,
+   "t1": 80,
+   "line": "Whales are not on the delivery truck."
+  },
+  {
+   "shot": "S04",
+   "a": 252,
+   "b": 435,
+   "t0": 0,
+   "t1": 183,
+   "line": "A hunter that needed so much energy would need food in huge amounts, every single day."
+  },
+  {
+   "shot": "S05",
+   "a": 435,
+   "b": 513,
+   "t0": 0,
+   "t1": 78,
+   "line": "We cannot say exactly what the menu would be."
+  },
+  {
+   "shot": "S06",
+   "a": 513,
+   "b": 587,
+   "t0": 0,
+   "t1": 74,
+   "line": "But the grocery bill would be wild."
+  },
+  {
+   "shot": "S07",
+   "a": 587,
+   "b": 682,
+   "t0": 0,
+   "t1": 95,
+   "line": "Your fish supplier would quit on day one."
+  },
+  {
+   "shot": "S08",
+   "a": 682,
+   "b": 765,
+   "t0": 0,
+   "t1": 83,
+   "line": "Here is what I find wild about that number."
+  },
+  {
+   "shot": "S09",
+   "a": 765,
+   "b": 840,
+   "t0": 0,
+   "t1": 75,
+   "line": "It hints at how this animal lived."
+  },
+  {
+   "shot": "S10",
+   "a": 840,
+   "b": 1000,
+   "t0": 0,
+   "t1": 160,
+   "line": "A body that needs so much energy has to find big meals again and again."
+  },
+  {
+   "shot": "S11",
+   "a": 1000,
+   "b": 1062,
+   "t0": 0,
+   "t1": 62,
+   "line": "In a tank, there is no hunt."
+  },
+  {
+   "shot": "S12",
+   "a": 1062,
+   "b": 1124,
+   "t0": 0,
+   "t1": 62,
+   "line": "There is only a delivery."
+  },
+  {
+   "shot": "S13",
+   "a": 1124,
+   "b": 1340,
+   "t0": 0,
+   "t1": 216,
+   "line": "Scientists cannot say how a megalodon would feel about that, but it is a strange life for a hunter built for whales."
+  },
+  {
+   "shot": "S14",
+   "a": 1340,
+   "b": 1441,
+   "t0": 0,
+   "t1": 101,
+   "line": "Honestly, I would not want to sign for that delivery."
+  },
+  {
+   "shot": "S15",
+   "a": 1441,
+   "b": 1546,
+   "t0": 0,
+   "t1": 105,
+   "line": "But food is only money, and money you can raise."
+  },
+  {
+   "shot": "S16",
+   "a": 1546,
+   "b": 1602,
+   "t0": 0,
+   "t1": 56,
+   "line": "The next problem is different."
+  },
+  {
+   "shot": "S17",
+   "a": 1602,
+   "b": 1728,
+   "t0": 0,
+   "t1": 126,
+   "line": "You cannot buy your way out of it, and you cannot even see it."
+  },
+  {
+   "shot": "S18",
+   "a": 1728,
+   "b": 1829,
+   "t0": 0,
+   "t1": 101,
+   "line": "Walk through your aquarium with me. What do you see?"
+  },
+  {
+   "shot": "S19",
+   "a": 1829,
+   "b": 1959,
+   "t0": 0,
+   "t1": 130,
+   "line": "Pumps pushing water. Lights glowing. Heaters."
+  },
+  {
+   "shot": "S20",
+   "a": 1959,
+   "b": 2060,
+   "t0": 0,
+   "t1": 101,
+   "line": "Cables running under the floor and behind the glass."
+  },
+  {
+   "shot": "S21",
+   "a": 2060,
+   "b": 2112,
+   "t0": 0,
+   "t1": 52,
+   "line": "All of it runs on electricity."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 40,
+   "len": 70,
+   "first": 0,
+   "line": "Now think about your aquarium.",
+   "note": "hallway, director before the tank"
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "key": 50,
+   "len": 102,
+   "first": 70,
+   "line": "Aquariums feed their animals fish and other sea food.",
+   "note": "fish being fed in aquarium (FOOT)"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 60,
+   "len": 80,
+   "first": 172,
+   "line": "Whales are not on the delivery truck.",
+   "note": "delivery truck, ghost whale crossed out"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 130,
+   "len": 183,
+   "first": 252,
+   "line": "A hunter that needed so much energy would need food in huge amounts, every single day.",
+   "note": "crates pile up, day tiles, meg in tank"
+  },
+  {
+   "id": "S05",
+   "size": "icon",
+   "key": 50,
+   "len": 78,
+   "first": 435,
+   "line": "We cannot say exactly what the menu would be.",
+   "note": "menu board with question marks"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 50,
+   "len": 74,
+   "first": 513,
+   "line": "But the grocery bill would be wild.",
+   "note": "long grocery receipt"
+  },
+  {
+   "id": "S07",
+   "size": "footage",
+   "key": 60,
+   "len": 95,
+   "first": 587,
+   "line": "Your fish supplier would quit on day one.",
+   "note": "fish supplier quits (FOOT)"
+  },
+  {
+   "id": "S08",
+   "size": "data",
+   "key": 60,
+   "len": 83,
+   "first": 682,
+   "line": "Here is what I find wild about that number.",
+   "note": "tall bar, hedged number"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 50,
+   "len": 75,
+   "first": 765,
+   "line": "It hints at how this animal lived.",
+   "note": "meg in open ocean, how it lived"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 100,
+   "len": 160,
+   "first": 840,
+   "line": "A body that needs so much energy has to find big meals again and again.",
+   "note": "meg chases whales again and again"
+  },
+  {
+   "id": "S11",
+   "size": "card",
+   "key": 40,
+   "len": 62,
+   "first": 1000,
+   "line": "In a tank, there is no hunt.",
+   "note": "TEXT: no hunt"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 40,
+   "len": 62,
+   "first": 1062,
+   "line": "There is only a delivery.",
+   "note": "crate lowered into tank"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 140,
+   "len": 216,
+   "first": 1124,
+   "line": "Scientists cannot say how a megalodon would feel about that, but it is a strange life for a hunter built for whales.",
+   "note": "meg in tank, hedge, ghost whale"
+  },
+  {
+   "id": "S14",
+   "size": "footage",
+   "key": 60,
+   "len": 101,
+   "first": 1340,
+   "line": "Honestly, I would not want to sign for that delivery.",
+   "note": "delivery signature (FOOT)"
+  },
+  {
+   "id": "S15",
+   "size": "footage",
+   "key": 60,
+   "len": 105,
+   "first": 1441,
+   "line": "But food is only money, and money you can raise.",
+   "note": "money (FOOT)"
+  },
+  {
+   "id": "S16",
+   "size": "card",
+   "key": 40,
+   "len": 56,
+   "first": 1546,
+   "line": "The next problem is different.",
+   "note": "TEXT: next problem different"
+  },
+  {
+   "id": "S17",
+   "size": "icon",
+   "key": 80,
+   "len": 126,
+   "first": 1602,
+   "line": "You cannot buy your way out of it, and you cannot even see it.",
+   "note": "padlock, then invisible lock"
+  },
+  {
+   "id": "S18",
+   "size": "footage",
+   "key": 60,
+   "len": 101,
+   "first": 1728,
+   "line": "Walk through your aquarium with me. What do you see?",
+   "note": "walk through aquarium (FOOT)"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 80,
+   "len": 130,
+   "first": 1829,
+   "line": "Pumps pushing water. Lights glowing. Heaters.",
+   "note": "cutaway: pumps lights heaters"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 60,
+   "len": 101,
+   "first": 1959,
+   "line": "Cables running under the floor and behind the glass.",
+   "note": "cutaway: cables"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 40,
+   "len": 52,
+   "first": 2060,
+   "line": "All of it runs on electricity.",
+   "note": "cutaway: all powered"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}
