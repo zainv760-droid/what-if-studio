@@ -201,11 +201,11 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | grocery-p08 | 59.0 s | knees buckle, button cracks camera, 194 lb, Seven: pantry grind | done (44) | done | pc | claude-dost |
 | grocery-p09 | 59.3 s | chair breaks, door stuck, doctor, sodium fact | done (40) | done | pc | claude-dost |
 | grocery-p10 | 60.1 s | Eight: Dylan's video, crowd, reporter, Emma typing | done (35) | done | pc | claude-noor |
-| grocery-p11 | 57.7 s | why, hot-dog fact, scale says Error, Nine: baby food | in progress | todo | pc | claude-sis (backward) |
-| grocery-p12 | 54.8 s | pet aisle, dog biscuits, the last lemon candy | in progress | todo | pc | claude-sis (backward) |
-| grocery-p13 | 56.6 s | store empty, Ten: certificate, walk to Emma's door | in progress | todo | pc | claude-sis (backward) |
-| grocery-p14 | 53.8 s | the second proposal, No, the door closes | in progress | todo | pc | claude-sis (backward) |
-| grocery-p15 | 52.2 s | the price lesson, friends, CTA, Big Bite Foods | in progress | todo | pc | claude-sis (backward) |
+| grocery-p11 | 57.7 s | why, hot-dog fact, scale says Error, Nine: baby food | in progress | todo | pc | claude-noor |
+| grocery-p12 | 54.8 s | pet aisle, dog biscuits, the last lemon candy | in progress | todo | pc | claude-noor |
+| grocery-p13 | 56.6 s | store empty, Ten: certificate, walk to Emma's door | in progress | todo | pc | claude-noor |
+| grocery-p14 | 53.8 s | the second proposal, No, the door closes | in progress | todo | pc | claude-noor |
+| grocery-p15 | 52.2 s | the price lesson, friends, CTA, Big Bite Foods | in progress | todo | pc | claude-noor |
 
 - Next action: grocery-p06 (hour ends, 171 lb, Five: frozen aisle, chips salt). Shared kit: studio/src/episodes/grocery-common (Pip belly k: p05 uses 0.7, keep growing: p06 ~0.76). grocery-p05/shots.tsx has local props to copy: FreezerBank/FreezerWide/FreezerSoft (frozen doors, reads clearly), IceSandwich, Stopwatch, Jeans, Dryer, Alarm, CerealBox, RiceSack, BellyBig (huge coat belly for inserts), Heart, Star4, Croissant, LEMON (Emma's pale lemon jacket look: use it for p06 too, she still wears it right after day five), STOCK (the stocker look, green apron). Pipeline: shots+cues, plan.py, shots.tsx, tsc, stills+board (LOOK, split storyboard.jpg into 2000px chunks with PIL to view it), sound (library clips only; p05 episode.json has the clip defs, mixcheck 0), HANDOFF, push.
 - 2026-12-05 [claude-sis] grocery: owner voice + script split into 15 parts, voice.py offline done for all. Next: p01 shots.
