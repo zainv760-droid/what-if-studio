@@ -13,5 +13,219 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "hallway, director small",
+   "key": 40
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "set": "",
+   "note": "crane lifts glass panel (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S03",
+   "size": "footage",
+   "set": "",
+   "note": "shark in aquarium (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "built column vs unknown column",
+   "key": 40
+  },
+  {
+   "id": "S05",
+   "size": "card",
+   "set": "",
+   "note": "GREAT, YOU SAY card",
+   "key": 40
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "great white then far bigger shark",
+   "key": 40
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "problems grow with the shark",
+   "key": 40
+  },
+  {
+   "id": "S08",
+   "size": "footage",
+   "set": "",
+   "note": "divers in big tank (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "giant tank window fills",
+   "key": 40
+  },
+  {
+   "id": "S10",
+   "size": "footage",
+   "set": "",
+   "note": "Georgia Aquarium (FOOT) + chips",
+   "key": 40
+  },
+  {
+   "id": "S11",
+   "size": "footage",
+   "set": "",
+   "note": "visitors tiny at giant window (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "tank vs ocean, bathtub vs lake",
+   "key": 40
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "megalodon in a tank window",
+   "key": 40
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "15 meter dimension line",
+   "key": 40
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "ghost bus then semi trailer",
+   "key": 40
+  },
+  {
+   "id": "S16",
+   "size": "footage",
+   "set": "",
+   "note": "aquarium tunnel (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "",
+   "note": "top down narrow tank, turn",
+   "key": 40
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "",
+   "note": "ghost meg + empty checklist",
+   "key": 40
+  },
+  {
+   "id": "S19",
+   "size": "card",
+   "set": "",
+   "note": "REASONING, NOT A STUDY card",
+   "key": 40
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "Here"
+  },
+  {
+   "shot": "S02",
+   "at": "We"
+  },
+  {
+   "shot": "S03",
+   "at": "We"
+  },
+  {
+   "shot": "S04",
+   "at": "That"
+  },
+  {
+   "shot": "S05",
+   "at": "Great"
+  },
+  {
+   "shot": "S06",
+   "at": "But"
+  },
+  {
+   "shot": "S07",
+   "at": "Whatever"
+  },
+  {
+   "shot": "S08",
+   "at": "So"
+  },
+  {
+   "shot": "S09",
+   "at": "The#2"
+  },
+  {
+   "shot": "S10",
+   "at": "The"
+  },
+  {
+   "shot": "S11",
+   "at": "That"
+  },
+  {
+   "shot": "S12",
+   "at": "But"
+  },
+  {
+   "shot": "S13",
+   "at": "Now"
+  },
+  {
+   "shot": "S14",
+   "at": "A"
+  },
+  {
+   "shot": "S15",
+   "at": "Longer"
+  },
+  {
+   "shot": "S16",
+   "at": "A#3"
+  },
+  {
+   "shot": "S17",
+   "at": "And#2"
+  },
+  {
+   "shot": "S18",
+   "at": "Nobody"
+  },
+  {
+   "shot": "S19",
+   "at": "this#2"
+  }
+ ],
+ "fx": []
 }

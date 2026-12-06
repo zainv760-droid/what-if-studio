@@ -1,0 +1,335 @@
+{
+ "slug": "dp-megalodon-p04",
+ "title": "",
+ "fps": 30,
+ "total": 2092,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 104,
+   "t0": 0,
+   "t1": 104,
+   "line": "Many aquariums have tried to keep great whites."
+  },
+  {
+   "shot": "S02",
+   "a": 104,
+   "b": 167,
+   "t0": 0,
+   "t1": 63,
+   "line": "Many of those attempts failed."
+  },
+  {
+   "shot": "S03",
+   "a": 167,
+   "b": 284,
+   "t0": 0,
+   "t1": 117,
+   "line": "One of the best known efforts was at Monterey Bay in California."
+  },
+  {
+   "shot": "S04",
+   "a": 284,
+   "b": 435,
+   "t0": 0,
+   "t1": 151,
+   "line": "They kept young great whites for months, and then they let them go."
+  },
+  {
+   "shot": "S05",
+   "a": 435,
+   "b": 616,
+   "t0": 0,
+   "t1": 181,
+   "line": "Now, pick your answer before I tell you. What was the longest a young great white stayed there?"
+  },
+  {
+   "shot": "S06",
+   "a": 616,
+   "b": 781,
+   "t0": 0,
+   "t1": 165,
+   "line": "Was it about one month? About six months? Or about two years?"
+  },
+  {
+   "shot": "S07",
+   "a": 781,
+   "b": 841,
+   "t0": 0,
+   "t1": 60,
+   "line": "Lock it in."
+  },
+  {
+   "shot": "S08",
+   "a": 841,
+   "b": 952,
+   "t0": 0,
+   "t1": 111,
+   "line": "The longest was roughly six months, as far as we know."
+  },
+  {
+   "shot": "S09",
+   "a": 952,
+   "b": 1028,
+   "t0": 0,
+   "t1": 76,
+   "line": "Then the shark was released."
+  },
+  {
+   "shot": "S10",
+   "a": 1028,
+   "b": 1089,
+   "t0": 0,
+   "t1": 61,
+   "line": "Think about what that means."
+  },
+  {
+   "shot": "S11",
+   "a": 1089,
+   "b": 1324,
+   "t0": 0,
+   "t1": 235,
+   "line": "A young shark lived in a tank for roughly half a year, and the people who knew it best decided it was time to let it go."
+  },
+  {
+   "shot": "S12",
+   "a": 1324,
+   "b": 1460,
+   "t0": 0,
+   "t1": 136,
+   "line": "Great whites, it turns out, are terrible tourist attractions."
+  },
+  {
+   "shot": "S13",
+   "a": 1460,
+   "b": 1529,
+   "t0": 0,
+   "t1": 69,
+   "line": "So why was it so hard?"
+  },
+  {
+   "shot": "S14",
+   "a": 1529,
+   "b": 1639,
+   "t0": 0,
+   "t1": 110,
+   "line": "Two things about great whites matter here, as far as we know."
+  },
+  {
+   "shot": "S15",
+   "a": 1639,
+   "b": 1715,
+   "t0": 0,
+   "t1": 76,
+   "line": "First, they need to keep swimming."
+  },
+  {
+   "shot": "S16",
+   "a": 1715,
+   "b": 1772,
+   "t0": 0,
+   "t1": 57,
+   "line": "A tank has walls."
+  },
+  {
+   "shot": "S17",
+   "a": 1772,
+   "b": 1876,
+   "t0": 0,
+   "t1": 104,
+   "line": "Second, they have very strong electrical sensing."
+  },
+  {
+   "shot": "S18",
+   "a": 1876,
+   "b": 2053,
+   "t0": 0,
+   "t1": 177,
+   "line": "That means they can feel tiny electric signals in the water, the way you feel a tap on your shoulder."
+  },
+  {
+   "shot": "S19",
+   "a": 2053,
+   "b": 2092,
+   "t0": 0,
+   "t1": 39,
+   "line": "We will come back to both."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 40,
+   "len": 104,
+   "first": 0,
+   "line": "Many aquariums have tried to keep great whites.",
+   "note": "tank window + great white"
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "key": 40,
+   "len": 63,
+   "first": 104,
+   "line": "Many of those attempts failed.",
+   "note": "empty aquarium (FOOT)"
+  },
+  {
+   "id": "S03",
+   "size": "footage",
+   "key": 40,
+   "len": 117,
+   "first": 167,
+   "line": "One of the best known efforts was at Monterey Bay in California.",
+   "note": "Monterey Bay (FOOT) + chip"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 40,
+   "len": 151,
+   "first": 284,
+   "line": "They kept young great whites for months, and then they let them go.",
+   "note": "young white, day/night, gate opens"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 40,
+   "len": 181,
+   "first": 435,
+   "line": "Now, pick your answer before I tell you. What was the longest a young great white stayed there?",
+   "note": "young white + question mark"
+  },
+  {
+   "id": "S06",
+   "size": "card",
+   "key": 40,
+   "len": 165,
+   "first": 616,
+   "line": "Was it about one month? About six months? Or about two years?",
+   "note": "QUIZ card (3 options)"
+  },
+  {
+   "id": "S07",
+   "size": "card",
+   "key": 40,
+   "len": 60,
+   "first": 781,
+   "line": "Lock it in.",
+   "note": "padlock locks in"
+  },
+  {
+   "id": "S08",
+   "size": "card",
+   "key": 40,
+   "len": 111,
+   "first": 841,
+   "line": "The longest was roughly six months, as far as we know.",
+   "note": "QUIZ card, 6 MONTHS orange"
+  },
+  {
+   "id": "S09",
+   "size": "footage",
+   "key": 40,
+   "len": 76,
+   "first": 952,
+   "line": "Then the shark was released.",
+   "note": "shark released (FOOT)"
+  },
+  {
+   "id": "S10",
+   "size": "footage",
+   "key": 40,
+   "len": 61,
+   "first": 1028,
+   "line": "Think about what that means.",
+   "note": "visitor at the glass (FOOT)"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 40,
+   "len": 235,
+   "first": 1089,
+   "line": "A young shark lived in a tank for roughly half a year, and the people who knew it best decided it was time to let it go.",
+   "note": "half-year ring, keeper, gate glow"
+  },
+  {
+   "id": "S12",
+   "size": "footage",
+   "key": 40,
+   "len": 136,
+   "first": 1324,
+   "line": "Great whites, it turns out, are terrible tourist attractions.",
+   "note": "visitors crowd (FOOT)"
+  },
+  {
+   "id": "S13",
+   "size": "card",
+   "key": 40,
+   "len": 69,
+   "first": 1460,
+   "line": "So why was it so hard?",
+   "note": "SO WHY WAS IT HARD card"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 40,
+   "len": 110,
+   "first": 1529,
+   "line": "Two things about great whites matter here, as far as we know.",
+   "note": "great white + markers 1 and 2"
+  },
+  {
+   "id": "S15",
+   "size": "footage",
+   "key": 40,
+   "len": 76,
+   "first": 1639,
+   "line": "First, they need to keep swimming.",
+   "note": "great white swimming (FOOT)"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 40,
+   "len": 57,
+   "first": 1715,
+   "line": "A tank has walls.",
+   "note": "tank wall, shark turns"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 40,
+   "len": 104,
+   "first": 1772,
+   "line": "Second, they have very strong electrical sensing.",
+   "note": "electric rings from snout"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 40,
+   "len": 177,
+   "first": 1876,
+   "line": "That means they can feel tiny electric signals in the water, the way you feel a tap on your shoulder.",
+   "note": "ripples to a person, tap"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 40,
+   "len": 39,
+   "first": 2053,
+   "line": "We will come back to both.",
+   "note": "pull out, wall + rings"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

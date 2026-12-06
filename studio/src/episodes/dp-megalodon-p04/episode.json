@@ -13,5 +13,219 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "tank window + great white",
+   "key": 40
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "set": "",
+   "note": "empty aquarium (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S03",
+   "size": "footage",
+   "set": "",
+   "note": "Monterey Bay (FOOT) + chip",
+   "key": 40
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "young white, day/night, gate opens",
+   "key": 40
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "young white + question mark",
+   "key": 40
+  },
+  {
+   "id": "S06",
+   "size": "card",
+   "set": "",
+   "note": "QUIZ card (3 options)",
+   "key": 40
+  },
+  {
+   "id": "S07",
+   "size": "card",
+   "set": "",
+   "note": "padlock locks in",
+   "key": 40
+  },
+  {
+   "id": "S08",
+   "size": "card",
+   "set": "",
+   "note": "QUIZ card, 6 MONTHS orange",
+   "key": 40
+  },
+  {
+   "id": "S09",
+   "size": "footage",
+   "set": "",
+   "note": "shark released (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S10",
+   "size": "footage",
+   "set": "",
+   "note": "visitor at the glass (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "half-year ring, keeper, gate glow",
+   "key": 40
+  },
+  {
+   "id": "S12",
+   "size": "footage",
+   "set": "",
+   "note": "visitors crowd (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S13",
+   "size": "card",
+   "set": "",
+   "note": "SO WHY WAS IT HARD card",
+   "key": 40
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "great white + markers 1 and 2",
+   "key": 40
+  },
+  {
+   "id": "S15",
+   "size": "footage",
+   "set": "",
+   "note": "great white swimming (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "tank wall, shark turns",
+   "key": 40
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "",
+   "note": "electric rings from snout",
+   "key": 40
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "",
+   "note": "ripples to a person, tap",
+   "key": 40
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "",
+   "note": "pull out, wall + rings",
+   "key": 40
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "Many"
+  },
+  {
+   "shot": "S02",
+   "at": "Many"
+  },
+  {
+   "shot": "S03",
+   "at": "One"
+  },
+  {
+   "shot": "S04",
+   "at": "They"
+  },
+  {
+   "shot": "S05",
+   "at": "Now"
+  },
+  {
+   "shot": "S06",
+   "at": "Was#2"
+  },
+  {
+   "shot": "S07",
+   "at": "Lock"
+  },
+  {
+   "shot": "S08",
+   "at": "The"
+  },
+  {
+   "shot": "S09",
+   "at": "Then"
+  },
+  {
+   "shot": "S10",
+   "at": "Think"
+  },
+  {
+   "shot": "S11",
+   "at": "A"
+  },
+  {
+   "shot": "S12",
+   "at": "Great"
+  },
+  {
+   "shot": "S13",
+   "at": "So"
+  },
+  {
+   "shot": "S14",
+   "at": "Two"
+  },
+  {
+   "shot": "S15",
+   "at": "First"
+  },
+  {
+   "shot": "S16",
+   "at": "A"
+  },
+  {
+   "shot": "S17",
+   "at": "Second"
+  },
+  {
+   "shot": "S18",
+   "at": "That"
+  },
+  {
+   "shot": "S19",
+   "at": "We"
+  }
+ ],
+ "fx": []
 }

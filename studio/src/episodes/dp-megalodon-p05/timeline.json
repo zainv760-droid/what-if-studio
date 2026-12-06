@@ -1,0 +1,335 @@
+{
+ "slug": "dp-megalodon-p05",
+ "title": "",
+ "fps": 30,
+ "total": 2035,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 89,
+   "t0": 0,
+   "t1": 89,
+   "line": "Here is the part I find wild."
+  },
+  {
+   "shot": "S02",
+   "a": 89,
+   "b": 161,
+   "t0": 0,
+   "t1": 72,
+   "line": "We are great at building tanks."
+  },
+  {
+   "shot": "S03",
+   "a": 161,
+   "b": 285,
+   "t0": 0,
+   "t1": 124,
+   "line": "We are not so great at knowing what a wild hunter needs from one."
+  },
+  {
+   "shot": "S04",
+   "a": 285,
+   "b": 385,
+   "t0": 0,
+   "t1": 100,
+   "line": "That gap is where your job gets hard."
+  },
+  {
+   "shot": "S05",
+   "a": 385,
+   "b": 475,
+   "t0": 0,
+   "t1": 90,
+   "line": "Great, you say. At least we learned something."
+  },
+  {
+   "shot": "S06",
+   "a": 475,
+   "b": 672,
+   "t0": 0,
+   "t1": 197,
+   "line": "But here is the catch. Your shark is not a great white. It is far, far bigger."
+  },
+  {
+   "shot": "S07",
+   "a": 672,
+   "b": 853,
+   "t0": 0,
+   "t1": 181,
+   "line": "Whatever went wrong with the small ones, expect it to get bigger too. Much bigger."
+  },
+  {
+   "shot": "S08",
+   "a": 853,
+   "b": 922,
+   "t0": 0,
+   "t1": 69,
+   "line": "So let us talk about the tank."
+  },
+  {
+   "shot": "S09",
+   "a": 922,
+   "b": 1065,
+   "t0": 0,
+   "t1": 143,
+   "line": "The biggest aquarium exhibit on Earth holds millions of gallons of water."
+  },
+  {
+   "shot": "S10",
+   "a": 1065,
+   "b": 1152,
+   "t0": 0,
+   "t1": 87,
+   "line": "The Georgia Aquarium holds about six million."
+  },
+  {
+   "shot": "S11",
+   "a": 1152,
+   "b": 1224,
+   "t0": 0,
+   "t1": 72,
+   "line": "That sounds like a lot, and it is."
+  },
+  {
+   "shot": "S12",
+   "a": 1224,
+   "b": 1378,
+   "t0": 0,
+   "t1": 154,
+   "line": "But compared to the ocean, it is tiny, like a bathtub next to a lake."
+  },
+  {
+   "shot": "S13",
+   "a": 1378,
+   "b": 1442,
+   "t0": 0,
+   "t1": 64,
+   "line": "Now put your shark in it."
+  },
+  {
+   "shot": "S14",
+   "a": 1442,
+   "b": 1502,
+   "t0": 0,
+   "t1": 60,
+   "line": "A fifteen meter animal."
+  },
+  {
+   "shot": "S15",
+   "a": 1502,
+   "b": 1636,
+   "t0": 0,
+   "t1": 134,
+   "line": "Longer than a city bus. About as long as a semi truck trailer."
+  },
+  {
+   "shot": "S16",
+   "a": 1636,
+   "b": 1779,
+   "t0": 0,
+   "t1": 143,
+   "line": "A tank can hold millions of gallons and still be shaped like a hallway."
+  },
+  {
+   "shot": "S17",
+   "a": 1779,
+   "b": 1882,
+   "t0": 0,
+   "t1": 103,
+   "line": "And a shark that long needs room to turn around."
+  },
+  {
+   "shot": "S18",
+   "a": 1882,
+   "b": 1972,
+   "t0": 0,
+   "t1": 90,
+   "line": "Nobody has tested this with a megalodon, of course, so"
+  },
+  {
+   "shot": "S19",
+   "a": 1972,
+   "b": 2035,
+   "t0": 0,
+   "t1": 63,
+   "line": "this part is reasoning, not a study."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 40,
+   "len": 89,
+   "first": 0,
+   "line": "Here is the part I find wild.",
+   "note": "hallway, director small"
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "key": 40,
+   "len": 72,
+   "first": 89,
+   "line": "We are great at building tanks.",
+   "note": "crane lifts glass panel (FOOT)"
+  },
+  {
+   "id": "S03",
+   "size": "footage",
+   "key": 40,
+   "len": 124,
+   "first": 161,
+   "line": "We are not so great at knowing what a wild hunter needs from one.",
+   "note": "shark in aquarium (FOOT)"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 40,
+   "len": 100,
+   "first": 285,
+   "line": "That gap is where your job gets hard.",
+   "note": "built column vs unknown column"
+  },
+  {
+   "id": "S05",
+   "size": "card",
+   "key": 40,
+   "len": 90,
+   "first": 385,
+   "line": "Great, you say. At least we learned something.",
+   "note": "GREAT, YOU SAY card"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 40,
+   "len": 197,
+   "first": 475,
+   "line": "But here is the catch. Your shark is not a great white. It is far, far bigger.",
+   "note": "great white then far bigger shark"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 40,
+   "len": 181,
+   "first": 672,
+   "line": "Whatever went wrong with the small ones, expect it to get bigger too. Much bigger.",
+   "note": "problems grow with the shark"
+  },
+  {
+   "id": "S08",
+   "size": "footage",
+   "key": 40,
+   "len": 69,
+   "first": 853,
+   "line": "So let us talk about the tank.",
+   "note": "divers in big tank (FOOT)"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 40,
+   "len": 143,
+   "first": 922,
+   "line": "The biggest aquarium exhibit on Earth holds millions of gallons of water.",
+   "note": "giant tank window fills"
+  },
+  {
+   "id": "S10",
+   "size": "footage",
+   "key": 40,
+   "len": 87,
+   "first": 1065,
+   "line": "The Georgia Aquarium holds about six million.",
+   "note": "Georgia Aquarium (FOOT) + chips"
+  },
+  {
+   "id": "S11",
+   "size": "footage",
+   "key": 40,
+   "len": 72,
+   "first": 1152,
+   "line": "That sounds like a lot, and it is.",
+   "note": "visitors tiny at giant window (FOOT)"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 40,
+   "len": 154,
+   "first": 1224,
+   "line": "But compared to the ocean, it is tiny, like a bathtub next to a lake.",
+   "note": "tank vs ocean, bathtub vs lake"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 1378,
+   "line": "Now put your shark in it.",
+   "note": "megalodon in a tank window"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 40,
+   "len": 60,
+   "first": 1442,
+   "line": "A fifteen meter animal.",
+   "note": "15 meter dimension line"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 40,
+   "len": 134,
+   "first": 1502,
+   "line": "Longer than a city bus. About as long as a semi truck trailer.",
+   "note": "ghost bus then semi trailer"
+  },
+  {
+   "id": "S16",
+   "size": "footage",
+   "key": 40,
+   "len": 143,
+   "first": 1636,
+   "line": "A tank can hold millions of gallons and still be shaped like a hallway.",
+   "note": "aquarium tunnel (FOOT)"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 40,
+   "len": 103,
+   "first": 1779,
+   "line": "And a shark that long needs room to turn around.",
+   "note": "top down narrow tank, turn"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 40,
+   "len": 90,
+   "first": 1882,
+   "line": "Nobody has tested this with a megalodon, of course, so",
+   "note": "ghost meg + empty checklist"
+  },
+  {
+   "id": "S19",
+   "size": "card",
+   "key": 40,
+   "len": 63,
+   "first": 1972,
+   "line": "this part is reasoning, not a study.",
+   "note": "REASONING, NOT A STUDY card"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}
