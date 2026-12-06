@@ -1,0 +1,29 @@
+# dp-megalodon-p12 — SHOT LIST (claude-G)
+Voice: inbox/megalodon.mp3 about 11:49-12:38 (part file 48.9 s). Script words are copied exactly. Numbers on screen: only 15 METERS (script: "Fifteen meters"). Hedges stay hedged: I WOULD GUESS / A BIG PROJECT is shown as the yellow caption MY GUESS: A BIG PROJECT; "pure imagination" is shown on the text card; no claim that a megalodon could really be caught.
+
+Mix (by seconds, ~49.5 s): ANIM(+LABEL) ~52% · FOOT ~23% · TEXT ~16% · ICON ~9%. FOOT is a little under 30% on purpose (the middle is a story beat with the boss). No two TEXT cards back to back (S05 and S09 are four shots apart). Max 2 chips per shot (this part has at most 1). Times = start of the first spoken word of the shot (words_raw.json); plan.py cuts 2 frames earlier. Opens on ANIM (p11 ends on a DATA ECG line) and ends on ANIM (p13 opens with a TEXT card).
+
+| id | start-end (s) | script words (exact) | TYPE | on screen | camera | text / labels (*orange*) | sound cue |
+|---|---|---|---|---|---|---|---|
+| S01 | 0.23-2.16 | And here is the twist. | ANIM | dark tank window; the megalodon glides in from the right and slowly fills the glass | PUSH_IN | none | low drone, soft whoosh on the cut |
+| S02 | 2.16-6.83 | Even if it did not need to keep swimming, it still had a body that big. | ANIM | the megalodon floats almost still in the tank; its nose and tail both touch the glass ends; the tail barely moves | PUSH_IN slow | none | water tone, soft thud as the nose meets glass (~6.2 s "big") |
+| S03 | 6.83-10.24 | Fifteen meters is a lot of animal to turn around. | ANIM+LABEL | top-down tank (blue floor, walls); the megalodon tries to turn and its nose and tail scrape the walls | PUSH_IN | chip 15 METERS on the shark (6.83 s) | sub tick on the chip, dull scrape x2 |
+| S04 | 10.24-13.21 | A tank with walls is a problem either way. | FOOT | big aquarium glass wall, dark, visitors tiny in front of it | PUSH_IN | none | far crowd murmur, hall echo |
+| S05 | 13.21-15.78 | So the tank is out. Fine. | TEXT | black card | PUSH_IN | SO THE TANK IS *OUT.* / FINE. | word-in ticks, bed drops, near silence on "out." |
+| S06 | 15.78-19.53 | Your boss is not done. Your boss has a new idea. | ANIM | dark office; the big boss silhouette stands behind the director; on "idea" a lightbulb switches on over the boss | PUSH_IN | none | office hum, bulb click + soft glow tone on "idea" (18.69 s) |
+| S07 | 19.53-24.06 | Okay, say you solved the tank, the food, and the noise. | ANIM+ICON | three small icons in a row (tank, fish tray, pump); a cyan check mark lands on each at its word | PUSH_IN | none (the icons say it) | soft tick per check (21.55 / 22.28 / 23.36 s) |
+| S08 | 24.06-25.85 | Now you have to catch it. | FOOT | fishing boat or harbour crane at sea, dark teal | PUSH_IN | none | rope creak, wind, low swell |
+| S09 | 25.85-30.42 | Remember, this is pure imagination, so just play along. | TEXT | black card | PUSH_IN | REMEMBER, THIS IS PURE *IMAGINATION,* / SO JUST PLAY ALONG. | word-in ticks, music swells softly (text card) |
+| S10 | 30.42-32.29 | You do not need a fishing line. | ANIM | a tiny fishing rod with a thin line beside the huge megalodon; an orange X stamps over the rod on "line" | PUSH_IN | none | tiny reel click, dull "no" thud on the X (31.66 s) |
+| S11 | 32.29-35.11 | You need a crane, and a miracle. | ANIM+LABEL | a harbour crane lowers its hook over a ghost megalodon; light rays open from above on "miracle" | PUSH_IN, slight tilt up | chip CRANE (32.95 s) | chain rattle, heavy creak, choir-like pad swell on "miracle" (33.99 s) |
+| S12 | 35.11-39.12 | Let us use what we know. The closest case is the great white. | FOOT | real great white shark swimming in open water, dark teal | PUSH_IN | chip GREAT WHITE (38.18 s) | water ambience, soft tick on the chip |
+| S13 | 39.12-41.98 | Those young sharks at Monterey Bay had to be brought in | FOOT | California coast bay at dusk, waves on rocks (stand-in, never fake footage) | PUSH_IN | chip MONTEREY BAY (40.05 s) | waves on rocks, gulls far away |
+| S14 | 41.98-44.78 | before they were kept for months and released. | ANIM | young great white in a tank window; on "released" the tank glass opens and it swims out into open water | PAN slow right | none | tank hum, whoosh as it swims out (43.76 s) |
+| S15 | 44.78-47.25 | I would guess even that was a big project, | ANIM | director with clipboard stands under a tangle of ropes, a small boat and a net drawn as a rough plan sketch | PUSH_IN | yellow caption MY GUESS: A BIG PROJECT (46.14 s) | quiet bed, pencil scratch, one low note |
+| S16 | 47.25-49.5 | and those sharks were young. | ANIM+LABEL | the young great white swims small in front of a faint ghost megalodon the size of the whole frame | PULL_OUT | chip YOUNG GREAT WHITE (48.38 s) | drone resolves into p13, low swell |
+
+## FOOT slots (3 search keywords + fallback; modern stand-ins only)
+- S04 (10.24-13.21): Giant aquarium glass wall, visitors tiny in front, dark grade. Keywords: giant aquarium tank wall visitors; aquarium glass wall people silhouette; largest aquarium window crowd. Fallback: aquarium visitors silhouette fish window.
+- S08 (24.06-25.85): Fishing boat hauling nets or a harbour crane over water, dark teal grade. Keywords: fishing trawler hauling net; harbour crane lifting over water; boat crane at sea. Fallback: dark ocean waves with a ship.
+- S12 (35.11-39.12): Real great white shark swimming steadily in open water. Keywords: great white shark underwater; great white shark swimming; shark open ocean dark. Fallback: any large shark underwater, dark.
+- S13 (39.12-41.98): California coast bay at dusk, waves on rocks (Monterey Bay stand-in). Keywords: monterey bay california coast; california coast ocean dusk aerial; monterey bay waves rocks. Fallback: california coastline waves.
