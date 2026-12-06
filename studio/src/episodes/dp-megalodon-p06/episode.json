@@ -13,5 +13,208 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "card",
+   "set": "",
+   "note": "TEXT: now you might say, wait",
+   "key": 40
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "set": "",
+   "note": "giant aquarium (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "whale shark + ghost bus",
+   "key": 120
+  },
+  {
+   "id": "S04",
+   "size": "footage",
+   "set": "",
+   "note": "whale shark in aquarium (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "filter feeder mouth + plankton",
+   "key": 100
+  },
+  {
+   "id": "S06",
+   "size": "footage",
+   "set": "",
+   "note": "diver + whale shark (FOOT)",
+   "key": 60
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "meg closes on a whale",
+   "key": 50
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "set": "",
+   "note": "whale bone bite marks",
+   "key": 60
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "whale shark vs meg",
+   "key": 80
+  },
+  {
+   "id": "S10",
+   "size": "card",
+   "set": "",
+   "note": "TEXT: other problem, sharks travel",
+   "key": 60
+  },
+  {
+   "id": "S11",
+   "size": "data",
+   "set": "",
+   "note": "Nicole route map",
+   "key": 230
+  },
+  {
+   "id": "S12",
+   "size": "data",
+   "set": "",
+   "note": "4x United States",
+   "key": 170
+  },
+  {
+   "id": "S13",
+   "size": "footage",
+   "set": "",
+   "note": "open ocean aerial (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S14",
+   "size": "footage",
+   "set": "",
+   "note": "great white (FOOT)",
+   "key": 60
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "meg swims away, 15 METERS",
+   "key": 60
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "meg turns at tank glass",
+   "key": 110
+  },
+  {
+   "id": "S17",
+   "size": "data",
+   "set": "",
+   "note": "wireframe tank grows",
+   "key": 100
+  },
+  {
+   "id": "S18",
+   "size": "card",
+   "set": "",
+   "note": "TEXT: ask for an ocean",
+   "key": 60
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "Now"
+  },
+  {
+   "shot": "S02",
+   "at": "Some"
+  },
+  {
+   "shot": "S03",
+   "at": "Whale"
+  },
+  {
+   "shot": "S04",
+   "at": "And"
+  },
+  {
+   "shot": "S05",
+   "at": "But"
+  },
+  {
+   "shot": "S06",
+   "at": "That"
+  },
+  {
+   "shot": "S07",
+   "at": "Megalodon"
+  },
+  {
+   "shot": "S08",
+   "at": "Bite"
+  },
+  {
+   "shot": "S09",
+   "at": "Not"
+  },
+  {
+   "shot": "S10",
+   "at": "Here"
+  },
+  {
+   "shot": "S11",
+   "at": "A"
+  },
+  {
+   "shot": "S12",
+   "at": "It"
+  },
+  {
+   "shot": "S13",
+   "at": "And"
+  },
+  {
+   "shot": "S14",
+   "at": "So"
+  },
+  {
+   "shot": "S15",
+   "at": "what"
+  },
+  {
+   "shot": "S16",
+   "at": "We"
+  },
+  {
+   "shot": "S17",
+   "at": "Your"
+  },
+  {
+   "shot": "S18",
+   "at": "Someone"
+  }
+ ],
+ "fx": []
 }

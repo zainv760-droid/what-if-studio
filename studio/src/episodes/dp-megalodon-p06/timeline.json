@@ -1,0 +1,318 @@
+{
+ "slug": "dp-megalodon-p06",
+ "title": "",
+ "fps": 30,
+ "total": 2165,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 67,
+   "t0": 0,
+   "t1": 67,
+   "line": "Now you might say, wait."
+  },
+  {
+   "shot": "S02",
+   "a": 67,
+   "b": 138,
+   "t0": 0,
+   "t1": 71,
+   "line": "Some aquariums already keep a giant."
+  },
+  {
+   "shot": "S03",
+   "a": 138,
+   "b": 297,
+   "t0": 0,
+   "t1": 159,
+   "line": "Whale sharks. They grow up to about twelve meters, close to the length of a city bus."
+  },
+  {
+   "shot": "S04",
+   "a": 297,
+   "b": 364,
+   "t0": 0,
+   "t1": 67,
+   "line": "And yes, some aquariums keep them."
+  },
+  {
+   "shot": "S05",
+   "a": 364,
+   "b": 487,
+   "t0": 0,
+   "t1": 123,
+   "line": "But look at what a whale shark is. It is a filter feeder."
+  },
+  {
+   "shot": "S06",
+   "a": 487,
+   "b": 635,
+   "t0": 0,
+   "t1": 148,
+   "line": "That means it strains tiny food out of the water. It is gentle."
+  },
+  {
+   "shot": "S07",
+   "a": 635,
+   "b": 703,
+   "t0": 0,
+   "t1": 68,
+   "line": "Megalodon ate whales."
+  },
+  {
+   "shot": "S08",
+   "a": 703,
+   "b": 783,
+   "t0": 0,
+   "t1": 80,
+   "line": "Bite marks on whale bones support that."
+  },
+  {
+   "shot": "S09",
+   "a": 783,
+   "b": 919,
+   "t0": 0,
+   "t1": 136,
+   "line": "Not far off in size, but a very different kind of animal."
+  },
+  {
+   "shot": "S10",
+   "a": 919,
+   "b": 1026,
+   "t0": 0,
+   "t1": 107,
+   "line": "Here is the other problem. Some sharks travel."
+  },
+  {
+   "shot": "S11",
+   "a": 1026,
+   "b": 1274,
+   "t0": 0,
+   "t1": 248,
+   "line": "A great white named Nicole swam from South Africa to Australia and back in about nine months. That was in two thousand three."
+  },
+  {
+   "shot": "S12",
+   "a": 1274,
+   "b": 1449,
+   "t0": 0,
+   "t1": 175,
+   "line": "It is roughly twenty thousand kilometers, more than four times across the United States."
+  },
+  {
+   "shot": "S13",
+   "a": 1449,
+   "b": 1548,
+   "t0": 0,
+   "t1": 99,
+   "line": "And that was one shark, on one trip."
+  },
+  {
+   "shot": "S14",
+   "a": 1548,
+   "b": 1666,
+   "t0": 0,
+   "t1": 118,
+   "line": "So tell me. If a great white will cover that much ocean,"
+  },
+  {
+   "shot": "S15",
+   "a": 1666,
+   "b": 1750,
+   "t0": 0,
+   "t1": 84,
+   "line": "what would a fifteen meter hunter do?"
+  },
+  {
+   "shot": "S16",
+   "a": 1750,
+   "b": 1973,
+   "t0": 0,
+   "t1": 223,
+   "line": "We cannot know for sure. But a tank has walls, and a shark that long may spend its whole life meeting them."
+  },
+  {
+   "shot": "S17",
+   "a": 1973,
+   "b": 2101,
+   "t0": 0,
+   "t1": 128,
+   "line": "Your boss has an idea. Just make the tank bigger. Sure."
+  },
+  {
+   "shot": "S18",
+   "a": 2101,
+   "b": 2165,
+   "t0": 0,
+   "t1": 64,
+   "line": "Someone call the builders and ask for an ocean."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "card",
+   "key": 40,
+   "len": 67,
+   "first": 0,
+   "line": "Now you might say, wait.",
+   "note": "TEXT: now you might say, wait"
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "key": 40,
+   "len": 71,
+   "first": 67,
+   "line": "Some aquariums already keep a giant.",
+   "note": "giant aquarium (FOOT)"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 120,
+   "len": 159,
+   "first": 138,
+   "line": "Whale sharks. They grow up to about twelve meters, close to the length of a city bus.",
+   "note": "whale shark + ghost bus"
+  },
+  {
+   "id": "S04",
+   "size": "footage",
+   "key": 40,
+   "len": 67,
+   "first": 297,
+   "line": "And yes, some aquariums keep them.",
+   "note": "whale shark in aquarium (FOOT)"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 100,
+   "len": 123,
+   "first": 364,
+   "line": "But look at what a whale shark is. It is a filter feeder.",
+   "note": "filter feeder mouth + plankton"
+  },
+  {
+   "id": "S06",
+   "size": "footage",
+   "key": 60,
+   "len": 148,
+   "first": 487,
+   "line": "That means it strains tiny food out of the water. It is gentle.",
+   "note": "diver + whale shark (FOOT)"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 50,
+   "len": 68,
+   "first": 635,
+   "line": "Megalodon ate whales.",
+   "note": "meg closes on a whale"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 60,
+   "len": 80,
+   "first": 703,
+   "line": "Bite marks on whale bones support that.",
+   "note": "whale bone bite marks"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 80,
+   "len": 136,
+   "first": 783,
+   "line": "Not far off in size, but a very different kind of animal.",
+   "note": "whale shark vs meg"
+  },
+  {
+   "id": "S10",
+   "size": "card",
+   "key": 60,
+   "len": 107,
+   "first": 919,
+   "line": "Here is the other problem. Some sharks travel.",
+   "note": "TEXT: other problem, sharks travel"
+  },
+  {
+   "id": "S11",
+   "size": "data",
+   "key": 230,
+   "len": 248,
+   "first": 1026,
+   "line": "A great white named Nicole swam from South Africa to Australia and back in about nine months. That was in two thousand three.",
+   "note": "Nicole route map"
+  },
+  {
+   "id": "S12",
+   "size": "data",
+   "key": 170,
+   "len": 175,
+   "first": 1274,
+   "line": "It is roughly twenty thousand kilometers, more than four times across the United States.",
+   "note": "4x United States"
+  },
+  {
+   "id": "S13",
+   "size": "footage",
+   "key": 40,
+   "len": 99,
+   "first": 1449,
+   "line": "And that was one shark, on one trip.",
+   "note": "open ocean aerial (FOOT)"
+  },
+  {
+   "id": "S14",
+   "size": "footage",
+   "key": 60,
+   "len": 118,
+   "first": 1548,
+   "line": "So tell me. If a great white will cover that much ocean,",
+   "note": "great white (FOOT)"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 60,
+   "len": 84,
+   "first": 1666,
+   "line": "what would a fifteen meter hunter do?",
+   "note": "meg swims away, 15 METERS"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 110,
+   "len": 223,
+   "first": 1750,
+   "line": "We cannot know for sure. But a tank has walls, and a shark that long may spend its whole life meeting them.",
+   "note": "meg turns at tank glass"
+  },
+  {
+   "id": "S17",
+   "size": "data",
+   "key": 100,
+   "len": 128,
+   "first": 1973,
+   "line": "Your boss has an idea. Just make the tank bigger. Sure.",
+   "note": "wireframe tank grows"
+  },
+  {
+   "id": "S18",
+   "size": "card",
+   "key": 60,
+   "len": 64,
+   "first": 2101,
+   "line": "Someone call the builders and ask for an ocean.",
+   "note": "TEXT: ask for an ocean"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}
