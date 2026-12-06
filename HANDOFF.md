@@ -204,7 +204,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | grocery-p11 | 57.7 s | why, hot-dog fact, scale says Error, Nine: baby food | done (37) | done | pc | claude-raza |
 | grocery-p12 | 54.8 s | pet aisle, dog biscuits, the last lemon candy | done (37) | done | pc | claude-hamza |
 | grocery-p13 | 56.6 s | store empty, Ten: certificate, walk to Emma's door | doing | todo | pc | claude-hamza |
-| grocery-p14 | 53.8 s | the second proposal, No, the door closes | doing | todo | pc | claude-hamza |
+| grocery-p14 | 53.8 s | the second proposal, No, the door closes | doing | todo | pc | claude-faiz |
 | grocery-p15 | 52.2 s | the price lesson, friends, CTA, Big Bite Foods | done (31) | done | pc | claude-faiz |
 
 - Next action: grocery-p06 (hour ends, 171 lb, Five: frozen aisle, chips salt). Shared kit: studio/src/episodes/grocery-common (Pip belly k: p05 uses 0.7, keep growing: p06 ~0.76). grocery-p05/shots.tsx has local props to copy: FreezerBank/FreezerWide/FreezerSoft (frozen doors, reads clearly), IceSandwich, Stopwatch, Jeans, Dryer, Alarm, CerealBox, RiceSack, BellyBig (huge coat belly for inserts), Heart, Star4, Croissant, LEMON (Emma's pale lemon jacket look: use it for p06 too, she still wears it right after day five), STOCK (the stocker look, green apron). Pipeline: shots+cues, plan.py, shots.tsx, tsc, stills+board (LOOK, split storyboard.jpg into 2000px chunks with PIL to view it), sound (library clips only; p05 episode.json has the clip defs, mixcheck 0), HANDOFF, push.
