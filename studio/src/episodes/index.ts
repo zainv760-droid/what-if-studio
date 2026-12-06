@@ -1,5 +1,6 @@
 // The registry: add each new episode here (one import, one entry).
 import { rewind } from './rewind';
+import { dpKitDemo } from '../engine/dp/demo';
 import { copyPaste } from './copy-paste';
 import { girlForADay } from './girl-for-a-day';
 import { wakeP01 } from './wake-p01';
@@ -58,4 +59,4 @@ import { groceryP14 } from './grocery-p14';
 import { groceryP15 } from './grocery-p15';
 import { survivronTest } from './survivron-test';
 
-export const EPISODES = [rewind, copyPaste, girlForADay, wakeP01, wakeP02, wakeP03, wakeP04, bunkerP01, bunkerP02, bunkerP03, bunkerP04, bunkerP05, bunkerP06, bunkerP07, bunkerP08, bunkerP09, bunkerP10, bunkerP11, bunkerP12, bunkerP13, jungleP01, iceageP01, iceageP02, iceageP03, iceageP04, iceageP05, iceageP06, iceageP07, iceageP08, iceageP09, iceageP10, iceageP11, iceageP12, iceageP13, iceageP14, iceageP15, iceageP16, iceageP17, iceageP18, iceageP19, iceageP20, crushP01, groceryP01, groceryP02, groceryP03, groceryP04, groceryP05, groceryP06, groceryP07, groceryP08, groceryP09, groceryP10, groceryP11, groceryP12, groceryP13, groceryP14, groceryP15, survivronTest];
+export const EPISODES = [dpKitDemo, rewind, copyPaste, girlForADay, wakeP01, wakeP02, wakeP03, wakeP04, bunkerP01, bunkerP02, bunkerP03, bunkerP04, bunkerP05, bunkerP06, bunkerP07, bunkerP08, bunkerP09, bunkerP10, bunkerP11, bunkerP12, bunkerP13, jungleP01, iceageP01, iceageP02, iceageP03, iceageP04, iceageP05, iceageP06, iceageP07, iceageP08, iceageP09, iceageP10, iceageP11, iceageP12, iceageP13, iceageP14, iceageP15, iceageP16, iceageP17, iceageP18, iceageP19, iceageP20, crushP01, groceryP01, groceryP02, groceryP03, groceryP04, groceryP05, groceryP06, groceryP07, groceryP08, groceryP09, groceryP10, groceryP11, groceryP12, groceryP13, groceryP14, groceryP15, survivronTest];

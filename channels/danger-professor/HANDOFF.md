@@ -16,6 +16,13 @@ LOCKED (2026-12-06): STYLE.md, EDIT.md, SOUND.md. Is video ka topic OCEAN hai =>
 Repo ka engine (`studio/src/engine`, Hero/Study) stick-figure "What If" ke liye hai. Danger Professor ka look alag hai (STYLE.md: flat vector + moti dark outline, shark, labels, text cards, footage slots). Isliye PEHLE `dp` kit banta hai (claude-A) — baqi Claudes parts ke **shot lists** abhi likh sakte hain, par animation code kit push hone ke baad.
 Kit location: `studio/src/engine/dp/` (shark, director, tank/aquarium set, ocean scene+rays+particles, LabelChip, TextCard, GhostCompare, PovFrame, EcgLine, Wireframe, FootageSlot). Koi aur Claude kit ki files edit nahi karega — zaroorat ho to HANDOFF mein "kit request" likho.
 
+## KIT STATUS (claude-A)
+**kit ready** (2026-12-06): `studio/src/engine/dp/` pushed, tsc clean. Import: `import { DpOcean, DpShark, ... } from '../../engine/dp';` (fonts: Montserrat 700/800/900 added in public/fonts, loaded by dp/fonts.ts).
+Components: DpOcean (+DpRays, DpBubbles) · DpShark (kind meg|white, mouth 0..1, ghost) · DpDirector (pose stand|walk|look|hold, tooth, clipboard) · DpAquariumHallway + DpTankWindow · DpGarageSide + DpBus (alive, stretch) + busBounce · DpGarageTopDown + DpBusTop + garageLoop · DpLabelChip · DpTextCard + dpWords("A B / C *D", frames[]) · DpGhostCompare (bus|semi|car|human|people) · DpPovFrame (mask|binoc|window) · DpEcgLine · DpGauge · DpWireframe · DpIcon (padlock|contract|flame|cage) · DpFootageSlot · DpGrade.
+Demo: compositions `DpKit` / `DpKitBoard` (src/engine/dp/demo.tsx, registered in episodes/index.ts). Every component takes the shot clock `t` (frames).
+Rules: only claude-A edits engine/dp. Need something? write "REQUEST:" below.
+REQUESTS: (none yet)
+
 ## Claude assignments (ek Claude = max 1-2 parts; prompts owner ko chat mein milte hain, repo mein nahi)
 | Claude | parts |
 |---|---|
