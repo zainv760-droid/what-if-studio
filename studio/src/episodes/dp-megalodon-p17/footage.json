@@ -1,0 +1,52 @@
+[
+ {
+  "id": "S01",
+  "kind": "video",
+  "want": "Dark open water at night, a fin-like shape far off, shark-movie mood, dark grade",
+  "search": "dark ocean surface night",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 2.7,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S04",
+  "kind": "video",
+  "want": "A grown-up face lit blue by a screen in a dark room, TV glow, no brand, dark grade",
+  "search": "watching tv dark room glow",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 2.8,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S10",
+  "kind": "video",
+  "want": "A real great white shark swimming steadily in open blue water, camera follows (never fake megalodon footage), dark teal grade",
+  "search": "great white shark swimming open ocean",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 3.0,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S14",
+  "kind": "video",
+  "want": "Deep blue water with sun rays, slowly rising light, no animal, dark grade",
+  "search": "underwater sun rays deep blue",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 1.9,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S18",
+  "kind": "video",
+  "want": "A hand on aquarium glass with a big shark gliding behind, the hand lifts away, dark grade",
+  "search": "hand on aquarium glass shark",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 3.3,
+  "license": "free to use / CC"
+ }
+]

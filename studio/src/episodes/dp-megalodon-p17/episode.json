@@ -13,5 +13,229 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 1.0
+ "tail": 1.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "FOOT dark night water",
+   "key": 40
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "POV fingers",
+   "key": 40
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "end of the bed, huge dim shape",
+   "key": 40
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "FOOT face lit by screen",
+   "key": 40
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "diver mask POV, megalodon comes",
+   "key": 40
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "tooth in hand pull-out to tiny director",
+   "key": 40
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "NicoleMap intro",
+   "key": 40
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "set": "",
+   "note": "NicoleMap route out and back",
+   "key": 40
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "no road",
+   "key": 40
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "FOOT great white open ocean",
+   "key": 40
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "bus garage top-down",
+   "key": 40
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "bus garage side wall turn wall",
+   "key": 40
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "alive stretched bus top-down",
+   "key": 40
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "FOOT deep water rays",
+   "key": 40
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "shark leaves wall, pull-out to vast sea",
+   "key": 40
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "TEXT climax bigger ocean",
+   "key": 40
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "",
+   "note": "sign-off hallway + chip",
+   "key": 40
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "",
+   "note": "FOOT hand on glass",
+   "key": 40
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "",
+   "note": "ICON comment bubble",
+   "key": 40
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "",
+   "note": "TEXT CTA",
+   "key": 40
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "A"
+  },
+  {
+   "shot": "S02",
+   "at": "We"
+  },
+  {
+   "shot": "S03",
+   "at": "sure"
+  },
+  {
+   "shot": "S04",
+   "at": "I"
+  },
+  {
+   "shot": "S05",
+   "at": "Part#2"
+  },
+  {
+   "shot": "S06",
+   "at": "Here"
+  },
+  {
+   "shot": "S07",
+   "at": "And"
+  },
+  {
+   "shot": "S08",
+   "at": "A"
+  },
+  {
+   "shot": "S09",
+   "at": "Nobody"
+  },
+  {
+   "shot": "S10",
+   "at": "She"
+  },
+  {
+   "shot": "S11",
+   "at": "Now"
+  },
+  {
+   "shot": "S12",
+   "at": "The#3"
+  },
+  {
+   "shot": "S13",
+   "at": "That"
+  },
+  {
+   "shot": "S14",
+   "at": "Now"
+  },
+  {
+   "shot": "S15",
+   "at": "The#2"
+  },
+  {
+   "shot": "S16",
+   "at": "Some"
+  },
+  {
+   "shot": "S17",
+   "at": "This"
+  },
+  {
+   "shot": "S18",
+   "at": "Stay"
+  },
+  {
+   "shot": "S19",
+   "at": "Now"
+  },
+  {
+   "shot": "S20",
+   "at": "Which"
+  }
+ ]
 }

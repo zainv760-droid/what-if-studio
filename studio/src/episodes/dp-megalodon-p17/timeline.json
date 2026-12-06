@@ -1,0 +1,352 @@
+{
+ "slug": "dp-megalodon-p17",
+ "title": "",
+ "fps": 30,
+ "total": 1978,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 81,
+   "t0": 0,
+   "t1": 81,
+   "line": "A lot of us grew up on shark movies."
+  },
+  {
+   "shot": "S02",
+   "a": 81,
+   "b": 141,
+   "t0": 0,
+   "t1": 60,
+   "line": "We watched through our fingers,"
+  },
+  {
+   "shot": "S03",
+   "a": 141,
+   "b": 263,
+   "t0": 0,
+   "t1": 122,
+   "line": "sure something huge was waiting just past the end of the bed."
+  },
+  {
+   "shot": "S04",
+   "a": 263,
+   "b": 348,
+   "t0": 0,
+   "t1": 85,
+   "line": "I think part of us never grew out of that."
+  },
+  {
+   "shot": "S05",
+   "a": 348,
+   "b": 453,
+   "t0": 0,
+   "t1": 105,
+   "line": "Part of us still wants to meet the biggest shark ever."
+  },
+  {
+   "shot": "S06",
+   "a": 453,
+   "b": 642,
+   "t0": 0,
+   "t1": 189,
+   "line": "Here is my honest reaction. I find it wild that a tooth in your hand can make you feel that small."
+  },
+  {
+   "shot": "S07",
+   "a": 642,
+   "b": 712,
+   "t0": 0,
+   "t1": 70,
+   "line": "And that brings me back to Nicole."
+  },
+  {
+   "shot": "S08",
+   "a": 712,
+   "b": 896,
+   "t0": 0,
+   "t1": 184,
+   "line": "A great white who swam roughly twenty thousand kilometers in nine months, out and back."
+  },
+  {
+   "shot": "S09",
+   "a": 896,
+   "b": 948,
+   "t0": 0,
+   "t1": 52,
+   "line": "Nobody built her a road."
+  },
+  {
+   "shot": "S10",
+   "a": 948,
+   "b": 1037,
+   "t0": 0,
+   "t1": 89,
+   "line": "She had the whole ocean, and she used it."
+  },
+  {
+   "shot": "S11",
+   "a": 1037,
+   "b": 1120,
+   "t0": 0,
+   "t1": 83,
+   "line": "Now go back to the bus in the parking garage."
+  },
+  {
+   "shot": "S12",
+   "a": 1120,
+   "b": 1211,
+   "t0": 0,
+   "t1": 91,
+   "line": "The wall. The turn. The wall."
+  },
+  {
+   "shot": "S13",
+   "a": 1211,
+   "b": 1286,
+   "t0": 0,
+   "t1": 75,
+   "line": "That is the picture I cannot shake."
+  },
+  {
+   "shot": "S14",
+   "a": 1286,
+   "b": 1342,
+   "t0": 0,
+   "t1": 56,
+   "line": "Now picture the other one."
+  },
+  {
+   "shot": "S15",
+   "a": 1342,
+   "b": 1504,
+   "t0": 0,
+   "t1": 162,
+   "line": "The same kind of animal, far from any wall. Just water in every direction."
+  },
+  {
+   "shot": "S16",
+   "a": 1504,
+   "b": 1635,
+   "t0": 0,
+   "t1": 131,
+   "line": "Some animals do not need a bigger tank. They need a bigger ocean."
+  },
+  {
+   "shot": "S17",
+   "a": 1635,
+   "b": 1700,
+   "t0": 0,
+   "t1": 65,
+   "line": "This has been the Danger Professor."
+  },
+  {
+   "shot": "S18",
+   "a": 1700,
+   "b": 1800,
+   "t0": 0,
+   "t1": 100,
+   "line": "Stay curious, and keep your hands out of the tank."
+  },
+  {
+   "shot": "S19",
+   "a": 1800,
+   "b": 1853,
+   "t0": 0,
+   "t1": 53,
+   "line": "Now tell me in the comments."
+  },
+  {
+   "shot": "S20",
+   "a": 1853,
+   "b": 1978,
+   "t0": 0,
+   "t1": 125,
+   "line": "Which prehistoric animal should I hand to the director next?"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 40,
+   "len": 81,
+   "first": 0,
+   "line": "A lot of us grew up on shark movies.",
+   "note": "FOOT dark night water"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 40,
+   "len": 60,
+   "first": 81,
+   "line": "We watched through our fingers,",
+   "note": "POV fingers"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 40,
+   "len": 122,
+   "first": 141,
+   "line": "sure something huge was waiting just past the end of the bed.",
+   "note": "end of the bed, huge dim shape"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 40,
+   "len": 85,
+   "first": 263,
+   "line": "I think part of us never grew out of that.",
+   "note": "FOOT face lit by screen"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 40,
+   "len": 105,
+   "first": 348,
+   "line": "Part of us still wants to meet the biggest shark ever.",
+   "note": "diver mask POV, megalodon comes"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 40,
+   "len": 189,
+   "first": 453,
+   "line": "Here is my honest reaction. I find it wild that a tooth in your hand can make you feel that small.",
+   "note": "tooth in hand pull-out to tiny director"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 40,
+   "len": 70,
+   "first": 642,
+   "line": "And that brings me back to Nicole.",
+   "note": "NicoleMap intro"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 40,
+   "len": 184,
+   "first": 712,
+   "line": "A great white who swam roughly twenty thousand kilometers in nine months, out and back.",
+   "note": "NicoleMap route out and back"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 40,
+   "len": 52,
+   "first": 896,
+   "line": "Nobody built her a road.",
+   "note": "no road"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 40,
+   "len": 89,
+   "first": 948,
+   "line": "She had the whole ocean, and she used it.",
+   "note": "FOOT great white open ocean"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 40,
+   "len": 83,
+   "first": 1037,
+   "line": "Now go back to the bus in the parking garage.",
+   "note": "bus garage top-down"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 40,
+   "len": 91,
+   "first": 1120,
+   "line": "The wall. The turn. The wall.",
+   "note": "bus garage side wall turn wall"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 40,
+   "len": 75,
+   "first": 1211,
+   "line": "That is the picture I cannot shake.",
+   "note": "alive stretched bus top-down"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 40,
+   "len": 56,
+   "first": 1286,
+   "line": "Now picture the other one.",
+   "note": "FOOT deep water rays"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 40,
+   "len": 162,
+   "first": 1342,
+   "line": "The same kind of animal, far from any wall. Just water in every direction.",
+   "note": "shark leaves wall, pull-out to vast sea"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 40,
+   "len": 131,
+   "first": 1504,
+   "line": "Some animals do not need a bigger tank. They need a bigger ocean.",
+   "note": "TEXT climax bigger ocean"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 40,
+   "len": 65,
+   "first": 1635,
+   "line": "This has been the Danger Professor.",
+   "note": "sign-off hallway + chip"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 40,
+   "len": 100,
+   "first": 1700,
+   "line": "Stay curious, and keep your hands out of the tank.",
+   "note": "FOOT hand on glass"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 40,
+   "len": 53,
+   "first": 1800,
+   "line": "Now tell me in the comments.",
+   "note": "ICON comment bubble"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 40,
+   "len": 125,
+   "first": 1853,
+   "line": "Which prehistoric animal should I hand to the director next?",
+   "note": "TEXT CTA"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}
