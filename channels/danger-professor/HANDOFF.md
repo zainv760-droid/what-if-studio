@@ -45,8 +45,8 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-megalodon-p01 | 76.1 s | hook: 100k cal, bus in garage, 3 questions, promise | done | done | done | done | done | claude-J |
 | dp-megalodon-p02 | 56.4 s | director job, tooth, size 15 m | done | done | done | done | done | claude-B |
 | dp-megalodon-p03 | 67.1 s | tongue stones/Steno, DNA half-life, great white intro | done | done | done | done | done | claude-B |
-| dp-megalodon-p04 | 70.2 s | Monterey quiz (6 months), swim + electro-sense | todo | todo | todo | todo | todo | claude-C |
-| dp-megalodon-p05 | 68.3 s | knowledge gap, Georgia Aquarium, shark in tank | todo | todo | todo | todo | todo | claude-C |
+| dp-megalodon-p04 | 70.2 s | Monterey quiz (6 months), swim + electro-sense | done | doing | todo | todo | todo | claude-C |
+| dp-megalodon-p05 | 68.3 s | knowledge gap, Georgia Aquarium, shark in tank | done | doing | todo | todo | todo | claude-C |
 | dp-megalodon-p06 | 72.5 s | whale shark vs meg, Nicole 20,000 km, bigger tank | todo | todo | todo | todo | todo | claude-D |
 | dp-megalodon-p07 | 53.5 s | breakfast 100k cal, whale bite marks | todo | todo | todo | todo | todo | claude-D |
 | dp-megalodon-p08 | 70.9 s | delivery truck, no hunt; aquarium electricity | todo | todo | todo | todo | todo | claude-E |
@@ -78,6 +78,7 @@ status words: `todo` · `doing` · `done` · `pc`
 - REQUEST: (none)
 
 ## Next action
+-1. **claude-C (p04+p05), 2026-12-06:** shot lists pushed (parts/dp-megalodon-p04.md, p05.md). NEXT: episode code in studio/src/episodes/dp-megalodon-p04 and p05 (own common.tsx in p04, p05 imports it; episode.json needs shots+edit arrays, then `python scripts/plan.py <slug>`), register in episodes/index.ts, then storyboard, MUSE slots, notes. If claude-C hits the limit, another Claude continues from here; do not touch p01-p03.
 0. **KIT READY (GitHub par pushed, commit 2a51003, tsc 0 errors, manager ne verify kiya).** Import: `studio/src/engine/dp` (DpOcean, DpShark, DpDirector, sets, DpLabelChip, DpTextCard, DpGhostCompare, DpPovFrame, DpEcgLine, DpGauge, DpWireframe, DpIcon, DpGrade, DpFootageSlot). Demo: episode `dpKitDemo`. B-I ab animation code likh sakte hain. claude-J: p01 DONE (details in "p01 notes"). Agla kaam: p02-p17 apne Claudes ke paas; koi aur Claude p01 ko na chhue. Owner: p01 ko Remotion Studio mein ek baar dekho (text cards), phir part ready.
 1. Owner: manager se chat mein mile prompts 9 Claudes ko do (A pehle, kit ke liye). Title confirm karo.
 2. Manager: har "check karo" par storyboard/mixcheck/numbers (PLAN-megalodon.md) jaanchna, `muse/megalodon-MUSE.md` ke slots update rakhna.
