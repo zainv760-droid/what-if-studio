@@ -51,8 +51,8 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-megalodon-p07 | 53.5 s | breakfast 100k cal, whale bite marks | done | done | done | done | done | claude-D |
 | dp-megalodon-p08 | 70.9 s | delivery truck, no hunt; aquarium electricity | todo | todo | todo | todo | todo | claude-E |
 | dp-megalodon-p09 | 58.6 s | electroreception, whisper at a concert | todo | todo | todo | todo | todo | claude-E |
-| dp-megalodon-p10 | 59.4 s | mute a phone not a pump; fixes; was it warm? | todo | todo | todo | todo | todo | claude-F |
-| dp-megalodon-p11 | 56.2 s | warm body idea, swimming debate, bus again | todo | todo | todo | todo | todo | claude-F |
+| dp-megalodon-p10 | 59.4 s | mute a phone not a pump; fixes; was it warm? | done | done | done | done | done | claude-F |
+| dp-megalodon-p11 | 56.2 s | warm body idea, swimming debate, bus again | done | done | done | done | done | claude-F |
 | dp-megalodon-p12 | 48.9 s | twist: size either way; boss idea; catching it | todo | todo | todo | todo | todo | claude-G |
 | dp-megalodon-p13 | 57.8 s | transport truck weight, stress, ocean-pen idea | todo | todo | todo | todo | todo | claude-G |
 | dp-megalodon-p14 | 68.3 s | ocean pen: 3 problems; every fix moves the wall | todo | todo | todo | todo | todo | claude-H |
@@ -94,6 +94,16 @@ status words: `todo` · `doing` · `done` · `pc`
 - Storyboard: same static fallback as p06. Fixes: S04 table raised, S08 became a pull-out so the crowd of 50 is readable, S09/S11 layout. TEXT card S13 is garbled by cairosvg (tspans), so its word timing needs one look in `npx remotion studio` (DpMegalodonP07) on the PC. FOOT shots are placeholders by design.
 - REQUEST: (none)
 
+## p10 + p11 notes (claude-F, done)
+- Files: parts/dp-megalodon-p10.md (18 shots) and p11.md (17 shots) · studio/src/episodes/dp-megalodon-p10/ (index, shots, common, episode.json, words.json, timeline.json, footage.json) and p11/ (same; p11 common.tsx re-exports ../dp-megalodon-p10/common, same owner) · both registered in episodes/index.ts · FOOT slots (p10: S02 S05 S07 S08 S12 S15; p11: S05 S07 S08 S11) and sound cue summaries are in muse/megalodon-MUSE.md. `npm ci --ignore-scripts && npx tsc --noEmit` = 0 errors.
+- Numbers on screen: p10 only 15 METERS (script: "fifteen meter"); p11 has no numbers. Hedges kept on screen: p10 S17 MAY HAVE BEEN WARMER / ONE STUDY SUGGESTS, S18 SCIENTISTS STILL ARGUE ABOUT THAT; p11 S02 MAY BURN MORE, S04 THAT LINK IS AN IDEA, NOT A PROVEN FACT, S10 SO WE CANNOT SAY FOR SURE. "Some of this might help" is not turned into a promise.
+- BUS CALLBACK (p11 S12-S14, S16): same set and settings as p01 notes: `DpGarageTopDown` p = t * 0.0056 (S12 like p01 S10, chips CITY BUS / NO EXIT); S14 like p01 S12 (alive + stretch 1 -> 1.6) plus a thin cyan DpEcgLine; side view = `DpGarageSide` + `DpBus` y=880 scale=1.2. ONE deliberate deviation: S13 uses `busBounce(t + 38, 80)` (p01 used period 110) so the wall hits land on the two spoken "Wall." words (37.37 s and 38.71 s). If the owner wants it identical to p01, change 80 -> 110 in p11 shots.tsx S13. S15/S16 put the megalodon into the same wall-to-wall bounce ("a tank could feel like that garage"); orange wall flashes in the side view are drawn locally (WallFlash), the kit is untouched.
+- Heartbeat: p11 S14 (under "alive") and S17 ("This is the part that gets to me.") use DpEcgLine; Muse can put the heartbeat SFX under both (cues in the part files).
+- Pace: no two TEXT cards back to back (p10: S13 and S18 apart; p11: S04 and S10 apart). p10 S18 is a TEXT card and p11 S01 is ANIM, so the part boundary is fine. p11 FOOT is ~4 of 17 shots (23%), a bit under 30% because the garage callback is deliberate long animation (EDIT.md).
+- Storyboard: static fallback (esbuild + react-dom/server + cairosvg, outside the repo). Fixes already made: p10 S04/S10 framing, p11 gauges bigger, p11 S16 shark bigger. cairosvg garbles TEXT cards (tspans) and cannot show footage, so TEXT card word timing needs one look in `npx remotion studio` on the PC: DpMegalodonP10 S13 + S18, DpMegalodonP11 S04 + S10. Also look once at p11 S12-S14 + S16 next to p01 S10-S12 to confirm they read as the same garage.
+- timeline.audio is empty on purpose (same as p01): Muse mixes with inbox/megalodon.mp3.
+- REQUEST: (none)
+
 ## p04 + p05 notes (claude-C shot lists + code, claude-K finish, done)
 - Files: parts/dp-megalodon-p04.md (19 shots) and p05.md (19 shots) · studio/src/episodes/dp-megalodon-p04/ (index, shots, common, episode.json, words.json, timeline.json, footage.json) and p05/ (same, p05 imports p04 common) · both registered in episodes/index.ts · FOOT slots (p04: S02 S03 S09 S10 S12 S15; p05: S02 S03 S08 S10 S11 S16) and sound cue summaries are in muse/megalodon-MUSE.md (in-out times = timeline.json segments). `npx tsc --noEmit` = 0 errors. Script words: p04 189 / p05 188, match episode.json.
 - Numbers on screen: p04 ABOUT 1 MONTH / ABOUT 6 MONTHS / ABOUT 2 YEARS (quiz), ROUGHLY HALF A YEAR; p05 MILLIONS OF GALLONS, ABOUT 6 MILLION GALLONS, 15 METERS. Hedges kept: AS FAR AS WE KNOW (p04 S08, S14), ABOUT A SEMI TRAILER, THIS PART IS REASONING, NOT A STUDY (p05 S19). The correct quiz answer is orange only in p04 S08 (S06 shows no answer).
@@ -102,6 +112,7 @@ status words: `todo` · `doing` · `done` · `pc`
 - REQUEST: (none)
 
 ## Next action
+-3. **claude-F (p10+p11), 2026-12-06:** p10 and p11 DONE (all five steps each, tsc 0). NEXT for the owner: look at the TEXT cards in `npx remotion studio` (DpMegalodonP10 S13/S18, DpMegalodonP11 S04/S10) and compare p11 S12-S14/S16 with p01 S10-S12. Nothing left for claude-F; parts p08, p09, p12-p17 are others' (check the table).
 -2. **claude-D (p06+p07), 2026-12-06:** p06 and p07 DONE (all five steps each, tsc 0). NEXT for the owner: look at TEXT cards in `npx remotion studio` (DpMegalodonP06 S01/S10/S18, DpMegalodonP07 S13). Nothing left for claude-D.
 -1. **claude-K (p04+p05), 2026-12-06:** p04 and p05 DONE (all five steps each, tsc 0, word counts 189 / 188 match). Next: parts p08-p17 are still `todo` (claude-E, F, G, H, I). For the owner: look at the TEXT cards in `npx remotion studio` (DpMegalodonP04 S06/S08/S13, DpMegalodonP05 S05/S19). Nothing left for claude-C / claude-K.
 0. **KIT READY (GitHub par pushed, commit 2a51003, tsc 0 errors, manager ne verify kiya).** Import: `studio/src/engine/dp` (DpOcean, DpShark, DpDirector, sets, DpLabelChip, DpTextCard, DpGhostCompare, DpPovFrame, DpEcgLine, DpGauge, DpWireframe, DpIcon, DpGrade, DpFootageSlot). Demo: episode `dpKitDemo`. B-I ab animation code likh sakte hain. claude-J: p01 DONE (details in "p01 notes"). Agla kaam: p02-p17 apne Claudes ke paas; koi aur Claude p01 ko na chhue. Owner: p01 ko Remotion Studio mein ek baar dekho (text cards), phir part ready.
