@@ -276,10 +276,10 @@ const CR = [
 ];
 const CX: [number, number][] = [[1250, 1.12], [1410, 1.2], [1570, 1.1], [1730, 1.18], [1860, 1.1], [1330, 0.95], [1650, 0.95]];
 
-const Crowd: React.FC<{ t: number; x0?: number; scale?: number }> = ({ t, x0 = 0, scale = 1 }) => (
+const Crowd: React.FC<{ t: number; x0?: number; scale?: number; gy?: number }> = ({ t, x0 = 150, scale = 0.78, gy = -50 }) => (
   <g>
     {CX.map(([x, s], i) => {
-      const p = standing(x + x0, s * scale, i >= 5 ? GRD - 24 : GRD + 40, { yaw: -0.4, look: -0.6, armR: { a: 118, b: 40 }, sway: 3 } as any);
+      const p = standing(x + x0, s * scale, (i >= 5 ? GRD - 24 : GRD + 40) + gy, { yaw: -0.4, look: -0.6, armR: { a: 118, b: 40 }, sway: 3 } as any);
       const h = handOf(p as any, 'R');
       return (
         <g key={i}>
@@ -381,8 +381,8 @@ const S1: React.FC<ShotProps> = ({ t, len }) => {
     <g>
       <Soft t={t} id="p13a" blur={14} dim={0.34} z={1.9} />
       <Pip pose={{ ...close(1180, 520, 3.0, { yaw: -0.3, look: -0.5 }), ...faceAt(t, [[0, 'neutral']]) } as any} k={K * 0.4} />
-      <Mitten x={560 + 480 * k} y={820 - 250 * k} s={1.1} rot={-20} from={[300, 1100]} />
-      <Candy x={600 + 500 * k} y={730 - 230 * k} s={0.75 - 0.1 * k} rot={-18} />
+      <Mitten x={560 + 520 * k} y={860 - 270 * k} s={1.1} rot={-20} from={[300, 1100]} />
+      <Candy x={600 + 520 * k} y={770 - 200 * k} s={0.75 - 0.1 * k} rot={-18} />
       <Vignette id="p13s1" o={0.5} />
     </g>
   );
@@ -486,6 +486,9 @@ const S11: React.FC<ShotProps> = ({ t, len }) => {
     <g>
       <Soft t={t} id="p13i" blur={12} dim={0.3} z={1.9} />
       <g transform={`translate(960 540) scale(${z}) translate(-960 -540)`}>
+        <rect x={-40} y={-40} width={2000} height={740} fill="#6E7780" />
+        <rect x={-40} y={330} width={2000} height={26} fill="#B9C0C7" stroke={INK} strokeWidth={6} />
+        <rect x={700} y={250} width={520} height={70} rx={8} fill={CREAM} stroke={INK} strokeWidth={5} opacity={0.9} />
         <rect x={-40} y={700} width={2000} height={400} fill="#9AA3AB" stroke={INK} strokeWidth={7} />
         <rect x={-40} y={700} width={2000} height={20} fill="#C8CED4" />
         <rect x={-40} y={700} width={2000} height={380} fill="#000" opacity={0.12} />
@@ -557,7 +560,6 @@ const S15: React.FC<ShotProps> = ({ t, len }) => {
     <g>
       <Soft t={t} id="p13m" blur={9} dim={0.22} z={1.4} />
       <Dunkley pose={{ ...dp, ...faceAt(t, [[0, 'neutral'], [16, 'happy']]) } as any} />
-      <Cert x={h.x + 70} y={h.y - 20} s={0.2} open={0.0} rot={-40} />
       <g transform={`translate(${h.x + 80} ${h.y - 10}) rotate(-8)`}>
         <rect x={-120} y={-26} width={240} height={52} rx={26} fill="#F8F0D8" stroke={INK} strokeWidth={6} />
         <path d="M -20 -26 V 26" stroke={RED} strokeWidth={12} />
@@ -617,6 +619,9 @@ const S19: React.FC<ShotProps> = ({ t }) => {
       <Soft t={t} id="p13q" blur={14} dim={0.34} z={1.9} />
       <ellipse cx={1500} cy={640} rx={560 - sq} ry={520} fill={HERO.jacket} stroke={INK} strokeWidth={9} />
       <path d="M 1100 420 Q 1160 640 1100 860" stroke={HERO.jacketShade} strokeWidth={14} fill="none" opacity={0.6} />
+      <path d="M 1180 820 Q 1500 940 1860 760" stroke={HERO.jacketShade} strokeWidth={18} fill="none" opacity={0.6} strokeLinecap="round" />
+      <ellipse cx={1330} cy={470} rx={110} ry={60} fill="#FFFFFF" opacity={0.14} />
+      <path d="M 1500 660 l 0 26" stroke={INK} strokeWidth={10} strokeLinecap="round" opacity={0.6} />
       <g transform={`translate(${sq} 0)`}>
         <Hero look={DUNKLEY} pose={{ ...close(700, 520, 3.0, { yaw: 0.25, look: 0.3, headTilt: -6 }), ...faceAt(t, [[0, 'shocked']]) } as any} rimId="rimSoft" shadow={0} />
       </g>
@@ -641,8 +646,8 @@ const S21: React.FC<ShotProps> = ({ t, len }) => (
   <Cam z={1.0 + 0.04 * clamp(t / len)} x={960} y={600}>
     <Lot t={t} id="p13lot1" />
     <BigCar x={1300} y={900} s={1.5} open={1} />
-    <Pip pose={{ ...standing(900 + 18 * Math.sin(t * 0.5), 1.55, 920, { yaw: 0.5, look: 0.7, armR: { a: 70, b: 20 }, tilt: 5 }), ...faceAt(t, [[0, 'worried'], [24, 'scared']]) } as any} k={K} wob={Math.sin(t * 0.8) * 0.04} />
-    <Sweat x={940} y={470} t={t} />
+    <Pip pose={{ ...standing(1250 + 14 * Math.sin(t * 0.5), 1.55, 920, { yaw: 0.5, look: 0.7, armR: { a: 70, b: 20 }, tilt: 5 }), ...faceAt(t, [[0, 'worried'], [24, 'scared']]) } as any} k={K} wob={Math.sin(t * 0.8) * 0.04} />
+    <Sweat x={1290} y={470} t={t} />
   </Cam>
 );
 
@@ -764,7 +769,7 @@ const S30: React.FC<ShotProps> = ({ t, len }) => (
 const S31: React.FC<ShotProps> = ({ t, len }) => (
   <Cam z={1.0 + 0.03 * clamp(t / len)} x={960} y={560}>
     <Porch t={t} id="p13po3" dim={0.06} open={0} />
-    <Crowd t={t} x0={-120 + 20 * easeOut(seg(t, 0, 40))} />
+    <Crowd t={t} x0={420 - 270 * easeOut(seg(t, 0, 40))} />
     <Pip pose={{ ...standing(1010, 1.5, GRD, { yaw: -0.6, look: -0.9, armR: { a: 40, b: -10 } }), ...faceAt(t, [[0, 'tired']]) } as any} k={K} wob={Math.sin(t * 0.2) * 0.02} />
     <Flowers x={920} y={GRD - 120} s={1.0} t={t} droop={0.3} />
   </Cam>
@@ -814,7 +819,7 @@ const S37: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <Cam z={1.0 + 0.05 * clamp(t / len)} x={960} y={600}>
       <Porch t={t} id="p13po4" dim={0.05} open={open} />
-      <Crowd t={t} x0={-120} />
+      <Crowd t={t} />
       {open > 0.5 ? <Emma x={680} t={t} face={[[0, 'neutral']]} extra={{ yaw: 0.5 }} /> : null}
       <Pip pose={{ ...standing(1010, 1.5, GRD, { yaw: -0.6, look: -0.9, armR: { a: 40, b: -10 } }), ...faceAt(t, [[0, 'neutral']]) } as any} k={K} />
       <Flowers x={920} y={GRD - 120} s={1.0} t={t} droop={0.2} />
@@ -824,7 +829,7 @@ const S37: React.FC<ShotProps> = ({ t, len }) => {
 
 // "Emma looks at you."
 const S38: React.FC<ShotProps> = ({ t, len }) => (
-  <Cam z={1.0 + 0.04 * clamp(t / len)} x={900} y={560}>
+  <Cam z={1.04 + 0.04 * clamp(t / len)} x={960} y={560}>
     <Scene t={t} id="p13po5" emmaFace={[[0, 'neutral']]} heroFace={[[0, 'neutral'], [16, 'tired']]} />
   </Cam>
 );
@@ -852,8 +857,8 @@ const S40: React.FC<ShotProps> = ({ t }) => (
 
 // "'What happened to you?'"
 const S41: React.FC<ShotProps> = ({ t, len }) => (
-  <Cam z={1.0 + 0.05 * clamp(t / len)} x={900} y={560}>
-    <Scene t={t} id="p13po8" emmaX={640} emmaFace={[[0, 'shocked']]} heroFace={[[0, 'tired']]} emmaExtra={{ armL: { a: 60, b: 20 }, armR: { a: 60, b: 20 } }} />
+  <Cam z={1.04 + 0.05 * clamp(t / len)} x={960} y={560}>
+    <Scene t={t} id="p13po8" emmaX={640} emmaFace={[[0, 'shocked']]} heroFace={[[0, 'tired']]} emmaExtra={{ armL: { a: 30, b: 40 }, armR: { a: 30, b: 40 } }} />
   </Cam>
 );
 
