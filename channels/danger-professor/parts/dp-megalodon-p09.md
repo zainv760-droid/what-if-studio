@@ -1,0 +1,22 @@
+# dp-megalodon-p09 — SHOT LIST (claude-E)
+Voice: inbox/megalodon.mp3 about 8:55-9:54 (part file 58.2 s). Times = start of first spoken word (words_raw.json); the cut lands 2 frames earlier (plan.py LEAD). 30 fps, 1920x1080. The first shot starts at 0.
+Mix (seconds, ~58): ANIM 57% · FOOT 22% · TEXT 16% · DATA 4% (TEXT = TEXT + ICON). Chips: max 2 per shot, mostly 0-1. No two TEXT cards back to back.
+
+| id | start-end (s) | script words (exact) | TYPE | on screen | camera | text / labels (*orange*) | sound cue |
+|---|---|---|---|---|---|---|---|
+| S01 | 0.45-2.43 | Now think about the shark. | ANIM | a great white glides through dark deep water | PUSH_IN | none | low drone, water ambience |
+| S02 | 2.49-6.33 | Sharks have a special sense called electroreception. | ANIM+LABEL | close on the snout: pores glow, faint cyan field arcs start | PUSH_IN to the snout | chip ELECTRORECEPTION (4.60) | soft whoosh on the push, a faint electric shimmer on "special sense" (3.33) |
+| S03 | 6.41-9.80 | That is a big word for sensing electricity. | TEXT | dark grid card: ELECTRORECEPTION, then SENSING ELECTRICITY (orange) | PUSH_IN | ELECTRORECEPTION / SENSING *ELECTRICITY* | word-in ticks, a short electric zap on "electricity" (8.29) |
+| S04 | 9.87-16.40 | Sharks can feel very faint electric fields, a few billionths of a volt for every centimeter. | ANIM+LABEL | great white; very faint arcs ripple off the snout | PUSH_IN, slow | chip A FEW BILLIONTHS OF A VOLT sub PER CENTIMETER (13.51) | almost silent, a barely audible shimmer, a tiny tick on the chip |
+| S05 | 16.48-18.83 | A billionth is almost nothing. | DATA | a gauge whose needle barely lifts off zero | PUSH_IN | gauge A BILLIONTH / OF A VOLT | faint tick on the needle, near silence |
+| S06 | 18.91-21.17 | It is the tiniest whisper. | ANIM | one tiny ring ripples in a big dark space, a small shark far away | PUSH_IN on the ring | none | one soft whisper-like breath, quiet bed |
+| S07 | 21.24-24.93 | Scientists think this helps sharks find food. | FOOT | a shark gliding low over a sandy seabed near fish, hunting | PUSH_IN | none | water ambience, bed rises slightly |
+| S08 | 25.00-30.40 | Now picture that same kind of animal in a building full of buzzing machines. | ANIM | the same shark in a tank; a room of buzzing machines beside it; orange noise bolts crowd out its faint field | PUSH_IN, slow | none | machine buzz fades in at "buzzing" (28.86), electric crackle grows |
+| S09 | 30.46-35.07 | It is like trying to hear a whisper at a loud concert that never stops. | ANIM | a loud concert (stage beams, equaliser wall, crowd); a tiny cyan whisper in the middle | PUSH_IN to the whisper | none | loud muffled concert rumble, the whisper line is the only quiet thing; sounds never stop |
+| S10 | 35.15-40.33 | Great whites have strong electrical sensing, and we saw how hard they were to keep. | FOOT | a great white circling in a big aquarium tank | PUSH_IN | none | tank ambience, glass thump on "keep" (39.5) |
+| S11 | 40.40-44.47 | We cannot say that is the reason, but it may be part of it. | ICON | a ring of six reasons, one piece lights up cyan, a "?" in the middle | PUSH_IN | yellow caption MAYBE PART OF THE REASON (42.76) | quiet beat, a small click as the piece lights (43.09) |
+| S12 | 44.53-46.77 | Now think of your megalodon. | ANIM | a ghost (outline only) megalodon in dark water brightens on "megalodon" | PUSH_IN | none | low drone, riser starts at "megalodon" (45.52) |
+| S13 | 46.84-50.80 | We know it mostly from teeth, so we cannot test its senses. | FOOT | a tray or drawer of large fossil shark teeth in a museum | PUSH_IN / slow slide | none | museum room tone, a soft clack of teeth on the tray |
+| S14 | 50.86-52.67 | But it was a shark. | ANIM | the ghost outline fills in and becomes a solid megalodon | PULL_OUT | none | sub swell, a deep hit when it turns solid (52.00 "shark") |
+| S15 | 52.75-56.40 | It is fair to guess it had strong electrical sensing too. | ANIM+LABEL | megalodon with dashed cyan arcs off its snout (dashed = a guess) | PUSH_IN | chip ELECTRICAL SENSING sub ONLY A GUESS (54.57) | faint shimmer, bed thins out |
+| S16 | 56.46-58.17 | That is a guess, not a fact. | TEXT | black card, last card of the part: THAT IS A GUESS, NOT A FACT. (orange FACT.) | PUSH_IN | THAT IS A GUESS, / NOT A *FACT.* | bed drops to near silence before "That" (56.46), word-in ticks, a single low hit on "fact" (57.95), let it ring |
