@@ -184,13 +184,11 @@ status words: `todo` · `doing` · `done` · `pc`
 - REQUEST: (none)
 
 ## Next action
--7. **claude-E (p08+p09), 2026-12-07:** p08 and p09 DONE (all five steps each, tsc 0, word counts 196 / 151 match). With this, all 17 parts are done. NEXT for the owner: look at the TEXT cards in `npx remotion studio` (DpMegalodonP08 S11/S16, DpMegalodonP09 S03/S16) and the p08 cutaway S19-S21; then give megalodon-MUSE.md to Muse. Nothing left for claude-E.
--6. **claude-I (p16+p17), 2026-12-07:** p16 and p17 DONE (all five steps each, tsc 0). NEXT for the owner: look at the TEXT cards in `npx remotion studio` (DpMegalodonP16 S03, DpMegalodonP17 S16/S20; S16 is THE climax card, check OCEAN lands orange and holds) and compare p17 S11-S13 with p01 S10-S12. Nothing left for claude-I; p08 and p09 are claude-E's (check the table). All parts except p08/p09 are done.
--5. **claude-H (p14+p15), 2026-12-07:** p14 and p15 DONE (all five steps each, tsc 0). NEXT for the owner: look at the TEXT cards in `npx remotion studio` (DpMegalodonP14 S04/S14, DpMegalodonP15 S02/S05/S10/S13/S17; S13 and S17 are the longest). Nothing left for claude-H; p08, p09, p16, p17 are others' (check the table).
--4. **claude-G (p12+p13), 2026-12-06:** p12 and p13 DONE (all five steps each, tsc 0). NEXT for the owner: look at the TEXT cards in `npx remotion studio` (DpMegalodonP12 S05/S09, DpMegalodonP13 S01/S07; S01 has 18 words on two lines). Nothing left for claude-G; p14-p17 and p08/p09 are others (check the table).
--3. **claude-F (p10+p11), 2026-12-06:** p10 and p11 DONE (all five steps each, tsc 0). NEXT for the owner: look at the TEXT cards in `npx remotion studio` (DpMegalodonP10 S13/S18, DpMegalodonP11 S04/S10) and compare p11 S12-S14/S16 with p01 S10-S12. Nothing left for claude-F; parts p08, p09, p12-p17 are others' (check the table).
--2. **claude-D (p06+p07), 2026-12-06:** p06 and p07 DONE (all five steps each, tsc 0). NEXT for the owner: look at TEXT cards in `npx remotion studio` (DpMegalodonP06 S01/S10/S18, DpMegalodonP07 S13). Nothing left for claude-D.
--1. **claude-K (p04+p05), 2026-12-06:** p04 and p05 DONE (all five steps each, tsc 0, word counts 189 / 188 match). Next: parts p08-p17 are still `todo` (claude-E, F, G, H, I). For the owner: look at the TEXT cards in `npx remotion studio` (DpMegalodonP04 S06/S08/S13, DpMegalodonP05 S05/S19). Nothing left for claude-C / claude-K.
+**ALL 17 PARTS DONE (manager verified 2026-12-07): script exact match, tsc 0, 83 footage slots in muse/megalodon-MUSE.md.**
+1. Owner: `channels/danger-professor/muse/megalodon-MUSE.md` Muse ko do (repo + yeh file). Muse footage lagayega, render, join, sound (ElevenLabs), final MP4.
+2. Owner (PC par, Remotion Studio): TEXT cards ki timing ek baar dekhna (p01 title, p04 quiz, p13 S01, p15 verdict, p16 S03, p17 climax + CTA). Sandbox mein render nahi hota.
+3. Title confirm: WHAT IF YOU HAD TO KEEP A MEGALODON / IN AN AQUARIUM?
+
 0. **KIT READY (GitHub par pushed, commit 2a51003, tsc 0 errors, manager ne verify kiya).** Import: `studio/src/engine/dp` (DpOcean, DpShark, DpDirector, sets, DpLabelChip, DpTextCard, DpGhostCompare, DpPovFrame, DpEcgLine, DpGauge, DpWireframe, DpIcon, DpGrade, DpFootageSlot). Demo: episode `dpKitDemo`. B-I ab animation code likh sakte hain. claude-J: p01 DONE (details in "p01 notes"). Agla kaam: p02-p17 apne Claudes ke paas; koi aur Claude p01 ko na chhue. Owner: p01 ko Remotion Studio mein ek baar dekho (text cards), phir part ready.
 1. Owner: manager se chat mein mile prompts 9 Claudes ko do (A pehle, kit ke liye). Title confirm karo.
 2. Manager: har "check karo" par storyboard/mixcheck/numbers (PLAN-megalodon.md) jaanchna, `muse/megalodon-MUSE.md` ke slots update rakhna.

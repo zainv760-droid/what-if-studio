@@ -1,12 +1,79 @@
-# MUSE: Danger Professor — "dp-megalodon" ka final MP4 (SKELETON — manager parts ke ready hone par bharta hai)
+# MUSE: Danger Professor — "dp-megalodon" ka final MP4 banao (poora kaam, ek hi file mein)
 
-STATUS: NOT READY. Muse ko tab do jab channels/danger-professor/HANDOFF.md mein saare 17 parts `done`/`pc` hon aur yeh file bhari ho.
+STATUS: **READY (manager ne 2026-12-07 ko saare 17 parts verify kiye)**. Script ke lafz har part mein exact match, `tsc` 0 errors, 83 footage slots tayyar.
 
-## Global
-- Voice: channels/danger-professor/inbox/megalodon.mp3 (17:36). Parts: studio/public/dp-megalodon-pNN/voice_raw.mp3
-- Look/rules: channels/danger-professor/STYLE.md, EDIT.md, SOUND.md. Grade = dark teal/blue + vignette. 1920x1080 30 fps.
-- Sound: tum ElevenLabs (Music + Sound Effects) se banao — prompts SOUND.md mein. Har shot ki "sound cue" column follow karo. Voice sab se upar.
-- Render sirf Muse karega (PC), phir parts join, loudness SOUND.md ke mutabiq.
+Tum (Muse) PC par ho: internet, files, terminal, editor sab tumhare paas hai. Neeche ke steps ORDER se karo, koi step skip mat karna.
+Video: "What if you had to keep a megalodon in an aquarium?" (17:36, 1920x1080, 30 fps). Voice-over repo mein pehle se tayyar hai. Animation ka code tayyar hai. Tumhara kaam: footage lagana, render karna, parts jodna, sound (music + SFX) lagana, aur final MP4 dena.
+Look/rules: channels/danger-professor/STYLE.md, EDIT.md, SOUND.md. Script ke lafz aur shot timings KABHI mat badalna (timings voice se bane hain).
+
+## Step 0: tools check
+Node.js 18+, Python 3, Git, ffmpeg (`node -v`, `python --version`, `git --version`, `ffmpeg -version`). Jo missing ho install karo. Git Bash use karo.
+
+## Step 1: repo lo
+```
+git clone https://github.com/zainv760-droid/what-if-studio.git
+cd what-if-studio
+bash setup.sh
+```
+Repo pehle se hai to: `cd what-if-studio && git pull`.
+
+## Step 2: footage download karo (83 clips, kul about 254 sec)
+Har clip yahan save hogi: `studio/public/footage/dp-megalodon-pNN/<shot id>.mp4`, e.g. `studio/public/footage/dp-megalodon-p01/S02.mp4`. File ka naam bilkul shot id (S02, S03 ...), kyunki system isi naam se dhoondta hai.
+- Neeche "Footage slots" table mein har slot ke liye: need, 3 search keywords, fallback aur in-out (part clock, second) likha hai. Pehle keywords, na mile to fallback.
+- Sirf free sources: Pexels, Pixabay, Videvo, Wikimedia Commons, NASA. 1920x1080 ya bari, landscape, bina watermark, audio ki zaroorat nahi.
+- Clip slot ke `seconds` se kam se kam 1 second lambi ho (aur 4 sec se chhoti ho to bhi chalegi agar slot chhota ho). Trim: `ffmpeg -ss 0 -t 6 -i in.mp4 -c:v libx264 -pix_fmt yuv420p -an out.mp4`
+- Dark, moody clips chuno (look dark teal/blue hai). Bahut chamakdar clip ho to editor mein halka dark kar do.
+- Modern stand-ins hi (aquarium, great white, whale shark, museum, trucks, storms...). **Megalodon ka nakli footage ya movie clips KABHI nahi.**
+- Ek hi clip kai slots mein chal sakti hai (copy karke har shot id ke naam se rakho). Pehle har part ke slot dekh lo, taake ek hi search se kai slots bharein.
+
+## Step 3: footage register karo aur check karo
+```
+python scripts/footage.py scan
+for p in 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17; do echo "== p$p"; python scripts/footage.py status dp-megalodon-p$p; done
+```
+Har slot ke aage `OK` aana chahiye. `MISSING` aaye to Step 2 dobara. MISSING ke saath render mat karna.
+
+## Step 4: credits likho
+Har clip ka asli author/source ek file `channels/danger-professor/muse/megalodon-credits.txt` mein likho (part, shot id, author, site, link). Ye YouTube description ke liye hai. Agar `studio/src/episodes/dp-megalodon-pNN/footage.json` mein `credit` field hai to bhi bharo.
+
+## Step 5: har part ko render + master karo (17 parts)
+```
+cd studio
+for p in 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17; do python ../scripts/master.py dp-megalodon-p$p --concurrency 4; done
+```
+Har part ki final file: `studio/out/dp-megalodon-pNN/dp-megalodon-pNN-final.mp4` (voice -14 LUFS par). "browser" ka error aaye to `REMOTION_BROWSER` ko chrome.exe ke path par set karo. Ek part fail ho to sirf wahi dobara chalao, aur part number + shot id owner ko batao.
+
+## Step 6: har part dekho (zaroori)
+- Koi placeholder (blue "FOOTAGE" dabba) nahi dikhna chahiye.
+- Text cards: lafz voice ke saath ek ek karke aayen, padhne mein aasaan, orange word sahi ho. Khaaskar p01 (title card, WHAT IF... around 18.6 s), p04 (quiz card, jawab "ABOUT 6 MONTHS" orange), p13 S01 (lamba card), p15 (KNOW/THINK/ARGUE cards), p16 S03 ("WHAT IS?"), p17 (SOME ANIMALS... BIGGER *OCEAN.* aur aakhri CTA card). Yeh sab pehli baar render ho rahe hain, timing ko aankh se dekhna zaroori hai.
+- Bus-garage (p01, p11, p17) ek jaisa lage. Nicole ka route (p06, p14, p17) ek jaisa lage.
+- Koi shot bug ho (kata hua, galat position, text overlap) to part + shot id + screenshot owner ko do. Code khud tabhi badlo agar bilkul chhota fix ho, aur commit message mein likho.
+
+## Step 7: 17 parts jodo
+```
+python ../scripts/concat_parts.py dp-megalodon
+```
+Output: `studio/out/dp-megalodon/dp-megalodon-full.mp4` (abhi sirf voice hai, music/SFX nahi). Total lambai about 17:36-17:37 honi chahiye. Joins par awaaz ya tasveer mein koi jhatka nahi.
+
+## Step 8: sound (music + SFX), ElevenLabs se
+Tumhare paas ElevenLabs ka plan hai (Music + Sound Effects). Prompts `channels/danger-professor/SOUND.md` mein hain, aur har part ke sound cues neeche "Sound cue summary" mein (poora cue column `channels/danger-professor/parts/dp-megalodon-pNN.md` mein). Karna ye hai:
+1. SOUND.md ke prompts se: dark cinematic music bed (loop), reveal riser, silence-drop boom, intro sting (0:00) aur outro sting (aakhir), aur SFX (whoosh, text tick, footstep thud, distant roar, bone crack, heartbeat, wind, rumble waghera).
+2. Apne editor mein `dp-megalodon-full.mp4` par lagao: voice SAB SE UPAR (voice ka level mat badlo), music voice se 18-22 dB neeche, silence waale lamhon mein halka upar, ambience -30 dB se neeche, SFX cues ki jagah par.
+3. Kisi SFX ya music ko voice ke upar mat chadhne do.
+4. Final export: 1920x1080, 30 fps, true peak -1 dBTP se neeche, loudness -14 LUFS ke qareeb (`ffmpeg -i final.mp4 -af ebur128=peak=true -f null -` se check).
+Final file: `dp-megalodon-final.mp4`.
+
+## Step 9: aakhri check
+- Lambai about 17:36-17:37, 1920x1080. Awaaz saaf, music kabhi voice ko nahi dabaye, intro/outro sting maujood.
+- Video ke shuru mein pehle 8 second tez (4-5 visuals), phir title card; aakhir mein sign-off aur comment CTA card.
+- Koi black gap ya freeze joins par nahi.
+Final mp4 owner ko do aur bata do file kahan rakhi hai. Credits file bhi.
+
+## Step 10: GitHub par save (optional)
+Sirf code/credits ka badlav push karo (mp4 aur footage push NAHI karni): `git add -A && git commit -m "[muse] dp-megalodon: credits/fixes" && git push`.
+
+## Slots ka khulasa
+17 parts, 83 slots: p01 7, p02 5, p03 6, p04 6, p05 6, p06 5, p07 3, p08 5, p09 3, p10 6, p11 4, p12 4, p13 5, p14 5, p15 3, p16 5, p17 5.
 
 ## Footage slots (parts ke Claudes jodte hain: part | shot | need | 3 keywords | fallback | in–out)
 | part | shot | type | need | 3 keywords | fallback | in-out (s, part clock) | grade / camera |
