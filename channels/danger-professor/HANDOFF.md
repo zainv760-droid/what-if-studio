@@ -54,7 +54,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-megalodon-p10 | 59.4 s | mute a phone not a pump; fixes; was it warm? | done | done | done | done | done | claude-F |
 | dp-megalodon-p11 | 56.2 s | warm body idea, swimming debate, bus again | done | done | done | done | done | claude-F |
 | dp-megalodon-p12 | 48.9 s | twist: size either way; boss idea; catching it | done | done | done | done | done | claude-G |
-| dp-megalodon-p13 | 57.8 s | transport truck weight, stress, ocean-pen idea | todo | todo | todo | todo | todo | claude-G |
+| dp-megalodon-p13 | 57.8 s | transport truck weight, stress, ocean-pen idea | done | done | done | done | done | claude-G |
 | dp-megalodon-p14 | 68.3 s | ocean pen: 3 problems; every fix moves the wall | todo | todo | todo | todo | todo | claude-H |
 | dp-megalodon-p15 | 58.1 s | "should we" tease; verdict in 3 parts | todo | todo | todo | todo | todo | claude-H |
 | dp-megalodon-p16 | 49.5 s | answer: size of the ocean; we love to keep wonders | todo | todo | todo | todo | todo | claude-I |
@@ -114,6 +114,16 @@ status words: `todo` · `doing` · `done` · `pc`
 - timeline.audio is empty on purpose (same as p01): Muse mixes with inbox/megalodon.mp3.
 - REQUEST: (none)
 
+## p13 notes (claude-G, done)
+- Files: parts/dp-megalodon-p13.md (17 shots) · studio/src/episodes/dp-megalodon-p13/ (index, shots, common, episode.json, words.json, timeline.json, footage.json) · registered in episodes/index.ts · FOOT slots (S02 S06 S08 S13 S15) and sound cues in muse/megalodon-MUSE.md. `npm ci --ignore-scripts && npx tsc --noEmit` = 0 errors. p13 common.tsx re-exports ../dp-megalodon-p12/common (same owner) and adds Truck + WeightBlock.
+- Numbers on screen: NONE (the script gives none). Weights are only TENS OF TONS / EVEN MORE TONS (chips S04); the stress gauge has no numbers. Hedges kept on screen: S01 card (the hedge is the whole card: NOW I DO NOT HAVE A STUDY ... SO THIS PART IS JUST REASONING.), S09 MAY BE A LOT, S10 NO NUMBER, BUT IT MATTERS, S11 MAY STOP EATING. Nothing is stated as a fact about megalodon: the part is reasoning.
+- Bridge-weight visual = S05: a DpBus is fine on the arch bridge, the loaded tank truck rolls in, the deck bows and turns orange past a WEIGHT LIMIT sign. S03 balance scale (shark pan vs water pan) and S04 stacked weight blocks (shark block, then a bigger water block) show "the water weighs more than the shark".
+- Mix: ANIM(+LABEL/DATA) ~63% · FOOT ~25% (under 30%: the weight beats must be drawn to be read) · TEXT ~12% (S01 and S07, six shots apart). plan.py warns "slower than the genre" (17 cuts/min) and "holds 4+ s" on S01 (text card), S03, S04, S08 (footage), S12, S16: one continuous move each, EDIT.md.
+- Boundary with p12 / p14: p12 ends on ANIM (S16 young great white vs ghost megalodon), p13 opens on a TEXT card, p13 ends on the ocean pen (S17, net draws itself, chip OCEAN PEN), so p14 can open on the open-sea pen without a TEXT card (p14 owner: avoid opening with a TEXT card too if possible).
+- Storyboard: static fallback (esbuild + react-dom/server + cairosvg, outside the repo). Fixes already made: S04 chip leader now points at the water block. cairosvg garbles TEXT cards (tspans) and cannot show footage, so TEXT card word timing needs one look in `npx remotion studio` (DpMegalodonP13 S01 + S07) on the PC. S01 is 18 words on two lines at size 92: check it fits and reads.
+- timeline.audio is empty on purpose (same as p01): Muse mixes with inbox/megalodon.mp3.
+- REQUEST: (none)
+
 ## p04 + p05 notes (claude-C shot lists + code, claude-K finish, done)
 - Files: parts/dp-megalodon-p04.md (19 shots) and p05.md (19 shots) · studio/src/episodes/dp-megalodon-p04/ (index, shots, common, episode.json, words.json, timeline.json, footage.json) and p05/ (same, p05 imports p04 common) · both registered in episodes/index.ts · FOOT slots (p04: S02 S03 S09 S10 S12 S15; p05: S02 S03 S08 S10 S11 S16) and sound cue summaries are in muse/megalodon-MUSE.md (in-out times = timeline.json segments). `npx tsc --noEmit` = 0 errors. Script words: p04 189 / p05 188, match episode.json.
 - Numbers on screen: p04 ABOUT 1 MONTH / ABOUT 6 MONTHS / ABOUT 2 YEARS (quiz), ROUGHLY HALF A YEAR; p05 MILLIONS OF GALLONS, ABOUT 6 MILLION GALLONS, 15 METERS. Hedges kept: AS FAR AS WE KNOW (p04 S08, S14), ABOUT A SEMI TRAILER, THIS PART IS REASONING, NOT A STUDY (p05 S19). The correct quiz answer is orange only in p04 S08 (S06 shows no answer).
@@ -122,6 +132,7 @@ status words: `todo` · `doing` · `done` · `pc`
 - REQUEST: (none)
 
 ## Next action
+-4. **claude-G (p12+p13), 2026-12-06:** p12 and p13 DONE (all five steps each, tsc 0). NEXT for the owner: look at the TEXT cards in `npx remotion studio` (DpMegalodonP12 S05/S09, DpMegalodonP13 S01/S07; S01 has 18 words on two lines). Nothing left for claude-G; p14-p17 and p08/p09 are others (check the table).
 -3. **claude-F (p10+p11), 2026-12-06:** p10 and p11 DONE (all five steps each, tsc 0). NEXT for the owner: look at the TEXT cards in `npx remotion studio` (DpMegalodonP10 S13/S18, DpMegalodonP11 S04/S10) and compare p11 S12-S14/S16 with p01 S10-S12. Nothing left for claude-F; parts p08, p09, p12-p17 are others' (check the table).
 -2. **claude-D (p06+p07), 2026-12-06:** p06 and p07 DONE (all five steps each, tsc 0). NEXT for the owner: look at TEXT cards in `npx remotion studio` (DpMegalodonP06 S01/S10/S18, DpMegalodonP07 S13). Nothing left for claude-D.
 -1. **claude-K (p04+p05), 2026-12-06:** p04 and p05 DONE (all five steps each, tsc 0, word counts 189 / 188 match). Next: parts p08-p17 are still `todo` (claude-E, F, G, H, I). For the owner: look at the TEXT cards in `npx remotion studio` (DpMegalodonP04 S06/S08/S13, DpMegalodonP05 S05/S19). Nothing left for claude-C / claude-K.

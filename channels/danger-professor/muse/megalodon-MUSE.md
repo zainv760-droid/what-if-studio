@@ -63,6 +63,11 @@ STATUS: NOT READY. Muse ko tab do jab channels/danger-professor/HANDOFF.md mein 
 | p12 | S08 | FOOT | Fishing boat hauling nets or a harbour crane over water, dark teal grade. | fishing trawler hauling net; harbour crane lifting over water; boat crane at sea | dark ocean waves with a ship | 24.00-25.80 | dark teal grade, vignette, slow PUSH_IN |
 | p12 | S12 | FOOT | Real great white shark swimming steadily in open water. | great white shark underwater; great white shark swimming; shark open ocean dark | any large shark underwater, dark | 35.03-39.07 | dark teal grade, vignette, slow PUSH_IN |
 | p12 | S13 | FOOT | California coast bay at dusk, waves on rocks (Monterey Bay stand-in). | monterey bay california coast; california coast ocean dusk aerial; monterey bay waves rocks | california coastline waves | 39.07-41.90 | dark teal grade, vignette, slow PUSH_IN |
+| p13 | S02 | FOOT | Big tanker truck on a highway, side-on, dark teal. | tanker truck highway; semi truck trailer highway; big rig truck driving | freight trailer parked at a depot | 4.97-7.70 | dark teal grade, vignette, slow PUSH_IN |
+| p13 | S06 | FOOT | Truck driver climbing down from a cab and walking away in the evening. | truck driver leaving cab; truck driver walking away night; semi truck parked evening | heavy truck parked at night | 19.67-22.83 | dark teal grade, vignette, slow PUSH_IN |
+| p13 | S08 | FOOT | Wild animal being caught and loaded into a transport crate (stand-in, not a shark). | wildlife capture transport crate; animal relocation rescue; tranquilized animal loaded truck | wildlife rescue team with net | 24.73-29.17 | dark teal grade, vignette, slow PUSH_IN |
+| p13 | S13 | FOOT | Heavy harbour crane lifting a huge load. | harbour crane lifting heavy load; port crane container; heavy lift crane construction | crane lifting glass panel | 43.67-46.07 | dark teal grade, vignette, slow PUSH_IN |
+| p13 | S15 | FOOT | Crowd clapping and cheering in front of a big aquarium window or a dark stage. | crowd cheering clapping; audience applauding dark; aquarium visitors crowd tank | aquarium visitors silhouette fish window | 47.73-49.27 | dark teal grade, vignette, slow PUSH_IN |
 
 
 ## Sound cue summary (parts ke Claudes jodte hain)
@@ -197,3 +202,23 @@ Slots in studio/src/episodes/dp-megalodon-p12/footage.json (S04, S08, S12, S13 -
 - 0:41.9-0:44.7 S14 (ANIM): tank hum, whoosh as it swims out (43.76 s)
 - 0:44.7-0:47.2 S15 (ANIM): quiet bed, pencil scratch, one low note
 - 0:47.2-0:48.6 S16 (ANIM+LABEL): drone resolves into p13, low swell
+
+### p13 (12:38-13:36), full cue column is in channels/danger-professor/parts/dp-megalodon-p13.md
+Slots in studio/src/episodes/dp-megalodon-p13/footage.json (S02, S06, S08, S13, S15 -> `public/footage/dp-megalodon-p13/<shot>.mp4`, then `python scripts/footage.py scan`).
+- 0:00.0-0:05.0 S01 (TEXT): word-in ticks, bed thins to one note, music swells softly
+- 0:05.0-0:07.7 S02 (FOOT): truck rumble, road hiss, whoosh on the cut
+- 0:07.7-0:12.5 S03 (ANIM): water slosh, scale creak, low thud as the water pan lands (~11.8 s)
+- 0:12.5-0:17.6 S04 (ANIM+LABEL): low drone builds, heavy thud on each block, suspension groan
+- 0:17.6-0:19.7 S05 (ANIM+DATA): metal creak under the weight, low hit on "limit."
+- 0:19.7-0:22.8 S06 (FOOT): quiet night tone, boots on gravel, door shut
+- 0:22.8-0:24.7 S07 (TEXT): word-in ticks, bed drops, near silence on "stress." (24.08 s)
+- 0:24.7-0:29.2 S08 (FOOT): heartbeat starts and speeds up from "badly" (26.26 s)
+- 0:29.2-0:32.3 S09 (ANIM): wide water ambience, one low note
+- 0:32.3-0:35.3 S10 (DATA): soft tick, needle sweep, heartbeat low
+- 0:35.3-0:38.5 S11 (ANIM): water tone, one low question note
+- 0:38.5-0:43.7 S12 (ANIM): paper unroll rustle from "bill" (41.23 s), alarm-like low pulse on "trouble." (42.85 s)
+- 0:43.7-0:46.1 S13 (FOOT): chain rattle, swell building
+- 0:46.1-0:47.7 S14 (ANIM): water tone, soft glass tap
+- 0:47.7-0:49.3 S15 (FOOT): crowd cheer, applause
+- 0:49.3-0:53.5 S16 (ANIM): cheer fades, footsteps, bulb click on "idea." (52.85 s)
+- 0:53.5-0:57.5 S17 (ANIM+LABEL): wave ambience, whoosh as the net line draws, low swell to p14
