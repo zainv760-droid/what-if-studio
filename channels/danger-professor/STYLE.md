@@ -1,13 +1,13 @@
 # Danger Professor — STYLE (LOCKED)
 Source: owner's 2 sample videos (ocean topic): `sample_video` (full edit) + `animation_demo` (animation reference). 1920x1080, 30 fps, 16:9.
-Topic of THIS channel: PREHISTORIC LAND animals (T. rex etc.), not ocean. Keep the LOOK/EDIT, change the world. Palette/setting for land is marked (proposal) = owner confirms once.
+Topic of THIS channel: PREHISTORIC LAND animals (T. rex etc.), not ocean. Keep the LOOK/EDIT, change the world. Land palette CONFIRMED by owner (2026-12-06).
 
 ## 1. Overall look
 - Dark, cinematic, documentary mood. Deep dark backgrounds (near-black edges), soft vignette, desaturated/teal-blue grade on footage.
 - Mix of: flat-vector animation + real stock footage + text cards. Roughly 50% animation / 50% footage+text+graphics (owner rule).
 - Light is always atmospheric: soft god-rays / haze, floating particles (dust, bubbles underwater). Never flat empty background.
 - Ocean sample palette: deep blue gradient (dark navy top → mid blue), black outlines, orange + light-yellow accents.
-- LAND (proposal): same gradient logic per era/habitat: dusk-orange haze + dark green jungle (Cretaceous forest), ash-grey + red glow (volcanic/Permian), cold blue-grey (ice age). Light shafts through canopy, drifting dust/pollen/ash instead of bubbles. Keep dark vignette every time.
+- LAND (CONFIRMED): same gradient logic per era/habitat: dusk-orange haze + dark green jungle (Cretaceous forest), ash-grey + red glow (volcanic/Permian), cold blue-grey (ice age). Light shafts through canopy, drifting dust/pollen/ash instead of bubbles. Keep dark vignette every time.
 
 ## 2. Animation (vector) look — from `animation_demo`
 - Flat vector shapes with a THICK DARK OUTLINE, minimal shading (1 soft highlight/shadow tone), no gradients on the characters themselves.

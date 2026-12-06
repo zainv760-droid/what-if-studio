@@ -7,4 +7,4 @@ LOCKED from owner's 2 samples: STYLE.md, EDIT.md, SOUND.md (2026-12-06, claude-m
 | part | covers | animation | edit/stock | sound | who |
 |---|---|---|---|---|---|
 ## Next action
-Owner: land palette confirm (STYLE.md section 1) + script/voiceover inbox/ mein. Phir manager parts ranges banayega.
+Owner ne palette confirm kar di. Music/SFX Muse ElevenLabs se banayega. Ab sirf script + voiceover inbox/ mein chahiye.
