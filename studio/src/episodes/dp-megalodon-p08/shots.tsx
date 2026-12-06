@@ -37,7 +37,7 @@ export const S02: React.FC<ShotProps> = ({ t, len }) => (
 export const S03: React.FC<ShotProps> = ({ t, len }) => {
   const s0 = 5.81;
   const arrive = easeOut(clamp(t / 40));
-  const x = 1500 - 560 * (1 - arrive) + 0;
+  const x = 1330 - 560 * (1 - arrive);
   const ghost = easeOut(clamp((t - 2) / 12));
   const no = clamp((t - ev(6.38, s0)) / 14);
   return (
@@ -48,7 +48,7 @@ export const S03: React.FC<ShotProps> = ({ t, len }) => {
       <Truck x={x} y={890} s={1.1} t={t} door={easeOut(clamp((t - 14) / 16))} />
       <WhaleGhost x={720} y={430} s={0.85} k={ghost} t={t} />
       <NoX x={720} y={430} r={150} p={no} />
-      <DpLabelChip x={1400} y={250} tx={1330} ty={640} text="DELIVERY TRUCK" t={t - ev(7.02, s0)} size={46} />
+      <DpLabelChip x={1180} y={270} tx={1180} ty={640} text="DELIVERY TRUCK" t={t - ev(7.02, s0)} size={46} />
       <Dust t={t} n={18} seed={3} opacity={0.35} />
       <Vig />
     </Cam>
@@ -74,9 +74,9 @@ export const S04: React.FC<ShotProps> = ({ t, len }) => {
         const col = i % 5;
         const row = Math.floor(i / 5);
         const k = easeOut(clamp((t - pile - i * 4) / 10));
-        return <Crate key={i} x={330 + col * 190 + (row % 2) * 40} y={900 - row * 92 - (1 - k) * 160} s={1} k={k} />;
+        return <Crate key={i} x={250 + col * 165 + (row % 2) * 40} y={900 - row * 92 - (1 - k) * 160} s={0.9} k={k} />;
       })}
-      <DayTiles t={t} start={days} gap={6} x={1300} y={880} />
+      <DayTiles t={t} start={days} gap={6} x={1440} y={930} />
       <Vig />
     </Cam>
   );
@@ -124,7 +124,7 @@ export const S08: React.FC<ShotProps> = ({ t, len }) => {
     <Cam t={t} len={len} from={1} to={1.08} cx={1100} cy={560}>
       <Dark c="#050B14" />
       <Bars g={g} />
-      <DpLabelChip x={1560} y={250} tx={1250} ty={900 - 720 * g + 30} text="ABOUT 100,000 CALORIES A DAY" sub="ONE STUDY SUGGESTS" t={t - ev(24.69, s0)} size={46} accent />
+      <DpLabelChip x={700} y={130} tx={1030} ty={900 - 720 * g + 90} text="ABOUT 100,000 CALORIES A DAY" sub="ONE STUDY SUGGESTS" t={t - ev(24.69, s0)} size={42} accent />
       <Vig />
     </Cam>
   );
@@ -196,6 +196,7 @@ export const S13: React.FC<ShotProps> = ({ t, len }) => {
   const ghost = easeOut(clamp((t - ev(43.81, s0)) / 20));
   const mouth = easeOut(clamp((t - ev(43.81, s0) - 6) / 16)) * 0.55;
   return (
+    <g>
     <Cam t={t} len={len} from={1} to={1.18} cx={1000} cy={520}>
       <Dark c="#050A11" />
       <DpTankWindow x={140} y={130} w={1640} h={780} t={t} tone="deep" id="p8s13">
@@ -203,9 +204,10 @@ export const S13: React.FC<ShotProps> = ({ t, len }) => {
         <WhaleGhost x={1500} y={400} s={0.7} k={ghost} t={t} />
       </DpTankWindow>
       <rect x={0} y={930} width={1920} height={150} fill="#0B121B" />
-      <Cap x={960} y={1000} text="SCIENTISTS CANNOT SAY HOW IT WOULD FEEL" t={t - ev(37.91, s0)} size={46} />
       <Vig />
     </Cam>
+    <Cap x={960} y={1010} text="SCIENTISTS CANNOT SAY HOW IT WOULD FEEL" t={t - ev(37.91, s0)} size={46} />
+    </g>
   );
 };
 

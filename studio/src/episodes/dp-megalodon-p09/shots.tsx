@@ -32,7 +32,7 @@ export const S02: React.FC<ShotProps> = ({ t, len }) => {
       <DpShark kind="white" uid="w" x={640} y={560} scale={1.2} t={t} swim={0.6} />
       <Pores x={1240} y={580} t={t} s={0.8} k={pores} />
       <FieldLines x={1240} y={579} t={t} o={0.8 * field} n={5} reach={420} />
-      <DpLabelChip x={1420} y={270} tx={1260} ty={560} text="ELECTRORECEPTION" t={t - ev(4.6, s0)} size={48} accent />
+      <DpLabelChip x={1180} y={330} tx={1260} ty={560} text="ELECTRORECEPTION" t={t - ev(4.6, s0)} size={48} accent />
       <Vig />
     </Cam>
   );
@@ -58,7 +58,7 @@ export const S04: React.FC<ShotProps> = ({ t, len }) => {
       <DpOcean t={t} tone="deep" bubbles={14} />
       <DpShark kind="white" uid="w" x={560} y={560} scale={0.78} t={t} swim={0.7} />
       <FieldLines x={950} y={572} t={t} o={0.55 * field} n={6} reach={640} />
-      <DpLabelChip x={1440} y={250} tx={1250} ty={560} text="A FEW BILLIONTHS OF A VOLT" sub="PER CENTIMETER" t={t - ev(13.51, s0)} size={46} accent />
+      <DpLabelChip x={1150} y={250} tx={1250} ty={560} text="A FEW BILLIONTHS OF A VOLT" sub="PER CENTIMETER" t={t - ev(13.51, s0)} size={46} accent />
       <Vig />
     </Cam>
   );
