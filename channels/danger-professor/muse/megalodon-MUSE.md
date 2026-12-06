@@ -73,6 +73,9 @@ STATUS: NOT READY. Muse ko tab do jab channels/danger-professor/HANDOFF.md mein 
 | p14 | S11 | FOOT | Supply or fishing boat pushing through rough grey sea (bringing the meals in any weather). | supply boat at sea waves; fishing boat rough sea; fish farm feeding boat | ship in rough sea | 35.20-39.40 | dark teal grade, vignette, slow PUSH_IN |
 | p14 | S12 | FOOT | Storm at sea, big waves under dark clouds. | ocean storm waves; storm at sea ship; stormy sea waves crashing | dark storm clouds over sea | 39.40-41.90 | dark teal grade, vignette, PUSH_FAST |
 | p14 | S16 | FOOT | Modern marine animals underwater (orca, whale, dolphins) = the animals have changed. | orca underwater; humpback whale swimming; dolphins underwater | whale tail | 53.80-55.80 | dark teal grade, vignette, slow PUSH_IN |
+| p15 | S07 | FOOT | Whale skeleton or whale bones in a museum hall (bite marks on whale bones). | whale skeleton museum; whale bones museum hall; blue whale skeleton hanging | museum skeleton | 21.33-24.90 | dark teal grade, vignette, slow PUSH_IN |
+| p15 | S08 | FOOT | A great white shark in a big aquarium tank, glass edge in frame (great whites are hard to keep). | great white shark aquarium; shark tank aquarium large; shark swimming aquarium glass | shark in aquarium tunnel | 24.90-28.03 | dark teal grade, vignette, slow PUSH_IN |
+| p15 | S09 | FOOT | A DNA lab: pipette, sequencer, test tubes. Generic stand-in only (no megalodon DNA exists, show no fossil). | DNA sequencing lab; scientist pipette dna; laboratory test tubes | lab microscope | 28.03-31.17 | dark teal grade, vignette, slow PUSH_IN |
 
 
 ## Sound cue summary (parts ke Claudes jodte hain)
@@ -247,3 +250,23 @@ Slots in studio/src/episodes/dp-megalodon-p14/footage.json (S03, S09, S11, S12, 
 - 0:50.5-0:53.8 S15 (ANIM+LABEL): slow tone shift, distant drone
 - 0:53.8-0:55.8 S16 (FOOT): far whale song, water ambience
 - 0:55.8-1:08.0 S17 (ANIM+LABEL): rising drone across the pull-out, soft hit per wall (61.31 / 62.95 / 65.33 s), music drops to near silence before "But a wall is still a wall." (66.33 s), low boom on "wall." (67.81 s)
+
+### p15 (14:44-15:42), full cue column is in channels/danger-professor/parts/dp-megalodon-p15.md
+Slots in studio/src/episodes/dp-megalodon-p15/footage.json (S07, S08, S09 -> `public/footage/dp-megalodon-p15/<shot>.mp4`, then `python scripts/footage.py scan`).
+- 0:00.0-0:05.6 S01 (ANIM): low drone, sub tone, rings fade with a soft air-out on "walls at all." (4.49 s)
+- 0:05.6-0:07.9 S02 (TEXT): word-in ticks, bed drops to near silence on "Should" (6.98 s), low hit on "we." (7.25 s)
+- 0:07.9-0:11.6 S03 (ANIM): soft whoosh as the card rises, heartbeat-like pulse under it
+- 0:11.6-0:14.7 S04 (ICON): wood-knock tick on "verdict" (12.62 s), three soft ticks on "in three parts" (13.34 / 13.67 / 14.01 s)
+- 0:14.7-0:16.7 S05 (TEXT): word-in ticks, bed swells softly (verdict card 1 of 3)
+- 0:16.7-0:21.3 S06 (ANIM+LABEL): water ambience, low swell, whoosh on the push onto the jaw (19.16 s), tick on each chip (16.74 / 19.85 s)
+- 0:21.3-0:24.9 S07 (FOOT): quiet museum room tone, one bone tick
+- 0:24.9-0:28.0 S08 (FOOT): aquarium hum, water
+- 0:28.0-0:31.2 S09 (FOOT): lab hum, bed drops on "survives." (30.43 s)
+- 0:31.2-0:33.7 S10 (TEXT): word-in ticks (verdict card 2 of 3)
+- 0:33.7-0:36.6 S11 (ANIM+LABEL): water ambience, sonar tick on the chip (35.24 s)
+- 0:36.6-0:39.9 S12 (DATA+LABEL): heartbeat pulse, needle tick, soft hit when the needle tops out
+- 0:39.9-0:43.4 S13 (TEXT): word-in ticks, low drone (verdict card 3 of 3)
+- 0:43.4-0:47.7 S14 (ANIM): soft pulse per beat (size / warm / swam), whoosh on "swam." (47.16 s)
+- 0:47.7-0:53.3 S15 (ANIM+LABEL): rising drone, glass creak on the orange flash (52.0 s)
+- 0:53.3-0:54.9 S16 (ICON): near silence, one thin tone
+- 0:54.9-0:57.8 S17 (TEXT): word-in ticks, bed swells, low boom after "could." (57.62 s); hold the ending, p16 follows
