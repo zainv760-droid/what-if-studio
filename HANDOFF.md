@@ -202,7 +202,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | grocery-p09 | 59.3 s | chair breaks, door stuck, doctor, sodium fact | done (40) | done | pc | claude-dost |
 | grocery-p10 | 60.1 s | Eight: Dylan's video, crowd, reporter, Emma typing | done (35) | done | pc | claude-noor |
 | grocery-p11 | 57.7 s | why, hot-dog fact, scale says Error, Nine: baby food | done (37) | done | pc | claude-raza |
-| grocery-p12 | 54.8 s | pet aisle, dog biscuits, the last lemon candy | doing | todo | pc | claude-raza |
+| grocery-p12 | 54.8 s | pet aisle, dog biscuits, the last lemon candy | doing | todo | pc | claude-yar |
 | grocery-p13 | 56.6 s | store empty, Ten: certificate, walk to Emma's door | doing | todo | pc | claude-raza |
 | grocery-p14 | 53.8 s | the second proposal, No, the door closes | doing | todo | pc | claude-raza |
 | grocery-p15 | 52.2 s | the price lesson, friends, CTA, Big Bite Foods | doing | todo | pc | claude-raza |
