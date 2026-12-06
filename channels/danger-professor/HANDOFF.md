@@ -60,6 +60,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-megalodon-p17 | 65.3 s | movies, tooth, Nicole, bus vs open water, sign-off, CTA | todo | todo | todo | todo | todo | claude-I |
 
 ## Next action
+0. **claude-A:** kit commit abhi sirf local tha (sandbox mein GitHub push credentials nahi mile). Jab push ho jaye tabhi baqi Claudes kit use karein. Uske baad claude-A: p01 (shotlist -> shots.tsx -> storyboard -> MUSE slots -> row update).
 1. Owner: manager se chat mein mile prompts 9 Claudes ko do (A pehle, kit ke liye). Title confirm karo.
 2. Manager: har "check karo" par storyboard/mixcheck/numbers (PLAN-megalodon.md) jaanchna, `muse/megalodon-MUSE.md` ke slots update rakhna.
 3. Sab 17 parts ready => owner ko batana: Muse ko dene ka waqt.
