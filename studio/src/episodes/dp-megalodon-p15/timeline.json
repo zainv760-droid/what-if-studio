@@ -1,0 +1,301 @@
+{
+ "slug": "dp-megalodon-p15",
+ "title": "",
+ "fps": 30,
+ "total": 1735,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 168,
+   "t0": 0,
+   "t1": 168,
+   "line": "And there is a question we have been dodging, one that has nothing to do with walls at all."
+  },
+  {
+   "shot": "S02",
+   "a": 168,
+   "b": 238,
+   "t0": 0,
+   "t1": 70,
+   "line": "Not can we. Should we."
+  },
+  {
+   "shot": "S03",
+   "a": 238,
+   "b": 349,
+   "t0": 0,
+   "t1": 111,
+   "line": "Hold on to that, because the ending is where it pays off."
+  },
+  {
+   "shot": "S04",
+   "a": 349,
+   "b": 442,
+   "t0": 0,
+   "t1": 93,
+   "line": "So here is the verdict, in three parts."
+  },
+  {
+   "shot": "S05",
+   "a": 442,
+   "b": 500,
+   "t0": 0,
+   "t1": 58,
+   "line": "First, what we know."
+  },
+  {
+   "shot": "S06",
+   "a": 500,
+   "b": 640,
+   "t0": 0,
+   "t1": 140,
+   "line": "Megalodon was a giant shark, with teeth up to about seven inches."
+  },
+  {
+   "shot": "S07",
+   "a": 640,
+   "b": 747,
+   "t0": 0,
+   "t1": 107,
+   "line": "Bite marks on whale bones support that it hunted whales."
+  },
+  {
+   "shot": "S08",
+   "a": 747,
+   "b": 841,
+   "t0": 0,
+   "t1": 94,
+   "line": "Great whites have been hard to keep in aquariums,"
+  },
+  {
+   "shot": "S09",
+   "a": 841,
+   "b": 935,
+   "t0": 0,
+   "t1": 94,
+   "line": "and no genetic code from megalodon survives."
+  },
+  {
+   "shot": "S10",
+   "a": 935,
+   "b": 1011,
+   "t0": 0,
+   "t1": 76,
+   "line": "Second, what scientists think."
+  },
+  {
+   "shot": "S11",
+   "a": 1011,
+   "b": 1097,
+   "t0": 0,
+   "t1": 86,
+   "line": "It was probably around fifteen meters long,"
+  },
+  {
+   "shot": "S12",
+   "a": 1097,
+   "b": 1199,
+   "t0": 0,
+   "t1": 102,
+   "line": "and may have needed about one hundred thousand calories a day."
+  },
+  {
+   "shot": "S13",
+   "a": 1199,
+   "b": 1304,
+   "t0": 0,
+   "t1": 105,
+   "line": "Third, what scientists still argue about."
+  },
+  {
+   "shot": "S14",
+   "a": 1304,
+   "b": 1433,
+   "t0": 0,
+   "t1": 129,
+   "line": "Its exact size, whether it was warm, and how it swam."
+  },
+  {
+   "shot": "S15",
+   "a": 1433,
+   "b": 1600,
+   "t0": 0,
+   "t1": 167,
+   "line": "Put together, as far as anyone can tell, no tank we know of could hold it well."
+  },
+  {
+   "shot": "S16",
+   "a": 1600,
+   "b": 1647,
+   "t0": 0,
+   "t1": 47,
+   "line": "I will not say never."
+  },
+  {
+   "shot": "S17",
+   "a": 1647,
+   "b": 1735,
+   "t0": 0,
+   "t1": 88,
+   "line": "I will say nobody has good reason to think we could."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 40,
+   "len": 168,
+   "first": 0,
+   "line": "And there is a question we have been dodging, one that has nothing to do with walls at all.",
+   "note": "lone megalodon, the three p14 rings dissolve, big faint ?"
+  },
+  {
+   "id": "S02",
+   "size": "card",
+   "key": 40,
+   "len": 70,
+   "first": 168,
+   "line": "Not can we. Should we.",
+   "note": "black card NOT CAN WE. SHOULD WE."
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 40,
+   "len": 111,
+   "first": 238,
+   "line": "Hold on to that, because the ending is where it pays off.",
+   "note": "glowing ? card, push in"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 40,
+   "len": 93,
+   "first": 349,
+   "line": "So here is the verdict, in three parts.",
+   "note": "scales of justice, three dots light up"
+  },
+  {
+   "id": "S05",
+   "size": "card",
+   "key": 40,
+   "len": 58,
+   "first": 442,
+   "line": "First, what we know.",
+   "note": "verdict card 1: FIRST, WHAT WE KNOW"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 40,
+   "len": 140,
+   "first": 500,
+   "line": "Megalodon was a giant shark, with teeth up to about seven inches.",
+   "note": "megalodon swims in, push onto jaw and teeth, chips MEGALODON / TEETH ABOUT 7 INCHES"
+  },
+  {
+   "id": "S07",
+   "size": "footage",
+   "key": 40,
+   "len": 107,
+   "first": 640,
+   "line": "Bite marks on whale bones support that it hunted whales.",
+   "note": "whale skeleton / bones in a museum"
+  },
+  {
+   "id": "S08",
+   "size": "footage",
+   "key": 40,
+   "len": 94,
+   "first": 747,
+   "line": "Great whites have been hard to keep in aquariums,",
+   "note": "great white in an aquarium"
+  },
+  {
+   "id": "S09",
+   "size": "footage",
+   "key": 40,
+   "len": 94,
+   "first": 841,
+   "line": "and no genetic code from megalodon survives.",
+   "note": "DNA lab, generic stand-in"
+  },
+  {
+   "id": "S10",
+   "size": "card",
+   "key": 40,
+   "len": 76,
+   "first": 935,
+   "line": "Second, what scientists think.",
+   "note": "verdict card 2: SECOND, WHAT SCIENTISTS THINK"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 40,
+   "len": 86,
+   "first": 1011,
+   "line": "It was probably around fifteen meters long,",
+   "note": "megalodon with dimension line + ghost bus, chip PROBABLY ABOUT 15 METERS"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 40,
+   "len": 102,
+   "first": 1097,
+   "line": "and may have needed about one hundred thousand calories a day.",
+   "note": "gauge needle rises, ABOUT 100,000 CALORIES A DAY, chip MAY HAVE NEEDED"
+  },
+  {
+   "id": "S13",
+   "size": "card",
+   "key": 40,
+   "len": 105,
+   "first": 1199,
+   "line": "Third, what scientists still argue about.",
+   "note": "verdict card 3: THIRD, WHAT SCIENTISTS STILL ARGUE ABOUT"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 40,
+   "len": 129,
+   "first": 1304,
+   "line": "Its exact size, whether it was warm, and how it swam.",
+   "note": "size outlines, thermometer ?, two swim paths: one continuous shot"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 40,
+   "len": 167,
+   "first": 1433,
+   "line": "Put together, as far as anyone can tell, no tank we know of could hold it well.",
+   "note": "megalodon bigger than the tank window, caption AS FAR AS ANYONE CAN TELL, frame flashes orange"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 40,
+   "len": 47,
+   "first": 1600,
+   "line": "I will not say never.",
+   "note": "padlock left ajar"
+  },
+  {
+   "id": "S17",
+   "size": "card",
+   "key": 40,
+   "len": 88,
+   "first": 1647,
+   "line": "I will say nobody has good reason to think we could.",
+   "note": "closing card: I WILL SAY NOBODY HAS GOOD REASON TO THINK WE COULD."
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

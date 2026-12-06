@@ -13,5 +13,196 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "lone megalodon, the three p14 rings dissolve, big faint ?",
+   "key": 40
+  },
+  {
+   "id": "S02",
+   "size": "card",
+   "set": "",
+   "note": "black card NOT CAN WE. SHOULD WE.",
+   "key": 40
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "glowing ? card, push in",
+   "key": 40
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "scales of justice, three dots light up",
+   "key": 40
+  },
+  {
+   "id": "S05",
+   "size": "card",
+   "set": "",
+   "note": "verdict card 1: FIRST, WHAT WE KNOW",
+   "key": 40
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "megalodon swims in, push onto jaw and teeth, chips MEGALODON / TEETH ABOUT 7 INCHES",
+   "key": 40
+  },
+  {
+   "id": "S07",
+   "size": "footage",
+   "set": "",
+   "note": "whale skeleton / bones in a museum",
+   "key": 40
+  },
+  {
+   "id": "S08",
+   "size": "footage",
+   "set": "",
+   "note": "great white in an aquarium",
+   "key": 40
+  },
+  {
+   "id": "S09",
+   "size": "footage",
+   "set": "",
+   "note": "DNA lab, generic stand-in",
+   "key": 40
+  },
+  {
+   "id": "S10",
+   "size": "card",
+   "set": "",
+   "note": "verdict card 2: SECOND, WHAT SCIENTISTS THINK",
+   "key": 40
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "megalodon with dimension line + ghost bus, chip PROBABLY ABOUT 15 METERS",
+   "key": 40
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "gauge needle rises, ABOUT 100,000 CALORIES A DAY, chip MAY HAVE NEEDED",
+   "key": 40
+  },
+  {
+   "id": "S13",
+   "size": "card",
+   "set": "",
+   "note": "verdict card 3: THIRD, WHAT SCIENTISTS STILL ARGUE ABOUT",
+   "key": 40
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "size outlines, thermometer ?, two swim paths: one continuous shot",
+   "key": 40
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "megalodon bigger than the tank window, caption AS FAR AS ANYONE CAN TELL, frame flashes orange",
+   "key": 40
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "padlock left ajar",
+   "key": 40
+  },
+  {
+   "id": "S17",
+   "size": "card",
+   "set": "",
+   "note": "closing card: I WILL SAY NOBODY HAS GOOD REASON TO THINK WE COULD.",
+   "key": 40
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "And"
+  },
+  {
+   "shot": "S02",
+   "at": "Not"
+  },
+  {
+   "shot": "S03",
+   "at": "Hold"
+  },
+  {
+   "shot": "S04",
+   "at": "So"
+  },
+  {
+   "shot": "S05",
+   "at": "First"
+  },
+  {
+   "shot": "S06",
+   "at": "Megalodon"
+  },
+  {
+   "shot": "S07",
+   "at": "Bite"
+  },
+  {
+   "shot": "S08",
+   "at": "Great"
+  },
+  {
+   "shot": "S09",
+   "at": "and"
+  },
+  {
+   "shot": "S10",
+   "at": "Second"
+  },
+  {
+   "shot": "S11",
+   "at": "It"
+  },
+  {
+   "shot": "S12",
+   "at": "and"
+  },
+  {
+   "shot": "S13",
+   "at": "Third"
+  },
+  {
+   "shot": "S14",
+   "at": "Its"
+  },
+  {
+   "shot": "S15",
+   "at": "Put"
+  },
+  {
+   "shot": "S16",
+   "at": "I"
+  },
+  {
+   "shot": "S17",
+   "at": "I"
+  }
+ ]
 }
