@@ -42,7 +42,7 @@ Naam owner ke diye hue naam se badal sakte ho; ranges mat chhedo.
 status words: `todo` · `doing` · `done` · `pc`
 | part | voice | covers | shotlist | anim code | storyboard ok | footage slots in MUSE | sound cues | who |
 |---|---|---|---|---|---|---|---|---|
-| dp-megalodon-p01 | 76.1 s | hook: 100k cal, bus in garage, 3 questions, promise | todo | todo | todo | todo | todo | claude-J |
+| dp-megalodon-p01 | 76.1 s | hook: 100k cal, bus in garage, 3 questions, promise | done | done | done | done | done | claude-J |
 | dp-megalodon-p02 | 56.4 s | director job, tooth, size 15 m | todo | todo | todo | todo | todo | claude-B |
 | dp-megalodon-p03 | 67.1 s | tongue stones/Steno, DNA half-life, great white intro | todo | todo | todo | todo | todo | claude-B |
 | dp-megalodon-p04 | 70.2 s | Monterey quiz (6 months), swim + electro-sense | todo | todo | todo | todo | todo | claude-C |
@@ -60,8 +60,17 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-megalodon-p16 | 49.5 s | answer: size of the ocean; we love to keep wonders | todo | todo | todo | todo | todo | claude-I |
 | dp-megalodon-p17 | 65.3 s | movies, tooth, Nicole, bus vs open water, sign-off, CTA | todo | todo | todo | todo | todo | claude-I |
 
+## p01 notes (claude-J, done)
+- Files: parts/dp-megalodon-p01.md (26 shots) · studio/src/episodes/dp-megalodon-p01/ (index, shots, episode.json, words.json copy of words_raw.json, timeline.json from plan.py, footage.json) · registered in episodes/index.ts · slots + sound cues in muse/megalodon-MUSE.md. `npx tsc --noEmit` = 0 errors. Title card = S09 (18.6 s). Title is in episode.json.
+- RECURRING BUS-IN-GARAGE SET (p11, p17 reuse exactly this so it reads as the same metaphor): top-down = `DpGarageTopDown` with `p = t * 0.0056` (laps), bus alive from "alive", `stretch` 1 -> 1.6 (chip 15 METERS); side view = `DpGarageSide` + `DpBus x={busBounce(t,110).x} y={880} scale={1.2}`. Walls flash orange on turns (kit does it). See shots.tsx S10-S12.
+- Chips: one text element at a time (a chip is swapped, not stacked). Hedges kept on screen: SCIENTISTS ESTIMATE / MAY HAVE NEEDED (S04), COULD NEED (S06). Numbers on screen: 100,000 / 2,000 / 50 / 15 METERS only.
+- Pace: plan.py prints "slower than genre" (20 cuts/min) because S10-S12 are deliberate long garage moves (EDIT.md: animation = one continuous move). If the owner wants faster, split S18 (FOOT, 4.2 s) first.
+- Storyboard: Remotion stills cannot run in the sandbox (needs remotion.media download). Check was done with a static fallback (esbuild + react-dom/server + cairosvg, outside the repo). cairosvg garbles TEXT cards (tspan) and ignores blend modes/footage placeholders, so S01/S09/S16/S23/S26 text timing needs one look in `npx remotion studio` (DpMegalodonP01) on the PC.
+- timeline.audio is empty on purpose: part voice is public/dp-megalodon-p01/voice_raw.mp3 (plan.py only looks for voice.wav/mp3). Muse mixes with inbox/megalodon.mp3.
+- REQUEST: (none)
+
 ## Next action
-0. **KIT READY (GitHub par pushed, commit 2a51003, tsc 0 errors, manager ne verify kiya).** Import: `studio/src/engine/dp` (DpOcean, DpShark, DpDirector, sets, DpLabelChip, DpTextCard, DpGhostCompare, DpPovFrame, DpEcgLine, DpGauge, DpWireframe, DpIcon, DpGrade, DpFootageSlot). Demo: episode `dpKitDemo`. B-I ab animation code likh sakte hain. claude-J (claude-A ki limit hit): p01 (shotlist -> shots.tsx -> storyboard -> MUSE slots -> row update).
+0. **KIT READY (GitHub par pushed, commit 2a51003, tsc 0 errors, manager ne verify kiya).** Import: `studio/src/engine/dp` (DpOcean, DpShark, DpDirector, sets, DpLabelChip, DpTextCard, DpGhostCompare, DpPovFrame, DpEcgLine, DpGauge, DpWireframe, DpIcon, DpGrade, DpFootageSlot). Demo: episode `dpKitDemo`. B-I ab animation code likh sakte hain. claude-J: p01 DONE (details in "p01 notes"). Agla kaam: p02-p17 apne Claudes ke paas; koi aur Claude p01 ko na chhue. Owner: p01 ko Remotion Studio mein ek baar dekho (text cards), phir part ready.
 1. Owner: manager se chat mein mile prompts 9 Claudes ko do (A pehle, kit ke liye). Title confirm karo.
 2. Manager: har "check karo" par storyboard/mixcheck/numbers (PLAN-megalodon.md) jaanchna, `muse/megalodon-MUSE.md` ke slots update rakhna.
 3. Sab 17 parts ready => owner ko batana: Muse ko dene ka waqt.

@@ -74,7 +74,7 @@ export const S05: React.FC<ShotProps> = ({ t, len }) => (
     <polygon points="860,0 1060,0 1240,830 680,830" fill="#CFEFFF" opacity={0.07} style={{ mixBlendMode: 'screen' }} />
     <DpDirector x={960} y={830} scale={1.35} t={t} pose="stand" />
     <DpLabelChip x={640} y={330} tx={930} ty={470} text="YOU" t={t - ev(8.69, 8.69)} />
-    <DpLabelChip x={1330} y={450} text="ABOUT 2,000 CALORIES" t={t - ev(9.112, 8.69)} size={44} />
+    <DpLabelChip x={1440} y={520} text="ABOUT 2,000 CALORIES" t={t - ev(9.112, 8.69)} size={44} />
     <Vig />
   </Cam>
 );
@@ -91,7 +91,7 @@ export const S06: React.FC<ShotProps> = ({ t, len }) => {
       <DpOcean t={t} tone="mid" floor cx={t * 0.8} />
       <DpShark kind="meg" uid="m" x={sx} y={400} scale={0.62} flip t={t} />
       {t < fifty ? <DpLabelChip x={1180} y={150} tx={sx - 40} ty={330} text="ONE SHARK COULD NEED" t={t - ev(11.2, s0)} size={46} /> : null}
-      <DpGhostCompare kind="people" x={560} y={720} scale={0.9} tag="50 PEOPLE'S DAILY FOOD" t={t - fifty} tagDy={230} />
+      <DpGhostCompare kind="people" x={960} y={760} scale={1.3} tag="COULD NEED THE DAILY FOOD OF 50 PEOPLE" t={t - fifty} tagDy={250} />
     </Cam>
   );
 };
