@@ -13,8 +13,299 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [
-  "TITLE LINE 1",
-  "TITLE LINE 2"
+  "WHAT IF YOU HAD TO KEEP A MEGALODON",
+  "IN AN AQUARIUM?"
  ],
- "tail": 0.0
+ "tail": 0.48,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "card",
+   "set": "",
+   "note": "100,000 slam",
+   "key": 60
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "set": "",
+   "note": "food pile (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S03",
+   "size": "footage",
+   "set": "",
+   "note": "scientist + jaw fossil (FOOT)",
+   "key": 25
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "meg swims in, hedged 100,000 chip",
+   "key": 95
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "you, small, ABOUT 2,000 CALORIES",
+   "key": 50
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "one shark vs ghost crowd of 50",
+   "key": 110
+  },
+  {
+   "id": "S07",
+   "size": "footage",
+   "set": "",
+   "note": "keeper feeding (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S08",
+   "size": "icon",
+   "set": "",
+   "note": "padlock on bars",
+   "key": 30
+  },
+  {
+   "id": "S09",
+   "size": "card",
+   "set": "",
+   "note": "TITLE CARD",
+   "key": 66
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "top-down garage, bus circles",
+   "key": 190
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "side garage, bus wall to wall",
+   "key": 120
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "bus alive + stretched, 15 METERS",
+   "key": 120
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "hallway, tiny director, huge tank",
+   "key": 70
+  },
+  {
+   "id": "S14",
+   "size": "icon",
+   "set": "",
+   "note": "contract, SIGN THAT CONTRACT",
+   "key": 90
+  },
+  {
+   "id": "S15",
+   "size": "footage",
+   "set": "",
+   "note": "fish crates (FOOT)",
+   "key": 50
+  },
+  {
+   "id": "S16",
+   "size": "card",
+   "set": "",
+   "note": "WHAT IS?",
+   "key": 40
+  },
+  {
+   "id": "S17",
+   "size": "footage",
+   "set": "",
+   "note": "dark aquarium tunnel (FOOT)",
+   "key": 50
+  },
+  {
+   "id": "S18",
+   "size": "footage",
+   "set": "",
+   "note": "great white + FIRST (FOOT)",
+   "key": 110
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "",
+   "note": "great white at the glass",
+   "key": 50
+  },
+  {
+   "id": "S20",
+   "size": "data",
+   "set": "",
+   "note": "wireframe tank HOW BIG?",
+   "key": 80
+  },
+  {
+   "id": "S21",
+   "size": "footage",
+   "set": "",
+   "note": "giant aquarium (FOOT)",
+   "key": 50
+  },
+  {
+   "id": "S22",
+   "size": "pov",
+   "set": "",
+   "note": "diver POV, THIRD",
+   "key": 150
+  },
+  {
+   "id": "S23",
+   "size": "card",
+   "set": "",
+   "note": "AND THERE IS ONE MORE THING.",
+   "key": 50
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "set": "",
+   "note": "meg drains to outline, LAST REASON",
+   "key": 100
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "set": "",
+   "note": "us + ocean, PULL_OUT",
+   "key": 80
+  },
+  {
+   "id": "S26",
+   "size": "card",
+   "set": "",
+   "note": "I PROMISE I WILL GET TO IT.",
+   "key": 54
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "One"
+  },
+  {
+   "shot": "S02",
+   "at": "That"
+  },
+  {
+   "shot": "S03",
+   "at": "scientists"
+  },
+  {
+   "shot": "S04",
+   "at": "megalodon"
+  },
+  {
+   "shot": "S05",
+   "at": "You"
+  },
+  {
+   "shot": "S06",
+   "at": "So"
+  },
+  {
+   "shot": "S07",
+   "at": "and"
+  },
+  {
+   "shot": "S08",
+   "at": "Forever"
+  },
+  {
+   "shot": "S09",
+   "at": "But"
+  },
+  {
+   "shot": "S10",
+   "at": "Picture"
+  },
+  {
+   "shot": "S11",
+   "at": "Every#2"
+  },
+  {
+   "shot": "S12",
+   "at": "Now"
+  },
+  {
+   "shot": "S13",
+   "at": "And#2"
+  },
+  {
+   "shot": "S14",
+   "at": "So"
+  },
+  {
+   "shot": "S15",
+   "at": "If"
+  },
+  {
+   "shot": "S16",
+   "at": "what"
+  },
+  {
+   "shot": "S17",
+   "at": "Here"
+  },
+  {
+   "shot": "S18",
+   "at": "First"
+  },
+  {
+   "shot": "S19",
+   "at": "fail"
+  },
+  {
+   "shot": "S20",
+   "at": "Second"
+  },
+  {
+   "shot": "S21",
+   "at": "and"
+  },
+  {
+   "shot": "S22",
+   "at": "Third"
+  },
+  {
+   "shot": "S23",
+   "at": "And"
+  },
+  {
+   "shot": "S24",
+   "at": "The"
+  },
+  {
+   "shot": "S25",
+   "at": "It"
+  },
+  {
+   "shot": "S26",
+   "at": "I"
+  }
+ ],
+ "fx": []
 }

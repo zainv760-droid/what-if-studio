@@ -1,0 +1,454 @@
+{
+ "slug": "dp-megalodon-p01",
+ "title": "WHAT IF YOU HAD TO KEEP A MEGALODON IN AN AQUARIUM?",
+ "fps": 30,
+ "total": 2284,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 66,
+   "t0": 0,
+   "t1": 66,
+   "line": "One hundred thousand."
+  },
+  {
+   "shot": "S02",
+   "a": 66,
+   "b": 116,
+   "t0": 0,
+   "t1": 50,
+   "line": "That is how many calories"
+  },
+  {
+   "shot": "S03",
+   "a": 116,
+   "b": 152,
+   "t0": 0,
+   "t1": 36,
+   "line": "scientists estimate a"
+  },
+  {
+   "shot": "S04",
+   "a": 152,
+   "b": 259,
+   "t0": 0,
+   "t1": 107,
+   "line": "megalodon may have needed every single day."
+  },
+  {
+   "shot": "S05",
+   "a": 259,
+   "b": 318,
+   "t0": 0,
+   "t1": 59,
+   "line": "You need about two thousand."
+  },
+  {
+   "shot": "S06",
+   "a": 318,
+   "b": 445,
+   "t0": 0,
+   "t1": 127,
+   "line": "So this one shark could need the daily food of fifty people,"
+  },
+  {
+   "shot": "S07",
+   "a": 445,
+   "b": 512,
+   "t0": 0,
+   "t1": 67,
+   "line": "and you just promised to feed it."
+  },
+  {
+   "shot": "S08",
+   "a": 512,
+   "b": 557,
+   "t0": 0,
+   "t1": 45,
+   "line": "Forever."
+  },
+  {
+   "shot": "S09",
+   "a": 557,
+   "b": 627,
+   "t0": 0,
+   "t1": 70,
+   "line": "But food is the easy part."
+  },
+  {
+   "shot": "S10",
+   "a": 627,
+   "b": 830,
+   "t0": 0,
+   "t1": 203,
+   "line": "Picture a city bus, driving in circles around a parking garage, bumping into every wall, with no exit."
+  },
+  {
+   "shot": "S11",
+   "a": 830,
+   "b": 963,
+   "t0": 0,
+   "t1": 133,
+   "line": "Every turn ends at a wall. Day after day."
+  },
+  {
+   "shot": "S12",
+   "a": 963,
+   "b": 1091,
+   "t0": 0,
+   "t1": 128,
+   "line": "Now make that bus alive, and stretch it to fifteen meters."
+  },
+  {
+   "shot": "S13",
+   "a": 1091,
+   "b": 1176,
+   "t0": 0,
+   "t1": 85,
+   "line": "And that is only one of your problems."
+  },
+  {
+   "shot": "S14",
+   "a": 1176,
+   "b": 1275,
+   "t0": 0,
+   "t1": 99,
+   "line": "So before you sign that contract, tell me this."
+  },
+  {
+   "shot": "S15",
+   "a": 1275,
+   "b": 1352,
+   "t0": 0,
+   "t1": 77,
+   "line": "If feeding it is not the biggest problem,"
+  },
+  {
+   "shot": "S16",
+   "a": 1352,
+   "b": 1401,
+   "t0": 0,
+   "t1": 49,
+   "line": "what is?"
+  },
+  {
+   "shot": "S17",
+   "a": 1401,
+   "b": 1473,
+   "t0": 0,
+   "t1": 72,
+   "line": "Here is what we are going to find out."
+  },
+  {
+   "shot": "S18",
+   "a": 1473,
+   "b": 1598,
+   "t0": 0,
+   "t1": 125,
+   "line": "First, why did even the great white, a much smaller shark,"
+  },
+  {
+   "shot": "S19",
+   "a": 1598,
+   "b": 1656,
+   "t0": 0,
+   "t1": 58,
+   "line": "fail in aquariums?"
+  },
+  {
+   "shot": "S20",
+   "a": 1656,
+   "b": 1750,
+   "t0": 0,
+   "t1": 94,
+   "line": "Second, how big would a tank need to be,"
+  },
+  {
+   "shot": "S21",
+   "a": 1750,
+   "b": 1820,
+   "t0": 0,
+   "t1": 70,
+   "line": "and does one exist on Earth?"
+  },
+  {
+   "shot": "S22",
+   "a": 1820,
+   "b": 1976,
+   "t0": 0,
+   "t1": 156,
+   "line": "Third, what is waiting in that water that you cannot see or hear?"
+  },
+  {
+   "shot": "S23",
+   "a": 1976,
+   "b": 2030,
+   "t0": 0,
+   "t1": 54,
+   "line": "And there is one more thing."
+  },
+  {
+   "shot": "S24",
+   "a": 2030,
+   "b": 2143,
+   "t0": 0,
+   "t1": 113,
+   "line": "The very last reason has almost nothing to do with the shark."
+  },
+  {
+   "shot": "S25",
+   "a": 2143,
+   "b": 2228,
+   "t0": 0,
+   "t1": 85,
+   "line": "It is about us, and about the ocean."
+  },
+  {
+   "shot": "S26",
+   "a": 2228,
+   "b": 2284,
+   "t0": 0,
+   "t1": 56,
+   "line": "I promise I will get to it."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "card",
+   "key": 60,
+   "len": 66,
+   "first": 0,
+   "line": "One hundred thousand.",
+   "note": "100,000 slam"
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "key": 40,
+   "len": 50,
+   "first": 66,
+   "line": "That is how many calories",
+   "note": "food pile (FOOT)"
+  },
+  {
+   "id": "S03",
+   "size": "footage",
+   "key": 25,
+   "len": 36,
+   "first": 116,
+   "line": "scientists estimate a",
+   "note": "scientist + jaw fossil (FOOT)"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 95,
+   "len": 107,
+   "first": 152,
+   "line": "megalodon may have needed every single day.",
+   "note": "meg swims in, hedged 100,000 chip"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 50,
+   "len": 59,
+   "first": 259,
+   "line": "You need about two thousand.",
+   "note": "you, small, ABOUT 2,000 CALORIES"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 110,
+   "len": 127,
+   "first": 318,
+   "line": "So this one shark could need the daily food of fifty people,",
+   "note": "one shark vs ghost crowd of 50"
+  },
+  {
+   "id": "S07",
+   "size": "footage",
+   "key": 40,
+   "len": 67,
+   "first": 445,
+   "line": "and you just promised to feed it.",
+   "note": "keeper feeding (FOOT)"
+  },
+  {
+   "id": "S08",
+   "size": "icon",
+   "key": 30,
+   "len": 45,
+   "first": 512,
+   "line": "Forever.",
+   "note": "padlock on bars"
+  },
+  {
+   "id": "S09",
+   "size": "card",
+   "key": 66,
+   "len": 70,
+   "first": 557,
+   "line": "But food is the easy part.",
+   "note": "TITLE CARD"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 190,
+   "len": 203,
+   "first": 627,
+   "line": "Picture a city bus, driving in circles around a parking garage, bumping into every wall, with no exit.",
+   "note": "top-down garage, bus circles"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 120,
+   "len": 133,
+   "first": 830,
+   "line": "Every turn ends at a wall. Day after day.",
+   "note": "side garage, bus wall to wall"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 120,
+   "len": 128,
+   "first": 963,
+   "line": "Now make that bus alive, and stretch it to fifteen meters.",
+   "note": "bus alive + stretched, 15 METERS"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 70,
+   "len": 85,
+   "first": 1091,
+   "line": "And that is only one of your problems.",
+   "note": "hallway, tiny director, huge tank"
+  },
+  {
+   "id": "S14",
+   "size": "icon",
+   "key": 90,
+   "len": 99,
+   "first": 1176,
+   "line": "So before you sign that contract, tell me this.",
+   "note": "contract, SIGN THAT CONTRACT"
+  },
+  {
+   "id": "S15",
+   "size": "footage",
+   "key": 50,
+   "len": 77,
+   "first": 1275,
+   "line": "If feeding it is not the biggest problem,",
+   "note": "fish crates (FOOT)"
+  },
+  {
+   "id": "S16",
+   "size": "card",
+   "key": 40,
+   "len": 49,
+   "first": 1352,
+   "line": "what is?",
+   "note": "WHAT IS?"
+  },
+  {
+   "id": "S17",
+   "size": "footage",
+   "key": 50,
+   "len": 72,
+   "first": 1401,
+   "line": "Here is what we are going to find out.",
+   "note": "dark aquarium tunnel (FOOT)"
+  },
+  {
+   "id": "S18",
+   "size": "footage",
+   "key": 110,
+   "len": 125,
+   "first": 1473,
+   "line": "First, why did even the great white, a much smaller shark,",
+   "note": "great white + FIRST (FOOT)"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 50,
+   "len": 58,
+   "first": 1598,
+   "line": "fail in aquariums?",
+   "note": "great white at the glass"
+  },
+  {
+   "id": "S20",
+   "size": "data",
+   "key": 80,
+   "len": 94,
+   "first": 1656,
+   "line": "Second, how big would a tank need to be,",
+   "note": "wireframe tank HOW BIG?"
+  },
+  {
+   "id": "S21",
+   "size": "footage",
+   "key": 50,
+   "len": 70,
+   "first": 1750,
+   "line": "and does one exist on Earth?",
+   "note": "giant aquarium (FOOT)"
+  },
+  {
+   "id": "S22",
+   "size": "pov",
+   "key": 150,
+   "len": 156,
+   "first": 1820,
+   "line": "Third, what is waiting in that water that you cannot see or hear?",
+   "note": "diver POV, THIRD"
+  },
+  {
+   "id": "S23",
+   "size": "card",
+   "key": 50,
+   "len": 54,
+   "first": 1976,
+   "line": "And there is one more thing.",
+   "note": "AND THERE IS ONE MORE THING."
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 100,
+   "len": 113,
+   "first": 2030,
+   "line": "The very last reason has almost nothing to do with the shark.",
+   "note": "meg drains to outline, LAST REASON"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "key": 80,
+   "len": 85,
+   "first": 2143,
+   "line": "It is about us, and about the ocean.",
+   "note": "us + ocean, PULL_OUT"
+  },
+  {
+   "id": "S26",
+   "size": "card",
+   "key": 54,
+   "len": 56,
+   "first": 2228,
+   "line": "I promise I will get to it.",
+   "note": "I PROMISE I WILL GET TO IT."
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}
