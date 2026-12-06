@@ -48,10 +48,10 @@ export const S04: React.FC<ShotProps> = ({ t, len }) => {
       <rect x={0} y={880} width={1920} height={200} fill="#111A24" />
       <polygon points="560,0 760,0 1180,880 420,880" fill="#CFEFFF" opacity={0.07} style={{ mixBlendMode: 'screen' }} />
       <DpDirector x={640} y={880} scale={1.3} t={t} pose="stand" />
-      <rect x={900} y={800} width={560} height={30} rx={6} fill="#2A313A" stroke={DP.ink} strokeWidth={7} />
-      <rect x={930} y={830} width={20} height={80} fill="#1A2028" />
-      <rect x={1410} y={830} width={20} height={80} fill="#1A2028" />
-      <Breakfast x={1160} y={782} scale={1.5} />
+      <rect x={900} y={700} width={560} height={30} rx={6} fill="#2A313A" stroke={DP.ink} strokeWidth={7} />
+      <rect x={930} y={730} width={22} height={150} fill="#1A2028" stroke={DP.ink} strokeWidth={5} />
+      <rect x={1410} y={730} width={22} height={150} fill="#1A2028" stroke={DP.ink} strokeWidth={5} />
+      <Breakfast x={1160} y={684} scale={1.5} />
       <DpLabelChip x={1330} y={380} tx={650} ty={540} text="ABOUT 2,000 CALORIES" t={t - ev(12.97, s0)} size={46} />
       <Vig />
     </Cam>
@@ -101,7 +101,7 @@ export const S07: React.FC<ShotProps> = ({ t, len }) => {
 export const S08: React.FC<ShotProps> = ({ t, len }) => {
   const s0 = 27.77;
   return (
-    <Cam t={t} len={len} from={1.08} to={1.0} cx={960} cy={640}>
+    <Cam t={t} len={len} from={1.55} to={1.02} cx={960} cy={640}>
       <Dark c="#060B12" />
       <polygon points="700,0 1220,0 1500,900 420,900" fill="#CFEFFF" opacity={0.05} style={{ mixBlendMode: 'screen' }} />
       <FiftyTable t={t} x={960} y={620} scale={1} people={ev(28.18, s0)} table={ev(29.25, s0)} plates={ev(30.18, s0)} />
@@ -118,7 +118,7 @@ export const S09: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <Cam t={t} len={len} from={1.9} to={1} cx={960} cy={850}>
       <Dark c="#050A11" />
-      <DpShark kind="meg" uid="m" x={920} y={330} scale={1.05} t={t} opacity={0.35 + 0.5 * k} />
+      <DpShark kind="meg" uid="m" x={940} y={400} scale={1.0} t={t} opacity={0.35 + 0.5 * k} />
       <FiftyTable t={999} x={960} y={930} scale={0.62} people={0} table={0} plates={0} />
       <Vig />
     </Cam>
@@ -143,9 +143,9 @@ export const S11: React.FC<ShotProps> = ({ t, len }) => {
     <Cam t={t} len={len} from={1} to={1.2} cx={tx} cy={ty}>
       <DpOcean t={t} tone="deep" floor bubbles={14} />
       <WhaleBone x={960} y={760} scale={sc} p={clamp((t - marks) / 30)} />
-      <DpShark kind="meg" uid="g" x={tx + 280 - 120 * ghost} y={ty - 280} scale={0.62} t={t} flip ghost mouth={ghost} opacity={ghost} />
-      {t < marks ? <DpLabelChip x={1400} y={260} tx={tx + 120} ty={ty + 10} text="WHALE BONES" t={t - ev(39.35, s0)} size={54} /> : null}
-      {t >= marks ? <DpLabelChip x={1400} y={260} tx={tx + 10} ty={ty - 40} text="BITE MARKS" sub="SUPPORT THE IDEA" t={t - marks} size={58} accent /> : null}
+      <DpShark kind="meg" uid="g" x={tx + 420 - 90 * ghost} y={ty - 150} scale={0.5} t={t} flip ghost mouth={ghost} opacity={ghost} />
+      {t < marks ? <DpLabelChip x={520} y={300} tx={tx - 110} ty={ty + 20} text="WHALE BONES" t={t - ev(39.35, s0)} size={54} /> : null}
+      {t >= marks ? <DpLabelChip x={520} y={300} tx={tx - 10} ty={ty - 40} text="BITE MARKS" sub="SUPPORT THE IDEA" t={t - marks} size={58} accent /> : null}
       <Vig />
     </Cam>
   );

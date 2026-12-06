@@ -39,7 +39,7 @@ export const FiftyTable: React.FC<{ t: number; x?: number; y?: number; scale?: n
     <g transform={`translate(${x} ${y}) scale(${scale})`}>
       {/* back row: 25 */}
       {Array.from({ length: 25 }, (_, i) => (
-        <Seat key={`b${i}`} x={(i - 12) * pitch} y={-34} s={0.86} k={clamp((t - people - i * 1.6) / 6)} />
+        <Seat key={`b${i}`} x={(i - 12) * pitch} y={-34} s={1.08} k={clamp((t - people - i * 1.6) / 6)} />
       ))}
       {/* the table */}
       <g opacity={tk}>
@@ -52,7 +52,7 @@ export const FiftyTable: React.FC<{ t: number; x?: number; y?: number; scale?: n
       </g>
       {/* front row: 25 */}
       {Array.from({ length: 25 }, (_, i) => (
-        <Seat key={`f${i}`} x={(i - 12) * pitch + pitch / 2} y={64} s={1} k={clamp((t - people - 20 - i * 1.6) / 6)} />
+        <Seat key={`f${i}`} x={(i - 12) * pitch + pitch / 2} y={72} s={1.28} k={clamp((t - people - 20 - i * 1.6) / 6)} />
       ))}
     </g>
   );
