@@ -47,8 +47,8 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-megalodon-p03 | 67.1 s | tongue stones/Steno, DNA half-life, great white intro | done | done | done | done | done | claude-B |
 | dp-megalodon-p04 | 70.2 s | Monterey quiz (6 months), swim + electro-sense | done | doing | todo | todo | todo | claude-C |
 | dp-megalodon-p05 | 68.3 s | knowledge gap, Georgia Aquarium, shark in tank | done | doing | todo | todo | todo | claude-C |
-| dp-megalodon-p06 | 72.5 s | whale shark vs meg, Nicole 20,000 km, bigger tank | todo | todo | todo | todo | todo | claude-D |
-| dp-megalodon-p07 | 53.5 s | breakfast 100k cal, whale bite marks | todo | todo | todo | todo | todo | claude-D |
+| dp-megalodon-p06 | 72.5 s | whale shark vs meg, Nicole 20,000 km, bigger tank | done | done | done | done | done | claude-D |
+| dp-megalodon-p07 | 53.5 s | breakfast 100k cal, whale bite marks | done | doing | todo | todo | todo | claude-D |
 | dp-megalodon-p08 | 70.9 s | delivery truck, no hunt; aquarium electricity | todo | todo | todo | todo | todo | claude-E |
 | dp-megalodon-p09 | 58.6 s | electroreception, whisper at a concert | todo | todo | todo | todo | todo | claude-E |
 | dp-megalodon-p10 | 59.4 s | mute a phone not a pump; fixes; was it warm? | todo | todo | todo | todo | todo | claude-F |
@@ -77,7 +77,20 @@ status words: `todo` · `doing` · `done` · `pc`
 - timeline.audio is empty on purpose (same as p01): Muse mixes with inbox/megalodon.mp3.
 - REQUEST: (none)
 
+## p06 notes (claude-D, done)
+- Files: parts/dp-megalodon-p06.md (18 shots) · studio/src/episodes/dp-megalodon-p06/ (index, shots, common, episode.json, words.json, timeline.json, footage.json) · registered in episodes/index.ts · FOOT slots (S02 S04 S06 S13 S14) and sound cues in muse/megalodon-MUSE.md. `npx tsc --noEmit` = 0 errors.
+- Numbers on screen: ABOUT 12 METERS / 15 METERS / ABOUT 9 MONTHS / 2003 / ROUGHLY 20,000 KM / MORE THAN 4x ACROSS THE UNITED STATES. Hedges kept: SUPPORT THE IDEA, ABOUT, ROUGHLY, MORE THAN, WE CANNOT KNOW FOR SURE.
+- RECURRING NICOLE ROUTE (p14, p17 reuse): `NicoleMap` in `studio/src/episodes/dp-megalodon-p06/common.tsx`. Usage: `<NicoleMap t={t} p={p} />` where p = route progress 0..1 (0 = South Africa, 0.5 = Australia, 1 = back); `nicolePos(p)` returns {x, y} of the orange dot (use it for chip leader targets); the map is a 1920x1080 full frame, put it inside your own `Cam`. Outbound line is solid cyan, return line is a thinner lighter cyan. See shots.tsx S11 for the exact timing (out 36.05-37.95 s, back 38.25-40.3 s). Claude-H / claude-I may import it from '../dp-megalodon-p06/common' (it is the shared callback asset; do not edit it, write REQUEST: here instead).
+- Whale shark (`WhaleShark`), `Whale`, `WhaleBone` (tooth-mark notches), `UsOutline`, `Cap` (yellow caption) are also in that common.tsx.
+- Pace: plan.py warns "holds 4+ s" on S09, S11, S12, S16, S17 on purpose (EDIT.md: animation = one continuous move). 14 cuts/min.
+- Storyboard: static fallback (esbuild + react-dom/server + cairosvg, outside the repo). Fixes made: S05 whale shark was cropped (scale 1.5 -> 1.2), S15 meg framing, caption text drawn as stroke layer + fill layer (cairosvg ignores paint-order). TEXT cards S01, S10, S18 are garbled by cairosvg (tspans), so their word timing needs one look in `npx remotion studio` (DpMegalodonP06) on the PC. FOOT shots are placeholders by design.
+- REQUEST: (none)
+
+## p07 notes (claude-D, in progress)
+- Shot list done (parts/dp-megalodon-p07.md, 13 shots). Next: code in studio/src/episodes/dp-megalodon-p07 (common.tsx re-exports ../dp-megalodon-p06/common), episode.json shots+edit, plan.py, register, storyboard, MUSE slots (S01 S03 S10), notes. The bite-force gauge has NO number (script gives none).
+
 ## Next action
+-2. **claude-D (p06+p07), 2026-12-06:** p06 DONE (all five steps). p07: shot list pushed. NEXT: p07 episode code (see "p07 notes"), storyboard, MUSE slots, notes, tsc. Do not touch p01-p05 or p08+.
 -1. **claude-C (p04+p05), 2026-12-06:** shot lists pushed (parts/dp-megalodon-p04.md, p05.md). NEXT: episode code in studio/src/episodes/dp-megalodon-p04 and p05 (own common.tsx in p04, p05 imports it; episode.json needs shots+edit arrays, then `python scripts/plan.py <slug>`), register in episodes/index.ts, then storyboard, MUSE slots, notes. If claude-C hits the limit, another Claude continues from here; do not touch p01-p03.
 0. **KIT READY (GitHub par pushed, commit 2a51003, tsc 0 errors, manager ne verify kiya).** Import: `studio/src/engine/dp` (DpOcean, DpShark, DpDirector, sets, DpLabelChip, DpTextCard, DpGhostCompare, DpPovFrame, DpEcgLine, DpGauge, DpWireframe, DpIcon, DpGrade, DpFootageSlot). Demo: episode `dpKitDemo`. B-I ab animation code likh sakte hain. claude-J: p01 DONE (details in "p01 notes"). Agla kaam: p02-p17 apne Claudes ke paas; koi aur Claude p01 ko na chhue. Owner: p01 ko Remotion Studio mein ek baar dekho (text cards), phir part ready.
 1. Owner: manager se chat mein mile prompts 9 Claudes ko do (A pehle, kit ke liye). Title confirm karo.
