@@ -34,12 +34,12 @@ export const S03: React.FC<ShotProps> = ({ t, len }) => {
   const sx = 760 + t * 1.3;
   const m12 = ev(7.13, s0);
   const bus = ev(8.9, s0);
-  const ty = 400;
+  const ty = 360;
   return (
     <Cam t={t} len={len} from={1} to={1.08} cx={1000} cy={520} dx={-50}>
       <DpOcean t={t} tone="mid" cx={t * 0.9} />
       <WhaleShark uid="a" x={sx} y={ty} scale={0.86} t={t} />
-      <DpGhostCompare kind="bus" x={sx - 20} y={860} scale={1.4} tag="CITY BUS" t={t - bus} tagDy={60} />
+      <DpGhostCompare kind="bus" x={sx - 20} y={900} scale={1.4} tag="CITY BUS" t={t - bus} tagDy={60} />
       {t < m12 ? <DpLabelChip x={1330} y={170} tx={sx + 230} ty={ty - 50} text="WHALE SHARK" t={t - ev(4.66, s0)} size={52} /> : null}
       {t >= m12 && t < ev(8.7, s0) ? <DpLabelChip x={1330} y={170} tx={sx + 100} ty={ty - 70} text="ABOUT 12 METERS" t={t - m12} size={52} accent /> : null}
     </Cam>
@@ -55,13 +55,13 @@ export const S04: React.FC<ShotProps> = ({ t, len }) => (
 export const S05: React.FC<ShotProps> = ({ t, len }) => {
   const s0 = 12.2;
   const mouth = easeOut(clamp((t - ev(14.63, s0)) / 24));
-  const mx = 500 * 1.5 + 420;
+  const mx = 560 + 500 * 1.2;
   return (
-    <Cam t={t} len={len} from={1} to={1.18} cx={1300} cy={560}>
+    <Cam t={t} len={len} from={1} to={1.18} cx={1100} cy={580}>
       <DpOcean t={t} tone="mid" />
-      <Plankton t={t} mx={mx + 40} my={620} />
-      <WhaleShark uid="b" x={420} y={560} scale={1.5} t={t} mouth={mouth} />
-      <DpLabelChip x={1250} y={250} tx={mx + 10} ty={590} text="FILTER FEEDER" t={t - ev(15.2, s0)} size={54} accent />
+      <Plankton t={t} mx={mx} my={594} />
+      <WhaleShark uid="b" x={560} y={560} scale={1.2} t={t} mouth={mouth} />
+      <DpLabelChip x={1330} y={250} tx={mx - 20} ty={580} text="FILTER FEEDER" t={t - ev(15.2, s0)} size={54} accent />
     </Cam>
   );
 };
@@ -190,15 +190,15 @@ export const S14: React.FC<ShotProps> = ({ t, len }) => (
 export const S15: React.FC<ShotProps> = ({ t, len }) => {
   const s0 = 55.58;
   const k = easeInOut(clamp(t / Math.max(1, len)));
-  const sc = 0.95 - 0.7 * k;
-  const sx = 760 + 640 * k;
+  const sc = 0.85 - 0.6 * k;
+  const sx = 700 + 560 * k;
   const sy = 560 - 90 * k;
   return (
     <Cam t={t} len={len} from={1} to={1.04}>
       <DpOcean t={t} tone="deep" rays bubbles={18} />
       <Dust t={t} n={40} seed={9} opacity={0.35} />
-      <DpShark kind="meg" uid="m" x={sx - 480 * sc} y={sy} scale={sc} t={t} />
-      <DpLabelChip x={640} y={210} tx={sx - 120 * sc} ty={sy - 70 * sc} text="15 METERS" t={t - ev(56.28, s0)} size={60} accent />
+      <DpShark kind="meg" uid="m" x={sx} y={sy} scale={sc} t={t} />
+      <DpLabelChip x={640} y={210} tx={sx + 150 * sc} ty={sy - 90 * sc} text="15 METERS" t={t - ev(56.28, s0)} size={60} accent />
       <Vig />
     </Cam>
   );
@@ -223,7 +223,7 @@ export const S16: React.FC<ShotProps> = ({ t, len }) => {
       <rect x={186} y={150} width={14} height={720} fill={DP.orange} opacity={u < 0.5 ? flash : 0} />
       <rect x={1720} y={150} width={14} height={720} fill={DP.orange} opacity={u >= 0.5 ? flash : 0} />
       <rect x={0} y={900} width={1920} height={180} fill="#0B121B" />
-      <Cap x={960} y={1005} text="WE CANNOT KNOW FOR SURE" t={t - ev(58.39, s0)} size={54} />
+      {t < ev(60.1, s0) ? <Cap x={960} y={1005} text="WE CANNOT KNOW FOR SURE" t={t - ev(58.39, s0)} size={54} /> : null}
       <Vig />
     </Cam>
   );
@@ -233,7 +233,7 @@ export const S16: React.FC<ShotProps> = ({ t, len }) => {
 export const S17: React.FC<ShotProps> = ({ t, len }) => {
   const s0 = 65.84;
   const g = easeInOut(clamp((t - ev(67.86, s0)) / 40));
-  const w = 560 + 660 * g;
+  const w = 560 + 440 * g;
   const h = 300 + 280 * g;
   return (
     <Cam t={t} len={len} from={1} to={1.08} cx={1000} cy={560}>

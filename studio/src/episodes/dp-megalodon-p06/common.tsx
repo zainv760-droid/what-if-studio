@@ -32,11 +32,20 @@ export const Dust: React.FC<{ t: number; n?: number; seed?: number; opacity?: nu
 );
 
 /** Yellow short caption (STYLE.md: short facts inside animation). t = frames since it appears. */
-export const Cap: React.FC<{ x?: number; y?: number; text: string; t: number; size?: number }> = ({ x = 960, y = 960, text, t, size = 58 }) => (
-  <text x={x} y={y + (1 - easeOut(clamp(t / 10))) * 14} textAnchor="middle" fontFamily={DPFONT} fontWeight={900} fontSize={size} letterSpacing={4} fill={DP.yellow} stroke={DP.ink} strokeWidth={10} paintOrder="stroke" opacity={easeOut(clamp(t / 10))}>
-    {text}
-  </text>
-);
+export const Cap: React.FC<{ x?: number; y?: number; text: string; t: number; size?: number }> = ({ x = 960, y = 960, text, t, size = 58 }) => {
+  const k = easeOut(clamp(t / 10));
+  const common = { x, y: y + (1 - k) * 14, textAnchor: 'middle' as const, fontFamily: DPFONT, fontWeight: 900, fontSize: size, letterSpacing: 4, opacity: k };
+  return (
+    <g>
+      <text {...common} fill={DP.ink} stroke={DP.ink} strokeWidth={12} strokeLinejoin="round">
+        {text}
+      </text>
+      <text {...common} fill={DP.yellow}>
+        {text}
+      </text>
+    </g>
+  );
+};
 
 // ---------------------------------------------------------------- WHALE SHARK (flat vector, thick outline, light spots)
 // Local coords like DpShark: nose x = +500, tail x = -520, centre y = 0, ~1000 units long. Facing right (flip to face left).
@@ -90,7 +99,7 @@ export const WhaleShark: React.FC<{ x?: number; y?: number; scale?: number; flip
         {/* the wide flat mouth at the very front: opens with `mouth` */}
         {!ghost ? (
           <g>
-            <ellipse cx={494} cy={26} rx={12 + 26 * mouth} ry={10 + 54 * mouth} fill="#02060B" stroke={DP.ink} strokeWidth={6} />
+            <ellipse cx={478} cy={26} rx={8 + 20 * mouth} ry={8 + 52 * mouth} fill="#02060B" stroke={DP.ink} strokeWidth={6} />
             <circle cx={410} cy={-12} r={8} fill={DP.ink} />
           </g>
         ) : null}
@@ -105,7 +114,7 @@ export const Plankton: React.FC<{ t: number; mx: number; my: number; n?: number;
     {Array.from({ length: n }, (_, i) => {
       const life = 120 + rnd(31, i) * 80;
       const k = ((t + rnd(32, i) * life) % life) / life;
-      const sx = mx + 700 * (1 - k * 0.9) + 40;
+      const sx = mx + 700 * (1 - k) + 10;
       const sy = my + (rnd(33, i) - 0.5) * spread * (1 - k * 0.75);
       return <circle key={i} cx={sx} cy={sy} r={2.2 + rnd(34, i) * 3.4} fill="#E8F6C6" opacity={0.25 + 0.55 * (1 - Math.abs(k - 0.5) * 1.4)} />;
     })}
