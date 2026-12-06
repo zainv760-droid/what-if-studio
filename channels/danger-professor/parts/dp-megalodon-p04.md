@@ -1,0 +1,38 @@
+# dp-megalodon-p04 — SHOT LIST (claude-C)
+Voice: inbox/megalodon.mp3 3:20-4:30 (part file ~70 s). Numbers on screen: 1 MONTH / 6 MONTHS / 2 YEARS (quiz options, all with ABOUT) · ROUGHLY HALF A YEAR. Hedges kept: AS FAR AS WE KNOW (S08, S14), ABOUT on every option, ROUGHLY on the half year. The correct answer ABOUT 6 MONTHS is the one ORANGE word group, only in S08 (S06 shows no answer).
+Quiz = two TEXT cards with a padlock between them (S06, S07, S08), so no two TEXT cards are ever back to back. p03 ended on a TEXT card, so p04 opens on ANIM.
+Times = start of first spoken word (words_raw.json); the cut lands 2 frames earlier (plan.py LEAD). 30 fps, 1920x1080. Script words copied exactly from words_raw.json (checked: all 189 words, in order).
+Chips: only to point at names, species, measurements, numbers; max 2 per shot, hedges as yellow captions. Look = STYLE.md.
+Mix (by seconds, ~70): ANIM ~55% · FOOT ~25% · TEXT/ICON ~19%. 19 shots. Mix note: the quiz cards push TEXT/ICON above 15% in p04; p05 is lighter on TEXT because its pictures (scale, hallway, bus ghost) do the talking.
+
+| id | start-end (s) | script words (exact) | TYPE | on screen | camera | text / labels (*orange*) | sound cue |
+|---|---|---|---|---|---|---|---|
+| S01 | 0.28-3.53 | Many aquariums have tried to keep great whites. | ANIM+LABEL | one tank window, a great white glides through, a bubble stream behind it; the camera drifts along the glass | PUSH_IN | chip GREAT WHITE (2.39) | low water bed, soft glass tap, bubbles |
+| S02 | 3.53-5.63 | Many of those attempts failed. | FOOT | an empty aquarium tank, no fish, cold light through the glass (stand-in for "attempts failed") | PUSH_IN | none | room tone, cold echo, bed dips |
+| S03 | 5.63-9.54 | One of the best known efforts was at Monterey Bay in California. | FOOT+LABEL | California coast bay at dusk, surf and rocks (Monterey Bay stand-in) | PUSH_IN | chip MONTEREY BAY, sub CALIFORNIA (7.51) | surf + distant gulls, soft whoosh on the chip |
+| S04 | 9.54-14.57 | They kept young great whites for months, and then they let them go. | ANIM+LABEL | a small young great white circles a tank, the light slowly pulses day/night (time passing), then a gate in the glass slides open and she swims out into open blue | PAN (follows the shark out) | chip YOUNG GREAT WHITES (10.14) | calm bed, slow pulse, gate slide + soft whoosh on "let them go" (13.11) |
+| S05 | 14.57-20.59 | Now, pick your answer before I tell you. What was the longest a young great white stayed there? | ANIM+LABEL | a young white in a tank, a huge question mark grows behind the glass | PUSH_IN | chip LONGEST STAY (17.99) | near silence, one questioning note |
+| S06 | 20.59-26.09 | Was it about one month? About six months? Or about two years? | TEXT | QUIZ CARD on black: title LONGEST STAY?, three rows land on the voice: ABOUT 1 MONTH / ABOUT 6 MONTHS / ABOUT 2 YEARS (all white, no answer shown yet) | PUSH_IN | rows land at 21.20 / 22.52 / 24.27; nothing orange yet | soft word-in tick per row, bed thins |
+| S07 | 26.09-28.10 | Lock it in. | ICON | padlock closes in the middle of black, orange keyhole | PUSH_IN | none (icon only) | lock clunk on "in" (26.57) |
+| S08 | 28.10-31.81 | The longest was roughly six months, as far as we know. | TEXT | SAME QUIZ CARD: rows already there, on "six" the ABOUT 6 MONTHS row turns ORANGE and the other two dim; yellow caption AS FAR AS WE KNOW | PUSH_IN | *ABOUT 6 MONTHS* orange (29.70); caption AS FAR AS WE KNOW (30.46) | soft reveal hit on the orange row, bed returns |
+| S09 | 31.81-34.33 | Then the shark was released. | FOOT | a great white swimming away into open blue water, camera follows it out (stand-in) | PUSH_IN | none | open water ambience, bed lifts |
+| S10 | 34.33-36.36 | Think about what that means. | FOOT | a visitor silhouette standing at the aquarium glass, quiet moment | PUSH_IN | none | near silence, low room tone |
+| S11 | 36.36-44.21 | A young shark lived in a tank for roughly half a year, and the people who knew it best decided it was time to let it go. | ANIM+DATA | a tank, a young white circling; a ring beside it fills to half (time) as the voice says "half a year"; a keeper silhouette waits at the side; on "let it go" the gate lights up | PUSH_IN then PAN | chip *ROUGHLY HALF A YEAR* (38.52) | slow low strings, ring tick, gate glow soft chime on 43.05 |
+| S12 | 44.21-48.73 | Great whites, it turns out, are terrible tourist attractions. | FOOT | crowd of visitors in front of a big aquarium window, backs to camera, dark grade | PUSH_IN | none | murmur of a crowd, low bed |
+| S13 | 48.73-51.05 | So why was it so hard? | TEXT | black card, two lines | PUSH_IN | SO WHY WAS IT / SO *HARD?* (words land on the voice) | near silence under the card, one low tone |
+| S14 | 51.05-54.70 | Two things about great whites matter here, as far as we know. | ANIM+LABEL | a great white in open water, two small markers 1 and 2 light up beside it; yellow caption AS FAR AS WE KNOW | PUSH_IN | markers 1 (51.05) and 2 (52.16); caption AS FAR AS WE KNOW (53.31) | bed, soft tick per marker |
+| S15 | 54.70-57.25 | First, they need to keep swimming. | FOOT | a real great white swimming, steady and unstoppable, dark teal grade | PUSH_IN | none | steady water rush, low bed |
+| S16 | 57.25-59.15 | A tank has walls. | ANIM | tank wall: the shark swims right, meets the glass, the wall flashes orange and she has to turn | PUSH_IN | none | dull glass thud on "walls" (58.35) |
+| S17 | 59.15-62.61 | Second, they have very strong electrical sensing. | ANIM | close on the great white snout, cyan rings pulse out of it, tiny glints in the water answer back | PUSH_IN | none | sonar-like pulse, thin electric hum |
+| S18 | 62.61-68.50 | That means they can feel tiny electric signals in the water, the way you feel a tap on your shoulder. | ANIM | the rings turn into tiny ripples and drift across to a small person; on "tap" a dashed ghost hand touches their shoulder | PAN (shark to person) | none | soft tick, tiny electric crackle, a gentle tap on 67.09 |
+| S19 | 68.50-69.74 | We will come back to both. | ANIM | pull out: the shark with a faint wall frame and faint rings around it (both ideas together) | PULL_OUT | none | bed swells, then fades for the part break |
+
+## FOOT slots (3 search keywords + fallback; modern stand-ins only, never fake megalodon footage)
+| shot | need | keywords | fallback |
+|---|---|---|---|
+| S02 | Empty aquarium tank, no fish, cold light through the glass, dark grade | empty aquarium tank; aquarium tank drained empty; empty fish tank glass dark | dark aquarium glass corridor |
+| S03 | California coast bay at dusk, waves on rocks (Monterey Bay stand-in, no fake footage) | monterey bay california coast; california coast ocean dusk aerial; monterey bay waves rocks | california coastline waves |
+| S09 | A great white shark swimming away into open blue water, camera follows (real great white is fine here) | great white shark swimming away; shark swimming open ocean blue; shark underwater dark teal | any large shark underwater, dark |
+| S10 | A visitor silhouette standing at aquarium glass, quiet moment, dark grade | person watching aquarium glass; aquarium visitor silhouette tank; child looking at fish tank | aquarium visitors silhouette fish window |
+| S12 | Crowd of visitors in front of a big aquarium window, backs to camera, dark grade | aquarium visitors crowd tank; tourists aquarium big window; people watching shark tank aquarium | aquarium visitors silhouette fish window |
+| S15 | Real great white shark swimming steadily in open water, dark teal grade | great white shark underwater; great white shark swimming; shark open ocean dark | any large shark underwater, dark |
