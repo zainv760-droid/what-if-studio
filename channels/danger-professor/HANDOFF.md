@@ -43,8 +43,8 @@ status words: `todo` · `doing` · `done` · `pc`
 | part | voice | covers | shotlist | anim code | storyboard ok | footage slots in MUSE | sound cues | who |
 |---|---|---|---|---|---|---|---|---|
 | dp-megalodon-p01 | 76.1 s | hook: 100k cal, bus in garage, 3 questions, promise | done | done | done | done | done | claude-J |
-| dp-megalodon-p02 | 56.4 s | director job, tooth, size 15 m | todo | todo | todo | todo | todo | claude-B |
-| dp-megalodon-p03 | 67.1 s | tongue stones/Steno, DNA half-life, great white intro | todo | todo | todo | todo | todo | claude-B |
+| dp-megalodon-p02 | 56.4 s | director job, tooth, size 15 m | done | done | done | done | done | claude-B |
+| dp-megalodon-p03 | 67.1 s | tongue stones/Steno, DNA half-life, great white intro | done | done | done | done | done | claude-B |
 | dp-megalodon-p04 | 70.2 s | Monterey quiz (6 months), swim + electro-sense | todo | todo | todo | todo | todo | claude-C |
 | dp-megalodon-p05 | 68.3 s | knowledge gap, Georgia Aquarium, shark in tank | todo | todo | todo | todo | todo | claude-C |
 | dp-megalodon-p06 | 72.5 s | whale shark vs meg, Nicole 20,000 km, bigger tank | todo | todo | todo | todo | todo | claude-D |
@@ -67,6 +67,14 @@ status words: `todo` · `doing` · `done` · `pc`
 - Pace: plan.py prints "slower than genre" (20 cuts/min) because S10-S12 are deliberate long garage moves (EDIT.md: animation = one continuous move). If the owner wants faster, split S18 (FOOT, 4.2 s) first.
 - Storyboard: Remotion stills cannot run in the sandbox (needs remotion.media download). Check was done with a static fallback (esbuild + react-dom/server + cairosvg, outside the repo). cairosvg garbles TEXT cards (tspan) and ignores blend modes/footage placeholders, so S01/S09/S16/S23/S26 text timing needs one look in `npx remotion studio` (DpMegalodonP01) on the PC.
 - timeline.audio is empty on purpose: part voice is public/dp-megalodon-p01/voice_raw.mp3 (plan.py only looks for voice.wav/mp3). Muse mixes with inbox/megalodon.mp3.
+- REQUEST: (none)
+
+## p02 + p03 notes (claude-B, done)
+- Files: parts/dp-megalodon-p02.md (18 shots) and p03.md (22 shots) · studio/src/episodes/dp-megalodon-p02/ and p03/ (index, shots, episode.json, words.json, timeline.json, footage.json; p02 also common.tsx = shared helpers) · both registered in episodes/index.ts · FOOT slots (5 in p02, 6 in p03) and sound cue summaries are in muse/megalodon-MUSE.md. `npx tsc --noEmit` = 0 errors.
+- Numbers on screen: p02 ABOUT 7 INCHES / ROUGHLY 23 MILLION YEARS AGO / ABOUT 3.5 MILLION YEARS AGO / ABOUT 15 METERS / ABOUT 50 FEET / TENS OF TONS; p03 1667 / ABOUT 521 YEARS. Hedges kept: SCIENTISTS THINK, SCIENTISTS ESTIMATE, SCIENTISTS SAY, WEIGHT: ESTIMATED. p03 S08-S09 is the honesty beat (BE HONEST, CANNOT BRING BACK), so no claim that megalodon can return.
+- Storyboard: Remotion stills cannot run in the sandbox, so the check used the same static fallback as p01 (esbuild + react-dom/server + cairosvg, outside the repo, remotion stubbed). All 40 shots rendered at two frames each with no errors. One fix: p02 S17 shark moved down (y 380 -> 460) because the dorsal fin was clipped at the top edge. cairosvg garbles TEXT cards (tspan) and cannot show footage, so text timing needs one look in `npx remotion studio` (DpMegalodonP02, DpMegalodonP03) on the PC. TEXT cards: p02 S03, S07, S14; p03 S01, S05, S08, S15, S22. FOOT shots look empty in the static check by design (DpFootageSlot placeholder).
+- Pace: no two TEXT cards back to back in either part. The text cards p03 S22 (last shot) and the next part's first shot are in different parts, so p04 owner should avoid opening with a TEXT card if possible.
+- timeline.audio is empty on purpose (same as p01): Muse mixes with inbox/megalodon.mp3.
 - REQUEST: (none)
 
 ## Next action

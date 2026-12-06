@@ -276,7 +276,7 @@ export const S17: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <Cam t={t} len={len} from={1.12} to={1} cx={960} cy={560}>
       <DpOcean t={t} tone="mid" floor />
-      <DpShark kind="meg" uid="m" x={960} y={380} scale={1.1} t={t} />
+      <DpShark kind="meg" uid="m" x={960} y={460} scale={1.1} t={t} />
       <DpGhostCompare kind="bus" x={816} y={930} scale={1.5} tag={t < short ? 'CITY BUS' : 'THE BUS LOOKS SHORT'} t={t - c1} tagDy={80} />
     </Cam>
   );
