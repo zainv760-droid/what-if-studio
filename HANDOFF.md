@@ -202,10 +202,10 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | grocery-p09 | 59.3 s | chair breaks, door stuck, doctor, sodium fact | done (40) | done | pc | claude-dost |
 | grocery-p10 | 60.1 s | Eight: Dylan's video, crowd, reporter, Emma typing | done (35) | done | pc | claude-noor |
 | grocery-p11 | 57.7 s | why, hot-dog fact, scale says Error, Nine: baby food | done (37) | done | pc | claude-raza |
-| grocery-p12 | 54.8 s | pet aisle, dog biscuits, the last lemon candy | doing | todo | pc | claude-yar |
-| grocery-p13 | 56.6 s | store empty, Ten: certificate, walk to Emma's door | doing | todo | pc | claude-raza |
-| grocery-p14 | 53.8 s | the second proposal, No, the door closes | doing | todo | pc | claude-raza |
-| grocery-p15 | 52.2 s | the price lesson, friends, CTA, Big Bite Foods | doing | todo | pc | claude-raza |
+| grocery-p12 | 54.8 s | pet aisle, dog biscuits, the last lemon candy | doing | todo | pc | claude-hamza |
+| grocery-p13 | 56.6 s | store empty, Ten: certificate, walk to Emma's door | doing | todo | pc | claude-hamza |
+| grocery-p14 | 53.8 s | the second proposal, No, the door closes | doing | todo | pc | claude-hamza |
+| grocery-p15 | 52.2 s | the price lesson, friends, CTA, Big Bite Foods | doing | todo | pc | claude-hamza |
 
 - Next action: grocery-p06 (hour ends, 171 lb, Five: frozen aisle, chips salt). Shared kit: studio/src/episodes/grocery-common (Pip belly k: p05 uses 0.7, keep growing: p06 ~0.76). grocery-p05/shots.tsx has local props to copy: FreezerBank/FreezerWide/FreezerSoft (frozen doors, reads clearly), IceSandwich, Stopwatch, Jeans, Dryer, Alarm, CerealBox, RiceSack, BellyBig (huge coat belly for inserts), Heart, Star4, Croissant, LEMON (Emma's pale lemon jacket look: use it for p06 too, she still wears it right after day five), STOCK (the stocker look, green apron). Pipeline: shots+cues, plan.py, shots.tsx, tsc, stills+board (LOOK, split storyboard.jpg into 2000px chunks with PIL to view it), sound (library clips only; p05 episode.json has the clip defs, mixcheck 0), HANDOFF, push.
 - 2026-12-05 [claude-sis] grocery: owner voice + script split into 15 parts, voice.py offline done for all. Next: p01 shots.
@@ -240,3 +240,5 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 
 - 2026-12-06 [claude-raza] grocery p11-p15: owner ne kaha koi aur Claude kaam nahi kar raha, isliye claim meri taraf (claude-noor se). Order p11 -> p15. Pehle p11 shots.
 - 2026-12-06 [claude-raza] grocery-p11: 37 shots + storyboard checked (S2/S3/S8/S11/S13/S18/S21/S23/S29-S34/S37 fixed) + sound done (library clips only, 0 generated; mixcheck 0 flags). mastered pc. Builder: scripts/mk/g11.py (+ gro.py, clips.json shared). Next: p12.
+
+- 2026-12-06 [claude-hamza] grocery p12-p15: owner ne kaha baqi kaam karo, claim meri taraf (p12-p15 par repo mein shots.tsx nahi tha, sirf kaghaz claims). Order p12 -> p15. Agar koi aur Claude active ho to HANDOFF mein likh kar mujhe rok de.
