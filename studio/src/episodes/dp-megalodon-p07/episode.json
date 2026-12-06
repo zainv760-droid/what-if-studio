@@ -13,5 +13,153 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "footage",
+   "set": "",
+   "note": "tank being built (FOOT)",
+   "key": 50
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "meg in tank, hungry",
+   "key": 100
+  },
+  {
+   "id": "S03",
+   "size": "footage",
+   "set": "",
+   "note": "breakfast table (FOOT)",
+   "key": 30
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "one person one plate, 2,000 CALORIES",
+   "key": 60
+  },
+  {
+   "id": "S05",
+   "size": "icon",
+   "set": "",
+   "note": "flame icon = energy",
+   "key": 60
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "meg, hedged 100,000 chip",
+   "key": 110
+  },
+  {
+   "id": "S07",
+   "size": "data",
+   "set": "",
+   "note": "2,000 vs 100,000 bars, 50 TIMES",
+   "key": 60
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "set": "",
+   "note": "50 people at one table",
+   "key": 100
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "pull out, meg over the table",
+   "key": 60
+  },
+  {
+   "id": "S10",
+   "size": "footage",
+   "set": "",
+   "note": "whale underwater (FOOT)",
+   "key": 50
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "whale bone bite marks + ghost meg",
+   "key": 130
+  },
+  {
+   "id": "S12",
+   "size": "data",
+   "set": "",
+   "note": "jaw + bite force gauge",
+   "key": 130
+  },
+  {
+   "id": "S13",
+   "size": "card",
+   "set": "",
+   "note": "TEXT: whale hunter",
+   "key": 60
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "But"
+  },
+  {
+   "shot": "S02",
+   "at": "Now"
+  },
+  {
+   "shot": "S03",
+   "at": "Let"
+  },
+  {
+   "shot": "S04",
+   "at": "A"
+  },
+  {
+   "shot": "S05",
+   "at": "A#2"
+  },
+  {
+   "shot": "S06",
+   "at": "One"
+  },
+  {
+   "shot": "S07",
+   "at": "That"
+  },
+  {
+   "shot": "S08",
+   "at": "Picture"
+  },
+  {
+   "shot": "S09",
+   "at": "That"
+  },
+  {
+   "shot": "S10",
+   "at": "Now"
+  },
+  {
+   "shot": "S11",
+   "at": "Scientists"
+  },
+  {
+   "shot": "S12",
+   "at": "A"
+  },
+  {
+   "shot": "S13",
+   "at": "That"
+  }
+ ],
+ "fx": []
 }

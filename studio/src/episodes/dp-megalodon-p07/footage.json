@@ -1,0 +1,32 @@
+[
+ {
+  "id": "S01",
+  "kind": "video",
+  "want": "Huge aquarium tank being built: giant glass panels, cranes, workers, dark moody grade",
+  "search": "aquarium construction glass panel crane",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 0,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S03",
+  "kind": "video",
+  "want": "Breakfast table in a kitchen: eggs, toast, cereal, coffee, dark moody grade",
+  "search": "breakfast table eggs toast kitchen",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 0,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S10",
+  "kind": "video",
+  "want": "Large whale swimming underwater, seen from the side, dark teal grade",
+  "search": "humpback whale underwater swimming",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 0,
+  "license": "free to use / CC"
+ }
+]

@@ -1,0 +1,233 @@
+{
+ "slug": "dp-megalodon-p07",
+ "title": "",
+ "fps": 30,
+ "total": 1591,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 126,
+   "t0": 0,
+   "t1": 126,
+   "line": "But say you somehow find the room. Say the tank is built."
+  },
+  {
+   "shot": "S02",
+   "a": 126,
+   "b": 301,
+   "t0": 0,
+   "t1": 175,
+   "line": "Now comes a problem that arrives every single day, and it arrives hungry."
+  },
+  {
+   "shot": "S03",
+   "a": 301,
+   "b": 364,
+   "t0": 0,
+   "t1": 63,
+   "line": "Let us talk about breakfast."
+  },
+  {
+   "shot": "S04",
+   "a": 364,
+   "b": 460,
+   "t0": 0,
+   "t1": 96,
+   "line": "A human needs about two thousand calories a day."
+  },
+  {
+   "shot": "S05",
+   "a": 460,
+   "b": 565,
+   "t0": 0,
+   "t1": 105,
+   "line": "A calorie is just a way to measure the energy in food."
+  },
+  {
+   "shot": "S06",
+   "a": 565,
+   "b": 747,
+   "t0": 0,
+   "t1": 182,
+   "line": "One study suggests a megalodon may have needed about one hundred thousand calories a day."
+  },
+  {
+   "shot": "S07",
+   "a": 747,
+   "b": 831,
+   "t0": 0,
+   "t1": 84,
+   "line": "That is fifty times what you need."
+  },
+  {
+   "shot": "S08",
+   "a": 831,
+   "b": 979,
+   "t0": 0,
+   "t1": 148,
+   "line": "Picture fifty people at one table, every day, with no days off."
+  },
+  {
+   "shot": "S09",
+   "a": 979,
+   "b": 1054,
+   "t0": 0,
+   "t1": 75,
+   "line": "That is one shark."
+  },
+  {
+   "shot": "S10",
+   "a": 1054,
+   "b": 1150,
+   "t0": 0,
+   "t1": 96,
+   "line": "Now, what did it eat? We have a clue."
+  },
+  {
+   "shot": "S11",
+   "a": 1150,
+   "b": 1340,
+   "t0": 0,
+   "t1": 190,
+   "line": "Scientists have found whale bones with bite marks, and those marks support the idea that it ate whales."
+  },
+  {
+   "shot": "S12",
+   "a": 1340,
+   "b": 1528,
+   "t0": 0,
+   "t1": 188,
+   "line": "A famous study of its bite estimated a very high bite force, which means how hard it could bite."
+  },
+  {
+   "shot": "S13",
+   "a": 1528,
+   "b": 1591,
+   "t0": 0,
+   "t1": 63,
+   "line": "That fits the story of a whale hunter."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "footage",
+   "key": 50,
+   "len": 126,
+   "first": 0,
+   "line": "But say you somehow find the room. Say the tank is built.",
+   "note": "tank being built (FOOT)"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 100,
+   "len": 175,
+   "first": 126,
+   "line": "Now comes a problem that arrives every single day, and it arrives hungry.",
+   "note": "meg in tank, hungry"
+  },
+  {
+   "id": "S03",
+   "size": "footage",
+   "key": 30,
+   "len": 63,
+   "first": 301,
+   "line": "Let us talk about breakfast.",
+   "note": "breakfast table (FOOT)"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 60,
+   "len": 96,
+   "first": 364,
+   "line": "A human needs about two thousand calories a day.",
+   "note": "one person one plate, 2,000 CALORIES"
+  },
+  {
+   "id": "S05",
+   "size": "icon",
+   "key": 60,
+   "len": 105,
+   "first": 460,
+   "line": "A calorie is just a way to measure the energy in food.",
+   "note": "flame icon = energy"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 110,
+   "len": 182,
+   "first": 565,
+   "line": "One study suggests a megalodon may have needed about one hundred thousand calories a day.",
+   "note": "meg, hedged 100,000 chip"
+  },
+  {
+   "id": "S07",
+   "size": "data",
+   "key": 60,
+   "len": 84,
+   "first": 747,
+   "line": "That is fifty times what you need.",
+   "note": "2,000 vs 100,000 bars, 50 TIMES"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 100,
+   "len": 148,
+   "first": 831,
+   "line": "Picture fifty people at one table, every day, with no days off.",
+   "note": "50 people at one table"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 60,
+   "len": 75,
+   "first": 979,
+   "line": "That is one shark.",
+   "note": "pull out, meg over the table"
+  },
+  {
+   "id": "S10",
+   "size": "footage",
+   "key": 50,
+   "len": 96,
+   "first": 1054,
+   "line": "Now, what did it eat? We have a clue.",
+   "note": "whale underwater (FOOT)"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 130,
+   "len": 190,
+   "first": 1150,
+   "line": "Scientists have found whale bones with bite marks, and those marks support the idea that it ate whales.",
+   "note": "whale bone bite marks + ghost meg"
+  },
+  {
+   "id": "S12",
+   "size": "data",
+   "key": 130,
+   "len": 188,
+   "first": 1340,
+   "line": "A famous study of its bite estimated a very high bite force, which means how hard it could bite.",
+   "note": "jaw + bite force gauge"
+  },
+  {
+   "id": "S13",
+   "size": "card",
+   "key": 60,
+   "len": 63,
+   "first": 1528,
+   "line": "That fits the story of a whale hunter.",
+   "note": "TEXT: whale hunter"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}
