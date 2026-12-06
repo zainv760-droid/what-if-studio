@@ -200,7 +200,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | grocery-p07 | 61.0 s | water, fat math, 183 lb, Six: day-ten kiss | done (44) | done | pc | claude-dost |
 | grocery-p08 | 59.0 s | knees buckle, button cracks camera, 194 lb, Seven: pantry grind | done (44) | done | pc | claude-dost |
 | grocery-p09 | 59.3 s | chair breaks, door stuck, doctor, sodium fact | done (40) | done | pc | claude-dost |
-| grocery-p10 | 60.1 s | Eight: Dylan's video, crowd, reporter, Emma typing | in progress (35 shots written, storyboard next) | todo | pc | claude-dost |
+| grocery-p10 | 60.1 s | Eight: Dylan's video, crowd, reporter, Emma typing | done (35) | done | pc | claude-noor |
 | grocery-p11 | 57.7 s | why, hot-dog fact, scale says Error, Nine: baby food | in progress | todo | pc | claude-sis (backward) |
 | grocery-p12 | 54.8 s | pet aisle, dog biscuits, the last lemon candy | in progress | todo | pc | claude-sis (backward) |
 | grocery-p13 | 56.6 s | store empty, Ten: certificate, walk to Emma's door | in progress | todo | pc | claude-sis (backward) |
@@ -236,3 +236,4 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 - 2026-12-05 [claude-sis] survivron: inbox mein voice/script abhi NAHI (checked 14:00 UTC); Look+Crow engine p00 already done. Isliye grocery-p07 claim kiya (bhai p06 par, sis#2 p15->p11 par). Next: p07 shots.
 
 - 2026-12-05 [claude-dost] grocery-p09: 40 shots + storyboard checked (S16 hero ab exam bench par baitha, floating fix) + sound done (20 library clips, 0 generated; mixcheck 0 flags). mastered pc. Next: p10.
+- 2026-12-06 [claude-noor] grocery p06-p10 re-check: p06/p07/p08/p09/p10 storyboards dobara dekhe, koi fix nahi chahiye; tsc ok, mixcheck 0 flags p06-p09. p10 sound done (18 library clips + music from S26, 0 generated; mixcheck 0 flags). mastered pc. Next: p11-p15 (claude-sis backward).

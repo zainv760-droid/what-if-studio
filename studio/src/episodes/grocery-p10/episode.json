@@ -376,5 +376,289 @@
   "crush",
   "sis",
   "mom"
- ]
+ ],
+ "sound": {
+  "clips": {
+   "blip": [
+    "a small handheld game console bleeping one short electronic note, cartoon, soft, short",
+    0.6
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "gasp": [
+    "two young people gasping in surprise at the same moment, cartoon, short",
+    0.8
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "paste_pop": [
+    "a bright magical pop as an object appears out of thin air, a soft shimmering whoosh into a pop",
+    0.7
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "big_step": [
+    "a cartoon exaggerated careful tiptoe step, light airy whoosh",
+    0.7
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ]
+  },
+  "events": [
+   [
+    "S2+6",
+    "gasp",
+    0.04
+   ],
+   [
+    "S3+10",
+    "select_draw",
+    0.04
+   ],
+   [
+    "S3+48",
+    "pop",
+    0.07
+   ],
+   [
+    "S4+4",
+    "counter_tick",
+    0.04
+   ],
+   [
+    "S5+3",
+    "blip",
+    0.03
+   ],
+   [
+    "S6+4",
+    "counter_tick",
+    0.04
+   ],
+   [
+    "S6+30",
+    "ding",
+    0.05
+   ],
+   [
+    "S7+6",
+    "step",
+    0.04
+   ],
+   [
+    "S7+14",
+    "step",
+    0.04
+   ],
+   [
+    "S8+5",
+    "paste_pop",
+    0.05
+   ],
+   [
+    "S9+5",
+    "pop",
+    0.06
+   ],
+   [
+    "S10+6",
+    "sparkle",
+    0.04
+   ],
+   [
+    "S11+4",
+    "point_chime",
+    0.04
+   ],
+   [
+    "S12+6",
+    "gulp",
+    0.04
+   ],
+   [
+    "S13+4",
+    "heartbeat",
+    0.05
+   ],
+   [
+    "S14+5",
+    "heartbeat",
+    0.05
+   ],
+   [
+    "S14+22",
+    "gulp",
+    0.04
+   ],
+   [
+    "S15+5",
+    "big_step",
+    0.04
+   ],
+   [
+    "S15+20",
+    "step",
+    0.04
+   ],
+   [
+    "S16+4",
+    "land",
+    0.05
+   ],
+   [
+    "S17+6",
+    "step",
+    0.04
+   ],
+   [
+    "S18+6",
+    "paste_pop",
+    0.05
+   ],
+   [
+    "S19+3",
+    "pop",
+    0.07
+   ],
+   [
+    "S19+14",
+    "sparkle",
+    0.04
+   ],
+   [
+    "S20+8",
+    "gulp",
+    0.04
+   ],
+   [
+    "S21+4",
+    "select_draw",
+    0.04
+   ],
+   [
+    "S22+4",
+    "blip",
+    0.03
+   ],
+   [
+    "S23+4",
+    "heartbeat",
+    0.04
+   ],
+   [
+    "S24+4",
+    "sparkle",
+    0.04
+   ],
+   [
+    "S25+4",
+    "gasp",
+    0.04
+   ],
+   [
+    "S26+4",
+    "pop",
+    0.06
+   ],
+   [
+    "S27+4",
+    "point_chime",
+    0.05
+   ],
+   [
+    "S28+4",
+    "paste_pop",
+    0.05
+   ],
+   [
+    "S29+4",
+    "step",
+    0.04
+   ],
+   [
+    "S31+6",
+    "blip",
+    0.03
+   ],
+   [
+    "S31+24",
+    "blip",
+    0.03
+   ],
+   [
+    "S32+3",
+    "roof_wind",
+    0.04,
+    "onset",
+    "S35"
+   ],
+   [
+    "S33+4",
+    "gulp",
+    0.04
+   ],
+   [
+    "S34+14",
+    "heartbeat",
+    0.05
+   ],
+   [
+    "S35+4",
+    "drone_hit",
+    0.04
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -11,
+   "music_lu": -14.8
+  },
+  "music": {
+   "clip": "music",
+   "from": "S26"
+  }
+ }
 }
