@@ -1,0 +1,82 @@
+[
+ {
+  "id": "S01",
+  "kind": "video",
+  "want": "Dark ocean at dusk, a shark fin cutting the surface, movie mood (modern stand-in)",
+  "search": "shark fin dark water surface",
+  "keywords": [
+   "shark fin dark water surface",
+   "shark fin ocean dusk",
+   "dark stormy sea shark silhouette"
+  ],
+  "fallback": "dark ocean waves at dusk",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 2.9,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S05",
+  "kind": "video",
+  "want": "Giant aquarium hall, huge tank wall, visitors tiny in front of the glass, dark grade",
+  "search": "giant aquarium tank wall visitors",
+  "keywords": [
+   "giant aquarium tank wall visitors",
+   "largest aquarium hall tunnel",
+   "aquarium glass wall people silhouette"
+  ],
+  "fallback": "aquarium visitors silhouette fish window",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 2.7,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S08",
+  "kind": "video",
+  "want": "Large fossil shark tooth macro close-up, slowly turning, dark background (modern stand-in)",
+  "search": "fossil shark tooth macro",
+  "keywords": [
+   "fossil shark tooth macro",
+   "giant shark tooth fossil hand",
+   "shark tooth fossil museum close up"
+  ],
+  "fallback": "fossil teeth museum display case",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 1.8,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S12",
+  "kind": "video",
+  "want": "Natural history museum hall with old fossil skeletons and shark jaw displays, dark moody grade",
+  "search": "natural history museum fossil hall",
+  "keywords": [
+   "natural history museum fossil hall",
+   "museum fossil skeleton dark",
+   "prehistoric fossil museum display"
+  ],
+  "fallback": "dark museum corridor with display cases",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 3.1,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S16",
+  "kind": "video",
+  "want": "Big semi truck with a long trailer driving on a highway, side-on, dark teal grade",
+  "search": "semi truck trailer highway",
+  "keywords": [
+   "semi truck trailer highway",
+   "long haul truck side view",
+   "big rig truck driving"
+  ],
+  "fallback": "freight trailer parked at a depot",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 3.3,
+  "license": "free to use / CC"
+ }
+]

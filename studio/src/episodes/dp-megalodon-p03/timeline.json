@@ -1,0 +1,386 @@
+{
+ "slug": "dp-megalodon-p03",
+ "title": "",
+ "fps": 30,
+ "total": 2020,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 55,
+   "t0": 0,
+   "t1": 55,
+   "line": "Here is a fun fact."
+  },
+  {
+   "shot": "S02",
+   "a": 55,
+   "b": 124,
+   "t0": 0,
+   "t1": 69,
+   "line": "For a long time, people did not know"
+  },
+  {
+   "shot": "S03",
+   "a": 124,
+   "b": 187,
+   "t0": 0,
+   "t1": 63,
+   "line": "what fossil shark teeth were."
+  },
+  {
+   "shot": "S04",
+   "a": 187,
+   "b": 287,
+   "t0": 0,
+   "t1": 100,
+   "line": "In Europe, people found them in the ground and called them"
+  },
+  {
+   "shot": "S05",
+   "a": 287,
+   "b": 321,
+   "t0": 0,
+   "t1": 34,
+   "line": "tongue stones."
+  },
+  {
+   "shot": "S06",
+   "a": 321,
+   "b": 387,
+   "t0": 0,
+   "t1": 66,
+   "line": "Then, in sixteen sixty seven,"
+  },
+  {
+   "shot": "S07",
+   "a": 387,
+   "b": 503,
+   "t0": 0,
+   "t1": 116,
+   "line": "a man named Nicolas Steno showed they were shark teeth."
+  },
+  {
+   "shot": "S08",
+   "a": 503,
+   "b": 565,
+   "t0": 0,
+   "t1": 62,
+   "line": "Now I have to be honest with you."
+  },
+  {
+   "shot": "S09",
+   "a": 565,
+   "b": 646,
+   "t0": 0,
+   "t1": 81,
+   "line": "We cannot bring megalodon back."
+  },
+  {
+   "shot": "S10",
+   "a": 646,
+   "b": 751,
+   "t0": 0,
+   "t1": 105,
+   "line": "Every animal has a genetic code inside its cells, like an"
+  },
+  {
+   "shot": "S11",
+   "a": 751,
+   "b": 876,
+   "t0": 0,
+   "t1": 125,
+   "line": "instruction book. That book falls apart over time."
+  },
+  {
+   "shot": "S12",
+   "a": 876,
+   "b": 1016,
+   "t0": 0,
+   "t1": 140,
+   "line": "Scientists say its half life is about five hundred twenty one years."
+  },
+  {
+   "shot": "S13",
+   "a": 1016,
+   "b": 1118,
+   "t0": 0,
+   "t1": 102,
+   "line": "Half life just means how fast something breaks down."
+  },
+  {
+   "shot": "S14",
+   "a": 1118,
+   "b": 1216,
+   "t0": 0,
+   "t1": 98,
+   "line": "After millions of years, none is left."
+  },
+  {
+   "shot": "S15",
+   "a": 1216,
+   "b": 1324,
+   "t0": 0,
+   "t1": 108,
+   "line": "So this is a thought experiment, a big what if."
+  },
+  {
+   "shot": "S16",
+   "a": 1324,
+   "b": 1474,
+   "t0": 0,
+   "t1": 150,
+   "line": "Your boss does not care. Your boss has never once asked about the budget."
+  },
+  {
+   "shot": "S17",
+   "a": 1474,
+   "b": 1566,
+   "t0": 0,
+   "t1": 92,
+   "line": "Before you spend a penny, you do the smart thing."
+  },
+  {
+   "shot": "S18",
+   "a": 1566,
+   "b": 1679,
+   "t0": 0,
+   "t1": 113,
+   "line": "You look at what already happened with a smaller shark."
+  },
+  {
+   "shot": "S19",
+   "a": 1679,
+   "b": 1789,
+   "t0": 0,
+   "t1": 110,
+   "line": "The great white. The famous one, from the movies."
+  },
+  {
+   "shot": "S20",
+   "a": 1789,
+   "b": 1863,
+   "t0": 0,
+   "t1": 74,
+   "line": "If any big hunting shark can teach us what"
+  },
+  {
+   "shot": "S21",
+   "a": 1863,
+   "b": 1964,
+   "t0": 0,
+   "t1": 101,
+   "line": "a tank does to a hunter, it is this one."
+  },
+  {
+   "shot": "S22",
+   "a": 1964,
+   "b": 2020,
+   "t0": 0,
+   "t1": 56,
+   "line": "So here is what happened."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "card",
+   "key": 40,
+   "len": 55,
+   "first": 0,
+   "line": "Here is a fun fact.",
+   "note": "A FUN FACT card"
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "key": 40,
+   "len": 69,
+   "first": 55,
+   "line": "For a long time, people did not know",
+   "note": "old curiosities (FOOT)"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 40,
+   "len": 63,
+   "first": 124,
+   "line": "what fossil shark teeth were.",
+   "note": "tooth + question mark"
+  },
+  {
+   "id": "S04",
+   "size": "footage",
+   "key": 40,
+   "len": 100,
+   "first": 187,
+   "line": "In Europe, people found them in the ground and called them",
+   "note": "fossils in the ground (FOOT)"
+  },
+  {
+   "id": "S05",
+   "size": "card",
+   "key": 24,
+   "len": 34,
+   "first": 287,
+   "line": "tongue stones.",
+   "note": "TONGUE STONES card"
+  },
+  {
+   "id": "S06",
+   "size": "footage",
+   "key": 40,
+   "len": 66,
+   "first": 321,
+   "line": "Then, in sixteen sixty seven,",
+   "note": "old manuscript (FOOT) + year chip"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 100,
+   "len": 116,
+   "first": 387,
+   "line": "a man named Nicolas Steno showed they were shark teeth.",
+   "note": "tooth -> ghost shark (Steno)"
+  },
+  {
+   "id": "S08",
+   "size": "card",
+   "key": 50,
+   "len": 62,
+   "first": 503,
+   "line": "Now I have to be honest with you.",
+   "note": "BE HONEST card"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 70,
+   "len": 81,
+   "first": 565,
+   "line": "We cannot bring megalodon back.",
+   "note": "meg dissolves, cannot bring back"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 80,
+   "len": 105,
+   "first": 646,
+   "line": "Every animal has a genetic code inside its cells, like an",
+   "note": "zoom into cell, DNA helix"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 100,
+   "len": 125,
+   "first": 751,
+   "line": "instruction book. That book falls apart over time.",
+   "note": "book falls apart"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 100,
+   "len": 140,
+   "first": 876,
+   "line": "Scientists say its half life is about five hundred twenty one years.",
+   "note": "half-life decay graph"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 70,
+   "len": 102,
+   "first": 1016,
+   "line": "Half life just means how fast something breaks down.",
+   "note": "helix breaks down"
+  },
+  {
+   "id": "S14",
+   "size": "footage",
+   "key": 40,
+   "len": 98,
+   "first": 1118,
+   "line": "After millions of years, none is left.",
+   "note": "empty dusty ground (FOOT) + chips"
+  },
+  {
+   "id": "S15",
+   "size": "card",
+   "key": 70,
+   "len": 108,
+   "first": 1216,
+   "line": "So this is a thought experiment, a big what if.",
+   "note": "A BIG WHAT IF card"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 100,
+   "len": 150,
+   "first": 1324,
+   "line": "Your boss does not care. Your boss has never once asked about the budget.",
+   "note": "boss shrugs, budget stack"
+  },
+  {
+   "id": "S17",
+   "size": "footage",
+   "key": 40,
+   "len": 92,
+   "first": 1474,
+   "line": "Before you spend a penny, you do the smart thing.",
+   "note": "coin close-up (FOOT) + chips"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 80,
+   "len": 113,
+   "first": 1566,
+   "line": "You look at what already happened with a smaller shark.",
+   "note": "great white vs ghost meg"
+  },
+  {
+   "id": "S19",
+   "size": "footage",
+   "key": 40,
+   "len": 110,
+   "first": 1679,
+   "line": "The great white. The famous one, from the movies.",
+   "note": "great white (FOOT) + chips"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 50,
+   "len": 74,
+   "first": 1789,
+   "line": "If any big hunting shark can teach us what",
+   "note": "great white hunting"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 70,
+   "len": 101,
+   "first": 1863,
+   "line": "a tank does to a hunter, it is this one.",
+   "note": "great white in tank"
+  },
+  {
+   "id": "S22",
+   "size": "card",
+   "key": 40,
+   "len": 56,
+   "first": 1964,
+   "line": "So here is what happened.",
+   "note": "WHAT HAPPENED card"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

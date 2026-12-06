@@ -1,0 +1,318 @@
+{
+ "slug": "dp-megalodon-p02",
+ "title": "",
+ "fps": 30,
+ "total": 1692,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 98,
+   "t0": 0,
+   "t1": 98,
+   "line": "If you want the real answer, and not the movie version,"
+  },
+  {
+   "shot": "S02",
+   "a": 98,
+   "b": 168,
+   "t0": 0,
+   "t1": 70,
+   "line": "you are in the right place."
+  },
+  {
+   "shot": "S03",
+   "a": 168,
+   "b": 222,
+   "t0": 0,
+   "t1": 54,
+   "line": "Let me explain your job."
+  },
+  {
+   "shot": "S04",
+   "a": 222,
+   "b": 278,
+   "t0": 0,
+   "t1": 56,
+   "line": "You just got hired as director"
+  },
+  {
+   "shot": "S05",
+   "a": 278,
+   "b": 357,
+   "t0": 0,
+   "t1": 79,
+   "line": "of the biggest aquarium on Earth."
+  },
+  {
+   "shot": "S06",
+   "a": 357,
+   "b": 491,
+   "t0": 0,
+   "t1": 134,
+   "line": "On your first morning, your boss drops a giant tooth on your desk and says,"
+  },
+  {
+   "shot": "S07",
+   "a": 491,
+   "b": 561,
+   "t0": 0,
+   "t1": 70,
+   "line": "we want a megalodon."
+  },
+  {
+   "shot": "S08",
+   "a": 561,
+   "b": 615,
+   "t0": 0,
+   "t1": 54,
+   "line": "Let us look at that tooth."
+  },
+  {
+   "shot": "S09",
+   "a": 615,
+   "b": 752,
+   "t0": 0,
+   "t1": 137,
+   "line": "Megalodon means big tooth, and this one earns the name."
+  },
+  {
+   "shot": "S10",
+   "a": 752,
+   "b": 834,
+   "t0": 0,
+   "t1": 82,
+   "line": "The biggest teeth reached about seven inches,"
+  },
+  {
+   "shot": "S11",
+   "a": 834,
+   "b": 899,
+   "t0": 0,
+   "t1": 65,
+   "line": "close to the length of your hand."
+  },
+  {
+   "shot": "S12",
+   "a": 899,
+   "b": 993,
+   "t0": 0,
+   "t1": 94,
+   "line": "Scientists think the shark lived from roughly twenty three million years"
+  },
+  {
+   "shot": "S13",
+   "a": 993,
+   "b": 1115,
+   "t0": 0,
+   "t1": 122,
+   "line": "ago until about three and a half million years ago."
+  },
+  {
+   "shot": "S14",
+   "a": 1115,
+   "b": 1164,
+   "t0": 0,
+   "t1": 49,
+   "line": "Now the size."
+  },
+  {
+   "shot": "S15",
+   "a": 1164,
+   "b": 1318,
+   "t0": 0,
+   "t1": 154,
+   "line": "Scientists estimate it was around fifteen meters long, about fifty feet."
+  },
+  {
+   "shot": "S16",
+   "a": 1318,
+   "b": 1418,
+   "t0": 0,
+   "t1": 100,
+   "line": "That is as long as a big semi truck trailer."
+  },
+  {
+   "shot": "S17",
+   "a": 1418,
+   "b": 1528,
+   "t0": 0,
+   "t1": 110,
+   "line": "Park a city bus next to it, and the bus looks short."
+  },
+  {
+   "shot": "S18",
+   "a": 1528,
+   "b": 1692,
+   "t0": 0,
+   "t1": 164,
+   "line": "The weight is estimated in the tens of tons, about like a few buses together."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "footage",
+   "key": 40,
+   "len": 98,
+   "first": 0,
+   "line": "If you want the real answer, and not the movie version,",
+   "note": "movie-style dark water (FOOT)"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 60,
+   "len": 70,
+   "first": 98,
+   "line": "you are in the right place.",
+   "note": "director walks into hallway"
+  },
+  {
+   "id": "S03",
+   "size": "card",
+   "key": 50,
+   "len": 54,
+   "first": 168,
+   "line": "Let me explain your job.",
+   "note": "YOUR JOB card"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 45,
+   "len": 56,
+   "first": 222,
+   "line": "You just got hired as director",
+   "note": "director in front of huge tank"
+  },
+  {
+   "id": "S05",
+   "size": "footage",
+   "key": 40,
+   "len": 79,
+   "first": 278,
+   "line": "of the biggest aquarium on Earth.",
+   "note": "giant aquarium (FOOT)"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 95,
+   "len": 134,
+   "first": 357,
+   "line": "On your first morning, your boss drops a giant tooth on your desk and says,",
+   "note": "office, boss drops tooth"
+  },
+  {
+   "id": "S07",
+   "size": "card",
+   "key": 60,
+   "len": 70,
+   "first": 491,
+   "line": "we want a megalodon.",
+   "note": "WE WANT A MEGALODON card"
+  },
+  {
+   "id": "S08",
+   "size": "footage",
+   "key": 40,
+   "len": 54,
+   "first": 561,
+   "line": "Let us look at that tooth.",
+   "note": "fossil tooth macro (FOOT)"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 100,
+   "len": 137,
+   "first": 615,
+   "line": "Megalodon means big tooth, and this one earns the name.",
+   "note": "tooth close-up, BIG TOOTH"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 60,
+   "len": 82,
+   "first": 752,
+   "line": "The biggest teeth reached about seven inches,",
+   "note": "tooth + 7 INCHES dimension"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 40,
+   "len": 65,
+   "first": 834,
+   "line": "close to the length of your hand.",
+   "note": "tooth vs ghost hand"
+  },
+  {
+   "id": "S12",
+   "size": "footage",
+   "key": 40,
+   "len": 94,
+   "first": 899,
+   "line": "Scientists think the shark lived from roughly twenty three million years",
+   "note": "museum fossil hall (FOOT) + chips"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 70,
+   "len": 122,
+   "first": 993,
+   "line": "ago until about three and a half million years ago.",
+   "note": "timeline 23 -> 3.5 mya"
+  },
+  {
+   "id": "S14",
+   "size": "card",
+   "key": 30,
+   "len": 49,
+   "first": 1115,
+   "line": "Now the size.",
+   "note": "NOW THE SIZE card"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 110,
+   "len": 154,
+   "first": 1164,
+   "line": "Scientists estimate it was around fifteen meters long, about fifty feet.",
+   "note": "meg full length + 15 METERS"
+  },
+  {
+   "id": "S16",
+   "size": "footage",
+   "key": 40,
+   "len": 100,
+   "first": 1318,
+   "line": "That is as long as a big semi truck trailer.",
+   "note": "semi trailer (FOOT)"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 70,
+   "len": 110,
+   "first": 1418,
+   "line": "Park a city bus next to it, and the bus looks short.",
+   "note": "ghost bus beside meg"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 110,
+   "len": 164,
+   "first": 1528,
+   "line": "The weight is estimated in the tens of tons, about like a few buses together.",
+   "note": "weight = few buses"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

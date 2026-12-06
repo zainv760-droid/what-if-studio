@@ -13,5 +13,252 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.48,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "card",
+   "set": "",
+   "note": "A FUN FACT card",
+   "key": 40
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "set": "",
+   "note": "old curiosities (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "tooth + question mark",
+   "key": 40
+  },
+  {
+   "id": "S04",
+   "size": "footage",
+   "set": "",
+   "note": "fossils in the ground (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S05",
+   "size": "card",
+   "set": "",
+   "note": "TONGUE STONES card",
+   "key": 24
+  },
+  {
+   "id": "S06",
+   "size": "footage",
+   "set": "",
+   "note": "old manuscript (FOOT) + year chip",
+   "key": 40
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "tooth -> ghost shark (Steno)",
+   "key": 100
+  },
+  {
+   "id": "S08",
+   "size": "card",
+   "set": "",
+   "note": "BE HONEST card",
+   "key": 50
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "meg dissolves, cannot bring back",
+   "key": 70
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "zoom into cell, DNA helix",
+   "key": 80
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "book falls apart",
+   "key": 100
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "half-life decay graph",
+   "key": 100
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "helix breaks down",
+   "key": 70
+  },
+  {
+   "id": "S14",
+   "size": "footage",
+   "set": "",
+   "note": "empty dusty ground (FOOT) + chips",
+   "key": 40
+  },
+  {
+   "id": "S15",
+   "size": "card",
+   "set": "",
+   "note": "A BIG WHAT IF card",
+   "key": 70
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "boss shrugs, budget stack",
+   "key": 100
+  },
+  {
+   "id": "S17",
+   "size": "footage",
+   "set": "",
+   "note": "coin close-up (FOOT) + chips",
+   "key": 40
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "",
+   "note": "great white vs ghost meg",
+   "key": 80
+  },
+  {
+   "id": "S19",
+   "size": "footage",
+   "set": "",
+   "note": "great white (FOOT) + chips",
+   "key": 40
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "",
+   "note": "great white hunting",
+   "key": 50
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "set": "",
+   "note": "great white in tank",
+   "key": 70
+  },
+  {
+   "id": "S22",
+   "size": "card",
+   "set": "",
+   "note": "WHAT HAPPENED card",
+   "key": 40
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "Here"
+  },
+  {
+   "shot": "S02",
+   "at": "For"
+  },
+  {
+   "shot": "S03",
+   "at": "what"
+  },
+  {
+   "shot": "S04",
+   "at": "In"
+  },
+  {
+   "shot": "S05",
+   "at": "tongue"
+  },
+  {
+   "shot": "S06",
+   "at": "Then"
+  },
+  {
+   "shot": "S07",
+   "at": "a"
+  },
+  {
+   "shot": "S08",
+   "at": "Now"
+  },
+  {
+   "shot": "S09",
+   "at": "We"
+  },
+  {
+   "shot": "S10",
+   "at": "Every"
+  },
+  {
+   "shot": "S11",
+   "at": "instruction"
+  },
+  {
+   "shot": "S12",
+   "at": "Scientists"
+  },
+  {
+   "shot": "S13",
+   "at": "Half#2"
+  },
+  {
+   "shot": "S14",
+   "at": "After"
+  },
+  {
+   "shot": "S15",
+   "at": "So"
+  },
+  {
+   "shot": "S16",
+   "at": "Your"
+  },
+  {
+   "shot": "S17",
+   "at": "Before"
+  },
+  {
+   "shot": "S18",
+   "at": "You#3"
+  },
+  {
+   "shot": "S19",
+   "at": "The"
+  },
+  {
+   "shot": "S20",
+   "at": "If"
+  },
+  {
+   "shot": "S21",
+   "at": "a"
+  },
+  {
+   "shot": "S22",
+   "at": "So"
+  }
+ ],
+ "fx": []
 }

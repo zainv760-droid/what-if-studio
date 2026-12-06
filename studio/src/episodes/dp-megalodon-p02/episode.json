@@ -13,5 +13,208 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.48,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "footage",
+   "set": "",
+   "note": "movie-style dark water (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "director walks into hallway",
+   "key": 60
+  },
+  {
+   "id": "S03",
+   "size": "card",
+   "set": "",
+   "note": "YOUR JOB card",
+   "key": 50
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "director in front of huge tank",
+   "key": 45
+  },
+  {
+   "id": "S05",
+   "size": "footage",
+   "set": "",
+   "note": "giant aquarium (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "office, boss drops tooth",
+   "key": 95
+  },
+  {
+   "id": "S07",
+   "size": "card",
+   "set": "",
+   "note": "WE WANT A MEGALODON card",
+   "key": 60
+  },
+  {
+   "id": "S08",
+   "size": "footage",
+   "set": "",
+   "note": "fossil tooth macro (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "tooth close-up, BIG TOOTH",
+   "key": 100
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "tooth + 7 INCHES dimension",
+   "key": 60
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "tooth vs ghost hand",
+   "key": 40
+  },
+  {
+   "id": "S12",
+   "size": "footage",
+   "set": "",
+   "note": "museum fossil hall (FOOT) + chips",
+   "key": 40
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "timeline 23 -> 3.5 mya",
+   "key": 70
+  },
+  {
+   "id": "S14",
+   "size": "card",
+   "set": "",
+   "note": "NOW THE SIZE card",
+   "key": 30
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "meg full length + 15 METERS",
+   "key": 110
+  },
+  {
+   "id": "S16",
+   "size": "footage",
+   "set": "",
+   "note": "semi trailer (FOOT)",
+   "key": 40
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "",
+   "note": "ghost bus beside meg",
+   "key": 70
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "",
+   "note": "weight = few buses",
+   "key": 110
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "If"
+  },
+  {
+   "shot": "S02",
+   "at": "you#2"
+  },
+  {
+   "shot": "S03",
+   "at": "Let"
+  },
+  {
+   "shot": "S04",
+   "at": "You"
+  },
+  {
+   "shot": "S05",
+   "at": "of"
+  },
+  {
+   "shot": "S06",
+   "at": "On#2"
+  },
+  {
+   "shot": "S07",
+   "at": "we"
+  },
+  {
+   "shot": "S08",
+   "at": "Let"
+  },
+  {
+   "shot": "S09",
+   "at": "Megalodon"
+  },
+  {
+   "shot": "S10",
+   "at": "The#2"
+  },
+  {
+   "shot": "S11",
+   "at": "close"
+  },
+  {
+   "shot": "S12",
+   "at": "Scientists"
+  },
+  {
+   "shot": "S13",
+   "at": "ago"
+  },
+  {
+   "shot": "S14",
+   "at": "Now"
+  },
+  {
+   "shot": "S15",
+   "at": "Scientists"
+  },
+  {
+   "shot": "S16",
+   "at": "That"
+  },
+  {
+   "shot": "S17",
+   "at": "Park"
+  },
+  {
+   "shot": "S18",
+   "at": "The#2"
+  }
+ ],
+ "fx": []
 }

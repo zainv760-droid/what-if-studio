@@ -1,0 +1,98 @@
+[
+ {
+  "id": "S02",
+  "kind": "video",
+  "want": "Old cabinet of curiosities, dusty drawers of rocks and fossils, dark warm moody light",
+  "search": "old fossil collection dusty drawer",
+  "keywords": [
+   "old fossil collection dusty drawer",
+   "cabinet of curiosities fossils",
+   "antique rock collection shelf"
+  ],
+  "fallback": "museum storage shelves fossils",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 2.3,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S04",
+  "kind": "video",
+  "want": "Hands brushing soil off small fossils in the ground at a dig site or cliff, earthy dark grade",
+  "search": "fossil dig hands brushing soil",
+  "keywords": [
+   "fossil dig hands brushing soil",
+   "paleontologist excavation brush",
+   "fossil found in rock cliff"
+  ],
+  "fallback": "archaeology dig site soil close up",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 3.3,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S06",
+  "kind": "video",
+  "want": "Old handwritten book pages and manuscript by candlelight, slow dark push (stand-in for a 1600s study)",
+  "search": "old book manuscript candlelight",
+  "keywords": [
+   "old book manuscript candlelight",
+   "antique handwritten pages dark",
+   "vintage book pages close up"
+  ],
+  "fallback": "old library shelves candlelit",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 2.2,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S14",
+  "kind": "video",
+  "want": "Dry dusty ground, a brush sweeping an empty excavation bed, nothing left, dark grade",
+  "search": "empty dusty excavation brush",
+  "keywords": [
+   "empty dusty excavation brush",
+   "dry cracked ground dust close up",
+   "desert sand dust wind dark"
+  ],
+  "fallback": "dust particles drifting dark background",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 3.2,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S17",
+  "kind": "video",
+  "want": "Coin held between fingers over a palm, macro, dark moody grade",
+  "search": "coin fingers macro dark",
+  "keywords": [
+   "coin fingers macro dark",
+   "hand holding coin close up",
+   "coins falling slow motion dark"
+  ],
+  "fallback": "stack of coins close up",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 3.1,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S19",
+  "kind": "video",
+  "want": "Real great white shark swimming in open water, dark teal grade",
+  "search": "great white shark underwater",
+  "keywords": [
+   "great white shark underwater",
+   "great white shark swimming",
+   "shark open ocean dark"
+  ],
+  "fallback": "any large shark underwater, dark",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 3.7,
+  "license": "free to use / CC"
+ }
+]
