@@ -1,0 +1,17 @@
+{
+ "id": "DpMegalodonP07",
+ "slug": "dp-megalodon-p07",
+ "part": 7,
+ "parts": 17,
+ "script": [
+  {
+   "beat": "part 7",
+   "text": "But say you somehow find the room. Say the tank is built. Now comes a problem that arrives every single day, and it arrives hungry. Let us talk about breakfast. A human needs about two thousand calories a day. A calorie is just a way to measure the energy in food. One study suggests a megalodon may have needed about one hundred thousand calories a day. That is fifty times what you need. Picture fifty people at one table, every day, with no days off. That is one shark. Now, what did it eat? We have a clue. Scientists have found whale bones with bite marks, and those marks support the idea that it ate whales. A famous study of its bite estimated a very high bite force, which means how hard it could bite. That fits the story of a whale hunter."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

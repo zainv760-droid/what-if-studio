@@ -1,0 +1,20 @@
+{
+ "id": "DpMegalodonP01",
+ "slug": "dp-megalodon-p01",
+ "part": 1,
+ "parts": 17,
+ "script": [
+  {
+   "beat": "part 1",
+   "text": "One hundred thousand. That is how many calories scientists estimate a megalodon may have needed every single day. You need about two thousand. So this one shark could need the daily food of fifty people, and you just promised to feed it. Forever. But food is the easy part. Picture a city bus, driving in circles around a parking garage, bumping into every wall, with no exit. Every turn ends at a wall. Day after day. Now make that bus alive, and stretch it to fifteen meters. And that is only one of your problems. So before you sign that contract, tell me this. If feeding it is not the biggest problem, what is? Here is what we are going to find out. First, why did even the great white, a much smaller shark, fail in aquariums? Second, how big would a tank need to be, and does one exist on Earth? Third, what is waiting in that water that you cannot see or hear? And there is one more thing. The very last reason has almost nothing to do with the shark. It is about us, and about the ocean. I promise I will get to it."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [
+  "TITLE LINE 1",
+  "TITLE LINE 2"
+ ],
+ "tail": 0.0
+}

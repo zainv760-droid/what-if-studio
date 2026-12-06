@@ -1,0 +1,17 @@
+{
+ "id": "DpMegalodonP08",
+ "slug": "dp-megalodon-p08",
+ "part": 8,
+ "parts": 17,
+ "script": [
+  {
+   "beat": "part 8",
+   "text": "Now think about your aquarium. Aquariums feed their animals fish and other sea food. Whales are not on the delivery truck. A hunter that needed so much energy would need food in huge amounts, every single day. We cannot say exactly what the menu would be. But the grocery bill would be wild. Your fish supplier would quit on day one. Here is what I find wild about that number. It hints at how this animal lived. A body that needs so much energy has to find big meals again and again. In a tank, there is no hunt. There is only a delivery. Scientists cannot say how a megalodon would feel about that, but it is a strange life for a hunter built for whales. Honestly, I would not want to sign for that delivery. But food is only money, and money you can raise. The next problem is different. You cannot buy your way out of it, and you cannot even see it. Walk through your aquarium with me. What do you see? Pumps pushing water. Lights glowing. Heaters. Cables running under the floor and behind the glass. All of it runs on electricity."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

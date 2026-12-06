@@ -1,0 +1,17 @@
+{
+ "id": "DpMegalodonP14",
+ "slug": "dp-megalodon-p14",
+ "part": 14,
+ "parts": 17,
+ "script": [
+  {
+   "beat": "part 14",
+   "text": "Honestly, that is a smart idea. An ocean pen. Strong nets and walls, set in the open sea. Lots of water. Real waves. Real tides. So what could go wrong? Quite a lot. First, a pen is still a pen. Remember Nicole. She swam about twenty thousand kilometers in nine months. Any pen, even a giant one, is tiny next to that. It is a bigger parking garage, but it is still a garage. Second, the food bill does not go away. One hundred thousand calories a day. You would still have to bring the meals, every day, in any weather. Storms do not care about your schedule. Third, the ocean you build this pen in is not the ocean megalodon knew. Scientists still argue about why megalodon vanished. But the seas have changed in millions of years, and so have the animals in them. Notice what happened. Every fix only moved the wall farther away. First glass walls. Then net walls. Then walls made of distance. But a wall is still a wall."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

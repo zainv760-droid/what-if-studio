@@ -1,0 +1,17 @@
+{
+ "id": "DpMegalodonP05",
+ "slug": "dp-megalodon-p05",
+ "part": 5,
+ "parts": 17,
+ "script": [
+  {
+   "beat": "part 5",
+   "text": "Here is the part I find wild. We are great at building tanks. We are not so great at knowing what a wild hunter needs from one. That gap is where your job gets hard. Great, you say. At least we learned something. But here is the catch. Your shark is not a great white. It is far, far bigger. Whatever went wrong with the small ones, expect it to get bigger too. Much bigger. So let us talk about the tank. The biggest aquarium exhibit on Earth holds millions of gallons of water. The Georgia Aquarium holds about six million. That sounds like a lot, and it is. But compared to the ocean, it is tiny, like a bathtub next to a lake. Now put your shark in it. A fifteen meter animal. Longer than a city bus. About as long as a semi truck trailer. A tank can hold millions of gallons and still be shaped like a hallway. And a shark that long needs room to turn around. Nobody has tested this with a megalodon, of course, so this part is reasoning, not a study."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

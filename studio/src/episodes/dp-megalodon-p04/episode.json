@@ -1,0 +1,17 @@
+{
+ "id": "DpMegalodonP04",
+ "slug": "dp-megalodon-p04",
+ "part": 4,
+ "parts": 17,
+ "script": [
+  {
+   "beat": "part 4",
+   "text": "Many aquariums have tried to keep great whites. Many of those attempts failed. One of the best known efforts was at Monterey Bay in California. They kept young great whites for months, and then they let them go. Now, pick your answer before I tell you. What was the longest a young great white stayed there? Was it about one month? About six months? Or about two years? Lock it in. The longest was roughly six months, as far as we know. Then the shark was released. Think about what that means. A young shark lived in a tank for roughly half a year, and the people who knew it best decided it was time to let it go. Great whites, it turns out, are terrible tourist attractions. So why was it so hard? Two things about great whites matter here, as far as we know. First, they need to keep swimming. A tank has walls. Second, they have very strong electrical sensing. That means they can feel tiny electric signals in the water, the way you feel a tap on your shoulder. We will come back to both."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

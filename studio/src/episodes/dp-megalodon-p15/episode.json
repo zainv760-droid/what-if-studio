@@ -1,0 +1,17 @@
+{
+ "id": "DpMegalodonP15",
+ "slug": "dp-megalodon-p15",
+ "part": 15,
+ "parts": 17,
+ "script": [
+  {
+   "beat": "part 15",
+   "text": "And there is a question we have been dodging, one that has nothing to do with walls at all. Not can we. Should we. Hold on to that, because the ending is where it pays off. So here is the verdict, in three parts. First, what we know. Megalodon was a giant shark, with teeth up to about seven inches. Bite marks on whale bones support that it hunted whales. Great whites have been hard to keep in aquariums, and no genetic code from megalodon survives. Second, what scientists think. It was probably around fifteen meters long, and may have needed about one hundred thousand calories a day. Third, what scientists still argue about. Its exact size, whether it was warm, and how it swam. Put together, as far as anyone can tell, no tank we know of could hold it well. I will not say never. I will say nobody has good reason to think we could."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

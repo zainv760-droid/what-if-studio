@@ -1,0 +1,17 @@
+{
+ "id": "DpMegalodonP03",
+ "slug": "dp-megalodon-p03",
+ "part": 3,
+ "parts": 17,
+ "script": [
+  {
+   "beat": "part 3",
+   "text": "Here is a fun fact. For a long time, people did not know what fossil shark teeth were. In Europe, people found them in the ground and called them tongue stones. Then, in sixteen sixty seven, a man named Nicolas Steno showed they were shark teeth. Now I have to be honest with you. We cannot bring megalodon back. Every animal has a genetic code inside its cells, like an instruction book. That book falls apart over time. Scientists say its half life is about five hundred twenty one years. Half life just means how fast something breaks down. After millions of years, none is left. So this is a thought experiment, a big what if. Your boss does not care. Your boss has never once asked about the budget. Before you spend a penny, you do the smart thing. You look at what already happened with a smaller shark. The great white. The famous one, from the movies. If any big hunting shark can teach us what a tank does to a hunter, it is this one. So here is what happened."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

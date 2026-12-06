@@ -1,0 +1,17 @@
+{
+ "id": "DpMegalodonP06",
+ "slug": "dp-megalodon-p06",
+ "part": 6,
+ "parts": 17,
+ "script": [
+  {
+   "beat": "part 6",
+   "text": "Now you might say, wait. Some aquariums already keep a giant. Whale sharks. They grow up to about twelve meters, close to the length of a city bus. And yes, some aquariums keep them. But look at what a whale shark is. It is a filter feeder. That means it strains tiny food out of the water. It is gentle. Megalodon ate whales. Bite marks on whale bones support that. Not far off in size, but a very different kind of animal. Here is the other problem. Some sharks travel. A great white named Nicole swam from South Africa to Australia and back in about nine months. That was in two thousand three. It is roughly twenty thousand kilometers, more than four times across the United States. And that was one shark, on one trip. So tell me. If a great white will cover that much ocean, what would a fifteen meter hunter do? We cannot know for sure. But a tank has walls, and a shark that long may spend its whole life meeting them. Your boss has an idea. Just make the tank bigger. Sure. Someone call the builders and ask for an ocean."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

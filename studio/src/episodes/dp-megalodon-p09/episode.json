@@ -1,0 +1,17 @@
+{
+ "id": "DpMegalodonP09",
+ "slug": "dp-megalodon-p09",
+ "part": 9,
+ "parts": 17,
+ "script": [
+  {
+   "beat": "part 9",
+   "text": "Now think about the shark. Sharks have a special sense called electroreception. That is a big word for sensing electricity. Sharks can feel very faint electric fields, a few billionths of a volt for every centimeter. A billionth is almost nothing. It is the tiniest whisper. Scientists think this helps sharks find food. Now picture that same kind of animal in a building full of buzzing machines. It is like trying to hear a whisper at a loud concert that never stops. Great whites have strong electrical sensing, and we saw how hard they were to keep. We cannot say that is the reason, but it may be part of it. Now think of your megalodon. We know it mostly from teeth, so we cannot test its senses. But it was a shark. It is fair to guess it had strong electrical sensing too. That is a guess, not a fact."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

@@ -1,0 +1,17 @@
+{
+ "id": "DpMegalodonP13",
+ "slug": "dp-megalodon-p13",
+ "part": 13,
+ "parts": 17,
+ "script": [
+  {
+   "beat": "part 13",
+   "text": "Now I do not have a study for what comes next, so this part is just reasoning. A shark must stay in water the whole trip. So the truck needs a tank, and that tank holds more water than the shark weighs. Think about the weight of tens of tons of shark, plus even more tons of water. Every bridge has a weight limit. Your truck driver quits before the engine starts. And then there is stress. Wild animals can be badly stressed by being caught and moved. For a wild hunter, that may be a lot. I cannot give you a number, but it matters. A shark that is stressed may stop eating, and a shark that stops eating, with a food bill like yours, is in trouble. Say you pull off all of it anyway. The shark is in the tank. The crowd is cheering. Then your boss walks in again, smiling, with a better idea. What if we skip the tank, and build a giant pen right in the ocean?"
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

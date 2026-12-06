@@ -1,0 +1,17 @@
+{
+ "id": "DpMegalodonP16",
+ "slug": "dp-megalodon-p16",
+ "part": 16,
+ "parts": 17,
+ "script": [
+  {
+   "beat": "part 16",
+   "text": "Remember the question I asked you at the start. If feeding it is not the biggest problem, what is? Here is my answer. The biggest problem is not the food, or the walls, or even the hum of the pumps. It is the size of what we are trying to hold. Megalodon did not live in a tank. It lived in the whole ocean. We cannot fit that inside any building. And that is the last reason I promised you. It is not about the shark. It is about the ocean, and about us. We are people who love to keep what amazes us. We put fossils in halls. We put sharks behind glass. Wanting to see something wonderful up close is not a bad thing. It is very human. But some things are wonderful because they are big, wild, and far away."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

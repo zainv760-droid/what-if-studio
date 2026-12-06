@@ -1,0 +1,17 @@
+{
+ "id": "DpMegalodonP12",
+ "slug": "dp-megalodon-p12",
+ "part": 12,
+ "parts": 17,
+ "script": [
+  {
+   "beat": "part 12",
+   "text": "And here is the twist. Even if it did not need to keep swimming, it still had a body that big. Fifteen meters is a lot of animal to turn around. A tank with walls is a problem either way. So the tank is out. Fine. Your boss is not done. Your boss has a new idea. Okay, say you solved the tank, the food, and the noise. Now you have to catch it. Remember, this is pure imagination, so just play along. You do not need a fishing line. You need a crane, and a miracle. Let us use what we know. The closest case is the great white. Those young sharks at Monterey Bay had to be brought in before they were kept for months and released. I would guess even that was a big project, and those sharks were young."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

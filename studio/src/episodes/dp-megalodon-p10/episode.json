@@ -1,0 +1,17 @@
+{
+ "id": "DpMegalodonP10",
+ "slug": "dp-megalodon-p10",
+ "part": 10,
+ "parts": 17,
+ "script": [
+  {
+   "beat": "part 10",
+   "text": "So here is the picture. A hunter with a very sensitive sense, living inside the loudest electrical room it could imagine. You can mute your phone. A shark cannot mute a pump. Maybe you can fix it. Cover the cables. Move the pumps far away. Buy the quietest machines on Earth. Engineers are clever, and some of this might help. But a tank for a fifteen meter shark would need more of everything. More pumps, more lights, more power. It is like trying to keep a library quiet while you run a rock concert in the basement. And we have not even reached the strangest question yet. Was your shark warm? Let me explain. Most fish match the temperature of the water around them. A few animals keep their bodies warmer than the water. That takes a lot of energy. One study suggests megalodon may have been warmer than the water around it. Scientists still argue about that."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

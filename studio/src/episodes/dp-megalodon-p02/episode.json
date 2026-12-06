@@ -1,0 +1,17 @@
+{
+ "id": "DpMegalodonP02",
+ "slug": "dp-megalodon-p02",
+ "part": 2,
+ "parts": 17,
+ "script": [
+  {
+   "beat": "part 2",
+   "text": "If you want the real answer, and not the movie version, you are in the right place. Let me explain your job. You just got hired as director of the biggest aquarium on Earth. On your first morning, your boss drops a giant tooth on your desk and says, we want a megalodon. Let us look at that tooth. Megalodon means big tooth, and this one earns the name. The biggest teeth reached about seven inches, close to the length of your hand. Scientists think the shark lived from roughly twenty three million years ago until about three and a half million years ago. Now the size. Scientists estimate it was around fifteen meters long, about fifty feet. That is as long as a big semi truck trailer. Park a city bus next to it, and the bus looks short. The weight is estimated in the tens of tons, about like a few buses together."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}
