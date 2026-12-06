@@ -26,7 +26,8 @@ REQUESTS: (none yet)
 ## Claude assignments (ek Claude = max 1-2 parts; prompts owner ko chat mein milte hain, repo mein nahi)
 | Claude | parts |
 |---|---|
-| claude-A | DP KIT (pehle) + p01 |
+| claude-A | DP KIT (DONE, limit hit) |
+| claude-J | p01 (A ki jagah) |
 | claude-B | p02 p03 |
 | claude-C | p04 p05 |
 | claude-D | p06 p07 |
@@ -41,7 +42,7 @@ Naam owner ke diye hue naam se badal sakte ho; ranges mat chhedo.
 status words: `todo` · `doing` · `done` · `pc`
 | part | voice | covers | shotlist | anim code | storyboard ok | footage slots in MUSE | sound cues | who |
 |---|---|---|---|---|---|---|---|---|
-| dp-megalodon-p01 | 76.1 s | hook: 100k cal, bus in garage, 3 questions, promise | todo | todo | todo | todo | todo | claude-A |
+| dp-megalodon-p01 | 76.1 s | hook: 100k cal, bus in garage, 3 questions, promise | todo | todo | todo | todo | todo | claude-J |
 | dp-megalodon-p02 | 56.4 s | director job, tooth, size 15 m | todo | todo | todo | todo | todo | claude-B |
 | dp-megalodon-p03 | 67.1 s | tongue stones/Steno, DNA half-life, great white intro | todo | todo | todo | todo | todo | claude-B |
 | dp-megalodon-p04 | 70.2 s | Monterey quiz (6 months), swim + electro-sense | todo | todo | todo | todo | todo | claude-C |
@@ -60,7 +61,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-megalodon-p17 | 65.3 s | movies, tooth, Nicole, bus vs open water, sign-off, CTA | todo | todo | todo | todo | todo | claude-I |
 
 ## Next action
-0. **KIT READY (GitHub par pushed, commit 2a51003, tsc 0 errors, manager ne verify kiya).** Import: `studio/src/engine/dp` (DpOcean, DpShark, DpDirector, sets, DpLabelChip, DpTextCard, DpGhostCompare, DpPovFrame, DpEcgLine, DpGauge, DpWireframe, DpIcon, DpGrade, DpFootageSlot). Demo: episode `dpKitDemo`. B-I ab animation code likh sakte hain. claude-A: ab p01 (shotlist -> shots.tsx -> storyboard -> MUSE slots -> row update).
+0. **KIT READY (GitHub par pushed, commit 2a51003, tsc 0 errors, manager ne verify kiya).** Import: `studio/src/engine/dp` (DpOcean, DpShark, DpDirector, sets, DpLabelChip, DpTextCard, DpGhostCompare, DpPovFrame, DpEcgLine, DpGauge, DpWireframe, DpIcon, DpGrade, DpFootageSlot). Demo: episode `dpKitDemo`. B-I ab animation code likh sakte hain. claude-J (claude-A ki limit hit): p01 (shotlist -> shots.tsx -> storyboard -> MUSE slots -> row update).
 1. Owner: manager se chat mein mile prompts 9 Claudes ko do (A pehle, kit ke liye). Title confirm karo.
 2. Manager: har "check karo" par storyboard/mixcheck/numbers (PLAN-megalodon.md) jaanchna, `muse/megalodon-MUSE.md` ke slots update rakhna.
 3. Sab 17 parts ready => owner ko batana: Muse ko dene ka waqt.
