@@ -155,9 +155,9 @@ export const S11: React.FC<ShotProps> = ({ t, len }) => {
       <DpDefs />
       <DpOcean t={t} tone="mid" rays bubbles={22} />
       <DpGhostCompare kind="bus" x={816} y={930} scale={1.5} tag="CITY BUS" t={t - ev(34.27, s0)} tagDy={80} />
-      <DpShark kind="meg" uid="m" x={960} y={470} scale={0.95} t={t} />
-      <DimLine x0={960 - 445 * 0.95} x1={960 + 520 * 0.95} y={700} p={p} />
-      {t >= c ? <DpLabelChip x={960} y={170} tx={960} ty={680} text="PROBABLY ABOUT 15 METERS" t={t - c} size={52} /> : null}
+      <DpShark kind="meg" uid="m" x={960} y={400} scale={0.95} t={t} />
+      <DimLine x0={960 - 445 * 0.95} x1={960 + 520 * 0.95} y={600} p={p} />
+      {t >= c ? <DpLabelChip x={960} y={140} tx={960} ty={580} text="PROBABLY ABOUT 15 METERS" t={t - c} size={52} /> : null}
       <Vig />
     </Cam>
   );
@@ -170,8 +170,8 @@ export const S12: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={640}>
       <Dark c="#04080E" />
-      <DpGauge x={960} y={700} r={330} value={0.97} label="ABOUT 100,000" unit="CALORIES A DAY" t={t - a} />
-      <DpLabelChip x={960} y={250} text="MAY HAVE NEEDED" t={t - ev(36.85, s0)} size={54} />
+      <DpGauge x={960} y={780} r={420} value={0.97} label="ABOUT 100,000" unit="CALORIES A DAY" t={t - a} />
+      <DpLabelChip x={960} y={200} text="MAY HAVE NEEDED" t={t - ev(36.85, s0)} size={54} />
       <Dust t={t} n={12} seed={10} opacity={0.25} />
       <Vig />
     </Cam>
@@ -210,9 +210,12 @@ export const S14: React.FC<ShotProps> = ({ t, len }) => {
       <BigQ x={960} y={250} size={190} t={t - ev(44.41, s0)} o={0.9} fill={DP.yellow} />
       <Thermo x={1640} y={300} t={t - ev(44.96, s0)} />
       <BigQ x={1640} y={250} size={150} t={t - ev(45.84, s0)} o={0.9} fill={DP.yellow} />
-      <g fill="none" strokeLinecap="round" strokeWidth={8} pathLength={1}>
-        <path d="M 560 560 H 120" stroke={DP.cyan} strokeDasharray="1 22" opacity={0.9 * dp} strokeDashoffset={0} pathLength={1} style={{ clipPath: `inset(0 ${(1 - dp) * 100}% 0 0)` }} />
-        <path d="M 560 600 C 470 690 360 520 120 650" stroke={DP.white} strokeDasharray="1 22" opacity={0.9 * dp} style={{ clipPath: `inset(0 ${(1 - dp) * 100}% 0 0)` }} />
+      <clipPath id="p15swim">
+        <rect x={560 - 460 * dp} y={380} width={460 * dp + 8} height={420} />
+      </clipPath>
+      <g fill="none" strokeLinecap="round" strokeWidth={8} clipPath="url(#p15swim)" opacity={0.9 * clamp(dp * 8)}>
+        <path d="M 560 560 H 120" stroke={DP.cyan} strokeDasharray="1 22" />
+        <path d="M 560 600 C 470 690 360 520 120 650" stroke={DP.white} strokeDasharray="1 22" />
       </g>
       <BigQ x={170} y={460} size={150} t={t - ev(47.16, s0)} o={0.9} fill={DP.yellow} />
       <Dust t={t} n={12} seed={11} opacity={0.25} />
