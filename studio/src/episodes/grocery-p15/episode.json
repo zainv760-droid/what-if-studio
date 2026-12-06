@@ -13,5 +13,520 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 1.0
+ "tail": 1.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 20,
+   "note": "Porch after \"No\": hero, drooping flowers, shut door"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 20,
+   "note": "Price tag with a heart, the number climbing"
+  },
+  {
+   "id": "S3",
+   "size": "schematic",
+   "key": 20,
+   "note": "30 DAYS"
+  },
+  {
+   "id": "S4",
+   "size": "schematic",
+   "key": 20,
+   "note": "30,000 ITEMS"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 20,
+   "note": "Price still not enough: tired face, dead flowers"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "key": 20,
+   "note": "You did not lose a bet: THE BET crossed out"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 20,
+   "note": "Thirty days: calendar crossed off"
+  },
+  {
+   "id": "S8",
+   "size": "schematic",
+   "key": 20,
+   "note": "Your health: heart cracks, ECG line"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 20,
+   "note": "Your guitar: dusty guitar"
+  },
+  {
+   "id": "S10",
+   "size": "close",
+   "key": 20,
+   "note": "You found out something important"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 20,
+   "note": "Who your friends are: FRIENDS chip, smile"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 20,
+   "note": "Dylan walks up the street with a wheelchair"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "key": 20,
+   "note": "Wheelchair rolls in"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 20,
+   "note": "Mr. Dunkley with a gift basket"
+  },
+  {
+   "id": "S15",
+   "size": "schematic",
+   "key": 20,
+   "note": "Kind comments on a phone, hearts float"
+  },
+  {
+   "id": "S16",
+   "size": "close",
+   "key": 20,
+   "note": "You stare at the sky: low angle"
+  },
+  {
+   "id": "S17",
+   "size": "close",
+   "key": 20,
+   "note": "You start to laugh"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 20,
+   "note": "Finally over: arms up, flowers dropped"
+  },
+  {
+   "id": "S19",
+   "size": "schematic",
+   "key": 20,
+   "note": "Comment box: tell me in the comments"
+  },
+  {
+   "id": "S20",
+   "size": "schematic",
+   "key": 20,
+   "note": "Would you have taken Emma's challenge?"
+  },
+  {
+   "id": "S21",
+   "size": "schematic",
+   "key": 20,
+   "note": "TAKE IT or WALK AWAY, day one"
+  },
+  {
+   "id": "S22",
+   "size": "schematic",
+   "key": 20,
+   "note": "Tell me why: reply box"
+  },
+  {
+   "id": "S23",
+   "size": "schematic",
+   "key": 20,
+   "note": "SUBSCRIBE button + bell"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 20,
+   "note": "The store is empty, night"
+  },
+  {
+   "id": "S25",
+   "size": "schematic",
+   "key": 20,
+   "note": "Viral grid: the internet knows your face"
+  },
+  {
+   "id": "S26",
+   "size": "medium",
+   "key": 20,
+   "note": "New message buzzes on the phone"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "key": 20,
+   "note": "Notification: Big Bite Foods"
+  },
+  {
+   "id": "S28",
+   "size": "insert",
+   "key": 20,
+   "note": "Email header, subject line coming"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 20,
+   "note": "Subject typed: eat our entire warehouse?"
+  },
+  {
+   "id": "S30",
+   "size": "wide",
+   "key": 20,
+   "note": "The warehouse, BIG BITE FOODS sign"
+  },
+  {
+   "id": "S31",
+   "size": "close",
+   "key": 20,
+   "note": "So what would you say? shocked face"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.0"
+  },
+  {
+   "shot": "S3",
+   "at": "s:3.55"
+  },
+  {
+   "shot": "S4",
+   "at": "s:4.65"
+  },
+  {
+   "shot": "S5",
+   "at": "s:6.5"
+  },
+  {
+   "shot": "S6",
+   "at": "s:8.4"
+  },
+  {
+   "shot": "S7",
+   "at": "s:9.7"
+  },
+  {
+   "shot": "S8",
+   "at": "s:11.05"
+  },
+  {
+   "shot": "S9",
+   "at": "s:12.2"
+  },
+  {
+   "shot": "S10",
+   "at": "s:13.1"
+  },
+  {
+   "shot": "S11",
+   "at": "s:14.9"
+  },
+  {
+   "shot": "S12",
+   "at": "s:16.8"
+  },
+  {
+   "shot": "S13",
+   "at": "s:18.8"
+  },
+  {
+   "shot": "S14",
+   "at": "s:19.7"
+  },
+  {
+   "shot": "S15",
+   "at": "s:21.8"
+  },
+  {
+   "shot": "S16",
+   "at": "s:24.6"
+  },
+  {
+   "shot": "S17",
+   "at": "s:26.1"
+  },
+  {
+   "shot": "S18",
+   "at": "s:27.5"
+  },
+  {
+   "shot": "S19",
+   "at": "s:29.2"
+  },
+  {
+   "shot": "S20",
+   "at": "s:30.6"
+  },
+  {
+   "shot": "S21",
+   "at": "s:32.3"
+  },
+  {
+   "shot": "S22",
+   "at": "s:34.4"
+  },
+  {
+   "shot": "S23",
+   "at": "s:35.2"
+  },
+  {
+   "shot": "S24",
+   "at": "s:37.9"
+  },
+  {
+   "shot": "S25",
+   "at": "s:39.5"
+  },
+  {
+   "shot": "S26",
+   "at": "s:41.1"
+  },
+  {
+   "shot": "S27",
+   "at": "s:43.1"
+  },
+  {
+   "shot": "S28",
+   "at": "s:45.8"
+  },
+  {
+   "shot": "S29",
+   "at": "s:47.2"
+  },
+  {
+   "shot": "S30",
+   "at": "s:49.4"
+  },
+  {
+   "shot": "S31",
+   "at": "s:50.9"
+  }
+ ],
+ "fx": [],
+ "cast": [
+  "survivron",
+  "mo",
+  "suit",
+  "crush",
+  "sis",
+  "mom"
+ ],
+ "sound": {
+  "clips": {
+   "blip": [
+    "a small handheld game console bleeping one short electronic note, cartoon, soft, short",
+    0.6
+   ],
+   "clink": [
+    "a ceramic coffee mug knocked by a hand on a wooden desk, short clink and scrape",
+    0.7
+   ],
+   "copy_click": [
+    "a crisp satisfying computer copy click with a tiny soft digital chime, short",
+    0.5
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "crack": [
+    "glass cracking sharply, the crack spreading across a pane",
+    1.1
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "glitch": [
+    "a short digital glitch, an electric buzz and crackle flickering like an unstable hologram",
+    1.5
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ]
+  },
+  "events": [
+   [
+    "S2+14",
+    "counter_tick",
+    0.04
+   ],
+   [
+    "S3+6",
+    "point_chime",
+    0.03
+   ],
+   [
+    "S4+6",
+    "counter_tick",
+    0.03
+   ],
+   [
+    "S7+12",
+    "blip",
+    0.03
+   ],
+   [
+    "S8+8",
+    "crack",
+    0.05
+   ],
+   [
+    "S9+4",
+    "land",
+    0.03
+   ],
+   [
+    "S12+6",
+    "step",
+    0.03
+   ],
+   [
+    "S12+18",
+    "step",
+    0.03
+   ],
+   [
+    "S13+2",
+    "clink",
+    0.03
+   ],
+   [
+    "S14+8",
+    "pop",
+    0.04
+   ],
+   [
+    "S15+4",
+    "pop",
+    0.03
+   ],
+   [
+    "S15+22",
+    "pop",
+    0.03
+   ],
+   [
+    "S15+40",
+    "pop",
+    0.03
+   ],
+   [
+    "S15+58",
+    "pop",
+    0.03
+   ],
+   [
+    "S21+4",
+    "pop",
+    0.04
+   ],
+   [
+    "S23+28",
+    "copy_click",
+    0.04
+   ],
+   [
+    "S23+34",
+    "ding",
+    0.04
+   ],
+   [
+    "S24+0",
+    "roof_wind",
+    0.02,
+    "onset",
+    "S25"
+   ],
+   [
+    "S25+0",
+    "glitch",
+    0.03
+   ],
+   [
+    "S26+6",
+    "blip",
+    0.03
+   ],
+   [
+    "S26+20",
+    "blip",
+    0.03
+   ],
+   [
+    "S28+8",
+    "pop",
+    0.04
+   ],
+   [
+    "S29+6",
+    "blip",
+    0.03
+   ],
+   [
+    "S31+16",
+    "heartbeat",
+    0.04
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -11,
+   "music_lu": -14.8
+  },
+  "music": {
+   "clip": "music",
+   "from": "S11"
+  }
+ }
 }
