@@ -1,0 +1,52 @@
+[
+ {
+  "id": "S02",
+  "kind": "video",
+  "want": "Big tanker truck on a highway, side-on, dark teal grade",
+  "search": "tanker truck highway",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 2.7,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S06",
+  "kind": "video",
+  "want": "A truck driver climbs down from the cab and walks away at night, dark teal grade",
+  "search": "truck driver leaving cab",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 3.2,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S08",
+  "kind": "video",
+  "want": "A wild animal being caught and loaded into a transport crate (stand-in, not a shark), dark teal grade",
+  "search": "wildlife capture transport crate",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 4.4,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S13",
+  "kind": "video",
+  "want": "Heavy harbour crane lifting a huge load, dark teal grade",
+  "search": "harbour crane lifting heavy load",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 2.4,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S15",
+  "kind": "video",
+  "want": "A crowd clapping and cheering in front of a big aquarium window or a dark stage, dark teal grade",
+  "search": "crowd cheering clapping",
+  "source": "Pexels / Pixabay / Videvo",
+  "credit": "",
+  "seconds": 1.5,
+  "license": "free to use / CC"
+ }
+]

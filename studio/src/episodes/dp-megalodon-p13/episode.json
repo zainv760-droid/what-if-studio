@@ -13,5 +13,197 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "card",
+   "set": "",
+   "note": "black card NO STUDY / JUST REASONING",
+   "key": 40
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "set": "",
+   "note": "tanker truck highway",
+   "key": 40
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "balance scale, shark vs water",
+   "key": 40
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "weight blocks stack on tank truck",
+   "key": 40
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "bridge: bus fine, loaded truck bows deck",
+   "key": 40
+  },
+  {
+   "id": "S06",
+   "size": "footage",
+   "set": "",
+   "note": "truck driver leaves cab",
+   "key": 40
+  },
+  {
+   "id": "S07",
+   "size": "card",
+   "set": "",
+   "note": "black card AND THEN THERE IS STRESS",
+   "key": 40
+  },
+  {
+   "id": "S08",
+   "size": "footage",
+   "set": "",
+   "note": "wild animal capture, ECG speeds up",
+   "key": 40
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "megalodon alone in open ocean",
+   "key": 40
+  },
+  {
+   "id": "S10",
+   "size": "data",
+   "set": "",
+   "note": "stress gauge, no number",
+   "key": 40
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "shark turns away from fish",
+   "key": 40
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "food bill receipt, trouble",
+   "key": 40
+  },
+  {
+   "id": "S13",
+   "size": "footage",
+   "set": "",
+   "note": "heavy harbour crane",
+   "key": 40
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "megalodon in the tank",
+   "key": 40
+  },
+  {
+   "id": "S15",
+   "size": "footage",
+   "set": "",
+   "note": "crowd cheering",
+   "key": 40
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "boss walks in smiling, bulb",
+   "key": 40
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "",
+   "note": "ocean pen net draws itself",
+   "key": 40
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "Now"
+  },
+  {
+   "shot": "S02",
+   "at": "A#2"
+  },
+  {
+   "shot": "S03",
+   "at": "So"
+  },
+  {
+   "shot": "S04",
+   "at": "Think"
+  },
+  {
+   "shot": "S05",
+   "at": "Every"
+  },
+  {
+   "shot": "S06",
+   "at": "Your"
+  },
+  {
+   "shot": "S07",
+   "at": "And"
+  },
+  {
+   "shot": "S08",
+   "at": "Wild"
+  },
+  {
+   "shot": "S09",
+   "at": "For"
+  },
+  {
+   "shot": "S10",
+   "at": "I"
+  },
+  {
+   "shot": "S11",
+   "at": "A#2"
+  },
+  {
+   "shot": "S12",
+   "at": "and"
+  },
+  {
+   "shot": "S13",
+   "at": "Say"
+  },
+  {
+   "shot": "S14",
+   "at": "The"
+  },
+  {
+   "shot": "S15",
+   "at": "The#2"
+  },
+  {
+   "shot": "S16",
+   "at": "Then"
+  },
+  {
+   "shot": "S17",
+   "at": "What"
+  }
+ ],
+ "fx": []
 }

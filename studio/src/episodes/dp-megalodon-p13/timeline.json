@@ -1,0 +1,301 @@
+{
+ "slug": "dp-megalodon-p13",
+ "title": "",
+ "fps": 30,
+ "total": 1725,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 149,
+   "t0": 0,
+   "t1": 149,
+   "line": "Now I do not have a study for what comes next, so this part is just reasoning."
+  },
+  {
+   "shot": "S02",
+   "a": 149,
+   "b": 231,
+   "t0": 0,
+   "t1": 82,
+   "line": "A shark must stay in water the whole trip."
+  },
+  {
+   "shot": "S03",
+   "a": 231,
+   "b": 376,
+   "t0": 0,
+   "t1": 145,
+   "line": "So the truck needs a tank, and that tank holds more water than the shark weighs."
+  },
+  {
+   "shot": "S04",
+   "a": 376,
+   "b": 528,
+   "t0": 0,
+   "t1": 152,
+   "line": "Think about the weight of tens of tons of shark, plus even more tons of water."
+  },
+  {
+   "shot": "S05",
+   "a": 528,
+   "b": 590,
+   "t0": 0,
+   "t1": 62,
+   "line": "Every bridge has a weight limit."
+  },
+  {
+   "shot": "S06",
+   "a": 590,
+   "b": 685,
+   "t0": 0,
+   "t1": 95,
+   "line": "Your truck driver quits before the engine starts."
+  },
+  {
+   "shot": "S07",
+   "a": 685,
+   "b": 742,
+   "t0": 0,
+   "t1": 57,
+   "line": "And then there is stress."
+  },
+  {
+   "shot": "S08",
+   "a": 742,
+   "b": 875,
+   "t0": 0,
+   "t1": 133,
+   "line": "Wild animals can be badly stressed by being caught and moved."
+  },
+  {
+   "shot": "S09",
+   "a": 875,
+   "b": 968,
+   "t0": 0,
+   "t1": 93,
+   "line": "For a wild hunter, that may be a lot."
+  },
+  {
+   "shot": "S10",
+   "a": 968,
+   "b": 1060,
+   "t0": 0,
+   "t1": 92,
+   "line": "I cannot give you a number, but it matters."
+  },
+  {
+   "shot": "S11",
+   "a": 1060,
+   "b": 1154,
+   "t0": 0,
+   "t1": 94,
+   "line": "A shark that is stressed may stop eating,"
+  },
+  {
+   "shot": "S12",
+   "a": 1154,
+   "b": 1310,
+   "t0": 0,
+   "t1": 156,
+   "line": "and a shark that stops eating, with a food bill like yours, is in trouble."
+  },
+  {
+   "shot": "S13",
+   "a": 1310,
+   "b": 1382,
+   "t0": 0,
+   "t1": 72,
+   "line": "Say you pull off all of it anyway."
+  },
+  {
+   "shot": "S14",
+   "a": 1382,
+   "b": 1432,
+   "t0": 0,
+   "t1": 50,
+   "line": "The shark is in the tank."
+  },
+  {
+   "shot": "S15",
+   "a": 1432,
+   "b": 1478,
+   "t0": 0,
+   "t1": 46,
+   "line": "The crowd is cheering."
+  },
+  {
+   "shot": "S16",
+   "a": 1478,
+   "b": 1605,
+   "t0": 0,
+   "t1": 127,
+   "line": "Then your boss walks in again, smiling, with a better idea."
+  },
+  {
+   "shot": "S17",
+   "a": 1605,
+   "b": 1725,
+   "t0": 0,
+   "t1": 120,
+   "line": "What if we skip the tank, and build a giant pen right in the ocean?"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "card",
+   "key": 40,
+   "len": 149,
+   "first": 0,
+   "line": "Now I do not have a study for what comes next, so this part is just reasoning.",
+   "note": "black card NO STUDY / JUST REASONING"
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "key": 40,
+   "len": 82,
+   "first": 149,
+   "line": "A shark must stay in water the whole trip.",
+   "note": "tanker truck highway"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 40,
+   "len": 145,
+   "first": 231,
+   "line": "So the truck needs a tank, and that tank holds more water than the shark weighs.",
+   "note": "balance scale, shark vs water"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 40,
+   "len": 152,
+   "first": 376,
+   "line": "Think about the weight of tens of tons of shark, plus even more tons of water.",
+   "note": "weight blocks stack on tank truck"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 40,
+   "len": 62,
+   "first": 528,
+   "line": "Every bridge has a weight limit.",
+   "note": "bridge: bus fine, loaded truck bows deck"
+  },
+  {
+   "id": "S06",
+   "size": "footage",
+   "key": 40,
+   "len": 95,
+   "first": 590,
+   "line": "Your truck driver quits before the engine starts.",
+   "note": "truck driver leaves cab"
+  },
+  {
+   "id": "S07",
+   "size": "card",
+   "key": 40,
+   "len": 57,
+   "first": 685,
+   "line": "And then there is stress.",
+   "note": "black card AND THEN THERE IS STRESS"
+  },
+  {
+   "id": "S08",
+   "size": "footage",
+   "key": 40,
+   "len": 133,
+   "first": 742,
+   "line": "Wild animals can be badly stressed by being caught and moved.",
+   "note": "wild animal capture, ECG speeds up"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 40,
+   "len": 93,
+   "first": 875,
+   "line": "For a wild hunter, that may be a lot.",
+   "note": "megalodon alone in open ocean"
+  },
+  {
+   "id": "S10",
+   "size": "data",
+   "key": 40,
+   "len": 92,
+   "first": 968,
+   "line": "I cannot give you a number, but it matters.",
+   "note": "stress gauge, no number"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 40,
+   "len": 94,
+   "first": 1060,
+   "line": "A shark that is stressed may stop eating,",
+   "note": "shark turns away from fish"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 40,
+   "len": 156,
+   "first": 1154,
+   "line": "and a shark that stops eating, with a food bill like yours, is in trouble.",
+   "note": "food bill receipt, trouble"
+  },
+  {
+   "id": "S13",
+   "size": "footage",
+   "key": 40,
+   "len": 72,
+   "first": 1310,
+   "line": "Say you pull off all of it anyway.",
+   "note": "heavy harbour crane"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 40,
+   "len": 50,
+   "first": 1382,
+   "line": "The shark is in the tank.",
+   "note": "megalodon in the tank"
+  },
+  {
+   "id": "S15",
+   "size": "footage",
+   "key": 40,
+   "len": 46,
+   "first": 1432,
+   "line": "The crowd is cheering.",
+   "note": "crowd cheering"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 40,
+   "len": 127,
+   "first": 1478,
+   "line": "Then your boss walks in again, smiling, with a better idea.",
+   "note": "boss walks in smiling, bulb"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 40,
+   "len": 120,
+   "first": 1605,
+   "line": "What if we skip the tank, and build a giant pen right in the ocean?",
+   "note": "ocean pen net draws itself"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}
