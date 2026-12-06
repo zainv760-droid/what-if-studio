@@ -13,5 +13,639 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close",
+   "key": 20,
+   "note": "But why? close, tired"
+  },
+  {
+   "id": "S2",
+   "size": "medium",
+   "key": 20,
+   "note": "You think about it, thought bubble"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 20,
+   "note": "Another bag of rice pours into bowl"
+  },
+  {
+   "id": "S4",
+   "size": "close",
+   "key": 20,
+   "note": "Rice grains on his face, suspicious"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 20,
+   "note": "Rice bag with red X: hates rice"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "key": 20,
+   "note": "Fun fact: idea bulb + chip"
+  },
+  {
+   "id": "S7",
+   "size": "schematic",
+   "key": 20,
+   "note": "IN 2021"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 20,
+   "note": "76 hot dogs pile up, counter"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 20,
+   "note": "Stopwatch 10:00"
+  },
+  {
+   "id": "S10",
+   "size": "schematic",
+   "key": 20,
+   "note": "Green tick: that is real"
+  },
+  {
+   "id": "S11",
+   "size": "schematic",
+   "key": 20,
+   "note": "Big 76 + hot dog"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 20,
+   "note": "Clock runs down in ten minutes"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 20,
+   "note": "He went home: eater walks out of Fairmart"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 20,
+   "note": "Back view: you do not get to go home"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 20,
+   "note": "AISLE 9 sign + camp"
+  },
+  {
+   "id": "S16",
+   "size": "schematic",
+   "key": 20,
+   "note": "26 days crossed off"
+  },
+  {
+   "id": "S17",
+   "size": "schematic",
+   "key": 20,
+   "note": "Aisle map: 3 aisles to go"
+  },
+  {
+   "id": "S18",
+   "size": "medium",
+   "key": 20,
+   "note": "Hero on scale 194 LB"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 20,
+   "note": "Scale display 194 -> 220"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "key": 20,
+   "note": "Display 220 -> 240"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 20,
+   "note": "Scale stalls 24-"
+  },
+  {
+   "id": "S22",
+   "size": "insert",
+   "key": 20,
+   "note": "Display ERROR shakes"
+  },
+  {
+   "id": "S23",
+   "size": "medium",
+   "key": 20,
+   "note": "White flag on scale, he steps off"
+  },
+  {
+   "id": "S24",
+   "size": "close",
+   "key": 20,
+   "note": "Even the scale: side glance"
+  },
+  {
+   "id": "S25",
+   "size": "schematic",
+   "key": 20,
+   "note": "Chapter 9 THE LAST AISLES"
+  },
+  {
+   "id": "S26",
+   "size": "schematic",
+   "key": 20,
+   "note": "DAYS 27-29"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "key": 20,
+   "note": "Nearly bare racks, he walks"
+  },
+  {
+   "id": "S28",
+   "size": "close",
+   "key": 20,
+   "note": "Worst ones: scared"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 20,
+   "note": "Spice jars"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 20,
+   "note": "Cooking oil"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "key": 20,
+   "note": "Pickles"
+  },
+  {
+   "id": "S32",
+   "size": "insert",
+   "key": 20,
+   "note": "Hot sauce"
+  },
+  {
+   "id": "S33",
+   "size": "insert",
+   "key": 20,
+   "note": "Baby food jars"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 20,
+   "note": "Yes, baby food: jar + spoon"
+  },
+  {
+   "id": "S35",
+   "size": "insert",
+   "key": 20,
+   "note": "40 jars of mashed carrots"
+  },
+  {
+   "id": "S36",
+   "size": "medium",
+   "key": 20,
+   "note": "Empty jars around him"
+  },
+  {
+   "id": "S37",
+   "size": "close",
+   "key": 20,
+   "note": "Hug from a ghost"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "s:0.0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:2.2"
+  },
+  {
+   "shot": "S3",
+   "at": "s:4.35"
+  },
+  {
+   "shot": "S4",
+   "at": "s:6.15"
+  },
+  {
+   "shot": "S5",
+   "at": "s:7.4"
+  },
+  {
+   "shot": "S6",
+   "at": "s:9.33"
+  },
+  {
+   "shot": "S7",
+   "at": "s:11.2"
+  },
+  {
+   "shot": "S8",
+   "at": "s:13.0"
+  },
+  {
+   "shot": "S9",
+   "at": "s:15.4"
+  },
+  {
+   "shot": "S10",
+   "at": "s:16.35"
+  },
+  {
+   "shot": "S11",
+   "at": "s:17.2"
+  },
+  {
+   "shot": "S12",
+   "at": "s:18.6"
+  },
+  {
+   "shot": "S13",
+   "at": "s:19.9"
+  },
+  {
+   "shot": "S14",
+   "at": "s:21.1"
+  },
+  {
+   "shot": "S15",
+   "at": "s:22.4"
+  },
+  {
+   "shot": "S16",
+   "at": "s:24.0"
+  },
+  {
+   "shot": "S17",
+   "at": "s:26.4"
+  },
+  {
+   "shot": "S18",
+   "at": "s:28.75"
+  },
+  {
+   "shot": "S19",
+   "at": "s:30.55"
+  },
+  {
+   "shot": "S20",
+   "at": "s:31.95"
+  },
+  {
+   "shot": "S21",
+   "at": "s:33.35"
+  },
+  {
+   "shot": "S22",
+   "at": "s:35.0"
+  },
+  {
+   "shot": "S23",
+   "at": "s:36.6"
+  },
+  {
+   "shot": "S24",
+   "at": "s:38.55"
+  },
+  {
+   "shot": "S25",
+   "at": "s:40.0"
+  },
+  {
+   "shot": "S26",
+   "at": "s:42.05"
+  },
+  {
+   "shot": "S27",
+   "at": "s:44.05"
+  },
+  {
+   "shot": "S28",
+   "at": "s:45.65"
+  },
+  {
+   "shot": "S29",
+   "at": "s:47.2"
+  },
+  {
+   "shot": "S30",
+   "at": "s:48.25"
+  },
+  {
+   "shot": "S31",
+   "at": "s:49.15"
+  },
+  {
+   "shot": "S32",
+   "at": "s:49.95"
+  },
+  {
+   "shot": "S33",
+   "at": "s:50.9"
+  },
+  {
+   "shot": "S34",
+   "at": "s:51.85"
+  },
+  {
+   "shot": "S35",
+   "at": "s:53.25"
+  },
+  {
+   "shot": "S36",
+   "at": "s:55.2"
+  },
+  {
+   "shot": "S37",
+   "at": "s:56.0"
+  }
+ ],
+ "fx": [],
+ "cast": [
+  "survivron",
+  "mo",
+  "suit",
+  "crush",
+  "sis",
+  "mom"
+ ],
+ "sound": {
+  "clips": {
+   "big_step": [
+    "a cartoon exaggerated careful tiptoe step, light airy whoosh",
+    0.7
+   ],
+   "blip": [
+    "a small handheld game console bleeping one short electronic note, cartoon, soft, short",
+    0.6
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "cookie_crunch": [
+    "one crunchy bite into a chocolate chip cookie, close up",
+    0.6
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "glitch": [
+    "a short digital glitch, an electric buzz and crackle flickering like an unstable hologram",
+    1.5
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "heartbeat": [
+    "one single deep slow human heartbeat thump, close and low",
+    0.7
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "point_chime": [
+    "a short bright soft arcade point-gain chime, two rising notes",
+    0.5
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "scan_beep": [
+    "a short electronic scanner sweep, thin rising beeps, science lab",
+    0.7
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ]
+  },
+  "events": [
+   [
+    "S2+20",
+    "gulp",
+    0.04
+   ],
+   [
+    "S3+14",
+    "cookie_crunch",
+    0.05
+   ],
+   [
+    "S5+6",
+    "buzzer",
+    0.03
+   ],
+   [
+    "S6+14",
+    "pop",
+    0.05
+   ],
+   [
+    "S7+3",
+    "pop",
+    0.05
+   ],
+   [
+    "S8+4",
+    "counter_tick",
+    0.04
+   ],
+   [
+    "S9+3",
+    "blip",
+    0.04
+   ],
+   [
+    "S10+19",
+    "point_chime",
+    0.03,
+    "onset",
+    "S11+2"
+   ],
+   [
+    "S11+4",
+    "pop",
+    0.05
+   ],
+   [
+    "S12+4",
+    "counter_tick",
+    0.04
+   ],
+   [
+    "S13+6",
+    "step",
+    0.04
+   ],
+   [
+    "S13+18",
+    "step",
+    0.04
+   ],
+   [
+    "S14+10",
+    "heartbeat",
+    0.05
+   ],
+   [
+    "S16+8",
+    "blip",
+    0.03
+   ],
+   [
+    "S17+8",
+    "point_chime",
+    0.02
+   ],
+   [
+    "S17+14",
+    "point_chime",
+    0.02
+   ],
+   [
+    "S17+20",
+    "point_chime",
+    0.02
+   ],
+   [
+    "S18+6",
+    "scan_beep",
+    0.04
+   ],
+   [
+    "S19+6",
+    "counter_tick",
+    0.04
+   ],
+   [
+    "S20+4",
+    "counter_tick",
+    0.04
+   ],
+   [
+    "S21+10",
+    "glitch",
+    0.04
+   ],
+   [
+    "S22+10",
+    "buzzer",
+    0.03
+   ],
+   [
+    "S23+10",
+    "big_step",
+    0.05
+   ],
+   [
+    "S24+3",
+    "heartbeat",
+    0.05
+   ],
+   [
+    "S25+0",
+    "title_boom",
+    0.025
+   ],
+   [
+    "S26+2",
+    "pop",
+    0.05
+   ],
+   [
+    "S27+44",
+    "heartbeat",
+    0.05
+   ],
+   [
+    "S29+3",
+    "pop",
+    0.06
+   ],
+   [
+    "S30+3",
+    "pop",
+    0.06
+   ],
+   [
+    "S31+3",
+    "pop",
+    0.06
+   ],
+   [
+    "S32+3",
+    "pop",
+    0.06
+   ],
+   [
+    "S33+3",
+    "pop",
+    0.06
+   ],
+   [
+    "S34+6",
+    "gulp",
+    0.05
+   ],
+   [
+    "S35+4",
+    "counter_tick",
+    0.04
+   ],
+   [
+    "S37+52",
+    "drone_hit",
+    0.05
+   ]
+  ],
+  "levels": {
+   "sfx_lu": -11,
+   "music_lu": -14.8
+  },
+  "music": {
+   "clip": "music",
+   "from": "S25"
+  }
+ }
 }

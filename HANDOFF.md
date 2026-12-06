@@ -201,7 +201,7 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 | grocery-p08 | 59.0 s | knees buckle, button cracks camera, 194 lb, Seven: pantry grind | done (44) | done | pc | claude-dost |
 | grocery-p09 | 59.3 s | chair breaks, door stuck, doctor, sodium fact | done (40) | done | pc | claude-dost |
 | grocery-p10 | 60.1 s | Eight: Dylan's video, crowd, reporter, Emma typing | done (35) | done | pc | claude-noor |
-| grocery-p11 | 57.7 s | why, hot-dog fact, scale says Error, Nine: baby food | doing | todo | pc | claude-raza |
+| grocery-p11 | 57.7 s | why, hot-dog fact, scale says Error, Nine: baby food | done (37) | done | pc | claude-raza |
 | grocery-p12 | 54.8 s | pet aisle, dog biscuits, the last lemon candy | doing | todo | pc | claude-raza |
 | grocery-p13 | 56.6 s | store empty, Ten: certificate, walk to Emma's door | doing | todo | pc | claude-raza |
 | grocery-p14 | 53.8 s | the second proposal, No, the door closes | doing | todo | pc | claude-raza |
@@ -239,3 +239,4 @@ Run everything from `studio/` with `export REMOTION_BROWSER=/opt/pw-browsers/chr
 - 2026-12-06 [claude-noor] grocery p06-p10 re-check: p06/p07/p08/p09/p10 storyboards dobara dekhe, koi fix nahi chahiye; tsc ok, mixcheck 0 flags p06-p09. p10 sound done (18 library clips + music from S26, 0 generated; mixcheck 0 flags). mastered pc. Next: p11-p15 (claude-sis backward).
 
 - 2026-12-06 [claude-raza] grocery p11-p15: owner ne kaha koi aur Claude kaam nahi kar raha, isliye claim meri taraf (claude-noor se). Order p11 -> p15. Pehle p11 shots.
+- 2026-12-06 [claude-raza] grocery-p11: 37 shots + storyboard checked (S2/S3/S8/S11/S13/S18/S21/S23/S29-S34/S37 fixed) + sound done (library clips only, 0 generated; mixcheck 0 flags). mastered pc. Builder: scripts/mk/g11.py (+ gro.py, clips.json shared). Next: p12.

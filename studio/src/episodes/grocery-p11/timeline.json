@@ -1,0 +1,648 @@
+{
+ "slug": "grocery-p11",
+ "title": "",
+ "fps": 30,
+ "total": 1730,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 66,
+   "t0": 0,
+   "t1": 66,
+   "line": "But why?\" You think about it."
+  },
+  {
+   "shot": "S2",
+   "a": 66,
+   "b": 130,
+   "t0": 0,
+   "t1": 64,
+   "line": "Honestly, you're not sure anymore."
+  },
+  {
+   "shot": "S3",
+   "a": 130,
+   "b": 184,
+   "t0": 0,
+   "t1": 54,
+   "line": "You eat another bag of rice."
+  },
+  {
+   "shot": "S4",
+   "a": 184,
+   "b": 222,
+   "t0": 0,
+   "t1": 38,
+   "line": "You're not sure of anything"
+  },
+  {
+   "shot": "S5",
+   "a": 222,
+   "b": 280,
+   "t0": 0,
+   "t1": 58,
+   "line": "except that you hate rice now."
+  },
+  {
+   "shot": "S6",
+   "a": 280,
+   "b": 336,
+   "t0": 0,
+   "t1": 56,
+   "line": "Here's a fun fact to keep you company."
+  },
+  {
+   "shot": "S7",
+   "a": 336,
+   "b": 390,
+   "t0": 0,
+   "t1": 54,
+   "line": "In twenty twenty- one, a competitive"
+  },
+  {
+   "shot": "S8",
+   "a": 390,
+   "b": 462,
+   "t0": 0,
+   "t1": 72,
+   "line": "eater ate seventy- six hot dogs in"
+  },
+  {
+   "shot": "S9",
+   "a": 462,
+   "b": 491,
+   "t0": 0,
+   "t1": 29,
+   "line": "ten minutes."
+  },
+  {
+   "shot": "S10",
+   "a": 491,
+   "b": 516,
+   "t0": 0,
+   "t1": 25,
+   "line": "That's real."
+  },
+  {
+   "shot": "S11",
+   "a": 516,
+   "b": 558,
+   "t0": 0,
+   "t1": 42,
+   "line": "Seventy- six."
+  },
+  {
+   "shot": "S12",
+   "a": 558,
+   "b": 597,
+   "t0": 0,
+   "t1": 39,
+   "line": "In ten minutes."
+  },
+  {
+   "shot": "S13",
+   "a": 597,
+   "b": 633,
+   "t0": 0,
+   "t1": 36,
+   "line": "And then he went home."
+  },
+  {
+   "shot": "S14",
+   "a": 633,
+   "b": 672,
+   "t0": 0,
+   "t1": 39,
+   "line": "You don't get to go home."
+  },
+  {
+   "shot": "S15",
+   "a": 672,
+   "b": 720,
+   "t0": 0,
+   "t1": 48,
+   "line": "You live in aisle nine."
+  },
+  {
+   "shot": "S16",
+   "a": 720,
+   "b": 792,
+   "t0": 0,
+   "t1": 72,
+   "line": "You've been eating for twenty- six days."
+  },
+  {
+   "shot": "S17",
+   "a": 792,
+   "b": 862,
+   "t0": 0,
+   "t1": 70,
+   "line": "And you've still got three aisles to go."
+  },
+  {
+   "shot": "S18",
+   "a": 862,
+   "b": 916,
+   "t0": 0,
+   "t1": 54,
+   "line": "One hundred ninety- four pounds becomes"
+  },
+  {
+   "shot": "S19",
+   "a": 916,
+   "b": 958,
+   "t0": 0,
+   "t1": 42,
+   "line": "two hundred twenty."
+  },
+  {
+   "shot": "S20",
+   "a": 958,
+   "b": 1000,
+   "t0": 0,
+   "t1": 42,
+   "line": "Then two hundred forty."
+  },
+  {
+   "shot": "S21",
+   "a": 1000,
+   "b": 1050,
+   "t0": 0,
+   "t1": 50,
+   "line": "The scale stops counting."
+  },
+  {
+   "shot": "S22",
+   "a": 1050,
+   "b": 1098,
+   "t0": 0,
+   "t1": 48,
+   "line": "It just says, Error.\""
+  },
+  {
+   "shot": "S23",
+   "a": 1098,
+   "b": 1156,
+   "t0": 0,
+   "t1": 58,
+   "line": "Even the scale gives up on you."
+  },
+  {
+   "shot": "S24",
+   "a": 1156,
+   "b": 1200,
+   "t0": 0,
+   "t1": 44,
+   "line": "Even the scale."
+  },
+  {
+   "shot": "S25",
+   "a": 1200,
+   "b": 1262,
+   "t0": 0,
+   "t1": 62,
+   "line": "Nine: the last aisles."
+  },
+  {
+   "shot": "S26",
+   "a": 1262,
+   "b": 1322,
+   "t0": 0,
+   "t1": 60,
+   "line": "Days twenty- seven to twenty- nine."
+  },
+  {
+   "shot": "S27",
+   "a": 1322,
+   "b": 1370,
+   "t0": 0,
+   "t1": 48,
+   "line": "Only a few shelves left."
+  },
+  {
+   "shot": "S28",
+   "a": 1370,
+   "b": 1416,
+   "t0": 0,
+   "t1": 46,
+   "line": "But they're the worst ones."
+  },
+  {
+   "shot": "S29",
+   "a": 1416,
+   "b": 1448,
+   "t0": 0,
+   "t1": 32,
+   "line": "Spices."
+  },
+  {
+   "shot": "S30",
+   "a": 1448,
+   "b": 1474,
+   "t0": 0,
+   "t1": 26,
+   "line": "Cooking oil."
+  },
+  {
+   "shot": "S31",
+   "a": 1474,
+   "b": 1498,
+   "t0": 0,
+   "t1": 24,
+   "line": "Pickles."
+  },
+  {
+   "shot": "S32",
+   "a": 1498,
+   "b": 1527,
+   "t0": 0,
+   "t1": 29,
+   "line": "Hot sauce."
+  },
+  {
+   "shot": "S33",
+   "a": 1527,
+   "b": 1556,
+   "t0": 0,
+   "t1": 29,
+   "line": "Baby food."
+  },
+  {
+   "shot": "S34",
+   "a": 1556,
+   "b": 1598,
+   "t0": 0,
+   "t1": 42,
+   "line": "Yes, baby food."
+  },
+  {
+   "shot": "S35",
+   "a": 1598,
+   "b": 1656,
+   "t0": 0,
+   "t1": 58,
+   "line": "You eat forty jars of mashed"
+  },
+  {
+   "shot": "S36",
+   "a": 1656,
+   "b": 1680,
+   "t0": 0,
+   "t1": 24,
+   "line": "carrots."
+  },
+  {
+   "shot": "S37",
+   "a": 1680,
+   "b": 1730,
+   "t0": 0,
+   "t1": 50,
+   "line": "They taste like a hug from a ghost."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close",
+   "key": 20,
+   "len": 66,
+   "first": 0,
+   "line": "But why?\" You think about it.",
+   "note": "But why? close, tired"
+  },
+  {
+   "id": "S2",
+   "size": "medium",
+   "key": 20,
+   "len": 64,
+   "first": 66,
+   "line": "Honestly, you're not sure anymore.",
+   "note": "You think about it, thought bubble"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 20,
+   "len": 54,
+   "first": 130,
+   "line": "You eat another bag of rice.",
+   "note": "Another bag of rice pours into bowl"
+  },
+  {
+   "id": "S4",
+   "size": "close",
+   "key": 20,
+   "len": 38,
+   "first": 184,
+   "line": "You're not sure of anything",
+   "note": "Rice grains on his face, suspicious"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 20,
+   "len": 58,
+   "first": 222,
+   "line": "except that you hate rice now.",
+   "note": "Rice bag with red X: hates rice"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "key": 20,
+   "len": 56,
+   "first": 280,
+   "line": "Here's a fun fact to keep you company.",
+   "note": "Fun fact: idea bulb + chip"
+  },
+  {
+   "id": "S7",
+   "size": "schematic",
+   "key": 20,
+   "len": 54,
+   "first": 336,
+   "line": "In twenty twenty- one, a competitive",
+   "note": "IN 2021"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 20,
+   "len": 72,
+   "first": 390,
+   "line": "eater ate seventy- six hot dogs in",
+   "note": "76 hot dogs pile up, counter"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 20,
+   "len": 29,
+   "first": 462,
+   "line": "ten minutes.",
+   "note": "Stopwatch 10:00"
+  },
+  {
+   "id": "S10",
+   "size": "schematic",
+   "key": 20,
+   "len": 25,
+   "first": 491,
+   "line": "That's real.",
+   "note": "Green tick: that is real"
+  },
+  {
+   "id": "S11",
+   "size": "schematic",
+   "key": 20,
+   "len": 42,
+   "first": 516,
+   "line": "Seventy- six.",
+   "note": "Big 76 + hot dog"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 20,
+   "len": 39,
+   "first": 558,
+   "line": "In ten minutes.",
+   "note": "Clock runs down in ten minutes"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 20,
+   "len": 36,
+   "first": 597,
+   "line": "And then he went home.",
+   "note": "He went home: eater walks out of Fairmart"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 20,
+   "len": 39,
+   "first": 633,
+   "line": "You don't get to go home.",
+   "note": "Back view: you do not get to go home"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 20,
+   "len": 48,
+   "first": 672,
+   "line": "You live in aisle nine.",
+   "note": "AISLE 9 sign + camp"
+  },
+  {
+   "id": "S16",
+   "size": "schematic",
+   "key": 20,
+   "len": 72,
+   "first": 720,
+   "line": "You've been eating for twenty- six days.",
+   "note": "26 days crossed off"
+  },
+  {
+   "id": "S17",
+   "size": "schematic",
+   "key": 20,
+   "len": 70,
+   "first": 792,
+   "line": "And you've still got three aisles to go.",
+   "note": "Aisle map: 3 aisles to go"
+  },
+  {
+   "id": "S18",
+   "size": "medium",
+   "key": 20,
+   "len": 54,
+   "first": 862,
+   "line": "One hundred ninety- four pounds becomes",
+   "note": "Hero on scale 194 LB"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 20,
+   "len": 42,
+   "first": 916,
+   "line": "two hundred twenty.",
+   "note": "Scale display 194 -> 220"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "key": 20,
+   "len": 42,
+   "first": 958,
+   "line": "Then two hundred forty.",
+   "note": "Display 220 -> 240"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 20,
+   "len": 50,
+   "first": 1000,
+   "line": "The scale stops counting.",
+   "note": "Scale stalls 24-"
+  },
+  {
+   "id": "S22",
+   "size": "insert",
+   "key": 20,
+   "len": 48,
+   "first": 1050,
+   "line": "It just says, Error.\"",
+   "note": "Display ERROR shakes"
+  },
+  {
+   "id": "S23",
+   "size": "medium",
+   "key": 20,
+   "len": 58,
+   "first": 1098,
+   "line": "Even the scale gives up on you.",
+   "note": "White flag on scale, he steps off"
+  },
+  {
+   "id": "S24",
+   "size": "close",
+   "key": 20,
+   "len": 44,
+   "first": 1156,
+   "line": "Even the scale.",
+   "note": "Even the scale: side glance"
+  },
+  {
+   "id": "S25",
+   "size": "schematic",
+   "key": 20,
+   "len": 62,
+   "first": 1200,
+   "line": "Nine: the last aisles.",
+   "note": "Chapter 9 THE LAST AISLES"
+  },
+  {
+   "id": "S26",
+   "size": "schematic",
+   "key": 20,
+   "len": 60,
+   "first": 1262,
+   "line": "Days twenty- seven to twenty- nine.",
+   "note": "DAYS 27-29"
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "key": 20,
+   "len": 48,
+   "first": 1322,
+   "line": "Only a few shelves left.",
+   "note": "Nearly bare racks, he walks"
+  },
+  {
+   "id": "S28",
+   "size": "close",
+   "key": 20,
+   "len": 46,
+   "first": 1370,
+   "line": "But they're the worst ones.",
+   "note": "Worst ones: scared"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 20,
+   "len": 32,
+   "first": 1416,
+   "line": "Spices.",
+   "note": "Spice jars"
+  },
+  {
+   "id": "S30",
+   "size": "insert",
+   "key": 20,
+   "len": 26,
+   "first": 1448,
+   "line": "Cooking oil.",
+   "note": "Cooking oil"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "key": 20,
+   "len": 24,
+   "first": 1474,
+   "line": "Pickles.",
+   "note": "Pickles"
+  },
+  {
+   "id": "S32",
+   "size": "insert",
+   "key": 20,
+   "len": 29,
+   "first": 1498,
+   "line": "Hot sauce.",
+   "note": "Hot sauce"
+  },
+  {
+   "id": "S33",
+   "size": "insert",
+   "key": 20,
+   "len": 29,
+   "first": 1527,
+   "line": "Baby food.",
+   "note": "Baby food jars"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 20,
+   "len": 42,
+   "first": 1556,
+   "line": "Yes, baby food.",
+   "note": "Yes, baby food: jar + spoon"
+  },
+  {
+   "id": "S35",
+   "size": "insert",
+   "key": 20,
+   "len": 58,
+   "first": 1598,
+   "line": "You eat forty jars of mashed",
+   "note": "40 jars of mashed carrots"
+  },
+  {
+   "id": "S36",
+   "size": "medium",
+   "key": 20,
+   "len": 24,
+   "first": 1656,
+   "line": "carrots.",
+   "note": "Empty jars around him"
+  },
+  {
+   "id": "S37",
+   "size": "close",
+   "key": 20,
+   "len": 50,
+   "first": 1680,
+   "line": "They taste like a hug from a ghost.",
+   "note": "Hug from a ghost"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.2153,
+  "musicVol": 0.1055,
+  "voice": "grocery-p11/voice.wav",
+  "sfx": "grocery-p11/sfx.wav",
+  "music": "grocery-p11/music.wav"
+ }
+}
