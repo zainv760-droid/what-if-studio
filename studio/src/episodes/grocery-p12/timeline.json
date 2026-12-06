@@ -1,0 +1,643 @@
+{
+ "slug": "grocery-p12",
+ "title": "",
+ "fps": 30,
+ "total": 1644,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 61,
+   "t0": 0,
+   "t1": 61,
+   "line": "Then you get to the pet aisle."
+  },
+  {
+   "shot": "S2",
+   "a": 61,
+   "b": 88,
+   "t0": 0,
+   "t1": 27,
+   "line": "You stare at the"
+  },
+  {
+   "shot": "S3",
+   "a": 88,
+   "b": 116,
+   "t0": 0,
+   "t1": 28,
+   "line": "dog biscuits."
+  },
+  {
+   "shot": "S4",
+   "a": 116,
+   "b": 172,
+   "t0": 0,
+   "t1": 56,
+   "line": "You read the rule again in your head."
+  },
+  {
+   "shot": "S5",
+   "a": 172,
+   "b": 208,
+   "t0": 0,
+   "t1": 36,
+   "line": "Every item."
+  },
+  {
+   "shot": "S6",
+   "a": 208,
+   "b": 276,
+   "t0": 0,
+   "t1": 68,
+   "line": "You look at Mr. Dunkley."
+  },
+  {
+   "shot": "S7",
+   "a": 276,
+   "b": 328,
+   "t0": 0,
+   "t1": 52,
+   "line": "He shakes his head."
+  },
+  {
+   "shot": "S8",
+   "a": 328,
+   "b": 362,
+   "t0": 0,
+   "t1": 34,
+   "line": "Son, we agreed on food only.\""
+  },
+  {
+   "shot": "S9",
+   "a": 362,
+   "b": 384,
+   "t0": 0,
+   "t1": 22,
+   "line": "You nod."
+  },
+  {
+   "shot": "S10",
+   "a": 384,
+   "b": 435,
+   "t0": 0,
+   "t1": 51,
+   "line": "Relief floods your body."
+  },
+  {
+   "shot": "S11",
+   "a": 435,
+   "b": 459,
+   "t0": 0,
+   "t1": 24,
+   "line": "Then he adds,"
+  },
+  {
+   "shot": "S12",
+   "a": 459,
+   "b": 501,
+   "t0": 0,
+   "t1": 42,
+   "line": "Except the dog biscuits."
+  },
+  {
+   "shot": "S13",
+   "a": 501,
+   "b": 548,
+   "t0": 0,
+   "t1": 47,
+   "line": "Those are technically edible."
+  },
+  {
+   "shot": "S14",
+   "a": 548,
+   "b": 585,
+   "t0": 0,
+   "t1": 37,
+   "line": "For humans, I mean."
+  },
+  {
+   "shot": "S15",
+   "a": 585,
+   "b": 608,
+   "t0": 0,
+   "t1": 23,
+   "line": "Legally.\""
+  },
+  {
+   "shot": "S16",
+   "a": 608,
+   "b": 658,
+   "t0": 0,
+   "t1": 50,
+   "line": "Your soul leaves your body."
+  },
+  {
+   "shot": "S17",
+   "a": 658,
+   "b": 708,
+   "t0": 0,
+   "t1": 50,
+   "line": "You eat one dog biscuit."
+  },
+  {
+   "shot": "S18",
+   "a": 708,
+   "b": 756,
+   "t0": 0,
+   "t1": 48,
+   "line": "It tastes like sadness and"
+  },
+  {
+   "shot": "S19",
+   "a": 756,
+   "b": 788,
+   "t0": 0,
+   "t1": 32,
+   "line": "crunchy cardboard."
+  },
+  {
+   "shot": "S20",
+   "a": 788,
+   "b": 822,
+   "t0": 0,
+   "t1": 34,
+   "line": "You eat all of them."
+  },
+  {
+   "shot": "S21",
+   "a": 822,
+   "b": 886,
+   "t0": 0,
+   "t1": 64,
+   "line": "You decide never to speak of this again."
+  },
+  {
+   "shot": "S22",
+   "a": 886,
+   "b": 921,
+   "t0": 0,
+   "t1": 35,
+   "line": "Day twenty- nine."
+  },
+  {
+   "shot": "S23",
+   "a": 921,
+   "b": 975,
+   "t0": 0,
+   "t1": 54,
+   "line": "You've got one shelf left."
+  },
+  {
+   "shot": "S24",
+   "a": 975,
+   "b": 1010,
+   "t0": 0,
+   "t1": 35,
+   "line": "The candy aisle."
+  },
+  {
+   "shot": "S25",
+   "a": 1010,
+   "b": 1092,
+   "t0": 0,
+   "t1": 82,
+   "line": "You look at it with love and hate at the same time."
+  },
+  {
+   "shot": "S26",
+   "a": 1092,
+   "b": 1125,
+   "t0": 0,
+   "t1": 33,
+   "line": "All that's left is"
+  },
+  {
+   "shot": "S27",
+   "a": 1125,
+   "b": 1182,
+   "t0": 0,
+   "t1": 57,
+   "line": "one tiny lemon candy."
+  },
+  {
+   "shot": "S28",
+   "a": 1182,
+   "b": 1204,
+   "t0": 0,
+   "t1": 22,
+   "line": "One."
+  },
+  {
+   "shot": "S29",
+   "a": 1204,
+   "b": 1311,
+   "t0": 0,
+   "t1": 107,
+   "line": "It sits there all alone, shining like a little yellow trophy."
+  },
+  {
+   "shot": "S30",
+   "a": 1311,
+   "b": 1335,
+   "t0": 0,
+   "t1": 24,
+   "line": "You pick it up."
+  },
+  {
+   "shot": "S31",
+   "a": 1335,
+   "b": 1382,
+   "t0": 0,
+   "t1": 47,
+   "line": "You hold it in your fingers."
+  },
+  {
+   "shot": "S32",
+   "a": 1382,
+   "b": 1420,
+   "t0": 0,
+   "t1": 38,
+   "line": "You promise yourself that"
+  },
+  {
+   "shot": "S33",
+   "a": 1420,
+   "b": 1467,
+   "t0": 0,
+   "t1": 47,
+   "line": "this is the last time you'll ever"
+  },
+  {
+   "shot": "S34",
+   "a": 1467,
+   "b": 1509,
+   "t0": 0,
+   "t1": 42,
+   "line": "look at food again."
+  },
+  {
+   "shot": "S35",
+   "a": 1509,
+   "b": 1550,
+   "t0": 0,
+   "t1": 41,
+   "line": "The store is quiet."
+  },
+  {
+   "shot": "S36",
+   "a": 1550,
+   "b": 1586,
+   "t0": 0,
+   "t1": 36,
+   "line": "The crowd is gone."
+  },
+  {
+   "shot": "S37",
+   "a": 1586,
+   "b": 1644,
+   "t0": 0,
+   "t1": 58,
+   "line": "Mr. Dunkley turns off half the lights."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 20,
+   "len": 61,
+   "first": 0,
+   "line": "Then you get to the pet aisle.",
+   "note": "Hero walks into the PET AISLE"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 20,
+   "len": 27,
+   "first": 61,
+   "line": "You stare at the",
+   "note": "You stare: eyes on the biscuits"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 20,
+   "len": 28,
+   "first": 88,
+   "line": "dog biscuits.",
+   "note": "Dog biscuit box on the shelf"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 20,
+   "len": 56,
+   "first": 116,
+   "line": "You read the rule again in your head.",
+   "note": "You read the rule in your head: thought bubble"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 20,
+   "len": 36,
+   "first": 172,
+   "line": "Every item.",
+   "note": "Rule card: EVERY ITEM"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "key": 20,
+   "len": 68,
+   "first": 208,
+   "line": "You look at Mr. Dunkley.",
+   "note": "You look at Mr. Dunkley"
+  },
+  {
+   "id": "S7",
+   "size": "close",
+   "key": 20,
+   "len": 52,
+   "first": 276,
+   "line": "He shakes his head.",
+   "note": "Dunkley shakes his head"
+  },
+  {
+   "id": "S8",
+   "size": "medium",
+   "key": 20,
+   "len": 34,
+   "first": 328,
+   "line": "Son, we agreed on food only.\"",
+   "note": "FOOD ONLY bubble"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 20,
+   "len": 22,
+   "first": 362,
+   "line": "You nod.",
+   "note": "You nod"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 20,
+   "len": 51,
+   "first": 384,
+   "line": "Relief floods your body.",
+   "note": "Relief floods your body"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 20,
+   "len": 24,
+   "first": 435,
+   "line": "Then he adds,",
+   "note": "Then he adds: Dunkley raises a finger"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 20,
+   "len": 42,
+   "first": 459,
+   "line": "Except the dog biscuits.",
+   "note": "EXCEPT the dog biscuits"
+  },
+  {
+   "id": "S13",
+   "size": "close",
+   "key": 20,
+   "len": 47,
+   "first": 501,
+   "line": "Those are technically edible.",
+   "note": "Dunkley: technically edible"
+  },
+  {
+   "id": "S14",
+   "size": "close",
+   "key": 20,
+   "len": 37,
+   "first": 548,
+   "line": "For humans, I mean.",
+   "note": "Dunkley: for humans, I mean"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 20,
+   "len": 23,
+   "first": 585,
+   "line": "Legally.\"",
+   "note": "LEGALLY stamp"
+  },
+  {
+   "id": "S16",
+   "size": "close",
+   "key": 20,
+   "len": 50,
+   "first": 608,
+   "line": "Your soul leaves your body.",
+   "note": "Your soul leaves your body"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "key": 20,
+   "len": 50,
+   "first": 658,
+   "line": "You eat one dog biscuit.",
+   "note": "One dog biscuit in hand"
+  },
+  {
+   "id": "S18",
+   "size": "close",
+   "key": 20,
+   "len": 48,
+   "first": 708,
+   "line": "It tastes like sadness and",
+   "note": "Tastes like sadness: rain cloud"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 20,
+   "len": 32,
+   "first": 756,
+   "line": "crunchy cardboard.",
+   "note": "Crunchy cardboard: biscuit splits to cardboard"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 20,
+   "len": 34,
+   "first": 788,
+   "line": "You eat all of them.",
+   "note": "You eat all of them: empty boxes"
+  },
+  {
+   "id": "S21",
+   "size": "close",
+   "key": 20,
+   "len": 64,
+   "first": 822,
+   "line": "You decide never to speak of this again.",
+   "note": "Never speak of this again: zipped lips"
+  },
+  {
+   "id": "S22",
+   "size": "schematic",
+   "key": 20,
+   "len": 35,
+   "first": 886,
+   "line": "Day twenty- nine.",
+   "note": "DAY 29"
+  },
+  {
+   "id": "S23",
+   "size": "medium",
+   "key": 20,
+   "len": 54,
+   "first": 921,
+   "line": "You've got one shelf left.",
+   "note": "One shelf left"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 20,
+   "len": 35,
+   "first": 975,
+   "line": "The candy aisle.",
+   "note": "The candy aisle sign"
+  },
+  {
+   "id": "S25",
+   "size": "close",
+   "key": 20,
+   "len": 82,
+   "first": 1010,
+   "line": "You look at it with love and hate at the same time.",
+   "note": "Love and hate at the same time"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 20,
+   "len": 33,
+   "first": 1092,
+   "line": "All that's left is",
+   "note": "All that is left: an empty shelf"
+  },
+  {
+   "id": "S27",
+   "size": "insert",
+   "key": 20,
+   "len": 57,
+   "first": 1125,
+   "line": "one tiny lemon candy.",
+   "note": "One tiny lemon candy"
+  },
+  {
+   "id": "S28",
+   "size": "schematic",
+   "key": 20,
+   "len": 22,
+   "first": 1182,
+   "line": "One.",
+   "note": "ONE"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 20,
+   "len": 107,
+   "first": 1204,
+   "line": "It sits there all alone, shining like a little yellow trophy.",
+   "note": "All alone, shining like a little yellow trophy"
+  },
+  {
+   "id": "S30",
+   "size": "close",
+   "key": 20,
+   "len": 24,
+   "first": 1311,
+   "line": "You pick it up.",
+   "note": "You pick it up"
+  },
+  {
+   "id": "S31",
+   "size": "insert",
+   "key": 20,
+   "len": 47,
+   "first": 1335,
+   "line": "You hold it in your fingers.",
+   "note": "You hold it in your fingers"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 20,
+   "len": 38,
+   "first": 1382,
+   "line": "You promise yourself that",
+   "note": "You promise yourself"
+  },
+  {
+   "id": "S33",
+   "size": "insert",
+   "key": 20,
+   "len": 47,
+   "first": 1420,
+   "line": "this is the last time you'll ever",
+   "note": "Crossed-out food: never again"
+  },
+  {
+   "id": "S34",
+   "size": "close",
+   "key": 20,
+   "len": 42,
+   "first": 1467,
+   "line": "look at food again.",
+   "note": "Last look at the candy"
+  },
+  {
+   "id": "S35",
+   "size": "wide",
+   "key": 20,
+   "len": 41,
+   "first": 1509,
+   "line": "The store is quiet.",
+   "note": "The store is quiet"
+  },
+  {
+   "id": "S36",
+   "size": "wide",
+   "key": 20,
+   "len": 36,
+   "first": 1550,
+   "line": "The crowd is gone.",
+   "note": "The crowd is gone"
+  },
+  {
+   "id": "S37",
+   "size": "wide",
+   "key": 20,
+   "len": 58,
+   "first": 1586,
+   "line": "Mr. Dunkley turns off half the lights.",
+   "note": "Dunkley turns off half the lights"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "grocery-p12/voice.wav"
+ }
+}
