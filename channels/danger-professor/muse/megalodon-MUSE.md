@@ -34,6 +34,9 @@ STATUS: NOT READY. Muse ko tab do jab channels/danger-professor/HANDOFF.md mein 
 | p06 | S06 | FOOT | Calm diver swimming beside a whale shark, or a whale shark feeding with its mouth open in plankton-rich water (gentle filter feeder) | diver swimming with whale shark; whale shark feeding plankton; whale shark underwater slow | manta ray or basking shark feeding underwater | 16.23-21.17 | dark teal grade, vignette, slow PUSH_IN |
 | p06 | S13 | FOOT | Wide open ocean from above, vast empty water, one small dark shape ("one shark, on one trip") | open ocean aerial shark; aerial view shark ocean; drone ocean wide dark water | dark ocean waves aerial | 48.30-51.60 | dark teal grade, vignette, slow PUSH_IN (PULL_OUT feel: start zoomed 114%, ease out to 100%) |
 | p06 | S14 | FOOT | Real great white shark swimming steadily in open water (modern stand-in is correct: the line is about the great white) | great white shark swimming open ocean; great white shark underwater dark; great white shark cruising | any large shark swimming underwater, dark | 51.60-55.53 | dark teal grade, vignette, slow PUSH_IN |
+| p07 | S01 | FOOT | A huge aquarium tank being built: giant glass panels lifted by cranes, workers, scaffolding ("say the tank is built") | aquarium construction glass panel crane; giant acrylic panel installation; large aquarium tank construction | construction site crane lifting glass panel | 0.00-4.20 | dark teal grade, vignette, slow PUSH_IN |
+| p07 | S03 | FOOT | Breakfast table in a kitchen: eggs, toast, cereal, coffee ("let us talk about breakfast") | breakfast table eggs toast kitchen; family breakfast table morning; breakfast cooking eggs pan | cereal bowl and coffee on a table | 10.03-12.13 | dark teal grade, vignette, slow PUSH_IN |
+| p07 | S10 | FOOT | A large whale swimming underwater, side view (prey of the megalodon, "what did it eat?"; modern stand-in) | humpback whale underwater swimming; whale swimming deep blue; whale tail ocean dark | whale watching ocean surface blow | 35.13-38.33 | dark teal grade, vignette, slow PUSH_IN |
 
 ## Sound cue summary (parts ke Claudes jodte hain)
 ### p01 (0:00-1:16), full cue column is in channels/danger-professor/parts/dp-megalodon-p01.md
@@ -76,3 +79,13 @@ Slots in studio/src/episodes/dp-megalodon-p06/footage.json (S02, S04, S06, S13, 
 - 0:55-0:58 riser, silence-drop at the end of "do?" (0:58); 0:58-1:05 dull thud at each tank wall (every ~5 s), low tone
 - 1:05.8-1:10: office hum, small hopeful note on "bigger" (1:08), flat on "Sure." (1:09)
 - 1:10 last card: word-in ticks (9 words), music resolves, small sting on "ocean." (outro-style, shorter), then p07
+
+### p07 (6:51-7:44), full cue column is in channels/danger-professor/parts/dp-megalodon-p07.md
+Slots in studio/src/episodes/dp-megalodon-p07/footage.json (S01, S03, S10 -> `public/footage/dp-megalodon-p07/<shot>.mp4`, then `python scripts/footage.py scan`).
+- Bed: low drone continues from p06; soft whoosh on the first cut; 0:04-0:10 tension riser into a low boom on "hungry" (0:08.6), then near-silence for 0.5 s
+- 0:10-0:12 quiet beat, cutlery clink; 0:12-0:15 one soft footstep; 0:15-0:18 soft ember crackle under the flame
+- 0:19-0:25 swell into a low boom on "megalodon" (0:20), bubbles ambience; 0:24.9 sub hit on "fifty" with a soft tick while the bar grows
+- 0:27.7-0:32 one burst of 50 soft word ticks as the crowd appears (0:28-0:29.5), chair scrape at 0:29, plates settle 0:30; 0:32.7 whoosh + low boom as the shark looms
+- 0:35-0:38 tension riser starts; 0:40.5 bone crack on "bite marks", soft hit on "ate whales" (0:43.7)
+- 0:46-0:51 jaw snap on "bite" (0:46.2), heartbeat under the gauge, gauge tick as the needle rises (0:47-0:49)
+- 0:51 last card: word-in ticks (8 words), music resolves, quiet beat, then p08
