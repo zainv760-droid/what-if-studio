@@ -36,8 +36,8 @@ export const S02: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={600}>
       <Dark c="#050B14" />
-      <DpGauge x={560} y={640} r={230} value={0.9 - 0.12 * k} label="COOL BODY" t={99} />
-      <DpGauge x={1360} y={640} r={230} value={0.9 - 0.62 * k} label="WARM BODY" unit="MAY BURN MORE" t={99} />
+      <DpGauge x={520} y={650} r={310} value={0.9 - 0.12 * k} label="COOL BODY" t={99} />
+      <DpGauge x={1400} y={650} r={310} value={0.9 - 0.62 * k} label="WARM BODY" unit="MAY BURN MORE" t={99} />
       <Vig />
     </Cam>
   );
@@ -203,13 +203,13 @@ export const S15: React.FC<ShotProps> = ({ t, len }) => {
 
 /** 47.77 "a tank could feel like that garage. Every few seconds, another wall." ANIM: the side-view garage with the megalodon in it, wall to wall, walls flash orange on every turn. */
 export const S16: React.FC<ShotProps> = ({ t, len }) => {
-  const b = busBounce(t, 110, 330, 1560);
+  const b = busBounce(t, 110, 420, 1440);
   return (
     <Cam t={t} len={len} from={1.04} to={1.1} dx={-50}>
       <DpGarageSide t={t}>
         <WallFlash bump={b.bump && b.x < 960 ? 1 : 0} x={-20} />
         <WallFlash bump={b.bump && b.x >= 960 ? 1 : 0} x={1830} />
-        <DpShark kind="meg" uid="m" x={b.x} y={560} scale={0.45} t={t} flip={b.flip} />
+        <DpShark kind="meg" uid="m" x={b.x} y={560} scale={0.6} t={t} flip={b.flip} />
       </DpGarageSide>
     </Cam>
   );

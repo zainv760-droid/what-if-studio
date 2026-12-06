@@ -54,12 +54,12 @@ export const S04: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <Cam t={t} len={len} from={1} to={1.12} cx={900} cy={600}>
       <PumpRoom t={t} lights={0.45}>
-        <DpTankWindow x={1000} y={240} w={800} h={520} t={t} tone="mid" id="p10s4">
+        <DpTankWindow x={960} y={180} w={900} h={600} t={t} tone="mid" id="p10s4">
           <DpShark kind="meg" uid="m" x={900 + t * 0.8} y={560} scale={0.62} t={t} />
         </DpTankWindow>
-        <Pump x={470} y={900} scale={1.55} t={t} hum={1 + 0.8 * k} />
+        <Pump x={480} y={940} scale={2.1} t={t} hum={1 + 0.8 * k} />
       </PumpRoom>
-      <Rings x={560} y={720} t={t} n={5} period={44} maxR={1100} color={DP.orange} amp={0.28 + 0.4 * k} sw={5} />
+      <Rings x={620} y={680} t={t} n={5} period={44} maxR={1200} color={DP.orange} amp={0.28 + 0.4 * k} sw={5} />
       <Vig />
     </Cam>
   );
@@ -144,8 +144,8 @@ export const S10: React.FC<ShotProps> = ({ t, len }) => {
         {back.map((px, i) => (
           <Pump key={`b${i}`} x={px} y={850} scale={0.75 * pop(i + 5)} t={t + i * 3} opacity={pop(i + 5) > 0 ? 1 : 0} />
         ))}
-        <rect x={730} y={280} width={460} height={290} rx={26} fill="#06101C" stroke={DP.ink} strokeWidth={8} opacity={0.92} />
-        <DpGauge x={960} y={470} r={150} value={pw} t={99} />
+        <rect x={690} y={250} width={540} height={340} rx={28} fill="#06101C" stroke={DP.ink} strokeWidth={8} opacity={0.92} />
+        <DpGauge x={960} y={500} r={190} value={pw} t={99} />
         {front.map((px, i) => (
           <Pump key={`f${i}`} x={px} y={1020} scale={1.05 * pop(i)} t={t + i * 2} opacity={pop(i) > 0 ? 1 : 0} />
         ))}
