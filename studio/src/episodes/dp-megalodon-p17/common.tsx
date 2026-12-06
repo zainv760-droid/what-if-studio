@@ -14,16 +14,23 @@ export const FingersPov: React.FC<{ t: number }> = ({ t }) => {
   const tremble = Math.sin(t / 7) * 3;
   const flick = 0.8 + 0.2 * Math.sin(t / 2.6) * Math.sin(t / 5.3);
   const finX = -300 + ((t * 11) % 2600);
+  // five fingers per hand, different widths and slits, each tilted a little, with a cold rim light on the edge facing the screen
+  const W = [172, 190, 180, 196, 168];
+  const GAP = [20, 34, 16, 38];
+  let cx = -70;
   const hand = (
     <g>
-      {Array.from({ length: 5 }, (_, i) => {
-        const x = -60 + i * 205;
+      {W.map((w, i) => {
+        const x = cx;
+        cx += w + (GAP[i] ?? 0);
         const top = -60 - (i % 2) * 14;
+        const tilt = (i - 2) * 1.6;
         return (
-          <g key={i}>
-            <rect x={x} y={top} width={178} height={1260} rx={86} fill="#1A1412" stroke={DP.ink} strokeWidth={9} />
-            <path d={`M ${x + 20} ${top + 330} q 70 -24 138 0 M ${x + 22} ${top + 620} q 68 -22 134 0`} fill="none" stroke="#050504" strokeWidth={6} strokeLinecap="round" opacity={0.8} />
-            <rect x={x + 150} y={top + 60} width={9} height={1080} rx={4} fill="#5FA9C6" opacity={0.22} />
+          <g key={i} transform={`rotate(${tilt} ${x + w / 2} 1100)`}>
+            <rect x={x} y={top} width={w} height={1260} rx={w / 2} fill="#241915" stroke={DP.ink} strokeWidth={9} />
+            <rect x={x + 10} y={top + 40} width={w - 20} height={1180} rx={(w - 20) / 2} fill="#33241D" opacity={0.7} />
+            <path d={`M ${x + 22} ${top + 330} q ${w / 2 - 22} -24 ${w - 44} 0 M ${x + 22} ${top + 620} q ${w / 2 - 22} -22 ${w - 44} 0`} fill="none" stroke="#050504" strokeWidth={6} strokeLinecap="round" opacity={0.8} />
+            <rect x={x + w - 14} y={top + 60} width={8} height={1080} rx={4} fill="#7FC4E0" opacity={0.3} />
           </g>
         );
       })}
@@ -38,8 +45,10 @@ export const FingersPov: React.FC<{ t: number }> = ({ t }) => {
         <rect y={0} width={1920} height={560} fill="#1D5B84" />
         <rect y={560} width={1920} height={520} fill="#0B2F52" />
         <rect y={554} width={1920} height={12} fill="#BFEFFF" opacity={0.5} />
-        <path d={`M ${finX} 560 C ${finX + 40} 480 ${finX + 80} 430 ${finX + 150} 380 C ${finX + 160} 450 ${finX + 175} 520 ${finX + 200} 560 Z`} fill="#030812" stroke={DP.ink} strokeWidth={8} />
-        <path d={`M ${finX - 40} 574 q 120 22 280 0`} fill="none" stroke="#BFEFFF" strokeOpacity={0.35} strokeWidth={6} />
+        <g transform={`translate(${finX} 560) scale(1.9) translate(${-finX} -560)`}>
+          <path d={`M ${finX} 560 C ${finX + 40} 480 ${finX + 80} 430 ${finX + 150} 380 C ${finX + 160} 450 ${finX + 175} 520 ${finX + 200} 560 Z`} fill="#030812" stroke={DP.ink} strokeWidth={6} />
+          <path d={`M ${finX - 40} 574 q 120 22 280 0`} fill="none" stroke="#BFEFFF" strokeOpacity={0.35} strokeWidth={5} />
+        </g>
       </g>
       <g transform={`translate(${tremble} 0)`}>
         <g>{hand}</g>
@@ -63,8 +72,8 @@ export const BedPov: React.FC<{ t: number; rise: number }> = ({ t, rise }) => (
     <polygon points="1330,530 1660,530 1500,980 1120,980" fill="#2C86A8" opacity={0.05} />
     <rect y={600} width={1920} height={480} fill="#050911" />
     {/* the huge thing behind the footboard (ghostly, slowly rising) */}
-    <g opacity={0.34 + 0.3 * rise}>
-      <DpShark kind="meg" uid="bed" x={960} y={640 - rise * 90} scale={2.1} t={t} swim={0.35} />
+    <g opacity={0.18 + 0.26 * rise}>
+      <DpShark kind="meg" uid="bed" x={960} y={640 - rise * 90} scale={1.9} t={t} swim={0.35} />
     </g>
     <rect y={560} width={1920} height={520} fill="url(#bedDark)" />
     <defs>

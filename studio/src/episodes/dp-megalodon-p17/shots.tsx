@@ -129,7 +129,7 @@ export const S08: React.FC<ShotProps> = ({ t, len }) => {
 export const S09: React.FC<ShotProps> = ({ t, len }) => {
   const s0 = 29.95;
   return (
-    <Cam t={t} len={len} from={1.06} to={1.18} cx={560} cy={660}>
+    <Cam t={t} len={len} from={1.04} to={1.14} cx={480} cy={640}>
       <NicoleMap t={t} p={1} />
       <RoadToShore p={(t - 2) / 34} b={(t - ev(31.11, s0)) / 8} />
       <Vig />
