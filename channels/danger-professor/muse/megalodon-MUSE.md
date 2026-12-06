@@ -49,6 +49,14 @@ STATUS: NOT READY. Muse ko tab do jab channels/danger-professor/HANDOFF.md mein 
 | p07 | S01 | FOOT | A huge aquarium tank being built: giant glass panels lifted by cranes, workers, scaffolding ("say the tank is built") | aquarium construction glass panel crane; giant acrylic panel installation; large aquarium tank construction | construction site crane lifting glass panel | 0.00-4.20 | dark teal grade, vignette, slow PUSH_IN |
 | p07 | S03 | FOOT | Breakfast table in a kitchen: eggs, toast, cereal, coffee ("let us talk about breakfast") | breakfast table eggs toast kitchen; family breakfast table morning; breakfast cooking eggs pan | cereal bowl and coffee on a table | 10.03-12.13 | dark teal grade, vignette, slow PUSH_IN |
 | p07 | S10 | FOOT | A large whale swimming underwater, side view (prey of the megalodon, "what did it eat?"; modern stand-in) | humpback whale underwater swimming; whale swimming deep blue; whale tail ocean dark | whale watching ocean surface blow | 35.13-38.33 | dark teal grade, vignette, slow PUSH_IN |
+| p08 | S02 | FOOT | Aquarium keeper tossing small fish and squid from a bucket into a big tank at feeding time ("Aquariums feed their animals fish") | aquarium feeding time fish bucket; aquarium keeper feeding fish squid; fish being fed in tank | fish swimming in aquarium tank dark | 2.33-5.73 | dark teal grade, vignette, slow PUSH_IN |
+| p08 | S07 | FOOT | Fish market worker with trays of fish, then walking away from a loading dock ("your fish supplier would quit") | fish market worker trays loading dock; seafood delivery crates unloading; worker walking away warehouse | empty cold storage warehouse | 19.57-22.73 | dark teal grade, vignette, slow PUSH_IN |
+| p08 | S14 | FOOT | Delivery driver hands over a clipboard and a person signs for a delivery at a loading dock ("sign for that delivery") | delivery driver clipboard signature; signing for package delivery; loading dock delivery truck | package delivered at a door | 44.67-48.03 | dark teal grade, vignette, slow PUSH_IN |
+| p08 | S15 | FOOT | Hands counting banknotes, or donors at a fundraising dinner ("money you can raise") | counting money hands dark; fundraising gala donors; stack of banknotes close up | coins pouring into a jar | 48.03-51.53 | dark teal grade, vignette, slow PUSH_IN |
+| p08 | S18 | FOOT | Slow first-person walk through a dark aquarium tunnel with tanks glowing on both sides ("walk through your aquarium") | aquarium tunnel walking first person; dark aquarium corridor tanks; aquarium hallway walk | aquarium visitors silhouette fish window | 57.60-60.97 | dark teal grade, vignette, slow PUSH_IN |
+| p09 | S07 | FOOT | A shark gliding low over a sandy seabed near fish, hunting (modern stand-in; "helps sharks find food") | shark hunting fish underwater; shark swimming seabed sand; reef shark hunting | fish school underwater dark | 21.17-24.93 | dark teal grade, vignette, slow PUSH_IN |
+| p09 | S10 | FOOT | A great white circling slowly in a big aquarium tank, side view, glass edge in frame ("hard to keep") | great white shark aquarium tank; shark swimming aquarium glass; large shark aquarium tunnel | large shark in aquarium tunnel dark | 35.07-40.33 | dark teal grade, vignette, slow PUSH_IN |
+| p09 | S13 | FOOT | A tray or drawer of large fossil shark teeth in a museum collection ("we know it mostly from teeth"; no fake megalodon footage) | fossil shark teeth museum drawer; shark teeth collection tray; hand sorting fossil teeth | museum shark teeth display case | 46.77-50.80 | dark teal grade, vignette, slow PUSH_IN |
 | p10 | S02 | FOOT | Loud industrial pump room: big pumps, pipes, humming machinery, dark moody grade. | industrial pump room machinery; water treatment plant pumps pipes; factory machine room noisy | control room panels with blinking lights | 4.97-9.07 | dark teal grade, vignette, slow PUSH_IN |
 | p10 | S05 | FOOT | Engineer inspecting a machine or holding plans, hands on equipment, dark moody grade. | engineer inspecting machinery; technician checking industrial pump; engineer blueprints factory floor | hands tightening a bolt close up | 13.60-15.17 | dark teal grade, vignette, slow PUSH_IN |
 | p10 | S07 | FOOT | Clean modern machinery running smoothly, sleek equipment, dark moody grade. | modern industrial machine clean; electric motor machine running; new pump equipment installation | clean data center server room | 18.27-21.00 | dark teal grade, vignette, slow PUSH_IN |
@@ -160,6 +168,49 @@ Slots in studio/src/episodes/dp-megalodon-p07/footage.json (S01, S03, S10 -> `pu
 - 0:35-0:38 tension riser starts; 0:40.5 bone crack on "bite marks", soft hit on "ate whales" (0:43.7)
 - 0:46-0:51 jaw snap on "bite" (0:46.2), heartbeat under the gauge, gauge tick as the needle rises (0:47-0:49)
 - 0:51 last card: word-in ticks (8 words), music resolves, quiet beat, then p08
+
+### p08 (7:44-8:55), full cue column is in channels/danger-professor/parts/dp-megalodon-p08.md
+Slots in studio/src/episodes/dp-megalodon-p08/footage.json (S02, S07, S14, S15, S18 -> `public/footage/dp-megalodon-p08/<shot>.mp4`, then `python scripts/footage.py scan`). Times = part clock (plan.py cut points).
+- 0:00.0-0:02.3 S01 (ANIM): low drone from the p07 quiet beat, soft footsteps
+- 0:02.3-0:05.7 S02 (FOOT): water splashes, tank ambience
+- 0:05.7-0:08.4 S03 (ANIM+LABEL): truck engine arrives, air brake hiss, hard X stroke on "not"
+- 0:08.4-0:14.5 S04 (ANIM): low drone grows, crate thuds as the pile grows, soft tick per day tile
+- 0:14.5-0:17.1 S05 (ICON): quiet beat, chalk-tap on each question mark
+- 0:17.1-0:19.6 S06 (ANIM): paper unroll rattle, flutter on "wild" (18.95)
+- 0:19.6-0:22.7 S07 (FOOT): market clatter, a door slam on "quit" (20.88)
+- 0:22.7-0:25.5 S08 (DATA): soft tick as the bar grows, low sub swell
+- 0:25.5-0:28.0 S09 (ANIM): open-water ambience, low drone
+- 0:28.0-0:33.3 S10 (ANIM): tail whoosh, three soft jaw snaps, tension builds
+- 0:33.3-0:35.4 S11 (TEXT): bed drops to near silence, word-in ticks, deep hit on "hunt" (34.88)
+- 0:35.4-0:37.5 S12 (ANIM): rope creak, splash on "delivery" (36.31), muffled tank ambience
+- 0:37.5-0:44.7 S13 (ANIM): glass hum, low strings, a heavy breath of water on "whales" (43.81)
+- 0:44.7-0:48.0 S14 (FOOT): pen scratch on "sign" (46.32), truck idle
+- 0:48.0-0:51.5 S15 (FOOT): banknote flick, warm low pad
+- 0:51.5-0:53.4 S16 (TEXT): word-in ticks, one low note under "different" (52.55)
+- 0:53.4-0:57.6 S17 (ICON): coin pings off metal (54.16, 54.54, 54.92), the lock sound fades to a faint hum
+- 0:57.6-1:01.0 S18 (FOOT): footsteps, tank ambience, soft hum under "What do you see?" (59.53)
+- 1:01.0-1:05.3 S19 (ANIM+LABEL): pump whirr (61.03), lamp buzz-on (62.84), heater tick and low hum (64.14)
+- 1:05.3-1:08.7 S20 (ANIM+LABEL): electric crackle under the floor, hum rises on the climb behind the glass
+- 1:08.7-1:10.4 S21 (ANIM): all hums stack into one low electric drone, boom on "electricity" (69.74), the drone rings into p09
+
+### p09 (8:55-9:54), full cue column is in channels/danger-professor/parts/dp-megalodon-p09.md
+Slots in studio/src/episodes/dp-megalodon-p09/footage.json (S07, S10, S13 -> `public/footage/dp-megalodon-p09/<shot>.mp4`, then `python scripts/footage.py scan`). Times = part clock (plan.py cut points).
+- 0:00.0-0:02.4 S01 (ANIM): low drone, water ambience
+- 0:02.4-0:06.3 S02 (ANIM+LABEL): soft whoosh on the push, a faint electric shimmer on "special sense" (3.33)
+- 0:06.3-0:09.8 S03 (TEXT): word-in ticks, a short electric zap on "electricity" (8.29)
+- 0:09.8-0:16.4 S04 (ANIM+LABEL): almost silent, a barely audible shimmer, a tiny tick on the chip
+- 0:16.4-0:18.8 S05 (DATA): faint tick on the needle, near silence
+- 0:18.8-0:21.2 S06 (ANIM): one soft whisper-like breath, quiet bed
+- 0:21.2-0:24.9 S07 (FOOT): water ambience, bed rises slightly
+- 0:24.9-0:30.4 S08 (ANIM): machine buzz fades in at "buzzing" (28.86), electric crackle grows
+- 0:30.4-0:35.1 S09 (ANIM): loud muffled concert rumble, the whisper line is the only quiet thing; sounds never stop
+- 0:35.1-0:40.3 S10 (FOOT): tank ambience, glass thump on "keep" (39.5)
+- 0:40.3-0:44.5 S11 (ICON): quiet beat, a small click as the piece lights (43.09)
+- 0:44.5-0:46.8 S12 (ANIM): low drone, riser starts at "megalodon" (45.52)
+- 0:46.8-0:50.8 S13 (FOOT): museum room tone, a soft clack of teeth on the tray
+- 0:50.8-0:52.7 S14 (ANIM): sub swell, a deep hit when it turns solid (52.00 "shark")
+- 0:52.7-0:56.4 S15 (ANIM+LABEL): faint shimmer, bed thins out
+- 0:56.4-0:58.2 S16 (TEXT): bed drops to near silence before "That" (56.46), word-in ticks, a single low hit on "fact" (57.95), let it ring
 
 ### p10 (9:54-10:53), full cue column is in channels/danger-professor/parts/dp-megalodon-p10.md
 Slots in studio/src/episodes/dp-megalodon-p10/footage.json (S02, S05, S07, S08, S12, S15 -> `public/footage/dp-megalodon-p10/<shot>.mp4`, then `python scripts/footage.py scan`).
