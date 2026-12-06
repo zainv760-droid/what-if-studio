@@ -1,0 +1,716 @@
+{
+ "slug": "grocery-p14",
+ "title": "",
+ "fps": 30,
+ "total": 1615,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 33,
+   "t0": 0,
+   "t1": 33,
+   "line": "I finished."
+  },
+  {
+   "shot": "S2",
+   "a": 33,
+   "b": 60,
+   "t0": 0,
+   "t1": 27,
+   "line": "Every item."
+  },
+  {
+   "shot": "S3",
+   "a": 60,
+   "b": 90,
+   "t0": 0,
+   "t1": 30,
+   "line": "Every aisle."
+  },
+  {
+   "shot": "S4",
+   "a": 90,
+   "b": 125,
+   "t0": 0,
+   "t1": 35,
+   "line": "Just like you said.\""
+  },
+  {
+   "shot": "S5",
+   "a": 125,
+   "b": 164,
+   "t0": 0,
+   "t1": 39,
+   "line": "You hold out the flowers."
+  },
+  {
+   "shot": "S6",
+   "a": 164,
+   "b": 222,
+   "t0": 0,
+   "t1": 58,
+   "line": "So... will you marry me?\""
+  },
+  {
+   "shot": "S7",
+   "a": 222,
+   "b": 260,
+   "t0": 0,
+   "t1": 38,
+   "line": "She stares at you."
+  },
+  {
+   "shot": "S8",
+   "a": 260,
+   "b": 280,
+   "t0": 0,
+   "t1": 20,
+   "line": "Long."
+  },
+  {
+   "shot": "S9",
+   "a": 280,
+   "b": 304,
+   "t0": 0,
+   "t1": 24,
+   "line": "Silent."
+  },
+  {
+   "shot": "S10",
+   "a": 304,
+   "b": 346,
+   "t0": 0,
+   "t1": 42,
+   "line": "Then she takes a step back."
+  },
+  {
+   "shot": "S11",
+   "a": 346,
+   "b": 370,
+   "t0": 0,
+   "t1": 24,
+   "line": "No,\""
+  },
+  {
+   "shot": "S12",
+   "a": 370,
+   "b": 394,
+   "t0": 0,
+   "t1": 24,
+   "line": "she says."
+  },
+  {
+   "shot": "S13",
+   "a": 394,
+   "b": 436,
+   "t0": 0,
+   "t1": 42,
+   "line": "The word hits harder than"
+  },
+  {
+   "shot": "S14",
+   "a": 436,
+   "b": 466,
+   "t0": 0,
+   "t1": 30,
+   "line": "any stomachache."
+  },
+  {
+   "shot": "S15",
+   "a": 466,
+   "b": 510,
+   "t0": 0,
+   "t1": 44,
+   "line": "What?\" you whisper."
+  },
+  {
+   "shot": "S16",
+   "a": 510,
+   "b": 548,
+   "t0": 0,
+   "t1": 38,
+   "line": "Emma, you said...\""
+  },
+  {
+   "shot": "S17",
+   "a": 548,
+   "b": 592,
+   "t0": 0,
+   "t1": 44,
+   "line": "I said it was a challenge,\""
+  },
+  {
+   "shot": "S18",
+   "a": 592,
+   "b": 672,
+   "t0": 0,
+   "t1": 80,
+   "line": "she says. I never said I'd actually do it.\""
+  },
+  {
+   "shot": "S19",
+   "a": 672,
+   "b": 711,
+   "t0": 0,
+   "t1": 39,
+   "line": "But the rewards..."
+  },
+  {
+   "shot": "S20",
+   "a": 711,
+   "b": 738,
+   "t0": 0,
+   "t1": 27,
+   "line": "the hour..."
+  },
+  {
+   "shot": "S21",
+   "a": 738,
+   "b": 764,
+   "t0": 0,
+   "t1": 26,
+   "line": "the kiss...\""
+  },
+  {
+   "shot": "S22",
+   "a": 764,
+   "b": 819,
+   "t0": 0,
+   "t1": 55,
+   "line": "Those were for fun,\" she says."
+  },
+  {
+   "shot": "S23",
+   "a": 819,
+   "b": 891,
+   "t0": 0,
+   "t1": 72,
+   "line": "You didn't actually think I'd marry someone who"
+  },
+  {
+   "shot": "S24",
+   "a": 891,
+   "b": 915,
+   "t0": 0,
+   "t1": 24,
+   "line": "looks like...\""
+  },
+  {
+   "shot": "S25",
+   "a": 915,
+   "b": 957,
+   "t0": 0,
+   "t1": 42,
+   "line": "She waves a hand at you."
+  },
+  {
+   "shot": "S26",
+   "a": 957,
+   "b": 1002,
+   "t0": 0,
+   "t1": 45,
+   "line": "She doesn't finish the sentence."
+  },
+  {
+   "shot": "S27",
+   "a": 1002,
+   "b": 1035,
+   "t0": 0,
+   "t1": 33,
+   "line": "She doesn't have to."
+  },
+  {
+   "shot": "S28",
+   "a": 1035,
+   "b": 1104,
+   "t0": 0,
+   "t1": 69,
+   "line": "Behind you, the crowd goes quiet."
+  },
+  {
+   "shot": "S29",
+   "a": 1104,
+   "b": 1146,
+   "t0": 0,
+   "t1": 42,
+   "line": "Somebody's phone drops."
+  },
+  {
+   "shot": "S30",
+   "a": 1146,
+   "b": 1179,
+   "t0": 0,
+   "t1": 33,
+   "line": "Emma shrugs."
+  },
+  {
+   "shot": "S31",
+   "a": 1179,
+   "b": 1204,
+   "t0": 0,
+   "t1": 25,
+   "line": "Sorry."
+  },
+  {
+   "shot": "S32",
+   "a": 1204,
+   "b": 1242,
+   "t0": 0,
+   "t1": 38,
+   "line": "But you're just not my type"
+  },
+  {
+   "shot": "S33",
+   "a": 1242,
+   "b": 1264,
+   "t0": 0,
+   "t1": 22,
+   "line": "anymore.\""
+  },
+  {
+   "shot": "S34",
+   "a": 1264,
+   "b": 1302,
+   "t0": 0,
+   "t1": 38,
+   "line": "She closes the door."
+  },
+  {
+   "shot": "S35",
+   "a": 1302,
+   "b": 1322,
+   "t0": 0,
+   "t1": 20,
+   "line": "Click."
+  },
+  {
+   "shot": "S36",
+   "a": 1322,
+   "b": 1370,
+   "t0": 0,
+   "t1": 48,
+   "line": "And you stand on her porch."
+  },
+  {
+   "shot": "S37",
+   "a": 1370,
+   "b": 1416,
+   "t0": 0,
+   "t1": 46,
+   "line": "A hundred pounds heavier."
+  },
+  {
+   "shot": "S38",
+   "a": 1416,
+   "b": 1452,
+   "t0": 0,
+   "t1": 36,
+   "line": "Holding flowers that"
+  },
+  {
+   "shot": "S39",
+   "a": 1452,
+   "b": 1530,
+   "t0": 0,
+   "t1": 78,
+   "line": "suddenly feel very, very small."
+  },
+  {
+   "shot": "S40",
+   "a": 1530,
+   "b": 1554,
+   "t0": 0,
+   "t1": 24,
+   "line": "Here's the thing."
+  },
+  {
+   "shot": "S41",
+   "a": 1554,
+   "b": 1615,
+   "t0": 0,
+   "t1": 61,
+   "line": "It was never really about the groceries."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 20,
+   "len": 33,
+   "first": 0,
+   "line": "I finished.",
+   "note": "Day 30: porch, door shut, crowd behind: I finished"
+  },
+  {
+   "id": "S2",
+   "size": "schematic",
+   "key": 20,
+   "len": 27,
+   "first": 33,
+   "line": "Every item.",
+   "note": "EVERY ITEM checked"
+  },
+  {
+   "id": "S3",
+   "size": "schematic",
+   "key": 20,
+   "len": 30,
+   "first": 60,
+   "line": "Every aisle.",
+   "note": "EVERY AISLE checked"
+  },
+  {
+   "id": "S4",
+   "size": "close",
+   "key": 20,
+   "len": 35,
+   "first": 90,
+   "line": "Just like you said.\"",
+   "note": "Just like you said: happy hero"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 20,
+   "len": 39,
+   "first": 125,
+   "line": "You hold out the flowers.",
+   "note": "You hold out the flowers"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "key": 20,
+   "len": 58,
+   "first": 164,
+   "line": "So... will you marry me?\"",
+   "note": "Will you marry me: Emma in the doorway"
+  },
+  {
+   "id": "S7",
+   "size": "close",
+   "key": 20,
+   "len": 38,
+   "first": 222,
+   "line": "She stares at you.",
+   "note": "She stares at you"
+  },
+  {
+   "id": "S8",
+   "size": "close",
+   "key": 20,
+   "len": 20,
+   "first": 260,
+   "line": "Long.",
+   "note": "Long: hero sweats"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "key": 20,
+   "len": 24,
+   "first": 280,
+   "line": "Silent.",
+   "note": "Silent: crowd frozen, a leaf blows"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 20,
+   "len": 42,
+   "first": 304,
+   "line": "Then she takes a step back.",
+   "note": "She takes a step back"
+  },
+  {
+   "id": "S11",
+   "size": "close",
+   "key": 20,
+   "len": 24,
+   "first": 346,
+   "line": "No,\"",
+   "note": "No: big NO"
+  },
+  {
+   "id": "S12",
+   "size": "medium",
+   "key": 20,
+   "len": 24,
+   "first": 370,
+   "line": "she says.",
+   "note": "She says: flowers droop"
+  },
+  {
+   "id": "S13",
+   "size": "close",
+   "key": 20,
+   "len": 42,
+   "first": 394,
+   "line": "The word hits harder than",
+   "note": "The word hits: shock rings"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 20,
+   "len": 30,
+   "first": 436,
+   "line": "any stomachache.",
+   "note": "Harder than any stomachache: hero doubles over"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 20,
+   "len": 44,
+   "first": 466,
+   "line": "What?\" you whisper.",
+   "note": "What? you whisper"
+  },
+  {
+   "id": "S16",
+   "size": "close",
+   "key": 20,
+   "len": 38,
+   "first": 510,
+   "line": "Emma, you said...\"",
+   "note": "Emma, you said..."
+  },
+  {
+   "id": "S17",
+   "size": "close",
+   "key": 20,
+   "len": 44,
+   "first": 548,
+   "line": "I said it was a challenge,\"",
+   "note": "I said it was a challenge: Emma smug"
+  },
+  {
+   "id": "S18",
+   "size": "medium",
+   "key": 20,
+   "len": 80,
+   "first": 592,
+   "line": "she says. I never said I'd actually do it.\"",
+   "note": "I never said I would actually do it"
+  },
+  {
+   "id": "S19",
+   "size": "schematic",
+   "key": 20,
+   "len": 39,
+   "first": 672,
+   "line": "But the rewards...",
+   "note": "Rewards: star"
+  },
+  {
+   "id": "S20",
+   "size": "schematic",
+   "key": 20,
+   "len": 27,
+   "first": 711,
+   "line": "the hour...",
+   "note": "The hour: clock"
+  },
+  {
+   "id": "S21",
+   "size": "schematic",
+   "key": 20,
+   "len": 26,
+   "first": 738,
+   "line": "the kiss...\"",
+   "note": "The kiss: lips"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 20,
+   "len": 55,
+   "first": 764,
+   "line": "Those were for fun,\" she says.",
+   "note": "Those were for fun"
+  },
+  {
+   "id": "S23",
+   "size": "medium",
+   "key": 20,
+   "len": 72,
+   "first": 819,
+   "line": "You didn't actually think I'd marry someone who",
+   "note": "You did not actually think I would marry someone"
+  },
+  {
+   "id": "S24",
+   "size": "close",
+   "key": 20,
+   "len": 24,
+   "first": 891,
+   "line": "looks like...\"",
+   "note": "Someone who looks like..."
+  },
+  {
+   "id": "S25",
+   "size": "medium",
+   "key": 20,
+   "len": 42,
+   "first": 915,
+   "line": "She waves a hand at you.",
+   "note": "She waves a hand at you"
+  },
+  {
+   "id": "S26",
+   "size": "close",
+   "key": 20,
+   "len": 45,
+   "first": 957,
+   "line": "She doesn't finish the sentence.",
+   "note": "She does not finish the sentence"
+  },
+  {
+   "id": "S27",
+   "size": "close",
+   "key": 20,
+   "len": 33,
+   "first": 1002,
+   "line": "She doesn't have to.",
+   "note": "She does not have to"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 20,
+   "len": 69,
+   "first": 1035,
+   "line": "Behind you, the crowd goes quiet.",
+   "note": "The crowd goes quiet"
+  },
+  {
+   "id": "S29",
+   "size": "insert",
+   "key": 20,
+   "len": 42,
+   "first": 1104,
+   "line": "Somebody's phone drops.",
+   "note": "Somebody phone drops and cracks"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 20,
+   "len": 33,
+   "first": 1146,
+   "line": "Emma shrugs.",
+   "note": "Emma shrugs"
+  },
+  {
+   "id": "S31",
+   "size": "close",
+   "key": 20,
+   "len": 25,
+   "first": 1179,
+   "line": "Sorry.",
+   "note": "Sorry"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 20,
+   "len": 38,
+   "first": 1204,
+   "line": "But you're just not my type",
+   "note": "Not my type anymore"
+  },
+  {
+   "id": "S33",
+   "size": "close",
+   "key": 20,
+   "len": 22,
+   "first": 1242,
+   "line": "anymore.\"",
+   "note": "Hero takes it"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 20,
+   "len": 38,
+   "first": 1264,
+   "line": "She closes the door.",
+   "note": "She closes the door"
+  },
+  {
+   "id": "S35",
+   "size": "insert",
+   "key": 20,
+   "len": 20,
+   "first": 1302,
+   "line": "Click.",
+   "note": "Click: lock"
+  },
+  {
+   "id": "S36",
+   "size": "wide",
+   "key": 20,
+   "len": 48,
+   "first": 1322,
+   "line": "And you stand on her porch.",
+   "note": "You stand on her porch"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 20,
+   "len": 46,
+   "first": 1370,
+   "line": "A hundred pounds heavier.",
+   "note": "A hundred pounds heavier: 100 LB"
+  },
+  {
+   "id": "S38",
+   "size": "insert",
+   "key": 20,
+   "len": 36,
+   "first": 1416,
+   "line": "Holding flowers that",
+   "note": "Holding flowers"
+  },
+  {
+   "id": "S39",
+   "size": "insert",
+   "key": 20,
+   "len": 78,
+   "first": 1452,
+   "line": "suddenly feel very, very small.",
+   "note": "Flowers feel very very small"
+  },
+  {
+   "id": "S40",
+   "size": "close",
+   "key": 20,
+   "len": 24,
+   "first": 1530,
+   "line": "Here's the thing.",
+   "note": "Here is the thing"
+  },
+  {
+   "id": "S41",
+   "size": "schematic",
+   "key": 20,
+   "len": 61,
+   "first": 1554,
+   "line": "It was never really about the groceries.",
+   "note": "It was never really about the groceries"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "grocery-p14/voice.wav",
+  "sfx": "grocery-p14/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.1439,
+  "music": "grocery-p14/music.wav",
+  "musicVol": 0.0782
+ }
+}

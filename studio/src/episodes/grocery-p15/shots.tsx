@@ -19,7 +19,7 @@ const standing = (x: number, s: number, ground: number, extra: Record<string, un
 
 // ---------- local props ----------
 
-const Flowers: React.FC<{ x: number; y: number; s?: number; t: number; droop?: number }> = ({ x, y, s = 1, t, droop = 0 }) => {
+export const Flowers: React.FC<{ x: number; y: number; s?: number; t: number; droop?: number }> = ({ x, y, s = 1, t, droop = 0 }) => {
   const blooms: [number, number, string][] = [[-34, -52, '#D9534F'], [-8, -66, '#E9C46A'], [20, -56, '#F2C9D8'], [-22, -34, '#F6EFE3'], [8, -38, '#D9534F'], [30, -30, '#E9C46A']];
   return (
     <g transform={`translate(${x + Math.sin(t / 2) * 2} ${y}) rotate(${droop * 26}) scale(${s})`}>
@@ -38,7 +38,7 @@ const Flowers: React.FC<{ x: number; y: number; s?: number; t: number; droop?: n
 };
 
 /** Emma's porch: sky, far houses, hedge, house wall with siding, shut door, window, lamp, steps, path. */
-const Porch: React.FC<{ t: number; id: string; dim?: number; night?: boolean; doorX?: number }> = ({ t, id, dim = 0, doorX = 560 }) => (
+export const Porch: React.FC<{ t: number; id: string; dim?: number; night?: boolean; doorX?: number; open?: number }> = ({ t, id, dim = 0, doorX = 560, open = 0 }) => (
   <g>
     <defs>
       <linearGradient id={`${id}sky`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#9DB6C8" /><stop offset="1" stopColor="#E4D8BC" /></linearGradient>
@@ -59,10 +59,15 @@ const Porch: React.FC<{ t: number; id: string; dim?: number; night?: boolean; do
     {Array.from({ length: 18 }).map((_, i) => <path key={i} d={`M 0 ${230 + i * 38} H 1220`} stroke="#8E7E62" strokeWidth={3} opacity={0.5} />)}
     <path d="M -20 170 L 610 40 L 1240 170 Z" fill="#6E4A3E" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
     <rect x={doorX - 30} y={410} width={300} height={500} rx={10} fill="#E8D9A8" stroke={INK} strokeWidth={8} />
+    <rect x={doorX} y={440} width={240} height={470} fill="#2A2230" stroke={INK} strokeWidth={8} />
+    {open > 0 ? <path d={`M ${doorX} 440 H ${doorX + 240} V 910 H ${doorX} Z`} fill="#4A3A34" opacity={0.9} /> : null}
+    {open > 0 ? <rect x={doorX + 30} y={640} width={180} height={270} fill="#F2D9A0" opacity={0.18 * open} /> : null}
+    <g transform={`translate(${doorX + 240} 0) scale(${Math.max(0.12, 1 - open * 0.88)} 1) translate(${-(doorX + 240)} 0)`}>
     <rect x={doorX} y={440} width={240} height={470} fill="#B5463C" stroke={INK} strokeWidth={8} />
     <rect x={doorX + 30} y={470} width={80} height={150} rx={8} fill="#9A362F" stroke={INK} strokeWidth={5} /><rect x={doorX + 130} y={470} width={80} height={150} rx={8} fill="#9A362F" stroke={INK} strokeWidth={5} />
     <rect x={doorX + 30} y={650} width={180} height={220} rx={8} fill="#9A362F" stroke={INK} strokeWidth={5} />
     <circle cx={doorX + 210} cy={690} r={14} fill={GOLD} stroke={INK} strokeWidth={4} />
+    </g>
     <rect x={820} y={380} width={260} height={300} rx={8} fill="#2A3A4A" stroke={INK} strokeWidth={8} />
     <path d="M 950 380 V 680 M 820 530 H 1080" stroke={INK} strokeWidth={6} /><path d="M 830 390 L 940 390 L 830 500 Z" fill="#FFFFFF" opacity={0.14} />
     <rect x={doorX + 275} y={510} width={22} height={54} rx={6} fill={GOLD} stroke={INK} strokeWidth={4} /><circle cx={doorX + 286} cy={526} r={9} fill="#FFF4CC" opacity={0.8} />
