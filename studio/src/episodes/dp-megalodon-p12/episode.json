@@ -13,5 +13,186 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "tank window, megalodon glides in",
+   "key": 40
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "megalodon fills the tank",
+   "key": 40
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "megalodon cannot turn, chip 15 METERS",
+   "key": 40
+  },
+  {
+   "id": "S04",
+   "size": "footage",
+   "set": "",
+   "note": "aquarium glass wall",
+   "key": 40
+  },
+  {
+   "id": "S05",
+   "size": "card",
+   "set": "",
+   "note": "black card SO THE TANK IS OUT. FINE.",
+   "key": 40
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "office, boss and director, bulb",
+   "key": 40
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "tank / tray / pump with checks",
+   "key": 40
+  },
+  {
+   "id": "S08",
+   "size": "footage",
+   "set": "",
+   "note": "fishing boat or crane at sea",
+   "key": 40
+  },
+  {
+   "id": "S09",
+   "size": "card",
+   "set": "",
+   "note": "black card PURE IMAGINATION",
+   "key": 40
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "tiny rod, X over it",
+   "key": 40
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "crane, hook, ghost megalodon, rays",
+   "key": 40
+  },
+  {
+   "id": "S12",
+   "size": "footage",
+   "set": "",
+   "note": "great white real footage",
+   "key": 40
+  },
+  {
+   "id": "S13",
+   "size": "footage",
+   "set": "",
+   "note": "Monterey coast",
+   "key": 40
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "young white in tank, gate, released",
+   "key": 40
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "director plan sketch, caption",
+   "key": 40
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "young white and ghost meg",
+   "key": 40
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "And"
+  },
+  {
+   "shot": "S02",
+   "at": "Even"
+  },
+  {
+   "shot": "S03",
+   "at": "Fifteen"
+  },
+  {
+   "shot": "S04",
+   "at": "A#2"
+  },
+  {
+   "shot": "S05",
+   "at": "So"
+  },
+  {
+   "shot": "S06",
+   "at": "Your"
+  },
+  {
+   "shot": "S07",
+   "at": "Okay"
+  },
+  {
+   "shot": "S08",
+   "at": "Now"
+  },
+  {
+   "shot": "S09",
+   "at": "Remember"
+  },
+  {
+   "shot": "S10",
+   "at": "You"
+  },
+  {
+   "shot": "S11",
+   "at": "You"
+  },
+  {
+   "shot": "S12",
+   "at": "Let"
+  },
+  {
+   "shot": "S13",
+   "at": "Those"
+  },
+  {
+   "shot": "S14",
+   "at": "before"
+  },
+  {
+   "shot": "S15",
+   "at": "I"
+  },
+  {
+   "shot": "S16",
+   "at": "and"
+  }
+ ],
+ "fx": []
 }

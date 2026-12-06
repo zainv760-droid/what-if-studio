@@ -1,0 +1,284 @@
+{
+ "slug": "dp-megalodon-p12",
+ "title": "",
+ "fps": 30,
+ "total": 1459,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 63,
+   "t0": 0,
+   "t1": 63,
+   "line": "And here is the twist."
+  },
+  {
+   "shot": "S02",
+   "a": 63,
+   "b": 203,
+   "t0": 0,
+   "t1": 140,
+   "line": "Even if it did not need to keep swimming, it still had a body that big."
+  },
+  {
+   "shot": "S03",
+   "a": 203,
+   "b": 305,
+   "t0": 0,
+   "t1": 102,
+   "line": "Fifteen meters is a lot of animal to turn around."
+  },
+  {
+   "shot": "S04",
+   "a": 305,
+   "b": 394,
+   "t0": 0,
+   "t1": 89,
+   "line": "A tank with walls is a problem either way."
+  },
+  {
+   "shot": "S05",
+   "a": 394,
+   "b": 471,
+   "t0": 0,
+   "t1": 77,
+   "line": "So the tank is out. Fine."
+  },
+  {
+   "shot": "S06",
+   "a": 471,
+   "b": 584,
+   "t0": 0,
+   "t1": 113,
+   "line": "Your boss is not done. Your boss has a new idea."
+  },
+  {
+   "shot": "S07",
+   "a": 584,
+   "b": 720,
+   "t0": 0,
+   "t1": 136,
+   "line": "Okay, say you solved the tank, the food, and the noise."
+  },
+  {
+   "shot": "S08",
+   "a": 720,
+   "b": 774,
+   "t0": 0,
+   "t1": 54,
+   "line": "Now you have to catch it."
+  },
+  {
+   "shot": "S09",
+   "a": 774,
+   "b": 911,
+   "t0": 0,
+   "t1": 137,
+   "line": "Remember, this is pure imagination, so just play along."
+  },
+  {
+   "shot": "S10",
+   "a": 911,
+   "b": 967,
+   "t0": 0,
+   "t1": 56,
+   "line": "You do not need a fishing line."
+  },
+  {
+   "shot": "S11",
+   "a": 967,
+   "b": 1051,
+   "t0": 0,
+   "t1": 84,
+   "line": "You need a crane, and a miracle."
+  },
+  {
+   "shot": "S12",
+   "a": 1051,
+   "b": 1172,
+   "t0": 0,
+   "t1": 121,
+   "line": "Let us use what we know. The closest case is the great white."
+  },
+  {
+   "shot": "S13",
+   "a": 1172,
+   "b": 1257,
+   "t0": 0,
+   "t1": 85,
+   "line": "Those young sharks at Monterey Bay had to be brought in"
+  },
+  {
+   "shot": "S14",
+   "a": 1257,
+   "b": 1341,
+   "t0": 0,
+   "t1": 84,
+   "line": "before they were kept for months and released."
+  },
+  {
+   "shot": "S15",
+   "a": 1341,
+   "b": 1416,
+   "t0": 0,
+   "t1": 75,
+   "line": "I would guess even that was a big project,"
+  },
+  {
+   "shot": "S16",
+   "a": 1416,
+   "b": 1459,
+   "t0": 0,
+   "t1": 43,
+   "line": "and those sharks were young."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 40,
+   "len": 63,
+   "first": 0,
+   "line": "And here is the twist.",
+   "note": "tank window, megalodon glides in"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 40,
+   "len": 140,
+   "first": 63,
+   "line": "Even if it did not need to keep swimming, it still had a body that big.",
+   "note": "megalodon fills the tank"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 40,
+   "len": 102,
+   "first": 203,
+   "line": "Fifteen meters is a lot of animal to turn around.",
+   "note": "megalodon cannot turn, chip 15 METERS"
+  },
+  {
+   "id": "S04",
+   "size": "footage",
+   "key": 40,
+   "len": 89,
+   "first": 305,
+   "line": "A tank with walls is a problem either way.",
+   "note": "aquarium glass wall"
+  },
+  {
+   "id": "S05",
+   "size": "card",
+   "key": 40,
+   "len": 77,
+   "first": 394,
+   "line": "So the tank is out. Fine.",
+   "note": "black card SO THE TANK IS OUT. FINE."
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 40,
+   "len": 113,
+   "first": 471,
+   "line": "Your boss is not done. Your boss has a new idea.",
+   "note": "office, boss and director, bulb"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 40,
+   "len": 136,
+   "first": 584,
+   "line": "Okay, say you solved the tank, the food, and the noise.",
+   "note": "tank / tray / pump with checks"
+  },
+  {
+   "id": "S08",
+   "size": "footage",
+   "key": 40,
+   "len": 54,
+   "first": 720,
+   "line": "Now you have to catch it.",
+   "note": "fishing boat or crane at sea"
+  },
+  {
+   "id": "S09",
+   "size": "card",
+   "key": 40,
+   "len": 137,
+   "first": 774,
+   "line": "Remember, this is pure imagination, so just play along.",
+   "note": "black card PURE IMAGINATION"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 40,
+   "len": 56,
+   "first": 911,
+   "line": "You do not need a fishing line.",
+   "note": "tiny rod, X over it"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 40,
+   "len": 84,
+   "first": 967,
+   "line": "You need a crane, and a miracle.",
+   "note": "crane, hook, ghost megalodon, rays"
+  },
+  {
+   "id": "S12",
+   "size": "footage",
+   "key": 40,
+   "len": 121,
+   "first": 1051,
+   "line": "Let us use what we know. The closest case is the great white.",
+   "note": "great white real footage"
+  },
+  {
+   "id": "S13",
+   "size": "footage",
+   "key": 40,
+   "len": 85,
+   "first": 1172,
+   "line": "Those young sharks at Monterey Bay had to be brought in",
+   "note": "Monterey coast"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 40,
+   "len": 84,
+   "first": 1257,
+   "line": "before they were kept for months and released.",
+   "note": "young white in tank, gate, released"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 40,
+   "len": 75,
+   "first": 1341,
+   "line": "I would guess even that was a big project,",
+   "note": "director plan sketch, caption"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 40,
+   "len": 43,
+   "first": 1416,
+   "line": "and those sharks were young.",
+   "note": "young white and ghost meg"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}
