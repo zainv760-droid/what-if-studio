@@ -81,6 +81,11 @@ STATUS: NOT READY. Muse ko tab do jab channels/danger-professor/HANDOFF.md mein 
 | p16 | S09 | FOOT | calm open ocean at dusk, empty horizon | open ocean dusk horizon; calm sea sunset aerial; empty ocean horizon dark | dark ocean waves | 24.33-27.10 | dark teal grade, vignette, slow PUSH_IN |
 | p16 | S13 | FOOT | museum hall with big fossil skeletons, dark | natural history museum fossil hall; museum fossil skeleton dark; prehistoric fossil museum display | dark museum corridor with display cases | 34.87-36.83 | dark teal grade, vignette, slow PUSH_IN |
 | p16 | S14 | FOOT | a big shark passing behind aquarium glass, visitors in front | aquarium shark glass visitors; shark swimming past aquarium window; aquarium tunnel shark dark | aquarium visitors silhouette fish window | 36.83-39.23 | dark teal grade, vignette, slow PUSH_IN |
+| p17 | S01 | FOOT | dark open water at night, a fin-like shape far off (shark-movie mood from modern stand-ins, no film clip) | dark ocean surface night; shark fin silhouette water dark; murky underwater dark blue | dark ocean waves | 0.00-2.70 | dark teal grade, vignette, slow PUSH_IN |
+| p17 | S04 | FOOT | a grown-up face lit blue by a screen in a dark room (TV glow), no brand, no film frame | watching tv dark room glow; face lit by screen dark; person watching screen silhouette | dark room blue screen light | 8.77-11.60 | dark teal grade, vignette, slow PUSH_IN |
+| p17 | S10 | FOOT | a real great white swimming steadily in open blue water, camera follows (Nicole line: "She had the whole ocean"); modern stand-in, never fake megalodon footage | great white shark swimming open ocean; shark cruising blue water; great white underwater blue | shark swimming blue water | 31.60-34.57 | dark teal grade, vignette, slow PUSH_IN |
+| p17 | S14 | FOOT | deep blue water with sun rays, slowly rising light, no animal (the garage dissolves into water) | underwater sun rays deep blue; ocean light rays depth; blue water god rays | dark blue water particles | 42.87-44.73 | dark teal grade, vignette, slow PUSH_IN |
+| p17 | S18 | FOOT | a hand on aquarium glass with a big shark gliding behind, the hand lifts away on "hands out of the tank" | hand on aquarium glass shark; child hand touching aquarium glass; aquarium visitor shark glass silhouette | aquarium glass reflections dark | 56.67-60.00 | dark teal grade, vignette, slow PUSH_IN |
 
 
 ## Sound cue summary (parts ke Claudes jodte hain)
@@ -293,3 +298,25 @@ Slots in studio/src/episodes/dp-megalodon-p16/footage.json (S02, S06, S09, S13, 
 - 0:36.8-0:39.2 S14 (FOOT): tank ambience, glass thump on "glass" (38.42)
 - 0:39.2-0:44.9 S15 (ANIM): warm bed, soft tank ambience, tiny breath on "human" (44.15)
 - 0:44.9-0:49.2 S16 (ANIM): long low swell, bed drops toward near silence on "away" (48.83), then DIP_BLACK into p17
+### p17 (16:32-17:36), full cue column is in channels/danger-professor/parts/dp-megalodon-p17.md (LAST part of the video)
+Slots in studio/src/episodes/dp-megalodon-p17/footage.json (S01, S04, S10, S14, S18 -> `public/footage/dp-megalodon-p17/<shot>.mp4`, then `python scripts/footage.py scan`). Times = part clock (plan.py cut points).
+- 0:00.0-0:02.7 S01 (FOOT): low drone enters from silence (p16 ends on a dip to black), distant water ambience, faint cello-like tension
+- 0:02.7-0:04.7 S02 (ANIM): soft cloth rustle, held breath, heartbeat starts quietly
+- 0:04.7-0:08.8 S03 (ANIM): heartbeat under, low sub swell toward "end of the bed" (7.30), a creak
+- 0:08.8-0:11.6 S04 (FOOT): heartbeat fades, warm low pad, quiet room tone
+- 0:11.6-0:15.1 S05 (ANIM): bubbles, breathing in the mask, rising low swell on "biggest" (13.67), soft boom as the shape grows
+- 0:15.1-0:21.4 S06 (ANIM+LABEL): warm shimmer on the tooth, room tone, one low note on "that small" (20.57)
+- 0:21.4-0:23.7 S07 (DATA): sonar-like ping, map hum (same as p06 / p14)
+- 0:23.7-0:29.9 S08 (DATA): ping per leg, soft whoosh on the return (28.6), low strings build
+- 0:29.9-0:31.6 S09 (ANIM): road tyre-hum cuts out at the barrier (31.11 "road"), silence for a beat
+- 0:31.6-0:34.6 S10 (FOOT): big open-water ambience, warm swell, bed lifts
+- 0:34.6-0:37.3 S11 (ANIM): tube-light buzz, tyre squeal on corners, low engine (same as p01 S10)
+- 0:37.3-0:40.4 S12 (ANIM): wall thud (37.68), tyre squeal on the turn (38.65), wall thud (39.70); dry, tight bed
+- 0:40.4-0:42.9 S13 (ANIM): heartbeat returns under, low drone, nothing else
+- 0:42.9-0:44.7 S14 (FOOT): the garage buzz cuts to silence, water ambience fades in, a breath of relief in the bed
+- 0:44.7-0:50.1 S15 (ANIM): wave ambience grows, wide low swell, far wall thud then gone (47.41), hush on "direction" (49.26)
+- 0:50.1-0:54.5 S16 (TEXT, THE CLIMAX): bed drops to near silence before "They" (52.78), word-in ticks, deep sub boom + long swell on OCEAN (53.75), let it ring
+- 0:54.5-0:56.7 S17 (ANIM+LABEL): OUTRO STING (SOUND.md: short dark cinematic sting, low brass swell + sub hit, slightly longer than the intro one) starts at 54.57, hit on "Professor" (55.87), tail under "Stay curious"
+- 0:56.7-1:00.0 S18 (FOOT): tank ambience, glass thud then silence on "hands" (58.62), sting tail fades
+- 1:00.0-1:01.8 S19 (ICON): soft word-in tick, three small typing ticks on the dots (61.09)
+- 1:01.8-1:05.9 S20 (TEXT, CTA): soft word-in ticks, last low note rings out, music bed fades to silence on the dip to black (video ends)
