@@ -1,0 +1,131 @@
+# Danger Professor — dp-megalodon — footage credits, parts p01–p04
+# One line per slot: part | shot | source site | clip title / author | direct URL used
+# All clips free stock (Mixkit / Pexels, free licence, no watermark). All final files 1920x1080, h264, no audio.
+# NOTE: sources marked [720p upscaled] were only available at 1280x720 and were upscaled to 1920x1080 with scale=1920:1080.
+
+p01 | S02 | Mixkit | Buffet serving line (Mixkit video 21899) [720p upscaled] | https://assets.mixkit.co/videos/21899/21899-720.mp4
+p01 | S03 | Pexels | "A Person Holding a Fossil" — Los Muertos Crew | https://videos.pexels.com/video-files/10041486/10041486-hd_1920_1080_24fps.mp4
+p01 | S07 | Pexels | "Feeding fishes" (fish feeding frenzy at the surface) | https://videos.pexels.com/video-files/4518483/4518483-hd_1920_1080_30fps.mp4
+p01 | S15 | Mixkit | Fish in crates on ice at a fish market (Mixkit video 31955) [720p upscaled] | https://assets.mixkit.co/videos/31955/31955-720.mp4
+p01 | S17 | Pexels | "Close Up Shot of a Shark in the Aquarium" — H Graves | https://videos.pexels.com/video-files/8574769/8574769-hd_1920_1080_24fps.mp4
+p01 | S18 | Pexels | "Shark swimming in deep blue water" — Jarod Barton | https://videos.pexels.com/video-files/17186320/17186320-hd_1920_1080_24fps.mp4
+p01 | S21 | Pexels | "People standing in front of an aquarium with fish" — Nothing Ahead | https://videos.pexels.com/video-files/17177450/17177450-hd_1920_1080_60fps.mp4
+p02 | S01 | Pexels | "Silhouette of a Shark Swimming in the Ocean" — Mikhail Nilov | https://videos.pexels.com/video-files/8357485/8357485-hd_1920_1080_25fps.mp4
+p02 | S05 | Pexels | "People standing in front of an aquarium with fish" — Nothing Ahead (different offset from p01 S21) | https://videos.pexels.com/video-files/17177450/17177450-hd_1920_1080_60fps.mp4
+p02 | S08 | Mixkit | "Animal skulls resting on wood" (Mixkit video 45135) [720p upscaled] | https://assets.mixkit.co/videos/45135/45135-720.mp4
+p02 | S12 | Pexels | "A Time Lapse inside a Museum" (Natural History Museum, London — whale skeleton hall) [720p upscaled] | https://videos.pexels.com/video-files/5807214/5807214-hd_1280_720_30fps.mp4
+p02 | S16 | Pexels | "A semi truck is driving down the road" — EJ Merl | https://videos.pexels.com/video-files/17899033/17899033-hd_1920_1080_24fps.mp4
+p03 | S02 | Pexels | "A Person Putting the Bones on a Wooden Surface" — Los Muertos Crew | https://videos.pexels.com/video-files/10041485/10041485-hd_1920_1080_24fps.mp4
+p03 | S04 | Mixkit | "Close-up of brushing sand of bones" (Mixkit video 47456) [720p upscaled] | https://assets.mixkit.co/videos/47456/47456-720.mp4
+p03 | S06 | Mixkit | Hands on an old book by candlelight (Mixkit video 32167) [720p upscaled] | https://assets.mixkit.co/videos/32167/32167-720.mp4
+p03 | S14 | Pexels | "View of the Dry Ground" (aerial, parched cracked riverbed) | https://videos.pexels.com/video-files/6498490/6498490-hd_1920_1080_24fps.mp4
+p03 | S17 | Mixkit | "Hands of a man counting coins close up view" (Mixkit video 18263) | https://assets.mixkit.co/videos/18263/18263-1080.mp4
+p03 | S19 | Pexels | "Shark And Fishes Underwater" — Taryn Elliott | https://videos.pexels.com/video-files/5548408/5548408-hd_1920_1080_25fps.mp4
+p04 | S02 | Mixkit | Child standing before a huge aquarium tank (Mixkit video 22292) [720p upscaled] | https://assets.mixkit.co/videos/22292/22292-720.mp4
+p04 | S03 | Mixkit | Aerial California coast at dusk (Mixkit video 31699) [720p upscaled] | https://assets.mixkit.co/videos/31699/31699-720.mp4
+p04 | S09 | Pexels | "Shark Swimming at Sea Bottom" — Mike Tyurin [file served at 1280x720, upscaled] | https://videos.pexels.com/video-files/5712941/5712941-hd_1920_1080_25fps.mp4
+p04 | S10 | Mixkit | Person sitting behind an aquarium (Mixkit video 9384) [720p upscaled] | https://assets.mixkit.co/videos/9384/9384-720.mp4
+p04 | S12 | Pexels | "People standing in front of an aquarium with fish" — Nothing Ahead (different offset from p01 S21 / p02 S05) | https://videos.pexels.com/video-files/17177450/17177450-hd_1920_1080_60fps.mp4
+p04 | S15 | Pexels | "Shark swimming in deep blue water" — Jarod Barton (different offset from p01 S18) | https://videos.pexels.com/video-files/17186320/17186320-hd_1920_1080_24fps.mp4
+
+# Stand-in notes (no fake megalodon / movie footage used anywhere):
+# - p01 S03: no free stock of a shark-jaw fossil was found (only social-media reels, not usable); used hands examining a fossil bone, dark museum-style background.
+# - p01 S07: no keeper-with-bucket clip found on free stock sites; used a fish feeding frenzy at the surface.
+# - p01 S17: the Pexels aquarium-tunnel video (39834364) would not download (its CDN file pattern 404s); used a dark aquarium shark close-up instead.
+# - p02 S01: no shark-fin-at-dusk clip found; used a drone shot of a shark silhouette swimming at the surface.
+# - p02 S08: no fossil shark-tooth macro found; used a close-up of animal skulls/fossil bones on wood.
+# - p03 S02: used hands arranging fossil bones on a wooden surface (old-collection feel); p03 S14: dry cracked riverbed aerial as the "empty excavation" fallback.
+# - Wikimedia Commons great-white cage-diving footage was started but abandoned (upload.wikimedia.org download ~1 MB/min, would have taken over an hour for one file); Pexels sharks cover all great-white slots.
+# Danger Professor — dp-megalodon — footage credits, parts p05–p08
+# Format per slot: part | shot | source site | clip title / author | direct URL used
+# All clips are free stock (Mixkit / Pexels licence, or Wikimedia Commons CC as noted).
+# Mixkit free downloads are 720p; those files were upscaled to 1920x1080 (noted below).
+# No fake megalodon footage and no movie clips were used.
+
+p05 | S02 | Mixkit | "Construction site and cranes working time-lapse" (Mixkit) — 720p source, upscaled to 1920x1080 | https://assets.mixkit.co/videos/31450/31450-720.mp4 (page: https://mixkit.co/free-stock-video/construction-site-and-cranes-working-time-lapse-31450/)
+p05 | S03 | Mixkit | "Aquarium filled with sharks" (Mixkit) — 720p source, upscaled to 1920x1080 | https://assets.mixkit.co/videos/22044/22044-720.mp4 (page: https://mixkit.co/free-stock-video/aquarium-filled-with-sharks-22044/)
+p05 | S08 | Pexels | "Aquarium divers" by Hojin Ryu — 1920x1080 | https://videos.pexels.com/video-files/20775923/20775923-hd_1920_1080_30fps.mp4 (page: https://www.pexels.com/video/aquarium-divers-20775923/)
+p05 | S10 | Wikimedia Commons | "Whale shark tank" by Fredlyfish4 (CC BY-SA 3.0) — the Georgia Aquarium Ocean Voyager tank, Atlanta — 1080x606 source, upscaled to 1920x1080 | https://upload.wikimedia.org/wikipedia/commons/b/b6/Whale_shark_tank.webmhd.webm (page: https://commons.wikimedia.org/wiki/File:Whale_shark_tank.webmhd.webm)
+p05 | S11 | Mixkit | "Looking up as a shark swims across" (Mixkit) — 720p source, upscaled to 1920x1080 | https://assets.mixkit.co/videos/22047/22047-720.mp4 (page: https://mixkit.co/free-stock-video/looking-up-as-a-shark-swims-across-22047/)
+p05 | S16 | Mixkit | "Aquarium tunnel of sharks" (Mixkit) — 720p source, upscaled to 1920x1080 | https://assets.mixkit.co/videos/22046/22046-720.mp4 (page: https://mixkit.co/free-stock-video/aquarium-tunnel-of-sharks-22046/)
+p06 | S02 | Mixkit | "Sharks in a large tank" (Mixkit) — 720p source, upscaled to 1920x1080 | https://assets.mixkit.co/videos/22045/22045-720.mp4 (page: https://mixkit.co/free-stock-video/sharks-in-a-large-tank-22045/)
+p06 | S04 | Wikimedia Commons | "Chimelong Ocean Kingdom" by Jeremy Thompson (CC BY 2.0; uploaded by Ser Amantio di Nicolao) — whale shark in a giant aquarium tank — 1920x1080 (1080p VP9 transcode) | https://upload.wikimedia.org/wikipedia/commons/transcoded/8/88/Chimelong_Ocean_Kingdom.webm/Chimelong_Ocean_Kingdom.webm.1080p.vp9.webm (page: https://commons.wikimedia.org/wiki/File:Chimelong_Ocean_Kingdom.webm)
+p06 | S06 | Wikimedia Commons | "Swimming with a whale shark (Rhincodon typus) (no audio)" — uploaded by The Nature Box (original: viajesbuceo.com / Vimeo) — diver swimming beside a whale shark — 1920x1080 (1080p VP9 transcode) | https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Swimming_with_a_whale_shark_%28Rhincodon_typus%29_%28no_audio%29.webm/Swimming_with_a_whale_shark_%28Rhincodon_typus%29_%28no_audio%29.webm.1080p.vp9.webm (page: https://commons.wikimedia.org/wiki/File:Swimming_with_a_whale_shark_(Rhincodon_typus)_(no_audio).webm)
+p06 | S13 | Pexels | "Silhouette of a Shark Swimming in the Ocean" by Mikhail Nilov — drone/aerial shark in clear ocean water — 1920x1080 | https://videos.pexels.com/video-files/8357485/8357485-hd_1920_1080_25fps.mp4 (page: https://www.pexels.com/video/silhouette-of-a-shark-swimming-in-the-ocean-8357485/)
+p06 | S14 | Wikimedia Commons | "Great white shark as seen from a cage" by Gremly Media (CC BY 3.0; uploaded by The Nature Box) — 1920x1080 (1080p VP9 transcode) | https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0b/Great_white_shark_as_seen_from_a_cage.webm/Great_white_shark_as_seen_from_a_cage.webm.1080p.vp9.webm (page: https://commons.wikimedia.org/wiki/File:Great_white_shark_as_seen_from_a_cage.webm)
+p07 | S01 | Mixkit | "Construction crane with an airplane flying past" (Mixkit) — 720p source, upscaled to 1920x1080 | https://assets.mixkit.co/videos/2010/2010-720.mp4 (page: https://mixkit.co/free-stock-video/construction-crane-with-an-airplane-flying-past-2010/)
+p07 | S03 | Mixkit | "Woman serving eggs in a pan for breakfast" (Mixkit) — 720p source, upscaled to 1920x1080 | https://assets.mixkit.co/videos/42909/42909-720.mp4 (page: https://mixkit.co/free-stock-video/woman-serving-eggs-in-a-pan-for-breakfast-42909/)
+p07 | S10 | Pexels | "A Humpback Whale and her Calf Swimming in the Blue Sea" by Adrien JACTA — humpback swimming underwater — 1920x1080 | https://videos.pexels.com/video-files/15546563/15546563-hd_1920_1080_25fps.mp4 (page: https://www.pexels.com/video/a-humpback-whale-and-her-calf-swimming-in-the-blue-sea-15546563/)
+p08 | S02 | Pexels | "Feeding Koi Fish With Processed Fish Foods" by lam loi — hand feeding fish pellets — 1920x1080 | https://videos.pexels.com/video-files/3625177/3625177-hd_1920_1080_30fps.mp4 (page: https://www.pexels.com/video/feeding-koi-fish-with-processed-fish-foods-3625177/)
+p08 | S07 | Mixkit | "Fresh fish on ice trays" (Mixkit) — 720p source, upscaled to 1920x1080 | https://assets.mixkit.co/videos/31938/31938-720.mp4 (page: https://mixkit.co/free-stock-video/fresh-fish-on-ice-trays-31938/)
+p08 | S14 | Mixkit | "Mail delivery with digital signature" (Mixkit) — 720p source, upscaled to 1920x1080 | https://assets.mixkit.co/videos/31214/31214-720.mp4 (page: https://mixkit.co/free-stock-video/mail-delivery-with-digital-signature-31214/)
+p08 | S15 | Mixkit | "Person counting money" (Mixkit) — 720p source, upscaled to 1920x1080 | https://assets.mixkit.co/videos/18302/18302-720.mp4 (page: https://mixkit.co/free-stock-video/person-counting-money-18302/)
+p08 | S18 | Mixkit | "Aquarium tunnel of sharks" (Mixkit) — same source as p05 S16, different start offset (ss=12 vs ss=3) — 720p source, upscaled to 1920x1080 | https://assets.mixkit.co/videos/22046/22046-720.mp4 (page: https://mixkit.co/free-stock-video/aquarium-tunnel-of-sharks-22046/)
+
+# STAND-IN NOTES (no exact-match free clip existed for these; closest modern stand-in used):
+# - p05 S02 "aquarium tank construction": no free aquarium-construction clip found on Mixkit/Pexels/Coverr/Wikimedia; used a modern construction site with tower cranes (Mixkit 31450).
+# - p07 S01 "aquarium construction glass panel crane": same — used a tower crane against sky (Mixkit 2010); no glass-panel lift found free.
+# - p06 S04 "whale shark aquarium tank visitors": used Chimelong Ocean Kingdom's whale-shark tank (Jeremy Thompson); no visitors are visible in this take — it is a whale-shark tank shot, not a visitor shot.
+# - p08 S02 "aquarium feeding time fish bucket": used hand-feeding koi pellets in a pond (Pexels, lam loi); no free aquarium-feeding-with-bucket clip found.
+# - p05 S10 is the real Georgia Aquarium Ocean Voyager tank (Fredlyfish4, CC BY-SA 3.0) — exact match.
+# - Mixkit 1080p is a paid Envato upsell; free Mixkit downloads are 720p max (verified: -1080.mp4 returns 403, -720.mp4 works). All 720p sources were upscaled to 1920x1080 as allowed.
+# Danger Professor dp-megalodon — footage credits, parts p09-p12
+# One line per slot: part | shot | source site | clip title / author | direct URL used
+# All finals are 1920x1080 h264, duration = slot seconds + 1s. No fake megalodon / movie clips.
+# Mixkit clips are under the Mixkit free licence (free for commercial use, no attribution required;
+# titles below are the Mixkit listing titles). Wikimedia clips are CC BY 3.0 / CC BY-SA 4.0 as noted.
+
+p09 | S07 | Mixkit | "Small shark swimming" (shark gliding low over reef with fish) | https://assets.mixkit.co/videos/4406/4406-1080.mp4 | page: https://mixkit.co/free-stock-video/small-shark-swimming-4406/
+p09 | S10 | Mixkit | "Sharks in a large tank" (sharks circling in a big aquarium tank, visitor silhouette; 720p source upscaled to 1920x1080) | https://assets.mixkit.co/videos/22045/22045-720.mp4 | page: https://mixkit.co/free-stock-video/sharks-in-a-large-tank-22045/
+p09 | S13 | MISSING | No licensable free-stock video of fossil shark teeth in a museum drawer/case exists in Mixkit, Coverr, Wikimedia Commons, Pexels, Pixabay or Videvo (all searched; only social-media posts, YouTube clips and watermarked TV excerpts turned up). Needs a PC-side Pexels/Videvo pull or a still-based Ken Burns treatment of a Commons photo.
+p10 | S02 | Mixkit | "Towers and steam outlets of an industrial plant" (industrial plant exterior, stand-in for pump room) | https://assets.mixkit.co/videos/4380/4380-1080.mp4 | page: https://mixkit.co/free-stock-video/towers-and-steam-outlets-of-an-industrial-plant-4380/
+p10 | S05 | Mixkit | "Mechanic repairing a car engine" (technician hands-on inspecting machinery, stand-in for engineer) | https://assets.mixkit.co/videos/4716/4716-1080.mp4 | page: https://mixkit.co/free-stock-video/mechanic-repairing-a-car-engine-4716/
+p10 | S07 | Mixkit | "Mechanical machinery working close up" (lathe cutting steel, clean modern machine) | https://assets.mixkit.co/videos/2250/2250-1080.mp4 | page: https://mixkit.co/free-stock-video/industrial-machine-cutting-2250/
+p10 | S08 | Mixkit | "Business people at work meeting" (team around a table with laptop and charts) | https://assets.mixkit.co/videos/4809/4809-1080.mp4 | page: https://mixkit.co/free-stock-video/business-people-at-work-meeting-4809/
+p10 | S12 | Wikimedia Commons | "Monterey Bay 2 2017-11-21" by Fastily, CC BY-SA 4.0 (dark grey-blue open-water surface; slot fallback "dark water surface") | https://upload.wikimedia.org/wikipedia/commons/b/b8/Monterey_Bay_2_2017-11-21.webm | page: https://commons.wikimedia.org/wiki/File:Monterey_Bay_2_2017-11-21.webm
+p10 | S15 | Wikimedia Commons | "Atlantic bluefin tuna (Thunnus thynnus)" by Justin Pater, CC BY 3.0 | https://upload.wikimedia.org/wikipedia/commons/b/bc/Atlantic_bluefin_tuna_%28Thunnus_thynnus%29.webm | page: https://commons.wikimedia.org/wiki/File:Atlantic_bluefin_tuna_(Thunnus_thynnus).webm
+p11 | S05 | Wikimedia Commons | "Great white shark as seen from a cage" by Gremly Media, CC BY 3.0 (full side view, open blue water) | https://upload.wikimedia.org/wikipedia/commons/0/0b/Great_white_shark_as_seen_from_a_cage.webm | page: https://commons.wikimedia.org/wiki/File:Great_white_shark_as_seen_from_a_cage.webm
+p11 | S07 | Mixkit | "Scientist mixing liquids in a laboratory" (scientist in lab coat examining flasks, stand-in for paleontologist in lab) | https://assets.mixkit.co/videos/4719/4719-1080.mp4 | page: https://mixkit.co/free-stock-video/scientist-mixing-liquids-in-a-laboratory-4719/
+p11 | S08 | MISSING | Same as p09 S13: no licensable free-stock video of fossil shark teeth in a museum case found in any allowed source (Mixkit, Coverr, Wikimedia Commons, Pexels, Pixabay, Videvo all searched). Needs a PC-side pull or a still-based treatment.
+p11 | S11 | Wikimedia Commons | "Tiger shark (Galeocerdo cuvier) in Fiji" by Christian Townsend, CC BY 3.0 | https://upload.wikimedia.org/wikipedia/commons/3/35/Tiger_shark_%28Galeocerdo_cuvier%29_in_Fiji.webm | page: https://commons.wikimedia.org/wiki/File:Tiger_shark_(Galeocerdo_cuvier)_in_Fiji.webm
+p12 | S04 | Mixkit | "Sharks in a large tank" (same source clip as p09 S10, different window ss=12; visitor silhouette in front of the glass; 720p source upscaled to 1920x1080) | https://assets.mixkit.co/videos/22045/22045-720.mp4 | page: https://mixkit.co/free-stock-video/sharks-in-a-large-tank-22045/
+p12 | S08 | Wikimedia Commons | "Canical MADEIRA - unloading of TUNA at the port" by AL D Channel, CC BY 3.0 (fishing boats + harbour crane; slot fallback "harbour crane over water"; used window ss=32 avoids the burnt-in title card at the start) | https://upload.wikimedia.org/wikipedia/commons/c/c8/Canical_MADEIRA_-_unloading_of_TUNA_at_the_port.webm | page: https://commons.wikimedia.org/wiki/File:Canical_MADEIRA_-_unloading_of_TUNA_at_the_port.webm
+p12 | S12 | Wikimedia Commons | "Playing with a great white shark" by Gremly Media, CC BY 3.0 (great white swimming away in deep blue water) | https://upload.wikimedia.org/wikipedia/commons/6/60/Playing_with_a_great_white_shark.webm | page: https://commons.wikimedia.org/wiki/File:Playing_with_a_great_white_shark.webm
+p12 | S13 | Wikimedia Commons | "Monterey Bay 1 2017-11-21" by Fastily, CC BY-SA 4.0 (Monterey Bay, coastline + rocks) | https://upload.wikimedia.org/wikipedia/commons/7/71/Monterey_Bay_1_2017-11-21.webm | page: https://commons.wikimedia.org/wiki/File:Monterey_Bay_1_2017-11-21.webm
+
+# Rejected candidates (checked by frame, not used):
+# - Wikimedia "Geheimnisvolle Tiefsee" (ZDF Terra X) and "Wunderwerk Hai-Gebiss" (CGI shark jaw): carry 2DF/TERRA X watermarks — watermark rule.
+# - Wikimedia "Wk215-deep-sea-octopuses": burnt-in caption text + earthblue logo watermark.
+# - Coverr "a-man-is-swimming-over-a-mid-ocean-ridge": aerial reef with swimmer, not deep ocean.
+# - Wikimedia Monterey Bay Aquarium exhibit clips (1/3/6/9/12): lizard, squid, mackerel school, waterfall — no giant tank wall with visitors.
+# - Pexels aquarium/trawler clips found by search could not be downloaded from this sandbox (Pexels www blocked via curl, video-files URLs not guessable, browser.open unavailable).
+p09 | S13 | Wikimedia Commons | Fossil shark teeth and fish bones (Niobrara Formation, Gorham, Kansas, USA) 2 — James St. John, CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Fossil_shark_teeth_and_fish_bones_(Niobrara_Formation,_Upper_Cretaceous;_Gorham,_Kansas,_USA)_2_(28480023285).jpg | NOTE: no free video of fossil shark teeth exists; Ken Burns slow push-in (5.0s, 1920x1080) made from this CC photo.
+p11 | S08 | Wikimedia Commons | Megalodon shark tooth fossil | https://commons.wikimedia.org/wiki/File:Megalodon_shark_tooth_fossil.jpg | NOTE: no free video of fossil shark teeth in a museum case exists; Ken Burns slow push-in (5.1s, 1920x1080) made from this CC photo.
+# Danger Professor — dp-megalodon footage credits, parts p13–p17
+# One line per slot: part | shot | source site | clip title/author | direct URL used
+# All clips free stock (Mixkit free licence / Wikimedia Commons, CC/public domain). No fake megalodon footage, no movie clips.
+# Notes: Mixkit -1080.mp4 files do not exist for most of these IDs (403), so the -720.mp4 source was used and upscaled to 1920x1080. Upscaled sources are marked [720p upscale].
+# p15 S07 source is vertical 1080x1920, centre-cropped to 16:9. p16 S13 source (VOA/Wikimedia) was cropped to remove the VOA corner bug. p17 S14 source is vertical 1080x1920, centre-cropped to 16:9.
+p13 | S02 | Mixkit | Large truck driving along a rural highway | https://assets.mixkit.co/videos/45488/45488-720.mp4 [720p upscale]
+p13 | S06 | Mixkit | Driving a truck through the night | https://assets.mixkit.co/videos/17228/17228-720.mp4 [720p upscale]
+p13 | S08 | Mixkit | Tiger walking inside a cage | https://assets.mixkit.co/videos/6989/6989-720.mp4 [720p upscale]
+p13 | S13 | Mixkit | Cranes working on unloading dock | https://assets.mixkit.co/videos/4012/4012-1080.mp4
+p13 | S15 | Mixkit | Crowd cheering at the stadium | https://assets.mixkit.co/videos/9585/9585-720.mp4 [720p upscale]
+p14 | S03 | Mixkit | Aerial view of huge ocean waves crashing on shore | https://assets.mixkit.co/videos/48527/48527-720.mp4 [720p upscale]
+p14 | S09 | Mixkit | Fresh seafood sitting in boxes at the market | https://assets.mixkit.co/videos/49196/49196-720.mp4 [720p upscale]
+p14 | S11 | Mixkit | Fishing boat crossing the sea | https://assets.mixkit.co/videos/17976/17976-720.mp4 [720p upscale]
+p14 | S12 | Mixkit | Waves crashing in the coast during a storm | https://assets.mixkit.co/videos/17877/17877-720.mp4 [720p upscale]
+p14 | S16 | Wikimedia Commons | Killer whales swimming in the wild (File:Killer whales swimming in the wild.webm) | https://upload.wikimedia.org/wikipedia/commons/d/db/Killer_whales_swimming_in_the_wild.webm
+p15 | S07 | Wikimedia Commons | Fin whale skeleton (File:Fin whale skeleton.webm) | https://upload.wikimedia.org/wikipedia/commons/a/a2/Fin_whale_skeleton.webm
+p15 | S08 | Mixkit | Aquarium filled with sharks | https://assets.mixkit.co/videos/22044/22044-720.mp4 [720p upscale]
+p15 | S09 | Mixkit | Scientist typing in front of DNA models in modern lab | https://assets.mixkit.co/videos/5511/5511-720.mp4 [720p upscale]
+p16 | S02 | Mixkit | Close up of fish sitting frozen at a market stall | https://assets.mixkit.co/videos/49194/49194-720.mp4 [720p upscale]
+p16 | S06 | Mixkit | Sharks in a large tank | https://assets.mixkit.co/videos/22045/22045-720.mp4 [720p upscale]
+p16 | S09 | Mixkit | Sunset over the ocean landscape | https://assets.mixkit.co/videos/17826/17826-720.mp4 [720p upscale]
+p16 | S13 | Wikimedia Commons | Worlds Most Popular Dinosaur Transforms at Chicagos Field Museum (VOA News, File:Worlds Most Popular Dinosaur Transforms at Chicagos Field Museum.webm) | https://upload.wikimedia.org/wikipedia/commons/2/2e/Worlds_Most_Popular_Dinosaur_Transforms_at_Chicagos_Field_Museum.webm
+p16 | S14 | Mixkit | Sharks in a large tank | https://assets.mixkit.co/videos/22045/22045-720.mp4 [720p upscale]
+p17 | S01 | Mixkit | Dark ocean water flowing in slow motion | https://assets.mixkit.co/videos/45612/45612-720.mp4 [720p upscale]
+p17 | S04 | Mixkit | Young man eating while watching television | https://assets.mixkit.co/videos/26092/26092-1080.mp4
+p17 | S10 | Mixkit | Small shark swimming | https://assets.mixkit.co/videos/4406/4406-1080.mp4
+p17 | S14 | Mixkit | Wave's lines of light underwater in a pool | https://assets.mixkit.co/videos/1280/1280-1080.mp4
+p17 | S18 | Mixkit | Aquarium filled with sharks | https://assets.mixkit.co/videos/22044/22044-720.mp4 [720p upscale]

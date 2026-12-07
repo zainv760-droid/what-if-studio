@@ -1,0 +1,38 @@
+# Danger Professor — dp-megalodon — footage credits, parts p01–p04
+# One line per slot: part | shot | source site | clip title / author | direct URL used
+# All clips free stock (Mixkit / Pexels, free licence, no watermark). All final files 1920x1080, h264, no audio.
+# NOTE: sources marked [720p upscaled] were only available at 1280x720 and were upscaled to 1920x1080 with scale=1920:1080.
+
+p01 | S02 | Mixkit | Buffet serving line (Mixkit video 21899) [720p upscaled] | https://assets.mixkit.co/videos/21899/21899-720.mp4
+p01 | S03 | Pexels | "A Person Holding a Fossil" — Los Muertos Crew | https://videos.pexels.com/video-files/10041486/10041486-hd_1920_1080_24fps.mp4
+p01 | S07 | Pexels | "Feeding fishes" (fish feeding frenzy at the surface) | https://videos.pexels.com/video-files/4518483/4518483-hd_1920_1080_30fps.mp4
+p01 | S15 | Mixkit | Fish in crates on ice at a fish market (Mixkit video 31955) [720p upscaled] | https://assets.mixkit.co/videos/31955/31955-720.mp4
+p01 | S17 | Pexels | "Close Up Shot of a Shark in the Aquarium" — H Graves | https://videos.pexels.com/video-files/8574769/8574769-hd_1920_1080_24fps.mp4
+p01 | S18 | Pexels | "Shark swimming in deep blue water" — Jarod Barton | https://videos.pexels.com/video-files/17186320/17186320-hd_1920_1080_24fps.mp4
+p01 | S21 | Pexels | "People standing in front of an aquarium with fish" — Nothing Ahead | https://videos.pexels.com/video-files/17177450/17177450-hd_1920_1080_60fps.mp4
+p02 | S01 | Pexels | "Silhouette of a Shark Swimming in the Ocean" — Mikhail Nilov | https://videos.pexels.com/video-files/8357485/8357485-hd_1920_1080_25fps.mp4
+p02 | S05 | Pexels | "People standing in front of an aquarium with fish" — Nothing Ahead (different offset from p01 S21) | https://videos.pexels.com/video-files/17177450/17177450-hd_1920_1080_60fps.mp4
+p02 | S08 | Mixkit | "Animal skulls resting on wood" (Mixkit video 45135) [720p upscaled] | https://assets.mixkit.co/videos/45135/45135-720.mp4
+p02 | S12 | Pexels | "A Time Lapse inside a Museum" (Natural History Museum, London — whale skeleton hall) [720p upscaled] | https://videos.pexels.com/video-files/5807214/5807214-hd_1280_720_30fps.mp4
+p02 | S16 | Pexels | "A semi truck is driving down the road" — EJ Merl | https://videos.pexels.com/video-files/17899033/17899033-hd_1920_1080_24fps.mp4
+p03 | S02 | Pexels | "A Person Putting the Bones on a Wooden Surface" — Los Muertos Crew | https://videos.pexels.com/video-files/10041485/10041485-hd_1920_1080_24fps.mp4
+p03 | S04 | Mixkit | "Close-up of brushing sand of bones" (Mixkit video 47456) [720p upscaled] | https://assets.mixkit.co/videos/47456/47456-720.mp4
+p03 | S06 | Mixkit | Hands on an old book by candlelight (Mixkit video 32167) [720p upscaled] | https://assets.mixkit.co/videos/32167/32167-720.mp4
+p03 | S14 | Pexels | "View of the Dry Ground" (aerial, parched cracked riverbed) | https://videos.pexels.com/video-files/6498490/6498490-hd_1920_1080_24fps.mp4
+p03 | S17 | Mixkit | "Hands of a man counting coins close up view" (Mixkit video 18263) | https://assets.mixkit.co/videos/18263/18263-1080.mp4
+p03 | S19 | Pexels | "Shark And Fishes Underwater" — Taryn Elliott | https://videos.pexels.com/video-files/5548408/5548408-hd_1920_1080_25fps.mp4
+p04 | S02 | Mixkit | Child standing before a huge aquarium tank (Mixkit video 22292) [720p upscaled] | https://assets.mixkit.co/videos/22292/22292-720.mp4
+p04 | S03 | Mixkit | Aerial California coast at dusk (Mixkit video 31699) [720p upscaled] | https://assets.mixkit.co/videos/31699/31699-720.mp4
+p04 | S09 | Pexels | "Shark Swimming at Sea Bottom" — Mike Tyurin [file served at 1280x720, upscaled] | https://videos.pexels.com/video-files/5712941/5712941-hd_1920_1080_25fps.mp4
+p04 | S10 | Mixkit | Person sitting behind an aquarium (Mixkit video 9384) [720p upscaled] | https://assets.mixkit.co/videos/9384/9384-720.mp4
+p04 | S12 | Pexels | "People standing in front of an aquarium with fish" — Nothing Ahead (different offset from p01 S21 / p02 S05) | https://videos.pexels.com/video-files/17177450/17177450-hd_1920_1080_60fps.mp4
+p04 | S15 | Pexels | "Shark swimming in deep blue water" — Jarod Barton (different offset from p01 S18) | https://videos.pexels.com/video-files/17186320/17186320-hd_1920_1080_24fps.mp4
+
+# Stand-in notes (no fake megalodon / movie footage used anywhere):
+# - p01 S03: no free stock of a shark-jaw fossil was found (only social-media reels, not usable); used hands examining a fossil bone, dark museum-style background.
+# - p01 S07: no keeper-with-bucket clip found on free stock sites; used a fish feeding frenzy at the surface.
+# - p01 S17: the Pexels aquarium-tunnel video (39834364) would not download (its CDN file pattern 404s); used a dark aquarium shark close-up instead.
+# - p02 S01: no shark-fin-at-dusk clip found; used a drone shot of a shark silhouette swimming at the surface.
+# - p02 S08: no fossil shark-tooth macro found; used a close-up of animal skulls/fossil bones on wood.
+# - p03 S02: used hands arranging fossil bones on a wooden surface (old-collection feel); p03 S14: dry cracked riverbed aerial as the "empty excavation" fallback.
+# - Wikimedia Commons great-white cage-diving footage was started but abandoned (upload.wikimedia.org download ~1 MB/min, would have taken over an hour for one file); Pexels sharks cover all great-white slots.

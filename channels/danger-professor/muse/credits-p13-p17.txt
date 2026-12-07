@@ -1,0 +1,28 @@
+# Danger Professor — dp-megalodon footage credits, parts p13–p17
+# One line per slot: part | shot | source site | clip title/author | direct URL used
+# All clips free stock (Mixkit free licence / Wikimedia Commons, CC/public domain). No fake megalodon footage, no movie clips.
+# Notes: Mixkit -1080.mp4 files do not exist for most of these IDs (403), so the -720.mp4 source was used and upscaled to 1920x1080. Upscaled sources are marked [720p upscale].
+# p15 S07 source is vertical 1080x1920, centre-cropped to 16:9. p16 S13 source (VOA/Wikimedia) was cropped to remove the VOA corner bug. p17 S14 source is vertical 1080x1920, centre-cropped to 16:9.
+p13 | S02 | Mixkit | Large truck driving along a rural highway | https://assets.mixkit.co/videos/45488/45488-720.mp4 [720p upscale]
+p13 | S06 | Mixkit | Driving a truck through the night | https://assets.mixkit.co/videos/17228/17228-720.mp4 [720p upscale]
+p13 | S08 | Mixkit | Tiger walking inside a cage | https://assets.mixkit.co/videos/6989/6989-720.mp4 [720p upscale]
+p13 | S13 | Mixkit | Cranes working on unloading dock | https://assets.mixkit.co/videos/4012/4012-1080.mp4
+p13 | S15 | Mixkit | Crowd cheering at the stadium | https://assets.mixkit.co/videos/9585/9585-720.mp4 [720p upscale]
+p14 | S03 | Mixkit | Aerial view of huge ocean waves crashing on shore | https://assets.mixkit.co/videos/48527/48527-720.mp4 [720p upscale]
+p14 | S09 | Mixkit | Fresh seafood sitting in boxes at the market | https://assets.mixkit.co/videos/49196/49196-720.mp4 [720p upscale]
+p14 | S11 | Mixkit | Fishing boat crossing the sea | https://assets.mixkit.co/videos/17976/17976-720.mp4 [720p upscale]
+p14 | S12 | Mixkit | Waves crashing in the coast during a storm | https://assets.mixkit.co/videos/17877/17877-720.mp4 [720p upscale]
+p14 | S16 | Wikimedia Commons | Killer whales swimming in the wild (File:Killer whales swimming in the wild.webm) | https://upload.wikimedia.org/wikipedia/commons/d/db/Killer_whales_swimming_in_the_wild.webm
+p15 | S07 | Wikimedia Commons | Fin whale skeleton (File:Fin whale skeleton.webm) | https://upload.wikimedia.org/wikipedia/commons/a/a2/Fin_whale_skeleton.webm
+p15 | S08 | Mixkit | Aquarium filled with sharks | https://assets.mixkit.co/videos/22044/22044-720.mp4 [720p upscale]
+p15 | S09 | Mixkit | Scientist typing in front of DNA models in modern lab | https://assets.mixkit.co/videos/5511/5511-720.mp4 [720p upscale]
+p16 | S02 | Mixkit | Close up of fish sitting frozen at a market stall | https://assets.mixkit.co/videos/49194/49194-720.mp4 [720p upscale]
+p16 | S06 | Mixkit | Sharks in a large tank | https://assets.mixkit.co/videos/22045/22045-720.mp4 [720p upscale]
+p16 | S09 | Mixkit | Sunset over the ocean landscape | https://assets.mixkit.co/videos/17826/17826-720.mp4 [720p upscale]
+p16 | S13 | Wikimedia Commons | Worlds Most Popular Dinosaur Transforms at Chicagos Field Museum (VOA News, File:Worlds Most Popular Dinosaur Transforms at Chicagos Field Museum.webm) | https://upload.wikimedia.org/wikipedia/commons/2/2e/Worlds_Most_Popular_Dinosaur_Transforms_at_Chicagos_Field_Museum.webm
+p16 | S14 | Mixkit | Sharks in a large tank | https://assets.mixkit.co/videos/22045/22045-720.mp4 [720p upscale]
+p17 | S01 | Mixkit | Dark ocean water flowing in slow motion | https://assets.mixkit.co/videos/45612/45612-720.mp4 [720p upscale]
+p17 | S04 | Mixkit | Young man eating while watching television | https://assets.mixkit.co/videos/26092/26092-1080.mp4
+p17 | S10 | Mixkit | Small shark swimming | https://assets.mixkit.co/videos/4406/4406-1080.mp4
+p17 | S14 | Mixkit | Wave's lines of light underwater in a pool | https://assets.mixkit.co/videos/1280/1280-1080.mp4
+p17 | S18 | Mixkit | Aquarium filled with sharks | https://assets.mixkit.co/videos/22044/22044-720.mp4 [720p upscale]
