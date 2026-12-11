@@ -3,6 +3,13 @@
 ## Style
 LOCKED (2026-12-06): STYLE.md, EDIT.md, SOUND.md. Is video ka topic OCEAN hai => samples wali ocean palette (deep blue, light rays, bubbles, orange+yellow accents). Land palette agli land videos ke liye.
 
+## MANAGER STATE (claude-manager, 2026-12-11) — agle Claude yahin se shuru kare
+- dp-megalodon: 17 parts done + verified, MUSE file ready, Muse ne footage credits push kar diye. Is video par ab kuch baqi nahi.
+- Naye videos ke liye setup DONE: `SKILLS.md` + `skills/` + `reference/` push ho chuke (commit 323d34e). Rule 0: STYLE/EDIT/SOUND hamesha jeette hain.
+- License: video-talkcraft aur anything2explainer = Noncommercial, OpenMontage = AGPL -> sirf link, copy nahi.
+- AGLA KAAM: owner agle video ka topic + script + voiceover (inbox/) dega. Tab: (1) split_long.py se parts, (2) PLAN-<slug>.md (beat table + numbers), (3) har Claude ko part-range ka prompt, (4) "check karo" par verify, (5) MUSE file update. Topic mile bina parts shuru nahi.
+- Token repo mein nahi hai; owner prompt mein deta hai.
+
 ## Skills (naye videos ke liye)
 `channels/danger-professor/SKILLS.md` parho: madadgar skills (Remotion, shotcraft camera/text cards, ffmpeg, color grade, beat sync) channel ke `skills/` mein hain. STYLE/EDIT/SOUND hamesha upar. Sample frames: `channels/danger-professor/reference/`. Agla video: topic owner dega.
 
