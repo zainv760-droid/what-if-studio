@@ -1,0 +1,335 @@
+{
+ "slug": "dp-humpback-p01",
+ "title": "WHY WOULD A HUMPBACK WHALE SAVE A SEAL FROM ORCAS?",
+ "fps": 30,
+ "total": 2535,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 93,
+   "t0": 0,
+   "t1": 93,
+   "line": "In January 2009,"
+  },
+  {
+   "shot": "S02",
+   "a": 93,
+   "b": 149,
+   "t0": 0,
+   "t1": 56,
+   "line": "off the Antarctic Peninsula,"
+  },
+  {
+   "shot": "S03",
+   "a": 149,
+   "b": 365,
+   "t0": 0,
+   "t1": 216,
+   "line": "ten killer whales had a Weddell seal stranded on a drifting ice floe. Then the seal was washed into the water,"
+  },
+  {
+   "shot": "S04",
+   "a": 365,
+   "b": 451,
+   "t0": 0,
+   "t1": 86,
+   "line": "and it did something no seal should do."
+  },
+  {
+   "shot": "S05",
+   "a": 451,
+   "b": 1147,
+   "t0": 0,
+   "t1": 696,
+   "line": "It swam straight toward the biggest animal in sight, a humpback whale. The humpback rolled onto its back, and the seal hauled itself up onto the whale's chest. The whale arched its body and lifted the seal clear of the sea. When rushing water almost swept the seal off again, the whale nudged it back to the middle with its flipper. Hold on to that nudge."
+  },
+  {
+   "shot": "S06",
+   "a": 1147,
+   "b": 1270,
+   "t0": 0,
+   "t1": 123,
+   "line": "It's the detail that makes this story so hard to explain."
+  },
+  {
+   "shot": "S07",
+   "a": 1270,
+   "b": 1339,
+   "t0": 0,
+   "t1": 69,
+   "line": "And this was not a one- off."
+  },
+  {
+   "shot": "S08",
+   "a": 1339,
+   "b": 1437,
+   "t0": 0,
+   "t1": 98,
+   "line": "In 2016, a team led by NOAA marine ecologist"
+  },
+  {
+   "shot": "S09",
+   "a": 1437,
+   "b": 1606,
+   "t0": 0,
+   "t1": 169,
+   "line": "Robert Pitman published the most thorough review yet of humpback and killer whale encounters."
+  },
+  {
+   "shot": "S10",
+   "a": 1606,
+   "b": 1674,
+   "t0": 0,
+   "t1": 68,
+   "line": "They gathered 115 of them,"
+  },
+  {
+   "shot": "S11",
+   "a": 1674,
+   "b": 1838,
+   "t0": 0,
+   "t1": 164,
+   "line": "reported by at least fifty- four observers between 1951 and 2012."
+  },
+  {
+   "shot": "S12",
+   "a": 1838,
+   "b": 1906,
+   "t0": 0,
+   "t1": 68,
+   "line": "The victims were not just seals."
+  },
+  {
+   "shot": "S13",
+   "a": 1906,
+   "b": 1953,
+   "t0": 0,
+   "t1": 47,
+   "line": "They included gray whales,"
+  },
+  {
+   "shot": "S14",
+   "a": 1953,
+   "b": 2041,
+   "t0": 0,
+   "t1": 88,
+   "line": "minke whales, porpoises, sea lions,"
+  },
+  {
+   "shot": "S15",
+   "a": 2041,
+   "b": 2097,
+   "t0": 0,
+   "t1": 56,
+   "line": "four species of true seal,"
+  },
+  {
+   "shot": "S16",
+   "a": 2097,
+   "b": 2221,
+   "t0": 0,
+   "t1": 124,
+   "line": "and, in roughly one case in nine, other humpbacks."
+  },
+  {
+   "shot": "S17",
+   "a": 2221,
+   "b": 2331,
+   "t0": 0,
+   "t1": 110,
+   "line": "Then there's the ocean sunfish, a fish that is basically"
+  },
+  {
+   "shot": "S18",
+   "a": 2331,
+   "b": 2439,
+   "t0": 0,
+   "t1": 108,
+   "line": "a swimming head and is hardly built for fighting or running."
+  },
+  {
+   "shot": "S19",
+   "a": 2439,
+   "b": 2535,
+   "t0": 0,
+   "t1": 96,
+   "line": "Humpbacks have apparently gone to bat for those too."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "card",
+   "key": 60,
+   "len": 93,
+   "first": 0,
+   "line": "In January 2009,",
+   "note": "IN JANUARY 2009 text"
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "key": 30,
+   "len": 56,
+   "first": 93,
+   "line": "off the Antarctic Peninsula,",
+   "note": "Antarctic Peninsula coast (FOOT)"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 170,
+   "len": 216,
+   "first": 149,
+   "line": "ten killer whales had a Weddell seal stranded on a drifting ice floe. Then the seal was washed into the water,",
+   "note": "ten orcas ring the floe, seal washed off"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 60,
+   "len": 86,
+   "first": 365,
+   "line": "and it did something no seal should do.",
+   "note": "close on the seal, SOMETHING NO SEAL SHOULD DO"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 580,
+   "len": 696,
+   "first": 451,
+   "line": "It swam straight toward the biggest animal in sight, a humpback whale. The humpback rolled onto its back, and the seal hauled itself up onto the whale's chest. The whale arched its body and lifted the seal clear of the sea. When rushing water almost swept the seal off again, the whale nudged it back to the middle with its flipper. Hold on to that nudge.",
+   "note": "THE NUDGE: seal swims in, humpback rolls, arch, rush, flipper nudge (DpNudge)"
+  },
+  {
+   "id": "S06",
+   "size": "card",
+   "key": 90,
+   "len": 123,
+   "first": 1147,
+   "line": "It's the detail that makes this story so hard to explain.",
+   "note": "TITLE CARD"
+  },
+  {
+   "id": "S07",
+   "size": "footage",
+   "key": 30,
+   "len": 69,
+   "first": 1270,
+   "line": "And this was not a one- off.",
+   "note": "humpback + killer whales (FOOT)"
+  },
+  {
+   "id": "S08",
+   "size": "icon",
+   "key": 60,
+   "len": 98,
+   "first": 1339,
+   "line": "In 2016, a team led by NOAA marine ecologist",
+   "note": "2016 review paper stack"
+  },
+  {
+   "id": "S09",
+   "size": "footage",
+   "key": 60,
+   "len": 169,
+   "first": 1437,
+   "line": "Robert Pitman published the most thorough review yet of humpback and killer whale encounters.",
+   "note": "research boat, Pitman chip (FOOT)"
+  },
+  {
+   "id": "S10",
+   "size": "card",
+   "key": 40,
+   "len": 68,
+   "first": 1606,
+   "line": "They gathered 115 of them,",
+   "note": "THEY GATHERED 115"
+  },
+  {
+   "id": "S11",
+   "size": "data",
+   "key": 120,
+   "len": 164,
+   "first": 1674,
+   "line": "reported by at least fifty- four observers between 1951 and 2012.",
+   "note": "timeline 1951-2012, 54 observer dots"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 60,
+   "len": 68,
+   "first": 1838,
+   "line": "The victims were not just seals.",
+   "note": "lone seal, ghost outlines, NOT JUST SEALS"
+  },
+  {
+   "id": "S13",
+   "size": "footage",
+   "key": 25,
+   "len": 47,
+   "first": 1906,
+   "line": "They included gray whales,",
+   "note": "gray whales (FOOT)"
+  },
+  {
+   "id": "S14",
+   "size": "icon",
+   "key": 70,
+   "len": 88,
+   "first": 1953,
+   "line": "minke whales, porpoises, sea lions,",
+   "note": "name plates: minke, porpoises, sea lions"
+  },
+  {
+   "id": "S15",
+   "size": "footage",
+   "key": 30,
+   "len": 56,
+   "first": 2041,
+   "line": "four species of true seal,",
+   "note": "true seals (FOOT)"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 100,
+   "len": 124,
+   "first": 2097,
+   "line": "and, in roughly one case in nine, other humpbacks.",
+   "note": "nine humpbacks, one lit: ROUGHLY 1 IN 9"
+  },
+  {
+   "id": "S17",
+   "size": "footage",
+   "key": 50,
+   "len": 110,
+   "first": 2221,
+   "line": "Then there's the ocean sunfish, a fish that is basically",
+   "note": "ocean sunfish side (FOOT)"
+  },
+  {
+   "id": "S18",
+   "size": "footage",
+   "key": 50,
+   "len": 108,
+   "first": 2331,
+   "line": "a swimming head and is hardly built for fighting or running.",
+   "note": "ocean sunfish close-up (FOOT)"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 60,
+   "len": 96,
+   "first": 2439,
+   "line": "Humpbacks have apparently gone to bat for those too.",
+   "note": "humpback toward camera, APPARENTLY GONE TO BAT"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

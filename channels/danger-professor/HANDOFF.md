@@ -232,7 +232,7 @@ status words: `todo` · `doing` · `done` · `pc`
 status words: `todo` · `doing` · `done` · `pc`
 | part | voice | covers | shotlist | anim code | storyboard ok | footage slots in MUSE | sound cues | who |
 |---|---|---|---|---|---|---|---|---|
-| dp-humpback-p01 | 84.5 s | hook: Jan 2009 seal rescue, the nudge, 2016 review 115 encounters | done | doing | todo | done | done | claude-M |
+| dp-humpback-p01 | 84.5 s | hook: Jan 2009 seal rescue, the nudge, 2016 review 115 encounters | done | done | todo | done | done | claude-M |
 | dp-humpback-p02 | 61.7 s | humpbacks approach first 57%, wants something? no benefit | todo | todo | todo | todo | todo | claude-M |
 | dp-humpback-p03 | 72.8 s | Monterey 2012 calf, 16 humpbacks, orcas hunt silently | todo | todo | todo | todo | todo | claude-N |
 | dp-humpback-p04 | 72.5 s | Pitman: sound first, scream analogy, CTA, not reckless, NE Atlantic tags | todo | todo | todo | todo | todo | claude-N |
@@ -250,4 +250,5 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] step 3: p01 MUSE FOOT slots (7: S02 S07 S09 S13 S15 S17 S18) + sound cues PUSHED (`inbox/humpback-MUSE.md`).
 - [x] step 4: p01 `studio/src/episodes/dp-humpback-p01/common.tsx` PUSHED (tsc 0): ev, Cam, Dark, Vig, ChipSeq, OrcaRing, ObserverTimeline, NamePlates, NineHumpbacks, ReviewPapers. DpNudge got `whaleOpacity` prop (same drawing).
 - [x] step 5: p01 `shots.tsx` S01-S19 ALL written (tsc 0; S05 = DpNudge on voice marks). Episode not registered in episodes/index.ts yet (step 6).
-- Next action (claude-M): step 6 (episode.json shots+edit, timeline via plan.py, register in episodes/index.ts).
+- [x] step 6: p01 `episode.json` (19 shots + edit cues, title proposal, tail 0.3), `words.json`, `timeline.json` (plan.py: 19 segments, 13 cuts/min = deliberate, S05 is one 23 s nudge move), `index.tsx`, registered `dpHumpbackP01` in episodes/index.ts (tsc 0). Cut times drift ~0.06 s early vs the shot list (plan LEAD 2 frames).
+- Next action (claude-M): step 7 p01 mixcheck, flags to 0. (old text:) step 6 (episode.json shots+edit, timeline via plan.py, register in episodes/index.ts).

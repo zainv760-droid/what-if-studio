@@ -11,8 +11,8 @@ Steps megalodon ke jaise hain: `inbox/megalodon-MUSE.md` ke Step 0–10 ko slug 
 | p01 | S09 | FOOT | research boat, scientists with notebooks on deck at sea | marine research vessel deck / whale researchers boat / scientist notebook ocean | research ship at sea | 47.95-53.59 | dark teal, vignette, PUSH_IN |
 | p01 | S13 | FOOT | gray whale underwater or surfacing | gray whale underwater / gray whale surfacing / gray whale migration | whale underwater | 63.59-65.17 | dark teal, vignette, PUSH_IN |
 | p01 | S15 | FOOT | true seals (leopard, crabeater or Weddell) on ice or in water | weddell seal ice / leopard seal water / crabeater seal | seal on ice floe | 68.10-69.98 | dark teal, vignette, PUSH_IN |
-| p01 | S17 | FOOT | ocean sunfish swimming, side view | ocean sunfish swimming / mola mola underwater / sunfish side view | mola mola | 74.10-78.00 | dark teal, vignette, PUSH_IN |
-| p01 | S18 | FOOT | ocean sunfish close-up of face and fin (second clip, different from S17) | ocean sunfish face close up / mola mola head / sunfish eye fin | mola mola close up | 78.00-81.38 | dark teal, vignette, slow PUSH_IN |
+| p01 | S17 | FOOT | ocean sunfish swimming, side view | ocean sunfish swimming / mola mola underwater / sunfish side view | mola mola | 74.10-77.78 | dark teal, vignette, PUSH_IN |
+| p01 | S18 | FOOT | ocean sunfish close-up of face and fin (second clip, different from S17) | ocean sunfish face close up / mola mola head / sunfish eye fin | mola mola close up | 77.78-81.38 | dark teal, vignette, slow PUSH_IN |
 
 ## Sound cue summary
 

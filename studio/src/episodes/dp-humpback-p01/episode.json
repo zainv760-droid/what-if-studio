@@ -13,8 +13,222 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [
-  "TITLE LINE 1",
-  "TITLE LINE 2"
+  "WHY WOULD A HUMPBACK WHALE",
+  "SAVE A SEAL FROM ORCAS?"
  ],
- "tail": 0.0
+ "tail": 0.3,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "card",
+   "set": "",
+   "note": "IN JANUARY 2009 text",
+   "key": 60
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "set": "",
+   "note": "Antarctic Peninsula coast (FOOT)",
+   "key": 30
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "ten orcas ring the floe, seal washed off",
+   "key": 170
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "close on the seal, SOMETHING NO SEAL SHOULD DO",
+   "key": 60
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "THE NUDGE: seal swims in, humpback rolls, arch, rush, flipper nudge (DpNudge)",
+   "key": 580
+  },
+  {
+   "id": "S06",
+   "size": "card",
+   "set": "",
+   "note": "TITLE CARD",
+   "key": 90
+  },
+  {
+   "id": "S07",
+   "size": "footage",
+   "set": "",
+   "note": "humpback + killer whales (FOOT)",
+   "key": 30
+  },
+  {
+   "id": "S08",
+   "size": "icon",
+   "set": "",
+   "note": "2016 review paper stack",
+   "key": 60
+  },
+  {
+   "id": "S09",
+   "size": "footage",
+   "set": "",
+   "note": "research boat, Pitman chip (FOOT)",
+   "key": 60
+  },
+  {
+   "id": "S10",
+   "size": "card",
+   "set": "",
+   "note": "THEY GATHERED 115",
+   "key": 40
+  },
+  {
+   "id": "S11",
+   "size": "data",
+   "set": "",
+   "note": "timeline 1951-2012, 54 observer dots",
+   "key": 120
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "lone seal, ghost outlines, NOT JUST SEALS",
+   "key": 60
+  },
+  {
+   "id": "S13",
+   "size": "footage",
+   "set": "",
+   "note": "gray whales (FOOT)",
+   "key": 25
+  },
+  {
+   "id": "S14",
+   "size": "icon",
+   "set": "",
+   "note": "name plates: minke, porpoises, sea lions",
+   "key": 70
+  },
+  {
+   "id": "S15",
+   "size": "footage",
+   "set": "",
+   "note": "true seals (FOOT)",
+   "key": 30
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "nine humpbacks, one lit: ROUGHLY 1 IN 9",
+   "key": 100
+  },
+  {
+   "id": "S17",
+   "size": "footage",
+   "set": "",
+   "note": "ocean sunfish side (FOOT)",
+   "key": 50
+  },
+  {
+   "id": "S18",
+   "size": "footage",
+   "set": "",
+   "note": "ocean sunfish close-up (FOOT)",
+   "key": 50
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "",
+   "note": "humpback toward camera, APPARENTLY GONE TO BAT",
+   "key": 60
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "In"
+  },
+  {
+   "shot": "S02",
+   "at": "off"
+  },
+  {
+   "shot": "S03",
+   "at": "ten"
+  },
+  {
+   "shot": "S04",
+   "at": "and"
+  },
+  {
+   "shot": "S05",
+   "at": "It#2"
+  },
+  {
+   "shot": "S06",
+   "at": "It's"
+  },
+  {
+   "shot": "S07",
+   "at": "And"
+  },
+  {
+   "shot": "S08",
+   "at": "In"
+  },
+  {
+   "shot": "S09",
+   "at": "Robert"
+  },
+  {
+   "shot": "S10",
+   "at": "They"
+  },
+  {
+   "shot": "S11",
+   "at": "reported"
+  },
+  {
+   "shot": "S12",
+   "at": "The"
+  },
+  {
+   "shot": "S13",
+   "at": "They"
+  },
+  {
+   "shot": "S14",
+   "at": "minke"
+  },
+  {
+   "shot": "S15",
+   "at": "four"
+  },
+  {
+   "shot": "S16",
+   "at": "and"
+  },
+  {
+   "shot": "S17",
+   "at": "Then"
+  },
+  {
+   "shot": "S18",
+   "at": "a#2"
+  },
+  {
+   "shot": "S19",
+   "at": "Humpbacks"
+  }
+ ],
+ "fx": []
 }
