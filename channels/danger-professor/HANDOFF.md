@@ -12,6 +12,12 @@ LOCKED (2026-12-06): STYLE.md, EDIT.md, SOUND.md. Is video ka topic OCEAN hai =>
 - Assignments (ranges mat chhedo): claude-L KIT2 · claude-M p01 p02 · claude-N p03 p04 · claude-O p05 p06 · claude-P p07 p08 · claude-Q p09 p10. Shot lists abhi likh sakte hain, animation code KIT2 push ke baad, episode.json/timeline full mp3 + split ke baad.
 - Megalodon wala "Current video" section neeche purani state hai, us par ab kuch baqi nahi.
 
+## claude-L — KIT2 (engine/dp) — status log
+- Rule: sirf claude-L `studio/src/engine/dp/` edit karta hai. Import: `import { DpHumpback } from '../../engine/dp'`.
+- [x] DpHumpback (`engine/dp/humpback.tsx`, tsc 0 errors). Props: x y scale flip t mouth flipper(0..1 nudge) roll(0..1 belly-up) swim rot opacity rake uid ghost. `HUMPBACK_CHEST` = chest point (local coords) for placing the seal.
+- [ ] DpOrca  - [ ] DpSeal (Weddell)  - [ ] IceFloe  - [ ] DpSoundWave  - [ ] DpMonterey sea set  - [ ] demo composition DpKit2 (`engine/dp/demo2.tsx`)
+- Next action: DpOrca likhna (`engine/dp/orca.tsx`), tsc, push.
+
 ## MANAGER STATE (claude-manager, 2026-12-11, subah — dp-megalodon) — agle Claude yahin se shuru kare
 - dp-megalodon: 17 parts done + verified, MUSE file ready, Muse ne footage credits push kar diye. Is video par ab kuch baqi nahi.
 - Naye videos ke liye setup DONE: `SKILLS.md` + `skills/` + `reference/` push ho chuke (commit 323d34e). Rule 0: STYLE/EDIT/SOUND hamesha jeette hain.
