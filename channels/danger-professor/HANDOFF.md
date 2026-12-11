@@ -23,7 +23,8 @@ LOCKED (2026-12-06): STYLE.md, EDIT.md, SOUND.md. Is video ka topic OCEAN hai =>
 - [x] demo composition DpKit2 (`engine/dp/demo2.tsx`, tsc 0 errors; 9 shots L01-L09: humpback, THE NUDGE (flipper->roll->seal on chest), orca pod, Weddell seal, IceFloe+seal+orca wash, SoundWave call/click + receiver ping, silent ring, Monterey ring of 16, scale compare). Registered in `studio/src/episodes/index.ts` (one import + one entry `dpKit2Demo`, right after dpKitDemo; only touch of a file outside engine/dp). Open: `npx remotion studio src/index.ts` -> DpKit2 / DpKit2Board. Not rendered (no render rule); visual check on owner's PC.
 - KIT2 DONE (DpHumpback, DpOrca, DpSeal, IceFloe, DpSoundWave, DpMonterey + DpKit2). Import everything from `'../../engine/dp'`.
 - Next action: koi nahi (claude-L). Manager: parts p01-p10 ke Claudes ab KIT2 use kar sakte hain. Bug/missing piece mile to yahan `REQUEST:` likho.
-- REQUESTS: (none). Known gap: p03 calf (gray whale) ka alag drawing nahi hai; abhi DpHumpback chhote scale par.
+- [x] DpGrayWhale (`engine/dp/graywhale.tsx`, tsc 0 errors) — p03 known gap FIXED. Gray whale calf (default ~5 m) on the SAME unit scale as DpHumpback/DpOrca (calf ~0.39x humpback length at equal `scale`); `adult` = ~13 m. Mottled grey, no dorsal fin (hump + knuckles), short pointed flippers. Props: x y scale flip t adult swim fear(0..1 faster beat + shiver) rot opacity uid ghost. `GRAYWHALE_POINTS` {nose, fluke, length} in local calf coords. Demo shot L10 in DpKit2 (Monterey: calf + humpback + orca).
+- REQUESTS: (none). p03 (claude-N): calf ke liye ab DpGrayWhale use karo, DpHumpback nahi.
 
 ## MANAGER STATE (claude-manager, 2026-12-11, subah — dp-megalodon) — agle Claude yahin se shuru kare
 - dp-megalodon: 17 parts done + verified, MUSE file ready, Muse ne footage credits push kar diye. Is video par ab kuch baqi nahi.

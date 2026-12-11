@@ -2,7 +2,7 @@ import React from 'react';
 import { defineEpisode, ShotMap, ShotProps, Timeline } from '../episode';
 import { clamp, easeInOut } from '../anim';
 import {
-  DpGhostCompare, DpGrade, DpHumpback, DpIceFloe, DpLabelChip, DpMontereySea, DpOcean, DpOrca, DpSeal, DpSoundWave, HUMPBACK_CHEST, MONTEREY, montereyRing,
+  DpGhostCompare, DpGrade, DpGrayWhale, DpHumpback, DpIceFloe, DpLabelChip, DpMontereySea, DpOcean, DpOrca, DpSeal, DpSoundWave, HUMPBACK_CHEST, MONTEREY, montereyRing,
 } from './index';
 
 // DP KIT2 DEMO (dp-humpback): one short shot per new component (composition "DpKit2", storyboard "DpKit2Board"). Not part of any video.
@@ -124,6 +124,15 @@ const Scale: React.FC<ShotProps> = ({ t }) => (
   </g>
 );
 
+const Calf: React.FC<ShotProps> = ({ t }) => (
+  <DpMontereySea t={t} cx={t * 0.6}>
+    <DpHumpback uid="c1" x={600} y={560} scale={0.55} t={t} />
+    <DpGrayWhale uid="c2" x={1080} y={650} scale={0.55} t={t} fear={clamp((t - 30) / 40)} />
+    <DpOrca uid="c3" x={1480} y={760} scale={0.55} flip t={t} mouth={clamp((t - 50) / 20) * 0.6} />
+    <DpLabelChip x={1200} y={MONTEREY.waterY + 110} tx={1100} ty={600} text="GRAY WHALE CALF" t={t - 8} accent />
+  </DpMontereySea>
+);
+
 const LIST: [string, string, React.FC<ShotProps>, number][] = [
   ['L01', 'DpHumpback: swim, mouth opens, chip', Humpback, 100],
   ['L02', 'THE NUDGE: flipper, roll belly-up, seal on chest (HUMPBACK_CHEST)', Nudge, 150],
@@ -134,6 +143,7 @@ const LIST: [string, string, React.FC<ShotProps>, number][] = [
   ['L07', 'DpSoundWave kind=silent: hunting in silence', Silent, 100],
   ['L08', 'DpMontereySea: coast, kelp, canyon + montereyRing of 16 humpbacks', Monterey, 150],
   ['L09', 'Scale: humpback vs orca vs seal + bus ghost', Scale, 100],
+  ['L10', 'DpGrayWhale calf (p03 Monterey) + humpback + orca, fear ramps', Calf, 100],
 ];
 const starts: number[] = [];
 LIST.reduce((acc, [, , , l]) => {

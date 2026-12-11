@@ -7,6 +7,7 @@ export * from './ocean';
 export * from './shark';
 export * from './humpback';
 export * from './orca';
+export * from './graywhale';
 export * from './seal';
 export * from './ice';
 export * from './soundwave';
