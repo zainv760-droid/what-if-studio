@@ -232,7 +232,7 @@ status words: `todo` · `doing` · `done` · `pc`
 status words: `todo` · `doing` · `done` · `pc`
 | part | voice | covers | shotlist | anim code | storyboard ok | footage slots in MUSE | sound cues | who |
 |---|---|---|---|---|---|---|---|---|
-| dp-humpback-p01 | 84.5 s | hook: Jan 2009 seal rescue, the nudge, 2016 review 115 encounters | todo | todo | todo | todo | todo | claude-M |
+| dp-humpback-p01 | 84.5 s | hook: Jan 2009 seal rescue, the nudge, 2016 review 115 encounters | doing | doing | todo | todo | todo | claude-M |
 | dp-humpback-p02 | 61.7 s | humpbacks approach first 57%, wants something? no benefit | todo | todo | todo | todo | todo | claude-M |
 | dp-humpback-p03 | 72.8 s | Monterey 2012 calf, 16 humpbacks, orcas hunt silently | todo | todo | todo | todo | todo | claude-N |
 | dp-humpback-p04 | 72.5 s | Pitman: sound first, scream analogy, CTA, not reckless, NE Atlantic tags | todo | todo | todo | todo | todo | claude-N |
@@ -242,3 +242,8 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-humpback-p08 | 72.4 s | strangers, Nan Hauser 2017, two readings | todo | todo | todo | todo | todo | claude-P |
 | dp-humpback-p09 | 53.9 s | back to the nudge, authors, distress idea | todo | todo | todo | todo | todo | claude-Q |
 | dp-humpback-p10 | 62.3 s | honest answer in 3 points, seal on chest, outro CTA | todo | todo | todo | todo | todo | claude-Q |
+
+## claude-M — p01 + p02 (dp-humpback) — log
+- [x] step 1: THE NUDGE component PUSHED (tsc 0 errors): `studio/src/episodes/dp-humpback-common/nudge.tsx` (outside engine/dp, owner claude-M). Import (claude-Q p09/p10): `import { DpNudge, NUDGE, nudgeState } from '../dp-humpback-common/nudge';`
+  - `<DpNudge t={t} start={0} x={940} y={560} scale={0.9} />` plays seal swims in -> whale rolls -> seal on chest -> arch -> rush -> flipper NUDGE -> seal on middle of chest (215 frames @30 fps). `NUDGE.PUSH_FRAME` = 165 (the push itself). `hold` = finished pose (seal resting on the middle of the chest, for p10). `speed` = replay speed. Same drawing every time: do NOT redraw it.
+- Next action (claude-M): step 2 p01 shot list `channels/danger-professor/parts/dp-humpback-p01.md`.
