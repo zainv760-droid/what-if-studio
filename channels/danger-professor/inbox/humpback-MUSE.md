@@ -26,6 +26,12 @@ Steps megalodon ke jaise hain: `inbox/megalodon-MUSE.md` ke Step 0–10 ko slug 
 | p03 | S17 | FOOT | mammal-eating killer whale pod at sea (stand-in, real footage) | killer whale pod swimming / orca pod hunting ocean / transient orcas surfacing | killer whales ocean | 45.55-48.31 | dark teal, vignette, PUSH_IN |
 | p03 | S21 | FOOT | orcas surfacing in a fast chase, splashes (different clip from S17) | orca chase splash / killer whales hunting fast / orca pod surfacing together | orca fin splash | 58.87-61.70 | dark teal, vignette, PUSH_IN |
 | p03 | S24 | FOOT | one humpback underwater in murky green water, nothing else in frame | humpback underwater murky / humpback whale swimming deep / humpback whale underwater | humpback whale underwater | 68.59-71.03 | dark green-teal, vignette, PUSH_IN |
+| p04 | S01 | FOOT | research vessel at sea (modern real stand-in) | research vessel at sea / marine research boat ocean / whale research ship deck | research vessel ocean | 0.20-2.30 | dark teal, vignette, PUSH_IN |
+| p04 | S06 | FOOT | humpback charging / lunging fast (modern real stand-in) | humpback whale lunging fast / humpback charging underwater / humpback whale fast swimming | humpback whale ocean | 19.79-24.73 | dark teal, vignette, PUSH_FAST |
+| p04 | S14 | FOOT | humpbacks sprinting at the surface (modern real stand-in) | humpback whales sprinting surface / humpback pod swimming fast / humpback whales surfacing together | humpback whales ocean | 43.85-47.98 | dark teal, vignette, PUSH_IN |
+| p04 | S16 | FOOT | tagging boat in the northeast Atlantic, researchers tagging a humpback (modern real stand-in) | whale tagging research boat / humpback whale tagging / marine researchers tagging whale | whale tagging boat | 49.83-53.36 | dark teal, vignette, PUSH_IN |
+| p04 | S18 | FOOT | humpback stops feeding and dives differently, dark murky green water (modern real stand-in) | humpback whale diving deep / humpback whale feeding underwater / humpback whale murky water | humpback whale underwater | 56.51-59.97 | dark green-teal, vignette, PUSH_IN |
+| p04 | S19 | FOOT | humpback swims rapidly away from the speaker (modern real stand-in) | humpback whale swimming away / humpback whale fleeing / humpback whale fast underwater | humpback whale swimming | 59.97-62.44 | dark teal, vignette, PUSH_FAST |
 
 ## Sound cue summary
 
@@ -49,3 +55,11 @@ Steps megalodon ke jaise hain: `inbox/megalodon-MUSE.md` ke Step 0–10 ko slug 
 - S12 30.40 tick burst while the dots fill, soft hit on "48" (32.53) · S13 35.73 low drone · S14 37.51 mechanical click on the switch flip ("switching", 38.65), low sub swell · S15 40.34 far sonar ping · S16 42.23 low drone, tick on each chip
 - S17 45.55 tension note · S18 48.31 soft pings (seal and dolphin listening) · S19 51.41 almost no sound, bed ducked (near silence) · S20 55.83 burst of orca calls on "attack" (57.75), splash · S21 58.87 orca calls, splash, chase
 - S22 61.70 two whooshes, the water one 4x faster (63.67 "four") · S23 66.31 long sonar sweep across the kilometres · S24 68.59 low murky drone · S25 71.03 ping on "hear" (71.58), tail into p04
+
+### p04 sound cues (dp-humpback-p04, part clock s; Muse generates, Claude writes cues only)
+- Part bed: cold dark underscore continues from p03 (low strings + sub drone, no melody), ducked -18 to -22 dB under voice; ambience (surf, gulls, water, boat engine) under -30 dB. It goes almost silent for the "they aren't reckless" beat (S15) and the stealthy ending (S22).
+- S01 0.20 low drone, gull + soft surf · S02 2.30 hydrophone hum, faint orca call · S03 5.68 tick on the orca call, tick on the humpback arrival · S04 8.05 low drone, sonar ping on "sound" (12.01)
+- S05 16.32 silence-drop, word-in ticks · S06 19.79 fast whoosh, low hit on "charges" (20.62) · S07 24.73 soft tick per victim · S08 27.66 silence-drop before "scream" (28.83), word-in ticks · S09 30.09 running whoosh, sonar ping
+- S10 33.43 soft tick, low swell · S11 34.87 word-in ticks, soft hit on "rescue?" (38.84) · S12 39.48 soft pops, low drone · S13 41.59 low pressure note, crack tick · S14 43.85 fast whooshes, tension riser · S15 47.98 riser cut, near-silence
+- S16 49.83 boat engine, soft surf · S17 53.36 recorded orca calls, low drone · S18 56.51 feeding sounds cut, dive whoosh · S19 59.97 fast whoosh, low hit
+- S20 62.44 soft tick, low drone · S21 65.72 tick per turn · S22 68.99 near-silence, low drone, tail into p05
