@@ -1,0 +1,335 @@
+{
+ "slug": "dp-humpback-p02",
+ "title": "",
+ "fps": 30,
+ "total": 1843,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 105,
+   "t0": 0,
+   "t1": 105,
+   "line": "Most of the time, the humpbacks made the first move."
+  },
+  {
+   "shot": "S02",
+   "a": 105,
+   "b": 166,
+   "t0": 0,
+   "t1": 61,
+   "line": "Where the record showed who started it,"
+  },
+  {
+   "shot": "S03",
+   "a": 166,
+   "b": 288,
+   "t0": 0,
+   "t1": 122,
+   "line": "the humpbacks approached first in 57 percent of cases."
+  },
+  {
+   "shot": "S04",
+   "a": 288,
+   "b": 377,
+   "t0": 0,
+   "t1": 89,
+   "line": "And they weren't wandering into random orca pods."
+  },
+  {
+   "shot": "S05",
+   "a": 377,
+   "b": 494,
+   "t0": 0,
+   "t1": 117,
+   "line": "The killer whales involved were almost all the mammal- eating kind,"
+  },
+  {
+   "shot": "S06",
+   "a": 494,
+   "b": 542,
+   "t0": 0,
+   "t1": 48,
+   "line": "and when humpbacks approached,"
+  },
+  {
+   "shot": "S07",
+   "a": 542,
+   "b": 692,
+   "t0": 0,
+   "t1": 150,
+   "line": "more than 87 percent of those orcas were in the middle of an attack or a meal."
+  },
+  {
+   "shot": "S08",
+   "a": 692,
+   "b": 786,
+   "t0": 0,
+   "t1": 94,
+   "line": "The humpbacks were turning up at hunts."
+  },
+  {
+   "shot": "S09",
+   "a": 786,
+   "b": 872,
+   "t0": 0,
+   "t1": 86,
+   "line": "So the question is not whether this happens."
+  },
+  {
+   "shot": "S10",
+   "a": 872,
+   "b": 972,
+   "t0": 0,
+   "t1": 100,
+   "line": "It's what a humpback thinks is going on when it arrives."
+  },
+  {
+   "shot": "S11",
+   "a": 972,
+   "b": 1068,
+   "t0": 0,
+   "t1": 96,
+   "line": "Because the obvious answers fall apart fast."
+  },
+  {
+   "shot": "S12",
+   "a": 1068,
+   "b": 1191,
+   "t0": 0,
+   "t1": 123,
+   "line": "Start with the most obvious guess: the humpback wants something."
+  },
+  {
+   "shot": "S13",
+   "a": 1191,
+   "b": 1289,
+   "t0": 0,
+   "t1": 98,
+   "line": "But a humpback eats krill and small schooling fish."
+  },
+  {
+   "shot": "S14",
+   "a": 1289,
+   "b": 1347,
+   "t0": 0,
+   "t1": 58,
+   "line": "A seal is no meal for it,"
+  },
+  {
+   "shot": "S15",
+   "a": 1347,
+   "b": 1428,
+   "t0": 0,
+   "t1": 81,
+   "line": "and the orcas aren't competing for its food."
+  },
+  {
+   "shot": "S16",
+   "a": 1428,
+   "b": 1538,
+   "t0": 0,
+   "t1": 110,
+   "line": "The authors of that review found no apparent benefit to the humpbacks at all."
+  },
+  {
+   "shot": "S17",
+   "a": 1538,
+   "b": 1611,
+   "t0": 0,
+   "t1": 73,
+   "line": "The cost, on the other hand, is real."
+  },
+  {
+   "shot": "S18",
+   "a": 1611,
+   "b": 1671,
+   "t0": 0,
+   "t1": 60,
+   "line": "Fights burn energy, and they put a"
+  },
+  {
+   "shot": "S19",
+   "a": 1671,
+   "b": 1843,
+   "t0": 0,
+   "t1": 172,
+   "line": "thirty- tonne body beside the jaws of an animal that kills whales for a living."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 52,
+   "len": 105,
+   "first": 0,
+   "line": "Most of the time, the humpbacks made the first move.",
+   "note": "two orcas circle a seal, humpback swims in"
+  },
+  {
+   "id": "S02",
+   "size": "icon",
+   "key": 30,
+   "len": 61,
+   "first": 105,
+   "line": "Where the record showed who started it,",
+   "note": "2016 review paper stack"
+  },
+  {
+   "id": "S03",
+   "size": "icon",
+   "key": 61,
+   "len": 122,
+   "first": 166,
+   "line": "the humpbacks approached first in 57 percent of cases.",
+   "note": "DATA bar fills to 57%"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 44,
+   "len": 89,
+   "first": 288,
+   "line": "And they weren't wandering into random orca pods.",
+   "note": "humpback passes ghost pods to one real pod"
+  },
+  {
+   "id": "S05",
+   "size": "footage",
+   "key": 58,
+   "len": 117,
+   "first": 377,
+   "line": "The killer whales involved were almost all the mammal- eating kind,",
+   "note": "killer whale pod (FOOT)"
+  },
+  {
+   "id": "S06",
+   "size": "footage",
+   "key": 24,
+   "len": 48,
+   "first": 494,
+   "line": "and when humpbacks approached,",
+   "note": "humpback swimming toward camera (FOOT)"
+  },
+  {
+   "id": "S07",
+   "size": "icon",
+   "key": 75,
+   "len": 150,
+   "first": 542,
+   "line": "more than 87 percent of those orcas were in the middle of an attack or a meal.",
+   "note": "DATA gauge to 87%"
+  },
+  {
+   "id": "S08",
+   "size": "footage",
+   "key": 47,
+   "len": 94,
+   "first": 692,
+   "line": "The humpbacks were turning up at hunts.",
+   "note": "orcas hunting seal/sea lion (FOOT)"
+  },
+  {
+   "id": "S09",
+   "size": "card",
+   "key": 43,
+   "len": 86,
+   "first": 786,
+   "line": "So the question is not whether this happens.",
+   "note": "THE QUESTION IS NOT WHETHER THIS HAPPENS"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 50,
+   "len": 100,
+   "first": 872,
+   "line": "It's what a humpback thinks is going on when it arrives.",
+   "note": "humpback eye + question-mark bubble"
+  },
+  {
+   "id": "S11",
+   "size": "card",
+   "key": 48,
+   "len": 96,
+   "first": 972,
+   "line": "Because the obvious answers fall apart fast.",
+   "note": "OBVIOUS ANSWERS FALL APART FAST"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 61,
+   "len": 123,
+   "first": 1068,
+   "line": "Start with the most obvious guess: the humpback wants something.",
+   "note": "humpback, thought bubble with empty circle"
+  },
+  {
+   "id": "S13",
+   "size": "footage",
+   "key": 49,
+   "len": 98,
+   "first": 1191,
+   "line": "But a humpback eats krill and small schooling fish.",
+   "note": "krill / herring school (FOOT)"
+  },
+  {
+   "id": "S14",
+   "size": "icon",
+   "key": 29,
+   "len": 58,
+   "first": 1289,
+   "line": "A seal is no meal for it,",
+   "note": "panels KRILL tick, SEAL cross"
+  },
+  {
+   "id": "S15",
+   "size": "footage",
+   "key": 40,
+   "len": 81,
+   "first": 1347,
+   "line": "and the orcas aren't competing for its food.",
+   "note": "killer whales hunting at sea (FOOT)"
+  },
+  {
+   "id": "S16",
+   "size": "card",
+   "key": 55,
+   "len": 110,
+   "first": 1428,
+   "line": "The authors of that review found no apparent benefit to the humpbacks at all.",
+   "note": "NO APPARENT BENEFIT TO THE HUMPBACKS"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 36,
+   "len": 73,
+   "first": 1538,
+   "line": "The cost, on the other hand, is real.",
+   "note": "humpback swimming hard, bubble trail"
+  },
+  {
+   "id": "S18",
+   "size": "footage",
+   "key": 30,
+   "len": 60,
+   "first": 1611,
+   "line": "Fights burn energy, and they put a",
+   "note": "tail slap / whales fighting (FOOT)"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 86,
+   "len": 172,
+   "first": 1671,
+   "line": "thirty- tonne body beside the jaws of an animal that kills whales for a living.",
+   "note": "humpback beside orca, jaws open"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

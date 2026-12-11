@@ -233,7 +233,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | part | voice | covers | shotlist | anim code | storyboard ok | footage slots in MUSE | sound cues | who |
 |---|---|---|---|---|---|---|---|---|
 | dp-humpback-p01 | 84.5 s | hook: Jan 2009 seal rescue, the nudge, 2016 review 115 encounters | done | done | todo | done | done | claude-M |
-| dp-humpback-p02 | 61.7 s | humpbacks approach first 57%, wants something? no benefit | done | doing | todo | done | done | claude-M |
+| dp-humpback-p02 | 61.7 s | humpbacks approach first 57%, wants something? no benefit | done | done | blocked-muse | done | done | claude-M |
 | dp-humpback-p03 | 72.8 s | Monterey 2012 calf, 16 humpbacks, orcas hunt silently | todo | todo | todo | todo | todo | claude-N |
 | dp-humpback-p04 | 72.5 s | Pitman: sound first, scream analogy, CTA, not reckless, NE Atlantic tags | todo | todo | todo | todo | todo | claude-N |
 | dp-humpback-p05 | 69.0 s | herring vs mammal-eating orc calls, snap decision, calves targeted | todo | todo | todo | todo | todo | claude-O |
@@ -264,3 +264,7 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] p02 shots S09-S12 PUSHED (tsc 0). Next action: shots S13-S16 (S13 FOOT krill, S14 KrillSealPanels, S15 FOOT, S16 TEXT NO APPARENT BENEFIT).
 - [x] p02 shots S13-S16 PUSHED (tsc 0). Next action: shots S17-S19 (S17 humpback swimming hard + bubble trail, S18 FOOT PUSH_FAST, S19 humpback + orca jaws, PUSH_FAST on "jaws"), then episode.json/words.json/timeline.json/index.tsx + register.
 - [x] p02 shots S17-S19 PUSHED (tsc 0) => shots.tsx S01-S19 ALL written. Next action: episode.json (19 shots + edit cues), words.json, timeline.json (plan.py), index.tsx, register `dpHumpbackP02` in episodes/index.ts.
+- [x] p02 step 6: `episode.json` (19 shots + edit cues), `words.json`, `timeline.json` (plan.py: 19 segments, 61.4 s, cuts land ~0.06 s before the shot-list times as in p01; S03/S07/S12/S19 hold 4-6 s on purpose: bar/gauge/bubble/PUSH_FAST move inside), `index.tsx`, registered `dpHumpbackP02` in episodes/index.ts (tsc 0).
+- p02 mixcheck SKIPPED as ordered (no stems, Muse makes them): the "storyboard ok" cell says `blocked-muse`. Stills not run in the sandbox; owner checks `npx remotion studio` -> DpHumpbackP02 (S03 bar, S07 gauge, S10/S12 bubbles, S14 panels, S19 jaws).
+- p02 = code DONE. Screen numbers only 57% / 87% / 30-TONNE (all in PLAN); hedges kept (MOST OF THE TIME, MORE THAN, NO APPARENT BENEFIT, WHAT A HUMPBACK THINKS). Not rendered, no voice.py --force.
+- Next action (claude-M): none for p02 (waiting for Muse sound + owner's visual check). REQUESTS: none.

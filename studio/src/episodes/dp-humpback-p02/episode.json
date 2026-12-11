@@ -13,5 +13,200 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "two orcas circle a seal, humpback swims in"
+  },
+  {
+   "id": "S02",
+   "size": "icon",
+   "set": "",
+   "note": "2016 review paper stack"
+  },
+  {
+   "id": "S03",
+   "size": "icon",
+   "set": "",
+   "note": "DATA bar fills to 57%"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "humpback passes ghost pods to one real pod"
+  },
+  {
+   "id": "S05",
+   "size": "footage",
+   "set": "",
+   "note": "killer whale pod (FOOT)"
+  },
+  {
+   "id": "S06",
+   "size": "footage",
+   "set": "",
+   "note": "humpback swimming toward camera (FOOT)"
+  },
+  {
+   "id": "S07",
+   "size": "icon",
+   "set": "",
+   "note": "DATA gauge to 87%"
+  },
+  {
+   "id": "S08",
+   "size": "footage",
+   "set": "",
+   "note": "orcas hunting seal/sea lion (FOOT)"
+  },
+  {
+   "id": "S09",
+   "size": "card",
+   "set": "",
+   "note": "THE QUESTION IS NOT WHETHER THIS HAPPENS"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "humpback eye + question-mark bubble"
+  },
+  {
+   "id": "S11",
+   "size": "card",
+   "set": "",
+   "note": "OBVIOUS ANSWERS FALL APART FAST"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "humpback, thought bubble with empty circle"
+  },
+  {
+   "id": "S13",
+   "size": "footage",
+   "set": "",
+   "note": "krill / herring school (FOOT)"
+  },
+  {
+   "id": "S14",
+   "size": "icon",
+   "set": "",
+   "note": "panels KRILL tick, SEAL cross"
+  },
+  {
+   "id": "S15",
+   "size": "footage",
+   "set": "",
+   "note": "killer whales hunting at sea (FOOT)"
+  },
+  {
+   "id": "S16",
+   "size": "card",
+   "set": "",
+   "note": "NO APPARENT BENEFIT TO THE HUMPBACKS"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "",
+   "note": "humpback swimming hard, bubble trail"
+  },
+  {
+   "id": "S18",
+   "size": "footage",
+   "set": "",
+   "note": "tail slap / whales fighting (FOOT)"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "",
+   "note": "humpback beside orca, jaws open"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "Most"
+  },
+  {
+   "shot": "S02",
+   "at": "Where"
+  },
+  {
+   "shot": "S03",
+   "at": "the#2"
+  },
+  {
+   "shot": "S04",
+   "at": "And"
+  },
+  {
+   "shot": "S05",
+   "at": "The"
+  },
+  {
+   "shot": "S06",
+   "at": "and"
+  },
+  {
+   "shot": "S07",
+   "at": "more"
+  },
+  {
+   "shot": "S08",
+   "at": "The#2"
+  },
+  {
+   "shot": "S09",
+   "at": "So"
+  },
+  {
+   "shot": "S10",
+   "at": "It's"
+  },
+  {
+   "shot": "S11",
+   "at": "Because"
+  },
+  {
+   "shot": "S12",
+   "at": "Start"
+  },
+  {
+   "shot": "S13",
+   "at": "But"
+  },
+  {
+   "shot": "S14",
+   "at": "a#2"
+  },
+  {
+   "shot": "S15",
+   "at": "and"
+  },
+  {
+   "shot": "S16",
+   "at": "The#2"
+  },
+  {
+   "shot": "S17",
+   "at": "The#2"
+  },
+  {
+   "shot": "S18",
+   "at": "Fights"
+  },
+  {
+   "shot": "S19",
+   "at": "thirty"
+  }
+ ],
+ "fx": []
 }
