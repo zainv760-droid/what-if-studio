@@ -2,10 +2,10 @@ import React from 'react';
 import { ShotProps } from '../../engine/episode';
 import { clamp, easeInOut, easeOut, lerp } from '../../engine/anim';
 import {
-  DP, DPFONT, DpFootageSlot, DpGrade, DpHumpback, DpMonterey, DpOcean, DpTextCard, dpWords,
+  DP, DPFONT, DpFootageSlot, DpGrade, DpHumpback, DpMonterey, DpOcean, DpSoundWave, DpTextCard, dpWords,
 } from '../../engine/dp';
 import {
-  Cam, ChipSeq, Dark, OrcaTypes, SLUG, Speaker, TrialDots, Vig, ev, popIn,
+  Cam, ChipSeq, Dark, OrcaTypes, SLUG, ScaleIcon, Speaker, TrialDots, Vig, ev, popIn,
 } from './common';
 
 // dp-humpback-p05: A later study went further — humpbacks approached herring-eating orca recordings in five of six trials, as if the sound were a dinner bell.
@@ -167,6 +167,78 @@ export const S08: React.FC<ShotProps> = ({ t, len }) => {
           { at: ev(21.88, s0), text: 'RESEARCHERS SUGGESTED', x: 960, y: 170 },
           { at: ev(23.06, s0), text: 'MAY TELL ORCA TYPES APART', x: 960, y: 170, accent: true },
           { at: ev(25.94, s0), text: 'BY SOUND ALONE', x: 960, y: 170 },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 26.74 "So this is no blind reflex." TEXT (black card, slow PUSH_IN). */
+export const S09: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 26.74;
+  const k = clamp(t / Math.max(1, len));
+  return (
+    <g transform={`translate(960 540) scale(${1 + 0.05 * k}) translate(-960 -540)`}>
+      <DpTextCard
+        t={t}
+        bg="black"
+        size={170}
+        lines={dpWords('SO THIS IS / NO *BLIND REFLEX', [ev(26.74, s0), ev(27.06, s0), ev(27.38, s0), ev(27.7, s0), ev(28.02, s0), ev(28.34, s0)])}
+      />
+    </g>
+  );
+};
+
+/** 29.13 "It looks more like a snap decision made on thin information," ANIM+LABEL: a humpback pauses, a thin ring and a tipping scale. PUSH_IN. */
+export const S10: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 29.13;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25}>
+        <DpHumpback uid="h" x={600} y={620} scale={0.6} t={t} swim={0.2} />
+      </DpMonterey>
+      <DpSoundWave x={600} y={620} t={t} angle={0} spread={180} len={300} life={140} kind="silent" source={false} />
+      <ScaleIcon x={1400} y={600} t={t} tilt={14} s={0.85} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(30.29, s0), text: 'A SNAP DECISION', x: 960, y: 170 },
+          { at: ev(31.5, s0), text: 'MADE ON THIN INFORMATION', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 32.68 "one that can tip toward fight or toward flight." TEXT (black card, slow PUSH_IN). */
+export const S11: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 32.68;
+  const k = clamp(t / Math.max(1, len));
+  return (
+    <g transform={`translate(960 540) scale(${1 + 0.05 * k}) translate(-960 -540)`}>
+      <DpTextCard
+        t={t}
+        bg="black"
+        size={170}
+        lines={dpWords('ONE THAT CAN TIP / TOWARD *FIGHT* OR *FLIGHT*', [ev(32.68, s0), ev(32.96, s0), ev(33.24, s0), ev(33.6, s0), ev(33.88, s0), ev(34.34, s0), ev(34.73, s0), ev(35.01, s0), ev(35.46, s0)])}
+      />
+    </g>
+  );
+};
+
+/** 36.17 "Biologists often describe humpbacks as a fight species," FOOT+LABEL: a humpback at the surface, broad back and tail (stand-in), dark teal grade, PUSH_IN. */
+export const S12: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 36.17;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S12" want="humpback at the surface, broad back and tail (place stand-in), dark teal grade" search="humpback whale surface broad back" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(37.3, s0), text: 'BIOLOGISTS DESCRIBE HUMPBACKS', x: 960, y: 170 },
+          { at: ev(38.84, s0), text: 'AS A FIGHT SPECIES', x: 960, y: 170, accent: true },
         ]}
       />
       <DpGrade vignette={false} tint={0.1} />
