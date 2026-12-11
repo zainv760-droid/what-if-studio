@@ -5,7 +5,7 @@ import {
   DP, DPFONT, DpFootageSlot, DpGrade, DpGrayWhale, DpHumpback, DpMonterey, DpOrca, DpSeal, DpSoundWave, DpTextCard, dpWords,
 } from '../../engine/dp';
 import {
-  Cam, CallTimeline, ChipSeq, CommentBubbles, CrackCard, Dark, QuestionMark, SLUG, Sunfish, Vig, ev, popIn,
+  Cam, CallTimeline, ChipSeq, CommentBubbles, CrackCard, Dark, MotherTrack, QuestionMark, SLUG, Sunfish, Vig, ev, popIn,
 } from './common';
 
 // dp-humpback-p04: Pitman's team noticed a pattern, hydrophones recorded the orcas calling before any humpbacks had arrived, the proposal: humpbacks may first respond to the sound of an attacking orca.
@@ -329,6 +329,87 @@ export const S16: React.FC<ShotProps> = ({ t, len }) => {
         chips={[
           { at: ev(50.29, s0), text: 'IN THE NORTHEAST ATLANTIC', x: 960, y: 170 },
           { at: ev(51.37, s0), text: 'FITTED HUMPBACKS WITH TAGS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 53.36 "and played them recordings of killer whale calls." ANIM+LABEL: a speaker underwater plays a killer whale call, rings rise, a tagged humpback listens. PUSH_IN. */
+export const S17: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 53.36;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.3}>
+        <g stroke={DP.white} strokeWidth={6} strokeLinecap="round">
+          <path d="M 700 770 C 700 700 650 680 620 620" fill="none" strokeOpacity={0.7} />
+          <rect x={650} y={770} width={100} height={60} rx={15} fill={DP.chip} />
+        </g>
+        <DpHumpback uid="h" x={1250} y={600} scale={0.6} t={t} swim={0.4} />
+        <line x1={1230} y1={520} x2={1270} y2={520} stroke={DP.orange} strokeWidth={10} strokeLinecap="round" />
+      </DpMonterey>
+      <DpSoundWave x={700} y={760} t={t} angle={0} spread={42} len={800} life={120} kind="call" target={{ x: 1200, y: 600 }} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(53.62, s0), text: 'PLAYED THEM RECORDINGS', x: 960, y: 170 },
+          { at: ev(55.09, s0), text: 'OF KILLER WHALE CALLS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 56.51 "The whales stopped feeding, changed how they dove, and" FOOT+LABEL: a humpback stops feeding and dives differently (stand-in), dark green-teal grade, PUSH_IN. */
+export const S18: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 56.51;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S18" want="humpback stops feeding and dives differently (place stand-in), dark green-teal grade" search="humpback whale diving deep" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(57.17, s0), text: 'STOPPED FEEDING', x: 960, y: 170 },
+          { at: ev(58.25, s0), text: 'CHANGED HOW THEY DOVE', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 59.97 "swam rapidly away from the speaker." FOOT+LABEL: a humpback swims rapidly away from the speaker (stand-in), dark teal grade, PUSH_FAST on "swam". */
+export const S19: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 59.97;
+  return (
+    <Cam t={t} len={len} from={1} to={1.16} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S19" want="humpback swims rapidly away from the speaker (place stand-in), dark teal grade" search="humpback whale swimming away" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(59.97, s0), text: 'SWAM RAPIDLY AWAY', x: 960, y: 170 },
+          { at: ev(61.17, s0), text: 'FROM THE SPEAKER', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 62.44 "Mothers with young calves moved in a strange pattern," ANIM+LABEL: a mother humpback and her calf move along a dotted track in a strange pattern. PUSH_IN. */
+export const S20: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 62.44;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25} />
+      <MotherTrack t={t} points={[{ x: 400, y: 700 }, { x: 700, y: 620 }, { x: 1000, y: 700 }, { x: 1300, y: 620 }, { x: 1500, y: 700 }]} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(62.44, s0), text: 'MOTHERS WITH YOUNG CALVES', x: 960, y: 170 },
+          { at: ev(64.79, s0), text: 'A STRANGE PATTERN', x: 960, y: 170, accent: true },
         ]}
       />
       <DpGrade vignette={false} tint={0.1} />
