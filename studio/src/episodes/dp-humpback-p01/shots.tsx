@@ -5,7 +5,7 @@ import {
   DP, DpFootageSlot, DpGrade, DpGrayWhale, DpHumpback, DpIceFloe, DpLabelChip, DpOcean, DpSeal, DpTextCard, dpWords,
 } from '../../engine/dp';
 import { DpNudge } from '../dp-humpback-common/nudge';
-import { Cam, ChipSeq, ObserverTimeline, OrcaRing, ReviewPapers, SLUG, Dark, ev } from './common';
+import { Cam, ChipSeq, NamePlates, NineHumpbacks, ObserverTimeline, OrcaRing, ReviewPapers, SLUG, Dark, ev } from './common';
 
 // dp-humpback-p01 (0:00-1:24): hook + the nudge + the 2016 review. One export per shot (S01..S19), one shot per cut.
 // Times in the comments are the voice's word starts (studio/out/dp-humpback-p01/words_raw.json); plan.py cuts 2 frames before each cue word,
@@ -202,6 +202,63 @@ export const S12: React.FC<ShotProps> = ({ t, len }) => {
       <DpGrayWhale uid="g" x={lerp(300, 420, g)} y={380} scale={0.5} t={t} ghost opacity={0.7 * g} />
       <DpHumpback uid="h" x={lerp(1700, 1560, g)} y={820} scale={0.32} t={t} flip ghost opacity={0.7 * g} />
       <DpLabelChip x={960} y={930} text="THE VICTIMS WERE NOT JUST SEALS" t={t - ev(62.99, s0)} size={50} accent />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+// ---------------------------------------------------------------- THE VICTIMS (63.59 - 74.10)
+
+/** 63.59 "They included gray whales," FOOT. */
+export const S13: React.FC<ShotProps> = ({ t, len }) => (
+  <g>
+    <DpFootageSlot slug={SLUG} id="S13" want="Gray whale underwater or surfacing, dark teal grade" search="gray whale underwater" t={t} len={len} />
+    <DpLabelChip x={960} y={880} text="GRAY WHALES" t={t - ev(64.41, 63.59)} size={54} />
+  </g>
+);
+
+/** 65.17 "minke whales, porpoises, sea lions," ICON+LABEL: three name plates drop in on their words (no photos). */
+export const S14: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 65.17;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06}>
+      <DpOcean t={t} tone="mid" dim={0.4} />
+      <NamePlates
+        t={t}
+        items={[
+          { text: 'MINKE WHALES', at: 2 },
+          { text: 'PORPOISES', at: ev(66.25, s0) },
+          { text: 'SEA LIONS', at: ev(67.1, s0) },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 68.10 "four species of true seal," FOOT. */
+export const S15: React.FC<ShotProps> = ({ t, len }) => (
+  <g>
+    <DpFootageSlot slug={SLUG} id="S15" want="True seals (leopard, crabeater or Weddell) on ice or in the water, dark teal grade" search="weddell seal ice" t={t} len={len} />
+    <DpLabelChip x={960} y={880} text="FOUR SPECIES OF TRUE SEAL" t={t - 2} size={52} accent />
+  </g>
+);
+
+/** 69.98 "and, in roughly one case in nine, other humpbacks." ANIM+LABEL: nine small humpbacks, one lit orange. */
+export const S16: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 69.98;
+  const lit = ev(72.55, s0);
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cy={520}>
+      <DpOcean t={t} tone="deep" dim={0.2} />
+      <NineHumpbacks t={t} litAt={lit} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(70.53, s0), text: 'ROUGHLY 1 IN 9', x: 960, y: 960, size: 56, accent: true },
+          { at: lit, text: 'OTHER HUMPBACKS', x: 960, y: 960, size: 56 },
+        ]}
+      />
       <DpGrade vignette={false} tint={0.1} />
     </Cam>
   );
