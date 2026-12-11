@@ -1,0 +1,17 @@
+{
+ "id": "DpHumpbackP07",
+ "slug": "dp-humpback-p07",
+ "part": 7,
+ "parts": 10,
+ "script": [
+  {
+   "beat": "part 7",
+   "text": "If you're enjoying questions like this, where the real answer is stranger than the question, subscribing is the easiest way to catch the next one. Mobbing explains the how. It doesn't explain the who. If humpbacks are guarding calves, evolution has an easy story to tell. Pitman has pointed out that calves tend to return to their mothers' feeding grounds, so the whales around them are often relatives or familiar neighbours, and helping them could pay off down the line. One observer in Monterey noted that many of the humpbacks that interfere carry scars from earlier orca attacks, perhaps from when they were calves themselves. Now the number that breaks that tidy story. In the encounters where humpbacks dealt with attacking orcas, 89 percent of the victims were something other than a humpback. Gray whales. Sea lions. Seals. A sunfish. And the authors note there was no apparent benefit to humpbacks for continuing to interfere once the victim was not one of their own."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

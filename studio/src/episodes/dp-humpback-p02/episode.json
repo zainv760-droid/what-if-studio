@@ -1,0 +1,17 @@
+{
+ "id": "DpHumpbackP02",
+ "slug": "dp-humpback-p02",
+ "part": 2,
+ "parts": 10,
+ "script": [
+  {
+   "beat": "part 2",
+   "text": "Most of the time, the humpbacks made the first move. Where the record showed who started it, the humpbacks approached first in 57 percent of cases. And they weren't wandering into random orca pods. The killer whales involved were almost all the mammal- eating kind, and when humpbacks approached, more than 87 percent of those orcas were in the middle of an attack or a meal. The humpbacks were turning up at hunts. So the question is not whether this happens. It's what a humpback thinks is going on when it arrives. Because the obvious answers fall apart fast. Start with the most obvious guess: the humpback wants something. But a humpback eats krill and small schooling fish. A seal is no meal for it, and the orcas aren't competing for its food. The authors of that review found no apparent benefit to the humpbacks at all. The cost, on the other hand, is real. Fights burn energy, and they put a thirty- tonne body beside the jaws of an animal that kills whales for a living."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

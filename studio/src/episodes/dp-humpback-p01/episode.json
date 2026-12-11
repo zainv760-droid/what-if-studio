@@ -1,0 +1,20 @@
+{
+ "id": "DpHumpbackP01",
+ "slug": "dp-humpback-p01",
+ "part": 1,
+ "parts": 10,
+ "script": [
+  {
+   "beat": "part 1",
+   "text": "In January 2009, off the Antarctic Peninsula, ten killer whales had a Weddell seal stranded on a drifting ice floe. Then the seal was washed into the water, and it did something no seal should do. It swam straight toward the biggest animal in sight, a humpback whale. The humpback rolled onto its back, and the seal hauled itself up onto the whale's chest. The whale arched its body and lifted the seal clear of the sea. When rushing water almost swept the seal off again, the whale nudged it back to the middle with its flipper. Hold on to that nudge. It's the detail that makes this story so hard to explain. And this was not a one- off. In 2016, a team led by NOAA marine ecologist Robert Pitman published the most thorough review yet of humpback and killer whale encounters. They gathered 115 of them, reported by at least fifty- four observers between 1951 and 2012. The victims were not just seals. They included gray whales, minke whales, porpoises, sea lions, four species of true seal, and, in roughly one case in nine, other humpbacks. Then there's the ocean sunfish, a fish that is basically a swimming head and is hardly built for fighting or running. Humpbacks have apparently gone to bat for those too."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [
+  "TITLE LINE 1",
+  "TITLE LINE 2"
+ ],
+ "tail": 0.0
+}

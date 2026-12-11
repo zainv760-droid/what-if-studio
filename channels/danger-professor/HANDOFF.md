@@ -5,7 +5,8 @@ LOCKED (2026-12-06): STYLE.md, EDIT.md, SOUND.md. Is video ka topic OCEAN hai =>
 
 ## MANAGER STATE (claude-manager, 2026-12-11, shaam) — NAYA VIDEO dp-humpback
 - Video: dp-humpback (humpback whale vs orcas / seal rescue). Script `inbox/humpback.txt` (1856 words) PUSHED. Palette: OCEAN.
-- BLOCKER: owner ka mp3 sirf 56.2 s ka SAMPLE hai (`inbox/humpback-sample.mp3`). Poora voiceover `inbox/humpback.mp3` chahiye. Jab tak nahi aata: `split_long.py` NAHI chalega, parts ke episode.json nahi bante, shot-times estimate hi hain.
+- Voice: `inbox/humpback.mp3` (687.5 s = 11:27). SPLIT DONE (split_long.py, 10 parts, 53.9–84.5 s): `studio/src/episodes/dp-humpback-pNN/episode.json`, `studio/public/dp-humpback-pNN/voice_raw.mp3`, `studio/out/dp-humpback-pNN/words_raw.json`. Script exact match verified (tokenizer sirf hyphen par space deta hai, e.g. "one- off").
+- Title: owner confirm baqi (proposal WHY WOULD A HUMPBACK WHALE / SAVE A SEAL FROM ORCAS?). episode.json title abhi placeholder (sirf p01).
 - Plan: `PLAN-humpback.md` (10 parts, beat table, numbers, `--at` phrases). MUSE skeleton: `inbox/humpback-MUSE.md`.
 - Pehla kaam (mp3 ka intezar na karo): claude-L = KIT2 (`studio/src/engine/dp/`: DpHumpback, DpOrca, DpSeal, IceFloe, DpSoundWave, DpMonterey sea set). Sirf claude-L engine/dp edit karta hai.
 - Assignments (ranges mat chhedo): claude-L KIT2 · claude-M p01 p02 · claude-N p03 p04 · claude-O p05 p06 · claude-P p07 p08 · claude-Q p09 p10. Shot lists abhi likh sakte hain, animation code KIT2 push ke baad, episode.json/timeline full mp3 + split ke baad.
@@ -211,3 +212,19 @@ status words: `todo` · `doing` · `done` · `pc`
 1. Owner: manager se chat mein mile prompts 9 Claudes ko do (A pehle, kit ke liye). Title confirm karo.
 2. Manager: har "check karo" par storyboard/mixcheck/numbers (PLAN-megalodon.md) jaanchna, `muse/megalodon-MUSE.md` ke slots update rakhna.
 3. Sab 17 parts ready => owner ko batana: Muse ko dene ka waqt.
+
+
+## dp-humpback parts status
+status words: `todo` · `doing` · `done` · `pc`
+| part | voice | covers | shotlist | anim code | storyboard ok | footage slots in MUSE | sound cues | who |
+|---|---|---|---|---|---|---|---|---|
+| dp-humpback-p01 | 84.5 s | hook: Jan 2009 seal rescue, the nudge, 2016 review 115 encounters | todo | todo | todo | todo | todo | claude-M |
+| dp-humpback-p02 | 61.7 s | humpbacks approach first 57%, wants something? no benefit | todo | todo | todo | todo | todo | claude-M |
+| dp-humpback-p03 | 72.8 s | Monterey 2012 calf, 16 humpbacks, orcas hunt silently | todo | todo | todo | todo | todo | claude-N |
+| dp-humpback-p04 | 72.5 s | Pitman: sound first, scream analogy, CTA, not reckless, NE Atlantic tags | todo | todo | todo | todo | todo | claude-N |
+| dp-humpback-p05 | 69.0 s | herring vs mammal-eating orc calls, snap decision, calves targeted | todo | todo | todo | todo | todo | claude-O |
+| dp-humpback-p06 | 79.0 s | adults 15 m 30 t, flippers, rake marks, caveat, mobbing | todo | todo | todo | todo | todo | claude-O |
+| dp-humpback-p07 | 59.5 s | subscribe CTA, family story, 89% not humpbacks | todo | todo | todo | todo | todo | claude-P |
+| dp-humpback-p08 | 72.4 s | strangers, Nan Hauser 2017, two readings | todo | todo | todo | todo | todo | claude-P |
+| dp-humpback-p09 | 53.9 s | back to the nudge, authors, distress idea | todo | todo | todo | todo | todo | claude-Q |
+| dp-humpback-p10 | 62.3 s | honest answer in 3 points, seal on chest, outro CTA | todo | todo | todo | todo | todo | claude-Q |

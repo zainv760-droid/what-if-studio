@@ -1,0 +1,17 @@
+{
+ "id": "DpHumpbackP08",
+ "slug": "dp-humpback-p08",
+ "part": 8,
+ "parts": 10,
+ "script": [
+  {
+   "beat": "part 8",
+   "text": "Defending family makes sense. Defending a stranger of another species, for hours, is the part science can't yet explain. The most famous version of this idea involves a person. In September 2017, off Rarotonga in the Cook Islands, marine biologist Nan Hauser was filming whales when a humpback began pushing her around, lifting her and nudging her through the water for roughly ten minutes, back toward her boat. Only then did she notice a tiger shark, about four and a half metres long. She believes the whale was shielding her, and says a second whale was slapping the water near the shark. The footage went around the world. But other whale researchers were not convinced. One said he saw no obvious sign in the video that the whale was protecting her, though he did not dismiss her account. The shark could simply have been passing. That is what honest science looks like here: a striking moment with more than one possible reading. It also shows how badly we want these whales to be guardians. And it is no invitation to swim up to one. A wild humpback is a thirty- tonne animal, and the distance rules exist for a reason."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

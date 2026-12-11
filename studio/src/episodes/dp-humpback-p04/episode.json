@@ -1,0 +1,17 @@
+{
+ "id": "DpHumpbackP04",
+ "slug": "dp-humpback-p04",
+ "part": 4,
+ "parts": 10,
+ "script": [
+  {
+   "beat": "part 4",
+   "text": "Pitman's team noticed a pattern. In some cases, hydrophones recorded the orcas calling before any humpbacks had arrived. So their proposal was this: the humpbacks may first respond to the sound of an attacking orca, without knowing what is being attacked. Read that again, because it changes the whole story. When a humpback charges into a hunt, it may have no idea whether the victim is a seal, a sunfish, or its own calf. It's like hearing a scream down your street. You start running toward it before you know who is screaming. Here's a question for you. If a whale saves a seal by accident, does that still count as a rescue? Tell me where you land in the comments. But that explanation has a problem. If humpbacks sprinted toward every orca sound, they'd be reckless. And the evidence says they aren't. In the northeast Atlantic, researchers fitted humpbacks with tags and played them recordings of killer whale calls. The whales stopped feeding, changed how they dove, and swam rapidly away from the speaker. Mothers with young calves moved in a strange pattern, with sharp ninety- degree turns, which the researchers suggested could help them track the threat or stay stealthy."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

@@ -1,0 +1,17 @@
+{
+ "id": "DpHumpbackP09",
+ "slug": "dp-humpback-p09",
+ "part": 9,
+ "parts": 10,
+ "script": [
+  {
+   "beat": "part 9",
+   "text": "So, back to the nudge. The sound- trigger idea does a good job of explaining why a humpback swims toward an orca attack. It's much weaker at explaining what happens after the whale arrives. By then, it's close enough to see the seal. In that Antarctic encounter, it did more than scare off orcas. It rolled over, took the seal onto its chest, lifted it out of the water, and corrected the seal's position when it began to slip. A reflex that has already done its job doesn't need to do that. The authors of the 2016 review did not claim to know what the whales intend. Their cautious conclusion was that interspecific altruism, even if unintentional, could not be ruled out. Some cetacean researchers go further, and argue that animals with brains this large and this social could be responding to distress, not only to noise."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}
