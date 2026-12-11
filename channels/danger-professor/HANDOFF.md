@@ -262,3 +262,4 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] p02 shots S01-S04 PUSHED (tsc 0). Next action: shots S05-S08 in `dp-humpback-p02/shots.tsx` (append; FOOT S05 S06 S08 + DATA gauge S07 87%).
 - [x] p02 shots S05-S08 PUSHED (tsc 0). Next action: shots S09-S12 (S09 TEXT card, S10 humpback eye + ThoughtBubble question, S11 TEXT, S12 ThoughtBubble empty).
 - [x] p02 shots S09-S12 PUSHED (tsc 0). Next action: shots S13-S16 (S13 FOOT krill, S14 KrillSealPanels, S15 FOOT, S16 TEXT NO APPARENT BENEFIT).
+- [x] p02 shots S13-S16 PUSHED (tsc 0). Next action: shots S17-S19 (S17 humpback swimming hard + bubble trail, S18 FOOT PUSH_FAST, S19 humpback + orca jaws, PUSH_FAST on "jaws"), then episode.json/words.json/timeline.json/index.tsx + register.

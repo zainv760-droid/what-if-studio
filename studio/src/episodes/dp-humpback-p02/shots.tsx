@@ -207,3 +207,60 @@ export const S12: React.FC<ShotProps> = ({ t, len }) => {
     </Cam>
   );
 };
+
+// ---------------------------------------------------------------- 39.78 - 51.35: the guess falls apart
+
+/** 39.78 "But a humpback eats krill and small schooling fish." FOOT+LABEL: krill swarm / herring school. */
+export const S13: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 39.78;
+  return (
+    <g>
+      <DpFootageSlot slug={SLUG} id="S13" want="krill swarm or herring school underwater (what humpbacks eat), dark teal grade" search="krill ocean" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(41.1, s0), text: 'KRILL', x: 960, y: 860 },
+          { at: ev(41.95, s0), text: 'SMALL SCHOOLING FISH', x: 960, y: 860 },
+        ]}
+      />
+    </g>
+  );
+};
+
+/** 43.04 "A seal is no meal for it," ICON+LABEL: two dark panels, KRILL with a tick, SEAL with a cross. */
+export const S14: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 43.04;
+  const k = clamp(t / Math.max(1, len));
+  return (
+    <g transform={`translate(960 540) scale(${1 + 0.04 * k}) translate(-960 -540)`}>
+      <DpOcean t={t} tone="deep" dim={0.35} />
+      <KrillSealPanels t={t} tickAt={ev(43.04, s0)} crossAt={ev(43.77, s0)} />
+      <DpLabelChip x={960} y={950} text="A SEAL IS NO MEAL" t={t - ev(43.77, s0)} size={52} accent />
+      <DpGrade vignette={false} tint={0.1} />
+    </g>
+  );
+};
+
+/** 44.97 "and the orcas aren't competing for its food." FOOT: killer whales hunting at sea, far from any krill (a different clip from S05). */
+export const S15: React.FC<ShotProps> = ({ t, len }) => (
+  <g>
+    <DpFootageSlot slug={SLUG} id="S15" want="killer whales hunting at open sea, a different clip from S05, dark teal grade" search="killer whale fin ocean" t={t} len={len} />
+    <DpLabelChip x={960} y={860} text="NOT COMPETING FOR ITS FOOD" t={t - ev(46.1, 44.97)} size={54} />
+  </g>
+);
+
+/** 47.65 "The authors of that review found no apparent benefit to the humpbacks at all." TEXT (silence-drop before "no"; hedge stays on screen). */
+export const S16: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 47.65;
+  const k = clamp(t / Math.max(1, len));
+  return (
+    <g transform={`translate(960 540) scale(${1 + 0.06 * k}) translate(-960 -540)`}>
+      <DpTextCard
+        t={t}
+        bg="black"
+        size={150}
+        lines={dpWords('NO *APPARENT *BENEFIT / TO THE HUMPBACKS', [ev(49.112, s0), ev(49.312, s0), ev(49.766, s0), ev(50.219, s0), ev(50.419, s0), ev(50.62, s0)])}
+      />
+    </g>
+  );
+};
