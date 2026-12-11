@@ -13,5 +13,230 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "footage",
+   "set": "",
+   "note": "research vessel at sea (FOOT)"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "hydrophone on seabed, orca call rings"
+  },
+  {
+   "id": "S03",
+   "size": "data",
+   "set": "",
+   "note": "CallTimeline: orca call, then humpbacks arrive"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "humpbacks turn toward the orca sound"
+  },
+  {
+   "id": "S05",
+   "size": "card",
+   "set": "",
+   "note": "READ THAT AGAIN text card"
+  },
+  {
+   "id": "S06",
+   "size": "footage",
+   "set": "",
+   "note": "humpback charging (FOOT)"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "seal / sunfish / calf"
+  },
+  {
+   "id": "S08",
+   "size": "card",
+   "set": "",
+   "note": "SCREAM DOWN YOUR STREET text card"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "humpback swims fast toward call ring"
+  },
+  {
+   "id": "S10",
+   "size": "icon",
+   "set": "",
+   "note": "big orange question mark"
+  },
+  {
+   "id": "S11",
+   "size": "card",
+   "set": "",
+   "note": "CTA question text card"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "comment bubbles rise"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "proposal card cracks"
+  },
+  {
+   "id": "S14",
+   "size": "footage",
+   "set": "",
+   "note": "humpbacks sprinting (FOOT)"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "humpbacks hold their ground"
+  },
+  {
+   "id": "S16",
+   "size": "footage",
+   "set": "",
+   "note": "tagging boat (FOOT)"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "",
+   "note": "speaker plays killer whale calls"
+  },
+  {
+   "id": "S18",
+   "size": "footage",
+   "set": "",
+   "note": "stops feeding, dives (FOOT)"
+  },
+  {
+   "id": "S19",
+   "size": "footage",
+   "set": "",
+   "note": "swims rapidly away (FOOT)"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "",
+   "note": "mother + calf strange pattern track"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "set": "",
+   "note": "90-degree turns, DegLabel"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "set": "",
+   "note": "mother + calf fade into the dark"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "Pitman's"
+  },
+  {
+   "shot": "S02",
+   "at": "In"
+  },
+  {
+   "shot": "S03",
+   "at": "before"
+  },
+  {
+   "shot": "S04",
+   "at": "So"
+  },
+  {
+   "shot": "S05",
+   "at": "Read"
+  },
+  {
+   "shot": "S06",
+   "at": "When"
+  },
+  {
+   "shot": "S07",
+   "at": "seal"
+  },
+  {
+   "shot": "S08",
+   "at": "It's"
+  },
+  {
+   "shot": "S09",
+   "at": "You"
+  },
+  {
+   "shot": "S10",
+   "at": "Here's"
+  },
+  {
+   "shot": "S11",
+   "at": "If"
+  },
+  {
+   "shot": "S12",
+   "at": "Tell"
+  },
+  {
+   "shot": "S13",
+   "at": "But"
+  },
+  {
+   "shot": "S14",
+   "at": "If"
+  },
+  {
+   "shot": "S15",
+   "at": "And"
+  },
+  {
+   "shot": "S16",
+   "at": "In"
+  },
+  {
+   "shot": "S17",
+   "at": "and"
+  },
+  {
+   "shot": "S18",
+   "at": "The"
+  },
+  {
+   "shot": "S19",
+   "at": "swam"
+  },
+  {
+   "shot": "S20",
+   "at": "Mothers"
+  },
+  {
+   "shot": "S21",
+   "at": "with#2"
+  },
+  {
+   "shot": "S22",
+   "at": "suggested"
+  }
+ ],
+ "fx": []
 }

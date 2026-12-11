@@ -1,0 +1,386 @@
+{
+ "slug": "dp-humpback-p04",
+ "title": "",
+ "fps": 30,
+ "total": 2167,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 67,
+   "t0": 0,
+   "t1": 67,
+   "line": "Pitman's team noticed a pattern."
+  },
+  {
+   "shot": "S02",
+   "a": 67,
+   "b": 168,
+   "t0": 0,
+   "t1": 101,
+   "line": "In some cases, hydrophones recorded the orcas calling"
+  },
+  {
+   "shot": "S03",
+   "a": 168,
+   "b": 240,
+   "t0": 0,
+   "t1": 72,
+   "line": "before any humpbacks had arrived."
+  },
+  {
+   "shot": "S04",
+   "a": 240,
+   "b": 488,
+   "t0": 0,
+   "t1": 248,
+   "line": "So their proposal was this: the humpbacks may first respond to the sound of an attacking orca, without knowing what is being attacked."
+  },
+  {
+   "shot": "S05",
+   "a": 488,
+   "b": 592,
+   "t0": 0,
+   "t1": 104,
+   "line": "Read that again, because it changes the whole story."
+  },
+  {
+   "shot": "S06",
+   "a": 592,
+   "b": 740,
+   "t0": 0,
+   "t1": 148,
+   "line": "When a humpback charges into a hunt, it may have no idea whether the victim is a"
+  },
+  {
+   "shot": "S07",
+   "a": 740,
+   "b": 828,
+   "t0": 0,
+   "t1": 88,
+   "line": "seal, a sunfish, or its own calf."
+  },
+  {
+   "shot": "S08",
+   "a": 828,
+   "b": 901,
+   "t0": 0,
+   "t1": 73,
+   "line": "It's like hearing a scream down your street."
+  },
+  {
+   "shot": "S09",
+   "a": 901,
+   "b": 1001,
+   "t0": 0,
+   "t1": 100,
+   "line": "You start running toward it before you know who is screaming."
+  },
+  {
+   "shot": "S10",
+   "a": 1001,
+   "b": 1044,
+   "t0": 0,
+   "t1": 43,
+   "line": "Here's a question for you."
+  },
+  {
+   "shot": "S11",
+   "a": 1044,
+   "b": 1182,
+   "t0": 0,
+   "t1": 138,
+   "line": "If a whale saves a seal by accident, does that still count as a rescue?"
+  },
+  {
+   "shot": "S12",
+   "a": 1182,
+   "b": 1246,
+   "t0": 0,
+   "t1": 64,
+   "line": "Tell me where you land in the comments."
+  },
+  {
+   "shot": "S13",
+   "a": 1246,
+   "b": 1314,
+   "t0": 0,
+   "t1": 68,
+   "line": "But that explanation has a problem."
+  },
+  {
+   "shot": "S14",
+   "a": 1314,
+   "b": 1437,
+   "t0": 0,
+   "t1": 123,
+   "line": "If humpbacks sprinted toward every orca sound, they'd be reckless."
+  },
+  {
+   "shot": "S15",
+   "a": 1437,
+   "b": 1493,
+   "t0": 0,
+   "t1": 56,
+   "line": "And the evidence says they aren't."
+  },
+  {
+   "shot": "S16",
+   "a": 1493,
+   "b": 1599,
+   "t0": 0,
+   "t1": 106,
+   "line": "In the northeast Atlantic, researchers fitted humpbacks with tags"
+  },
+  {
+   "shot": "S17",
+   "a": 1599,
+   "b": 1693,
+   "t0": 0,
+   "t1": 94,
+   "line": "and played them recordings of killer whale calls."
+  },
+  {
+   "shot": "S18",
+   "a": 1693,
+   "b": 1797,
+   "t0": 0,
+   "t1": 104,
+   "line": "The whales stopped feeding, changed how they dove, and"
+  },
+  {
+   "shot": "S19",
+   "a": 1797,
+   "b": 1871,
+   "t0": 0,
+   "t1": 74,
+   "line": "swam rapidly away from the speaker."
+  },
+  {
+   "shot": "S20",
+   "a": 1871,
+   "b": 1970,
+   "t0": 0,
+   "t1": 99,
+   "line": "Mothers with young calves moved in a strange pattern,"
+  },
+  {
+   "shot": "S21",
+   "a": 1970,
+   "b": 2068,
+   "t0": 0,
+   "t1": 98,
+   "line": "with sharp ninety- degree turns, which the researchers"
+  },
+  {
+   "shot": "S22",
+   "a": 2068,
+   "b": 2167,
+   "t0": 0,
+   "t1": 99,
+   "line": "suggested could help them track the threat or stay stealthy."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "footage",
+   "key": 33,
+   "len": 67,
+   "first": 0,
+   "line": "Pitman's team noticed a pattern.",
+   "note": "research vessel at sea (FOOT)"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 50,
+   "len": 101,
+   "first": 67,
+   "line": "In some cases, hydrophones recorded the orcas calling",
+   "note": "hydrophone on seabed, orca call rings"
+  },
+  {
+   "id": "S03",
+   "size": "data",
+   "key": 36,
+   "len": 72,
+   "first": 168,
+   "line": "before any humpbacks had arrived.",
+   "note": "CallTimeline: orca call, then humpbacks arrive"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 124,
+   "len": 248,
+   "first": 240,
+   "line": "So their proposal was this: the humpbacks may first respond to the sound of an attacking orca, without knowing what is being attacked.",
+   "note": "humpbacks turn toward the orca sound"
+  },
+  {
+   "id": "S05",
+   "size": "card",
+   "key": 52,
+   "len": 104,
+   "first": 488,
+   "line": "Read that again, because it changes the whole story.",
+   "note": "READ THAT AGAIN text card"
+  },
+  {
+   "id": "S06",
+   "size": "footage",
+   "key": 74,
+   "len": 148,
+   "first": 592,
+   "line": "When a humpback charges into a hunt, it may have no idea whether the victim is a",
+   "note": "humpback charging (FOOT)"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 44,
+   "len": 88,
+   "first": 740,
+   "line": "seal, a sunfish, or its own calf.",
+   "note": "seal / sunfish / calf"
+  },
+  {
+   "id": "S08",
+   "size": "card",
+   "key": 36,
+   "len": 73,
+   "first": 828,
+   "line": "It's like hearing a scream down your street.",
+   "note": "SCREAM DOWN YOUR STREET text card"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 50,
+   "len": 100,
+   "first": 901,
+   "line": "You start running toward it before you know who is screaming.",
+   "note": "humpback swims fast toward call ring"
+  },
+  {
+   "id": "S10",
+   "size": "icon",
+   "key": 21,
+   "len": 43,
+   "first": 1001,
+   "line": "Here's a question for you.",
+   "note": "big orange question mark"
+  },
+  {
+   "id": "S11",
+   "size": "card",
+   "key": 69,
+   "len": 138,
+   "first": 1044,
+   "line": "If a whale saves a seal by accident, does that still count as a rescue?",
+   "note": "CTA question text card"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 32,
+   "len": 64,
+   "first": 1182,
+   "line": "Tell me where you land in the comments.",
+   "note": "comment bubbles rise"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 34,
+   "len": 68,
+   "first": 1246,
+   "line": "But that explanation has a problem.",
+   "note": "proposal card cracks"
+  },
+  {
+   "id": "S14",
+   "size": "footage",
+   "key": 61,
+   "len": 123,
+   "first": 1314,
+   "line": "If humpbacks sprinted toward every orca sound, they'd be reckless.",
+   "note": "humpbacks sprinting (FOOT)"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 28,
+   "len": 56,
+   "first": 1437,
+   "line": "And the evidence says they aren't.",
+   "note": "humpbacks hold their ground"
+  },
+  {
+   "id": "S16",
+   "size": "footage",
+   "key": 53,
+   "len": 106,
+   "first": 1493,
+   "line": "In the northeast Atlantic, researchers fitted humpbacks with tags",
+   "note": "tagging boat (FOOT)"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 47,
+   "len": 94,
+   "first": 1599,
+   "line": "and played them recordings of killer whale calls.",
+   "note": "speaker plays killer whale calls"
+  },
+  {
+   "id": "S18",
+   "size": "footage",
+   "key": 52,
+   "len": 104,
+   "first": 1693,
+   "line": "The whales stopped feeding, changed how they dove, and",
+   "note": "stops feeding, dives (FOOT)"
+  },
+  {
+   "id": "S19",
+   "size": "footage",
+   "key": 37,
+   "len": 74,
+   "first": 1797,
+   "line": "swam rapidly away from the speaker.",
+   "note": "swims rapidly away (FOOT)"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 49,
+   "len": 99,
+   "first": 1871,
+   "line": "Mothers with young calves moved in a strange pattern,",
+   "note": "mother + calf strange pattern track"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 49,
+   "len": 98,
+   "first": 1970,
+   "line": "with sharp ninety- degree turns, which the researchers",
+   "note": "90-degree turns, DegLabel"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 49,
+   "len": 99,
+   "first": 2068,
+   "line": "suggested could help them track the threat or stay stealthy.",
+   "note": "mother + calf fade into the dark"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}
