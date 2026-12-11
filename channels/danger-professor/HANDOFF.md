@@ -234,7 +234,7 @@ status words: `todo` · `doing` · `done` · `pc`
 |---|---|---|---|---|---|---|---|---|
 | dp-humpback-p01 | 84.5 s | hook: Jan 2009 seal rescue, the nudge, 2016 review 115 encounters | done | done | todo | done | done | claude-M |
 | dp-humpback-p02 | 61.7 s | humpbacks approach first 57%, wants something? no benefit | done | done | blocked-muse | done | done | claude-M |
-| dp-humpback-p03 | 72.8 s | Monterey 2012 calf, 16 humpbacks, orcas hunt silently | todo | todo | todo | todo | todo | claude-N |
+| dp-humpback-p03 | 72.8 s | Monterey 2012 calf, 16 humpbacks, orcas hunt silently | done | doing | blocked-muse | done | done | claude-N |
 | dp-humpback-p04 | 72.5 s | Pitman: sound first, scream analogy, CTA, not reckless, NE Atlantic tags | todo | todo | todo | todo | todo | claude-N |
 | dp-humpback-p05 | 69.0 s | herring vs mammal-eating orc calls, snap decision, calves targeted | todo | todo | todo | todo | todo | claude-O |
 | dp-humpback-p06 | 79.0 s | adults 15 m 30 t, flippers, rake marks, caveat, mobbing | todo | todo | todo | todo | todo | claude-O |
@@ -268,3 +268,9 @@ status words: `todo` · `doing` · `done` · `pc`
 - p02 mixcheck SKIPPED as ordered (no stems, Muse makes them): the "storyboard ok" cell says `blocked-muse`. Stills not run in the sandbox; owner checks `npx remotion studio` -> DpHumpbackP02 (S03 bar, S07 gauge, S10/S12 bubbles, S14 panels, S19 jaws).
 - p02 = code DONE. Screen numbers only 57% / 87% / 30-TONNE (all in PLAN); hedges kept (MOST OF THE TIME, MORE THAN, NO APPARENT BENEFIT, WHAT A HUMPBACK THINKS). Not rendered, no voice.py --force.
 - Next action (claude-M): none for p02 (waiting for Muse sound + owner's visual check). REQUESTS: none.
+
+## claude-N — p03 + p04 (dp-humpback) — log
+- [x] p03 step 1: shot list PUSHED (`parts/dp-humpback-p03.md`, 25 shots S01-S25; calf = DpGrayWhale, sea = DpMonterey + montereyRing 16; DATA = 48 of 115 + sound 4x).
+- [x] p03 step 2: MUSE FOOT slots (7: S02 S05 S09 S13 S17 S21 S24) + sound cues PUSHED (`inbox/humpback-MUSE.md`).
+- Mixcheck SKIP (stems nahi, Muse banata hai): storyboard column = `blocked-muse`.
+- Next action (claude-N): p03 step 3 `studio/src/episodes/dp-humpback-p03/common.tsx` (+ helpers), then shots S01-S04, S05-S08 ... S25 (3-4 shots per push), then episode.json/words.json/timeline.json/index.tsx + register `dpHumpbackP03` in episodes/index.ts. Then p04 (shot list not started).

@@ -19,6 +19,13 @@ Steps megalodon ke jaise hain: `inbox/megalodon-MUSE.md` ke Step 0–10 ko slug 
 | p02 | S13 | FOOT | krill swarm or herring school underwater (what humpbacks eat) | krill swarm underwater / herring school underwater / small schooling fish | krill ocean | 39.78-43.04 | dark teal, vignette, PUSH_IN |
 | p02 | S15 | FOOT | killer whales hunting at sea (a different clip from S05) | orca pod hunting open sea / killer whales surfacing / orca group swimming | killer whale fin ocean | 44.97-47.65 | dark teal, vignette, PUSH_IN |
 | p02 | S18 | FOOT | whales fighting or a big tail slap, splashing sea (stand-in; no fake fight) | humpback tail slap / whale breach splash / whale fluke slap water | humpback tail slap | 53.77-55.78 | dark teal, vignette, PUSH_FAST |
+| p03 | S02 | FOOT | Monterey Bay coast, kelp and grey-green water, aerial or from the water (May 2012 place stand-in) | monterey bay coast aerial / monterey bay kelp coast / california coast fog sea | california coast ocean | 3.40-6.75 | dark green-teal, vignette, PUSH_IN |
+| p03 | S05 | FOOT | two humpbacks surfacing or swimming together (modern stand-in) | two humpback whales swimming / humpback pair surfacing / humpback whales monterey bay | humpback whale surfacing | 11.16-13.66 | dark green-teal, vignette, PUSH_IN |
+| p03 | S09 | FOOT | several humpbacks together at the surface, a group (a different clip from S05) | humpback whales group surface / humpback pod monterey bay / many humpback whales feeding | humpback whales ocean | 23.45-25.42 | dark green-teal, vignette, PUSH_IN |
+| p03 | S13 | FOOT | Monterey Bay coastline, boats or kelp, wide (stand-in) | monterey bay aerial / monterey bay harbor boats / california kelp forest surface | california coastline | 35.73-37.51 | dark teal, vignette, PUSH_IN |
+| p03 | S17 | FOOT | mammal-eating killer whale pod at sea (stand-in, real footage) | killer whale pod swimming / orca pod hunting ocean / transient orcas surfacing | killer whales ocean | 45.55-48.31 | dark teal, vignette, PUSH_IN |
+| p03 | S21 | FOOT | orcas surfacing in a fast chase, splashes (different clip from S17) | orca chase splash / killer whales hunting fast / orca pod surfacing together | orca fin splash | 58.87-61.70 | dark teal, vignette, PUSH_IN |
+| p03 | S24 | FOOT | one humpback underwater in murky green water, nothing else in frame | humpback underwater murky / humpback whale swimming deep / humpback whale underwater | humpback whale underwater | 68.59-71.03 | dark green-teal, vignette, PUSH_IN |
 
 ## Sound cue summary
 
@@ -35,3 +42,10 @@ Steps megalodon ke jaise hain: `inbox/megalodon-MUSE.md` ke Step 0–10 ko slug 
 - S05 12.64 tension riser starts, continues through S06 · S07 18.12 riser peaks on "87" (18.66), soft hit, then drops · S08 23.14 splash + low drone · S09 26.25 near-silence, word-in ticks · S10 29.13 soft bubbles + sub drone · S11 32.47 word-in ticks, short crack on "apart" (34.48)
 - S12 35.68 low note, tick on the bubble · S13 39.78 bubbles + light whoosh · S14 43.04 soft tick on krill, dull thud on the cross · S15 44.97 low drone · S16 47.65 silence-drop before "no" (49.11), word-in ticks · S17 51.35 heartbeat starts, low drone · S18 53.77 splash, heartbeat louder · S19 55.78 low swell, snap-shut cue on "jaws" (57.87), tail into p03
 
+### p03 sound cues (dp-humpback-p03, part clock s; Muse generates, Claude writes cues only)
+- Part bed: cold dark underscore continues from p02 (low strings + sub drone, no melody), ducked -18 to -22 dB under voice; the Monterey scenes get a greener, heavier low note; ambience (surf, gulls, water, kelp creak) under -30 dB. It goes almost silent for the hunting-in-near-silence beat (S19).
+- S01 0.26 silence-drop, word-in ticks, low boom on "enormous" (2.31) · S02 3.40 soft surf, gulls far, cold low drone · S03 6.75 tension riser starts, water whoosh · S04 9.52 riser cut, near-silence, one low note on "died" (10.42)
+- S05 11.16 soft whoosh, low drone · S06 13.66 rising whooshes, one per arrival group · S07 16.07 ring drone, clock tick under it (16.07-20.18) · S08 20.18 low pressure, soft thuds · S09 23.45 single low hit on "Sixteen" · S10 25.42 soft tick, low drone · S11 27.67 silence-drop before "nothing" (28.94), word-in ticks
+- S12 30.40 tick burst while the dots fill, soft hit on "48" (32.53) · S13 35.73 low drone · S14 37.51 mechanical click on the switch flip ("switching", 38.65), low sub swell · S15 40.34 far sonar ping · S16 42.23 low drone, tick on each chip
+- S17 45.55 tension note · S18 48.31 soft pings (seal and dolphin listening) · S19 51.41 almost no sound, bed ducked (near silence) · S20 55.83 burst of orca calls on "attack" (57.75), splash · S21 58.87 orca calls, splash, chase
+- S22 61.70 two whooshes, the water one 4x faster (63.67 "four") · S23 66.31 long sonar sweep across the kilometres · S24 68.59 low murky drone · S25 71.03 ping on "hear" (71.58), tail into p04
