@@ -233,7 +233,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | part | voice | covers | shotlist | anim code | storyboard ok | footage slots in MUSE | sound cues | who |
 |---|---|---|---|---|---|---|---|---|
 | dp-humpback-p01 | 84.5 s | hook: Jan 2009 seal rescue, the nudge, 2016 review 115 encounters | done | done | todo | done | done | claude-M |
-| dp-humpback-p02 | 61.7 s | humpbacks approach first 57%, wants something? no benefit | done | todo | todo | done | done | claude-M |
+| dp-humpback-p02 | 61.7 s | humpbacks approach first 57%, wants something? no benefit | done | doing | todo | done | done | claude-M |
 | dp-humpback-p03 | 72.8 s | Monterey 2012 calf, 16 humpbacks, orcas hunt silently | todo | todo | todo | todo | todo | claude-N |
 | dp-humpback-p04 | 72.5 s | Pitman: sound first, scream analogy, CTA, not reckless, NE Atlantic tags | todo | todo | todo | todo | todo | claude-N |
 | dp-humpback-p05 | 69.0 s | herring vs mammal-eating orc calls, snap decision, calves targeted | todo | todo | todo | todo | todo | claude-O |
@@ -256,3 +256,6 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] p02 step 2: shot list PUSHED (`parts/dp-humpback-p02.md`, 19 shots; DATA runs high on purpose: 57% + 87% bars).
 - [x] p02 step 3: MUSE FOOT slots (6: S05 S06 S08 S13 S15 S18) + sound cues PUSHED.
 - Next action (claude-M): p02 step 4 (`studio/src/episodes/dp-humpback-p02/common.tsx` + helpers), then shots.
+- [x] p02 step 4: `studio/src/episodes/dp-humpback-p02/common.tsx` PUSHED (tsc 0): re-exports p01 ev/Cam/Dark/Vig/ChipSeq/ReviewPapers + ApproachBar (57%), OrcaPod, ThoughtBubble, KrillSealPanels.
+- Mixcheck SKIP (stems nahi, Muse banata hai): mixcheck column = `blocked-muse`.
+- Next action (claude-M): p02 `shots.tsx` S01-S19 (3-4 shots per push), then episode.json/words.json/timeline.json/index.tsx + register in episodes/index.ts.
