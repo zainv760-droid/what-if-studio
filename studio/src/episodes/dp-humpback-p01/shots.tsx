@@ -4,7 +4,8 @@ import { clamp, easeInOut, easeOut, lerp } from '../../engine/anim';
 import {
   DP, DpFootageSlot, DpGrade, DpIceFloe, DpLabelChip, DpOcean, DpSeal, DpTextCard, dpWords,
 } from '../../engine/dp';
-import { Cam, ChipSeq, OrcaRing, SLUG, ev } from './common';
+import { DpNudge } from '../dp-humpback-common/nudge';
+import { Cam, ChipSeq, OrcaRing, ReviewPapers, SLUG, Dark, ev } from './common';
 
 // dp-humpback-p01 (0:00-1:24): hook + the nudge + the 2016 review. One export per shot (S01..S19), one shot per cut.
 // Times in the comments are the voice's word starts (studio/out/dp-humpback-p01/words_raw.json); plan.py cuts 2 frames before each cue word,
@@ -84,3 +85,69 @@ export const S04: React.FC<ShotProps> = ({ t, len }) => {
     </g>
   );
 };
+
+// ---------------------------------------------------------------- THE NUDGE (15.11 - 38.30), ONE continuous shot
+
+/**
+ * 15.11 "It swam straight toward the biggest animal in sight, a humpback whale. The humpback rolled onto its back, and the seal hauled itself
+ * up onto the whale's chest. The whale arched its body and lifted the seal clear of the sea. When rushing water almost swept the seal off again,
+ * the whale nudged it back to the middle with its flipper. Hold on to that nudge."
+ * ANIM+LABEL: DpNudge time-warped onto the voice (`at` = approach, roll 20.96, haul 22.90, arch 26.57, rush 30.24, nudge-hit 33.09, settle end 36.6).
+ * The push frame (NUDGE.PUSH_FRAME) lands about 33.9 s, on "nudged". The humpback fades in from the dark while the seal swims toward it.
+ */
+export const S05: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 15.11;
+  const at = [2, ev(20.96, s0), ev(22.9, s0), ev(26.57, s0), ev(30.24, s0), ev(33.09, s0), ev(36.6, s0)];
+  const whaleA = easeOut(clamp((t - ev(17.62, s0)) / (ev(19.34, s0) - ev(17.62, s0))));
+  return (
+    <Cam t={t} len={len} from={1} to={1.18} cx={1000} cy={520}>
+      <DpOcean t={t} tone="deep" dim={0.18 * (1 - whaleA)} />
+      <DpNudge t={t} x={940} y={560} scale={0.9} at={at} whaleOpacity={whaleA} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(16.6, s0), text: 'THE BIGGEST ANIMAL IN SIGHT', x: 1240, y: 190, size: 36 },
+          { at: ev(18.84, s0), text: 'HUMPBACK WHALE', x: 1360, y: 190, tx: 1010, ty: 520 },
+          { at: ev(24.79, s0), text: "THE WHALE'S CHEST", x: 1400, y: 190, tx: 1050, ty: 480 },
+          { at: ev(30.48, s0), text: 'RUSHING WATER', x: 1400, y: 190, tx: 1120, ty: 520 },
+          { at: ev(33.8, s0), text: 'THE NUDGE', sub: 'BACK TO THE MIDDLE', x: 1400, y: 190, tx: 1050, ty: 490, accent: true },
+          { at: ev(36.58, s0), text: 'HOLD ON TO THAT NUDGE', x: 1300, y: 190, tx: 1050, ty: 490, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 38.30 "It's the detail that makes this story so hard to explain." TEXT: TITLE CARD (only in p01). Title: owner confirm pending. */
+export const S06: React.FC<ShotProps> = ({ t, len }) => (
+  <Cam t={t} len={len} from={1} to={1.05}>
+    <DpOcean t={t} tone="deep" dim={0.62} rays bubbles={14} />
+    <DpTextCard
+      t={t}
+      bg="clear"
+      lines={dpWords('WHY WOULD A HUMPBACK WHALE / SAVE A SEAL FROM *ORCAS?', Array.from({ length: 11 }, (_, i) => 6 + i * 6))}
+      size={104}
+      sub="DANGER PROFESSOR"
+      subAt={82}
+    />
+  </Cam>
+);
+
+/** 42.41 "And this was not a one-off." FOOT: a humpback and killer whales together (modern stand-in). */
+export const S07: React.FC<ShotProps> = ({ t, len }) => (
+  <g>
+    <DpFootageSlot slug={SLUG} id="S07" want="Humpback whale and killer whales near each other at sea (modern stand-in), dark teal grade" search="humpback killer whale encounter" t={t} len={len} />
+    <DpLabelChip x={960} y={880} text="NOT A ONE-OFF" t={t - ev(42.96, 42.41)} size={56} accent />
+  </g>
+);
+
+/** 44.69 "In 2016, a team led by NOAA marine ecologist" ICON: the review as a paper stack, "2016" stamped. */
+export const S08: React.FC<ShotProps> = ({ t, len }) => (
+  <Cam t={t} len={len} from={1} to={1.1} cy={560}>
+    <DpOcean t={t} tone="deep" dim={0.35} />
+    <ReviewPapers t={t} stampAt={ev(44.93, 44.69)} />
+    <DpLabelChip x={960} y={930} text="NOAA MARINE ECOLOGIST" t={t - ev(46.91, 44.69)} size={46} />
+    <DpGrade vignette={false} tint={0.1} />
+  </Cam>
+);

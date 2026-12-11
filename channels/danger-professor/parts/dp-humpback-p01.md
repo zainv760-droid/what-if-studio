@@ -3,7 +3,7 @@ Voice: inbox/humpback.mp3 part 01 (part file 84.5 s). Times = start of first spo
 Script words are copied exactly. Numbers on screen (PLAN list only): 2009 · 10 KILLER WHALES · 2016 · 115 · AT LEAST 54 OBSERVERS · 1951 · 2012 · ROUGHLY 1 IN 9. Hedges stay hedged: AT LEAST / ROUGHLY / APPARENTLY. No "hero" or "guardian" wording; the humpback is just the humpback.
 Mix (by seconds, 84.5): ANIM(+LABEL) ~51% · FOOT ~24% · TEXT+ICON ~19% · DATA ~6%. Hook S01-S03 = 3 strong visuals before 5 s, then the story. S05 is ONE continuous animation move (23 s, EDIT.md: animation = long move): seal swims in -> whale rolls -> seal on chest -> arch -> rush -> THE NUDGE -> hold. Never 2 TEXT cards back to back.
 RECURRING MOTIF: THE NUDGE = `DpNudge` in `studio/src/episodes/dp-humpback-common/nudge.tsx` (same drawing returns in p09 and p10, claude-Q). Title card = S06 (title proposal WHY WOULD A HUMPBACK WHALE / SAVE A SEAL FROM ORCAS?, owner confirm pending).
-Nudge marks in S05 (shot clock, shot starts at 15.11 s): approach 0 · roll 0.65 s (voice "rolled" 20.96) · haul 2.59 s ("hauled" 22.90) · arch 6.26 s ("arched" 26.57) · rush 9.93 s ("When rushing" 30.24) · nudge-hit 12.97 s ("the whale nudged" 33.28) · settle end 17.3 s (37.6); push frame lands on "nudged" 33.80+.
+Nudge marks in S05 (voice times; shot starts at 15.11 s): approach 15.11 · roll 20.96 ("rolled") · haul 22.90 ("hauled") · arch 26.57 ("arched") · rush 30.24 ("When rushing") · nudge-hit start 33.09 (just before "nudged") · settle end 36.6 ("Hold on"); the push frame (NUDGE.PUSH_FRAME) lands ~33.9 s, on "nudged".
 
 | id | start-end (s) | script words (exact) | TYPE | on screen | camera | text / labels (*orange*) | sound cue |
 |---|---|---|---|---|---|---|---|
