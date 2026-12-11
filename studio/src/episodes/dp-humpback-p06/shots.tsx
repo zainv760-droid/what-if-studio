@@ -2,10 +2,10 @@ import React from 'react';
 import { ShotProps } from '../../engine/episode';
 import { clamp, easeInOut, easeOut, lerp } from '../../engine/anim';
 import {
-  DP, DPFONT, DpFootageSlot, DpGrade, DpHumpback, DpMonterey, DpOrca, DpTextCard, dpWords,
+  DP, DPFONT, DpFootageSlot, DpGrade, DpHumpback, DpMonterey, DpOcean, DpOrca, DpTextCard, dpWords,
 } from '../../engine/dp';
 import {
-  Cam, ChipSeq, Dark, FlipperLabel, GhostCompare, SLUG, Vig, ev, popIn,
+  Cam, ChipSeq, Dark, FlipperLabel, GhostCompare, RakeBar, RakeMarks, SLUG, Vig, WarningMark, ev, popIn,
 } from './common';
 
 // dp-humpback-p06: Adults are another matter — a humpback is around fifteen metres long and weighs thirty tonnes or more, about three cars end to end, with the weight of five or six elephants, and it carries weapons.
@@ -175,6 +175,82 @@ export const S08: React.FC<ShotProps> = ({ t, len }) => {
         chips={[
           { at: ev(30.32, s0), text: 'FLIPPERS AND FLUKES', x: 960, y: 170 },
           { at: ev(31.43, s0), text: 'OFFENSIVE AND DEFENSIVE WEAPONRY', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 33.94 "Humpbacks also wear the evidence." ANIM+LABEL: a humpback's flank, faint rake marks on it. PUSH_IN. */
+export const S09: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 33.94;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25}>
+        <DpHumpback uid="h" x={960} y={620} scale={0.65} t={t} swim={0.3} />
+      </DpMonterey>
+      <RakeMarks t={t} x={960} y={600} at={ev(35.13, s0)} w={320} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(34.85, s0), text: 'HUMPBACKS ALSO WEAR', x: 960, y: 170 },
+          { at: ev(35.13, s0), text: 'THE EVIDENCE', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 36.40 "In some populations, between a fifth and two fifths of whales carry rake marks," DATA+LABEL: a fraction bar from 1/5 to 2/5, whales light up. PUSH_IN. */
+export const S10: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 36.4;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={620}>
+      <DpOcean t={t} tone="deep" dim={0.45} />
+      <RakeBar t={t} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(38.47, s0), text: 'BETWEEN A FIFTH AND TWO FIFTHS', x: 960, y: 170 },
+          { at: ev(39.79, s0), text: 'OF WHALES CARRY RAKE MARKS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 40.91 "the parallel scratches left by orca teeth." FOOT+LABEL: rake marks close up, parallel scratches on skin (stand-in), dark teal grade, PUSH_IN. */
+export const S11: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 40.91;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S11" want="rake marks close up, parallel scratches on skin (place stand-in), dark teal grade" search="humpback rake marks skin" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(41.65, s0), text: 'THE PARALLEL SCRATCHES', x: 960, y: 170 },
+          { at: ev(43.25, s0), text: 'LEFT BY ORCA TEETH', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 44.43 "Now the caveat." ICON+LABEL: a big warning mark, centre frame. PUSH_IN. */
+export const S12: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 44.43;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={540}>
+      <DpMonterey t={t} dim={0.3} />
+      <WarningMark x={960} y={560} t={t} s={1} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(44.43, s0), text: 'NOW THE CAVEAT', x: 960, y: 170 },
         ]}
       />
       <DpGrade vignette={false} tint={0.1} />
