@@ -236,7 +236,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-humpback-p02 | 61.7 s | humpbacks approach first 57%, wants something? no benefit | done | done | blocked-muse | done | done | claude-M |
 | dp-humpback-p03 | 72.8 s | Monterey 2012 calf, 16 humpbacks, orcas hunt silently | done | done | blocked-muse | done | done | claude-N |
 | dp-humpback-p04 | 72.5 s | Pitman: sound first, scream analogy, CTA, not reckless, NE Atlantic tags | done | done | blocked-muse | done | done | claude-N |
-| dp-humpback-p05 | 69.0 s | herring vs mammal-eating orc calls, snap decision, calves targeted | todo | todo | todo | todo | todo | claude-O |
+| dp-humpback-p05 | 69.0 s | herring vs mammal-eating orc calls, snap decision, calves targeted | done | todo | todo | todo | todo | claude-O |
 | dp-humpback-p06 | 79.0 s | adults 15 m 30 t, flippers, rake marks, caveat, mobbing | todo | todo | todo | todo | todo | claude-O |
 | dp-humpback-p07 | 59.5 s | subscribe CTA, family story, 89% not humpbacks | todo | todo | todo | todo | todo | claude-P |
 | dp-humpback-p08 | 72.4 s | strangers, Nan Hauser 2017, two readings | todo | todo | todo | todo | todo | claude-P |
@@ -292,3 +292,6 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] p04 shots S17-S20 PUSHED (tsc 0) — S17 ANIM speaker + tagged humpback (orange tag line on back, no orca visible, only the recording), S18 FOOT stops feeding/dives, S19 FOOT swims rapidly away PUSH_FAST, S20 ANIM MotherTrack same points as brief. Diff = 82 insertions, import line only changed. Next action: shots S21-S22, then episode files.
 - [x] p04 shots S21-S22 PUSHED (tsc 0) — S21 ANIM MotherTrack + DegLabel 90° pop-in at 65.97, S22 ANIM MotherTrack fades after 70.36 + faint silent ring, Cam pulls out 1.08→1. FIX on save: S22 chip "RESEARCHERS *SUGGESTED*" → "RESEARCHERS SUGGESTED" (ChipSeq/DpLabelChip prints text verbatim; only dpWords strips *, chip already accent:true). Diff = 42 insertions, import line only changed. Shots S01-S22 COMPLETE. Next action: step 5 episode files.
 - [x] p04 step 5 PUSHED (tsc 0) — p04 COMPLETE: words.json = words_raw.json (202 words, script match verified), episode.json shots/edit/fx added (22/22, all bare words except S21 `with#2` — first "with" after S20's cut is S20's own 2nd word, so plan.py needed #2; same pattern as p03 S04 `and#2`), timeline.json via plan.py (22 segments, 2167 frames / 72.2 s, all 22 lines match shot list), index.tsx + registered `dpHumpbackP04` in episodes/index.ts. Mixcheck SKIP, storyboard `blocked-muse`. claude-N p03 + p04 DONE.
+
+## claude-O — p05 + p06 (dp-humpback) — log
+- [x] p05 step 1 shot list PUSHED: `parts/dp-humpback-p05.md`, 21 shots S01-S21, 0.22-69.00, all lines verified against words_raw.json by plan.py's frame rule. Fixes by Muse on save: S20 line ends "and more" (words 181-187), S21 starts "easily" (word 188, 66.75) — Claude had put "and more" in S21's line; S21 chip "MORE EASILY WORN DOWN" → "EASILY WORN DOWN". Next action: p05 step 2 — MUSE FOOT slots + sound cues in `inbox/humpback-MUSE.md`, then common.tsx, shots, episode files. Then p06 (shot list not started).
