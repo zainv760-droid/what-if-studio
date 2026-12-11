@@ -136,3 +136,74 @@ export const S08: React.FC<ShotProps> = ({ t, len }) => (
     <DpLabelChip x={960} y={860} text="TURNING UP AT HUNTS" t={t - ev(24.77, 23.14)} size={54} />
   </g>
 );
+
+// ---------------------------------------------------------------- 26.25 - 39.78: the question, and the first obvious guess
+
+/** 26.25 "So the question is not whether this happens." TEXT (black card, PUSH_IN 100 -> 105%). */
+export const S09: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 26.25;
+  const k = clamp(t / Math.max(1, len));
+  return (
+    <g transform={`translate(960 540) scale(${1 + 0.05 * k}) translate(-960 -540)`}>
+      <DpTextCard
+        t={t}
+        bg="black"
+        size={150}
+        lines={dpWords('THE QUESTION IS NOT / *WHETHER THIS HAPPENS', [ev(26.507, s0), ev(26.912, s0), ev(27.328, s0), ev(27.582, s0), ev(27.837, s0), ev(28.252, s0), ev(28.507, s0)])}
+      />
+    </g>
+  );
+};
+
+/** 29.13 "It's what a humpback thinks is going on when it arrives." ANIM+LABEL: close on the humpback's eye in dark water, a hollow question-mark bubble rises. */
+export const S10: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 29.13;
+  return (
+    <Cam t={t} len={len} from={1} to={1.12} cx={1100} cy={600}>
+      <DpOcean t={t} tone="deep" />
+      <DpHumpback uid="h" x={260} y={660} scale={1.9} t={t} swim={0.5} />
+      <ThoughtBubble x={1450} y={340} t={t} at={ev(29.85, s0)} kind="question" r={190} />
+      <DpLabelChip x={960} y={940} text="WHAT A HUMPBACK THINKS IS GOING ON" t={t - ev(29.85, s0)} size={50} accent />
+      <DpGrade vignette={false} tint={0.12} />
+    </Cam>
+  );
+};
+
+/** 32.47 "Because the obvious answers fall apart fast." TEXT (black card with grid, PUSH_FAST on "fall apart"). */
+export const S11: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 32.47;
+  const tFall = ev(34.19, s0);
+  const k = clamp(t / Math.max(1, len));
+  const fast = easeOut(clamp((t - tFall) / 20));
+  const sc = 1 + 0.04 * k + 0.2 * fast;
+  return (
+    <g transform={`translate(960 540) scale(${sc}) translate(-960 -540)`}>
+      <DpTextCard
+        t={t}
+        bg="grid"
+        size={160}
+        lines={dpWords('OBVIOUS ANSWERS / *FALL *APART FAST', [ev(33.24, s0), ev(33.716, s0), ev(34.191, s0), ev(34.484, s0), ev(34.959, s0)])}
+      />
+    </g>
+  );
+};
+
+/** 35.68 "Start with the most obvious guess: the humpback wants something." ANIM+LABEL: a humpback whose thought bubble holds a dashed EMPTY circle. */
+export const S12: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 35.68;
+  return (
+    <Cam t={t} len={len} from={1} to={1.1} cx={960} cy={600}>
+      <DpOcean t={t} tone="deep" />
+      <DpHumpback uid="h" x={640} y={720} scale={0.75} t={t} />
+      <ThoughtBubble x={1180} y={330} t={t} at={ev(38.1, s0)} kind="empty" r={180} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(36.79, s0), text: 'THE MOST OBVIOUS GUESS', x: 960, y: 170 },
+          { at: ev(38.1, s0), text: 'THE HUMPBACK WANTS SOMETHING', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
