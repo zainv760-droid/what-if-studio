@@ -5,7 +5,7 @@ import {
   DP, DPFONT, DpFootageSlot, DpGrade, DpGrayWhale, DpHumpback, DpMonterey, DpOrca, DpSeal, DpSoundWave, DpTextCard, dpWords,
 } from '../../engine/dp';
 import {
-  Cam, CallTimeline, ChipSeq, Dark, SLUG, Sunfish, Vig, ev, popIn,
+  Cam, CallTimeline, ChipSeq, CommentBubbles, Dark, QuestionMark, SLUG, Sunfish, Vig, ev, popIn,
 } from './common';
 
 // dp-humpback-p04: Pitman's team noticed a pattern, hydrophones recorded the orcas calling before any humpbacks had arrived, the proposal: humpbacks may first respond to the sound of an attacking orca.
@@ -173,5 +173,84 @@ export const S08: React.FC<ShotProps> = ({ t, len }) => {
         lines={dpWords("IT'S LIKE HEARING / A *SCREAM DOWN YOUR STREET", [ev(27.66, s0), ev(27.92, s0), ev(28.17, s0), ev(28.58, s0), ev(28.83, s0), ev(29.08, s0), ev(29.33, s0), ev(29.58, s0)])}
       />
     </g>
+  );
+};
+
+/** 30.09 "You start running toward it before you know who is screaming." ANIM+LABEL: a humpback turns and swims fast toward a distant call ring. PUSH_IN. */
+export const S09: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 30.09;
+  const k = easeOut(clamp(t / Math.max(1, len)));
+  return (
+    <Cam t={t} len={len} from={1} to={1.1} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25}>
+        <DpHumpback uid="h" x={lerp(500, 900, k)} y={620} scale={0.6} t={t} swim={1.2} />
+      </DpMonterey>
+      <DpSoundWave x={1650} y={600} t={t} angle={180} spread={30} len={800} life={120} kind="call" target={{ x: 900, y: 620 }} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(30.3, s0), text: 'START RUNNING TOWARD IT', x: 960, y: 170 },
+          { at: ev(31.48, s0), text: 'BEFORE YOU KNOW WHO IS SCREAMING', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 33.43 "Here's a question for you." ICON+LABEL: a big orange question mark, a ghost humpback behind it. PUSH_IN. */
+export const S10: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 33.43;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={540}>
+      <DpMonterey t={t} dim={0.35}>
+        <DpHumpback uid="g" ghost x={960} y={650} scale={0.7} t={t} opacity={0.3} />
+      </DpMonterey>
+      <QuestionMark x={960} y={540} t={t} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(33.43, s0), text: "HERE'S A QUESTION FOR YOU", x: 960, y: 170 },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 34.87 "If a whale saves a seal by accident, does that still count as a rescue?" TEXT, CTA card (comment CTA). PUSH_IN. */
+export const S11: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 34.87;
+  const k = clamp(t / Math.max(1, len));
+  return (
+    <g transform={`translate(960 540) scale(${1 + 0.05 * k}) translate(-960 -540)`}>
+      <DpTextCard
+        t={t}
+        bg="black"
+        size={150}
+        lines={dpWords('IF A WHALE SAVES A SEAL BY ACCIDENT, / DOES THAT STILL COUNT AS A *RESCUE?', [ev(34.87, s0), ev(35.09, s0), ev(35.31, s0), ev(35.67, s0), ev(36.02, s0), ev(36.24, s0), ev(36.46, s0), ev(36.68, s0), ev(37.4, s0), ev(37.64, s0), ev(37.88, s0), ev(38.12, s0), ev(38.36, s0), ev(38.6, s0), ev(38.84, s0)])}
+      />
+    </g>
+  );
+};
+
+/** 39.48 "Tell me where you land in the comments." ANIM+LABEL: comment bubbles rise, a humpback below. PUSH_IN. */
+export const S12: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 39.48;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25}>
+        <DpHumpback uid="h" x={960} y={800} scale={0.5} t={t} swim={0.4} />
+      </DpMonterey>
+      <CommentBubbles t={t} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(39.48, s0), text: 'TELL ME WHERE YOU LAND', x: 960, y: 170 },
+          { at: ev(40.48, s0), text: 'IN THE COMMENTS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
   );
 };
