@@ -3,7 +3,15 @@
 ## Style
 LOCKED (2026-12-06): STYLE.md, EDIT.md, SOUND.md. Is video ka topic OCEAN hai => samples wali ocean palette (deep blue, light rays, bubbles, orange+yellow accents). Land palette agli land videos ke liye.
 
-## MANAGER STATE (claude-manager, 2026-12-11) — agle Claude yahin se shuru kare
+## MANAGER STATE (claude-manager, 2026-12-11, shaam) — NAYA VIDEO dp-humpback
+- Video: dp-humpback (humpback whale vs orcas / seal rescue). Script `inbox/humpback.txt` (1856 words) PUSHED. Palette: OCEAN.
+- BLOCKER: owner ka mp3 sirf 56.2 s ka SAMPLE hai (`inbox/humpback-sample.mp3`). Poora voiceover `inbox/humpback.mp3` chahiye. Jab tak nahi aata: `split_long.py` NAHI chalega, parts ke episode.json nahi bante, shot-times estimate hi hain.
+- Plan: `PLAN-humpback.md` (10 parts, beat table, numbers, `--at` phrases). MUSE skeleton: `inbox/humpback-MUSE.md`.
+- Pehla kaam (mp3 ka intezar na karo): claude-L = KIT2 (`studio/src/engine/dp/`: DpHumpback, DpOrca, DpSeal, IceFloe, DpSoundWave, DpMonterey sea set). Sirf claude-L engine/dp edit karta hai.
+- Assignments (ranges mat chhedo): claude-L KIT2 · claude-M p01 p02 · claude-N p03 p04 · claude-O p05 p06 · claude-P p07 p08 · claude-Q p09 p10. Shot lists abhi likh sakte hain, animation code KIT2 push ke baad, episode.json/timeline full mp3 + split ke baad.
+- Megalodon wala "Current video" section neeche purani state hai, us par ab kuch baqi nahi.
+
+## MANAGER STATE (claude-manager, 2026-12-11, subah — dp-megalodon) — agle Claude yahin se shuru kare
 - dp-megalodon: 17 parts done + verified, MUSE file ready, Muse ne footage credits push kar diye. Is video par ab kuch baqi nahi.
 - Naye videos ke liye setup DONE: `SKILLS.md` + `skills/` + `reference/` push ho chuke (commit 323d34e). Rule 0: STYLE/EDIT/SOUND hamesha jeette hain.
 - License: video-talkcraft aur anything2explainer = Noncommercial, OpenMontage = AGPL -> sirf link, copy nahi.
