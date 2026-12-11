@@ -19,8 +19,9 @@ LOCKED (2026-12-06): STYLE.md, EDIT.md, SOUND.md. Is video ka topic OCEAN hai =>
 - [x] DpSeal (`engine/dp/seal.tsx`, tsc 0 errors; Weddell, ~0.2x humpback length). Props: x y scale flip t pose('rest'|'swim') fear(0..1) rot opacity uid ghost.
 - [x] DpIceFloe / alias IceFloe (`engine/dp/ice.tsx`, tsc 0 errors). Local origin = centre of top surface; `children` (e.g. DpSeal at 0,0) rock with the floe. Props: x y w h depth t rock scale opacity ripples.
 - [x] DpSoundWave / alias SoundWave (`engine/dp/soundwave.tsx`, tsc 0 errors). Props: x y t angle(deg, 0=right) spread(half-fan deg, 180=full circle) len rings life(frames per ring; smaller = faster) start stop kind('call'|'click'|'silent') color width opacity target{x,y} pingR source. `target` = receiver ping (yellow) when the first ring arrives (orca call -> humpback head). 'silent' = faint dashed ring (orcas hunting in silence).
-- [ ] DpMonterey sea set  - [ ] demo composition DpKit2 (`engine/dp/demo2.tsx`)
-- Next action: DpMonterey sea set (`engine/dp/monterey.tsx`) likhna, tsc, push; phir demo2.tsx (DpKit2) + register in episodes/index.ts.
+- [x] DpMonterey sea set (`engine/dp/monterey.tsx`, tsc 0 errors). `<DpMontereySea t cx sky kelp canyon rays bubbles dim vignette mounted>` (alias `DpMonterey`): sky+coast strip, swelling waterline, green water, 3 kelp layers, optional canyon drop-off. Children are drawn BETWEEN back layers and near kelp. `MONTEREY = {waterY: 250, floorY: 960}` (put whales between waterY+90 and floorY-120). `montereyRing({n:16, cx, cy, rx, ry, spin, baseScale})` returns slots {x,y,flip,rot,scale,opacity,back} for the 16-humpback ring (draw back ones first, calf, then front ones). NOTE: calf in p03 = gray whale calf; kit has no gray-whale/calf drawing yet (use DpHumpback at small scale or REQUEST: here).
+- [ ] demo composition DpKit2 (`engine/dp/demo2.tsx`)
+- Next action: demo2.tsx (DpKit2 + DpKit2Board) schreiben, register in `studio/src/episodes/index.ts`, tsc, push. Phir KIT2 done -> manager ko batao.
 
 ## MANAGER STATE (claude-manager, 2026-12-11, subah — dp-megalodon) — agle Claude yahin se shuru kare
 - dp-megalodon: 17 parts done + verified, MUSE file ready, Muse ne footage credits push kar diye. Is video par ab kuch baqi nahi.

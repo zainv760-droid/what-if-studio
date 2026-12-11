@@ -10,6 +10,7 @@ export * from './orca';
 export * from './seal';
 export * from './ice';
 export * from './soundwave';
+export * from './monterey';
 export * from './director';
 export * from './sets';
 export * from './ui';
