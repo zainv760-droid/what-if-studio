@@ -2,7 +2,7 @@ import React from 'react';
 import { ShotProps } from '../../engine/episode';
 import { clamp, easeInOut, easeOut, lerp } from '../../engine/anim';
 import {
-  DP, DPFONT, DpFootageSlot, DpGrade, DpHumpback, DpMonterey, DpTextCard, dpWords,
+  DP, DPFONT, DpFootageSlot, DpGrade, DpHumpback, DpMonterey, DpOrca, DpTextCard, dpWords,
 } from '../../engine/dp';
 import {
   Cam, ChipSeq, Dark, FlipperLabel, GhostCompare, SLUG, Vig, ev, popIn,
@@ -94,6 +94,87 @@ export const S04: React.FC<ShotProps> = ({ t, len }) => {
         t={t}
         chips={[
           { at: ev(12.91, s0), text: 'IT CARRIES WEAPONS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 14.31 "Its scientific name, Megaptera, means big wing, and the flippers earn it." FOOT+LABEL: a humpback's long flippers underwater (stand-in), dark teal grade, PUSH_IN. */
+export const S05: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 14.31;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S05" want="a humpback's long flippers underwater (place stand-in), dark teal grade" search="humpback flippers underwater" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(15.77, s0), text: 'MEGAPTERA MEANS BIG WING', x: 960, y: 170 },
+          { at: ev(18.83, s0), text: 'THE FLIPPERS EARN IT', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 20.04 "Each one is about five metres long and heavier than a small car," ANIM+LABEL: one flipper labelled, big 5 M FLIPPER. PUSH_IN. */
+export const S06: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 20.04;
+  const n = popIn(t, ev(21.25, s0), 8);
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25} />
+      <g opacity={clamp(n)}>
+        <FlipperLabel x={960} y={650} t={t} scale={1.1} />
+      </g>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(21.25, s0), text: 'EACH ONE ABOUT FIVE METRES LONG', x: 960, y: 170 },
+          { at: ev(23.54, s0), text: 'HEAVIER THAN A SMALL CAR', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 24.27 "with a knobbly front edge crusted in barnacles that can tear flesh." FOOT+LABEL: a flipper's knobbly front edge close up, barnacles (stand-in), dark teal grade, PUSH_IN. */
+export const S07: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 24.27;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S07" want="a flipper's knobbly front edge close up, barnacles (place stand-in), dark teal grade" search="humpback flipper barnacles close up" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(24.82, s0), text: 'KNOBBLY FRONT EDGE', x: 960, y: 170 },
+          { at: ev(26.55, s0), text: 'CRUSTED IN BARNACLES', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 28.68 "The review's authors call the flippers and flukes offensive and defensive weaponry." ANIM+LABEL: flippers and flukes strike in turn, an orca keeps its distance. PUSH_IN. */
+export const S08: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 28.68;
+  const k = easeOut(clamp(t / Math.max(1, len)));
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25}>
+        <DpHumpback uid="h" x={700} y={620} scale={0.6} t={t} swim={0.6} />
+        <DpOrca uid="o1" flip x={lerp(1700, 1500, k)} y={560 + Math.sin(t / 16) * 12} scale={0.55} t={t} mouth={0.2} opacity={0.8} />
+      </DpMonterey>
+      <FlipperLabel x={1250} y={650} t={t} scale={0.8} label="" angle={-30} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(30.32, s0), text: 'FLIPPERS AND FLUKES', x: 960, y: 170 },
+          { at: ev(31.43, s0), text: 'OFFENSIVE AND DEFENSIVE WEAPONRY', x: 960, y: 170, accent: true },
         ]}
       />
       <DpGrade vignette={false} tint={0.1} />
