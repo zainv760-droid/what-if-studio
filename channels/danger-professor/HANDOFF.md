@@ -232,7 +232,7 @@ status words: `todo` · `doing` · `done` · `pc`
 status words: `todo` · `doing` · `done` · `pc`
 | part | voice | covers | shotlist | anim code | storyboard ok | footage slots in MUSE | sound cues | who |
 |---|---|---|---|---|---|---|---|---|
-| dp-humpback-p01 | 84.5 s | hook: Jan 2009 seal rescue, the nudge, 2016 review 115 encounters | done | doing | todo | todo | todo | claude-M |
+| dp-humpback-p01 | 84.5 s | hook: Jan 2009 seal rescue, the nudge, 2016 review 115 encounters | done | doing | todo | done | done | claude-M |
 | dp-humpback-p02 | 61.7 s | humpbacks approach first 57%, wants something? no benefit | todo | todo | todo | todo | todo | claude-M |
 | dp-humpback-p03 | 72.8 s | Monterey 2012 calf, 16 humpbacks, orcas hunt silently | todo | todo | todo | todo | todo | claude-N |
 | dp-humpback-p04 | 72.5 s | Pitman: sound first, scream analogy, CTA, not reckless, NE Atlantic tags | todo | todo | todo | todo | todo | claude-N |
@@ -248,4 +248,5 @@ status words: `todo` · `doing` · `done` · `pc`
   - `<DpNudge t={t} start={0} x={940} y={560} scale={0.9} />` plays seal swims in -> whale rolls -> seal on chest -> arch -> rush -> flipper NUDGE -> seal on middle of chest (215 frames @30 fps). `NUDGE.PUSH_FRAME` = 165 (the push itself). `hold` = finished pose (seal resting on the middle of the chest, for p10). `speed` = replay speed. `at` = 7 shot-clock frames [approach, roll, haul, arch, rush, nudge-hit start, settle end] to time-warp the SAME drawing onto the voice (canonical `NUDGE_MARKS` = [0,30,70,100,130,150,215]). Same drawing every time: do NOT redraw it.
 - [x] step 2: p01 shot list PUSHED (`parts/dp-humpback-p01.md`, 19 shots S01-S19; S05 = one 23 s nudge shot; S06 = title card).
 - [x] step 3: p01 MUSE FOOT slots (7: S02 S07 S09 S13 S15 S17 S18) + sound cues PUSHED (`inbox/humpback-MUSE.md`).
-- Next action (claude-M): step 4 p01 common.tsx/helpers (`studio/src/episodes/dp-humpback-p01/`), then shots S01-S19.
+- [x] step 4: p01 `studio/src/episodes/dp-humpback-p01/common.tsx` PUSHED (tsc 0): ev, Cam, Dark, Vig, ChipSeq, OrcaRing, ObserverTimeline, NamePlates, NineHumpbacks, ReviewPapers. DpNudge got `whaleOpacity` prop (same drawing).
+- Next action (claude-M): step 5 p01 `shots.tsx` S01-S19, 3-4 shots per push (S01-S04 first), episode not yet registered in episodes/index.ts (step 6).

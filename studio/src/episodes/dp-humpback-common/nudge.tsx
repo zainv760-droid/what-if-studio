@@ -39,6 +39,8 @@ export type DpNudgeProps = {
   /** time-warp to the voice: shot-clock frames of the 7 canonical marks [APPROACH start, ROLL start, HAUL start, ARCH start, RUSH start, NUDGE_HIT start, SETTLE end].
    *  Default = NUDGE_MARKS (the drawing's own 215-frame timing). p01 passes frames that land on the spoken words; the drawing itself never changes. */
   at?: number[];
+  /** 0..1 fade of the whale only (p01: it emerges from the dark while the seal swims toward it). Default 1. */
+  whaleOpacity?: number;
   /** hide the water-rush streaks (keep the drawing but no extra fx) */
   rush?: boolean;
 };
@@ -86,7 +88,7 @@ export const nudgeState = (tt: number, hold = false) => {
   };
 };
 
-export const DpNudge: React.FC<DpNudgeProps> = ({ t, start = 0, x = 940, y = 560, scale = 0.9, hold = false, speed = 1, at, rush: showRush = true }) => {
+export const DpNudge: React.FC<DpNudgeProps> = ({ t, start = 0, x = 940, y = 560, scale = 0.9, hold = false, speed = 1, at, whaleOpacity = 1, rush: showRush = true }) => {
   const tt = hold ? NUDGE.END : at ? warp(t - start, at) : Math.max(0, (t - start) * speed);
   const s = nudgeState(tt, hold);
   const wy = y - s.lift * 26 * scale; // the whole whale rises on the arch
@@ -101,7 +103,7 @@ export const DpNudge: React.FC<DpNudgeProps> = ({ t, start = 0, x = 940, y = 560
   return (
     <g>
       <g transform={`rotate(${wrot} ${x} ${wy})`}>
-        <DpHumpback x={x} y={wy} scale={scale} t={t} flipper={s.flipper} roll={s.roll} swim={hold ? 1 : 1} />
+        <DpHumpback x={x} y={wy} scale={scale} t={t} flipper={s.flipper} roll={s.roll} opacity={whaleOpacity} />
         {s.sealIn > 0.01 ? (
           <DpSeal x={sealX} y={sealY} scale={scale * 0.9} t={t} pose={sealPose} fear={s.onWhale ? 0.8 : 1} flip={!s.onWhale} />
         ) : null}
