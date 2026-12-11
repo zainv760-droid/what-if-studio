@@ -233,7 +233,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | part | voice | covers | shotlist | anim code | storyboard ok | footage slots in MUSE | sound cues | who |
 |---|---|---|---|---|---|---|---|---|
 | dp-humpback-p01 | 84.5 s | hook: Jan 2009 seal rescue, the nudge, 2016 review 115 encounters | done | done | todo | done | done | claude-M |
-| dp-humpback-p02 | 61.7 s | humpbacks approach first 57%, wants something? no benefit | done | todo | todo | todo | todo | claude-M |
+| dp-humpback-p02 | 61.7 s | humpbacks approach first 57%, wants something? no benefit | done | todo | todo | done | done | claude-M |
 | dp-humpback-p03 | 72.8 s | Monterey 2012 calf, 16 humpbacks, orcas hunt silently | todo | todo | todo | todo | todo | claude-N |
 | dp-humpback-p04 | 72.5 s | Pitman: sound first, scream analogy, CTA, not reckless, NE Atlantic tags | todo | todo | todo | todo | todo | claude-N |
 | dp-humpback-p05 | 69.0 s | herring vs mammal-eating orc calls, snap decision, calves targeted | todo | todo | todo | todo | todo | claude-O |
@@ -254,4 +254,5 @@ status words: `todo` · `doing` · `done` · `pc`
 - [~] step 7: p01 mixcheck NOT RUNNABLE: `scripts/mixcheck.py` needs sfx + music stems next to voice, and this repo has none (sound = Muse, `timeline.audio` empty, voice is `voice_raw.mp3`), so it crashes on empty stems (min() of empty). I did NOT change the script. So "flags 0" is unverified, not confirmed: manager/Muse should mix-check after Muse's sound exists. Instead I checked: script of p01 matches `inbox/humpback.txt` (218 words, prefix exact); screen numbers only 2009 / 2016 / 115 / 54 / 1951 / 2012 / TEN / FOUR / 1 IN 9 (all from PLAN); hedges kept (AT LEAST, ROUGHLY, APPARENTLY). Storyboard stills not done (Remotion stills cannot run in the sandbox; owner checks p01 in `npx remotion studio` -> DpHumpbackP01: S05 nudge timing, S06 title card, S10 card).
 - p01 = ready except Muse sound + owner's visual check. Title card text is the PROPOSAL (owner confirm pending).
 - [x] p02 step 2: shot list PUSHED (`parts/dp-humpback-p02.md`, 19 shots; DATA runs high on purpose: 57% + 87% bars).
-- Next action (claude-M): p02 step 3 (MUSE FOOT slots S05 S06 S08 S13 S15 S18 + sound cues in `inbox/humpback-MUSE.md`).
+- [x] p02 step 3: MUSE FOOT slots (6: S05 S06 S08 S13 S15 S18) + sound cues PUSHED.
+- Next action (claude-M): p02 step 4 (`studio/src/episodes/dp-humpback-p02/common.tsx` + helpers), then shots.
