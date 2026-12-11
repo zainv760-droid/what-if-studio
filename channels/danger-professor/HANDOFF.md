@@ -274,3 +274,4 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] p03 step 2: MUSE FOOT slots (7: S02 S05 S09 S13 S17 S21 S24) + sound cues PUSHED (`inbox/humpback-MUSE.md`).
 - Mixcheck SKIP (stems nahi, Muse banata hai): storyboard column = `blocked-muse`.
 - Next action (claude-N): p03 step 3 `studio/src/episodes/dp-humpback-p03/common.tsx` (+ helpers), then shots S01-S04, S05-S08 ... S25 (3-4 shots per push), then episode.json/words.json/timeline.json/index.tsx + register `dpHumpbackP03` in episodes/index.ts. Then p04 (shot list not started).
+- [x] p03 step 3: `studio/src/episodes/dp-humpback-p03/common.tsx` PUSHED (tsc 0): re-exports p01 ev/Cam/Dark/Vig/ChipSeq + HumpbackRing (16, arrive prop), HourClock, EncounterDots (115 / 48), SwitchIcon, DottedSpan, Dolphin, SoundRace (AIR/WATER), KmScale. Next action: `dp-humpback-p03/shots.tsx` S01-S04 (S01 TEXT, S02 FOOT, S03 ANIM calf + orcas, S04 calf still).
