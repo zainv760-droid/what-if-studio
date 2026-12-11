@@ -5,7 +5,7 @@ import {
   DP, DPFONT, DpFootageSlot, DpGrade, DpGrayWhale, DpHumpback, DpMonterey, DpOrca, DpSeal, DpSoundWave, DpTextCard, dpWords,
 } from '../../engine/dp';
 import {
-  Cam, CallTimeline, ChipSeq, CommentBubbles, CrackCard, Dark, MotherTrack, QuestionMark, SLUG, Sunfish, Vig, ev, popIn,
+  Cam, CallTimeline, ChipSeq, CommentBubbles, CrackCard, Dark, DegLabel, MotherTrack, QuestionMark, SLUG, Sunfish, Vig, ev, popIn,
 } from './common';
 
 // dp-humpback-p04: Pitman's team noticed a pattern, hydrophones recorded the orcas calling before any humpbacks had arrived, the proposal: humpbacks may first respond to the sound of an attacking orca.
@@ -410,6 +410,47 @@ export const S20: React.FC<ShotProps> = ({ t, len }) => {
         chips={[
           { at: ev(62.44, s0), text: 'MOTHERS WITH YOUNG CALVES', x: 960, y: 170 },
           { at: ev(64.79, s0), text: 'A STRANGE PATTERN', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 65.72 "with sharp ninety-degree turns, which the researchers" ANIM+LABEL: the mother and calf move along the track and turn sharply 90 degrees, the turn pops in big and orange. PUSH_IN. */
+export const S21: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 65.72;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25} />
+      <MotherTrack t={t} points={[{ x: 400, y: 700 }, { x: 700, y: 620 }, { x: 1000, y: 700 }, { x: 1300, y: 620 }, { x: 1500, y: 700 }]} />
+      <DegLabel x={1000} y={450} t={t} at={ev(65.97, s0)} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(65.85, s0), text: 'SHARP NINETY-DEGREE TURNS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 68.99 "suggested could help them track the threat or stay stealthy." ANIM+LABEL: the mother and calf fade into the dark, only their ear stays lit, one faint sound ring reaches it. PUSH_OUT. */
+export const S22: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 68.99;
+  return (
+    <Cam t={t} len={len} from={1.08} to={1} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.45} />
+      <g opacity={clamp(1 - popIn(t, ev(70.36, s0), 30))}>
+        <MotherTrack t={t} points={[{ x: 400, y: 700 }, { x: 700, y: 620 }, { x: 1000, y: 700 }, { x: 1300, y: 620 }, { x: 1500, y: 700 }]} />
+      </g>
+      <DpSoundWave x={300} y={660} t={t} angle={0} spread={40} len={1200} life={140} kind="silent" opacity={0.3} source={false} target={{ x: 1000, y: 650 }} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(68.99, s0), text: 'RESEARCHERS SUGGESTED', x: 960, y: 170, accent: true },
+          { at: ev(70.36, s0), text: 'TRACK THE THREAT OR STAY STEALTHY', x: 960, y: 170 },
         ]}
       />
       <DpGrade vignette={false} tint={0.1} />
