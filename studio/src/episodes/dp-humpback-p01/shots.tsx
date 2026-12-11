@@ -2,10 +2,10 @@ import React from 'react';
 import { ShotProps } from '../../engine/episode';
 import { clamp, easeInOut, easeOut, lerp } from '../../engine/anim';
 import {
-  DP, DpFootageSlot, DpGrade, DpIceFloe, DpLabelChip, DpOcean, DpSeal, DpTextCard, dpWords,
+  DP, DpFootageSlot, DpGrade, DpGrayWhale, DpHumpback, DpIceFloe, DpLabelChip, DpOcean, DpSeal, DpTextCard, dpWords,
 } from '../../engine/dp';
 import { DpNudge } from '../dp-humpback-common/nudge';
-import { Cam, ChipSeq, OrcaRing, ReviewPapers, SLUG, Dark, ev } from './common';
+import { Cam, ChipSeq, ObserverTimeline, OrcaRing, ReviewPapers, SLUG, Dark, ev } from './common';
 
 // dp-humpback-p01 (0:00-1:24): hook + the nudge + the 2016 review. One export per shot (S01..S19), one shot per cut.
 // Times in the comments are the voice's word starts (studio/out/dp-humpback-p01/words_raw.json); plan.py cuts 2 frames before each cue word,
@@ -151,3 +151,58 @@ export const S08: React.FC<ShotProps> = ({ t, len }) => (
     <DpGrade vignette={false} tint={0.1} />
   </Cam>
 );
+
+// ---------------------------------------------------------------- THE 2016 REVIEW (47.95 - 63.59)
+
+/** 47.95 "Robert Pitman published the most thorough review yet of humpback and killer whale encounters." FOOT+LABEL: researchers at sea (stand-in). */
+export const S09: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 47.95;
+  return (
+    <g>
+      <DpFootageSlot slug={SLUG} id="S09" want="Research boat, scientists with notebooks on deck at sea (stand-in), dark teal grade" search="marine research vessel deck" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: 2, text: 'ROBERT PITMAN', sub: 'NOAA MARINE ECOLOGIST', x: 960, y: 860, size: 52 },
+          { at: ev(49.73, s0), text: 'THE MOST THOROUGH REVIEW YET', x: 960, y: 860, size: 50 },
+        ]}
+      />
+    </g>
+  );
+};
+
+/** 53.59 "They gathered 115 of them," TEXT: the number. */
+export const S10: React.FC<ShotProps> = ({ t, len }) => (
+  <Cam t={t} len={len} from={1} to={1.22}>
+    <DpTextCard t={t} bg="grid" lines={dpWords('THEY GATHERED / *115', [2, ev(53.87, 53.59), ev(54.5, 53.59)])} size={240} sub="ENCOUNTERS" subAt={ev(55.13, 53.59)} />
+  </Cam>
+);
+
+/** 55.88 "reported by at least fifty-four observers between 1951 and 2012." DATA+LABEL: cyan timeline 1951 -> 2012, 54 observer dots. */
+export const S11: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 55.88;
+  const p = easeInOut(clamp((t - 2) / (ev(60.1, s0) - 2)));
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cy={560}>
+      <DpOcean t={t} tone="deep" dim={0.55} bubbles={10} />
+      <ObserverTimeline p={p} t={t - ev(59.06, s0)} />
+      <DpLabelChip x={960} y={300} text="AT LEAST 54 OBSERVERS" t={t - ev(56.76, s0)} size={58} accent />
+    </Cam>
+  );
+};
+
+/** 61.33 "The victims were not just seals." ANIM+LABEL: a lone seal, ghost outlines of larger animals slide in around it. PULL_OUT. */
+export const S12: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 61.33;
+  const g = easeOut(clamp((t - 14) / 30));
+  return (
+    <Cam t={t} len={len} from={1.3} to={1} cx={960} cy={600}>
+      <DpOcean t={t} tone="mid" />
+      <DpSeal x={960} y={620} scale={1.4} t={t} pose="rest" fear={0.6} />
+      <DpGrayWhale uid="g" x={lerp(300, 420, g)} y={380} scale={0.5} t={t} ghost opacity={0.7 * g} />
+      <DpHumpback uid="h" x={lerp(1700, 1560, g)} y={820} scale={0.32} t={t} flip ghost opacity={0.7 * g} />
+      <DpLabelChip x={960} y={930} text="THE VICTIMS WERE NOT JUST SEALS" t={t - ev(62.99, s0)} size={50} accent />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
