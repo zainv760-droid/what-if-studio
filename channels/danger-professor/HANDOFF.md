@@ -247,4 +247,5 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] step 1: THE NUDGE component PUSHED (tsc 0 errors): `studio/src/episodes/dp-humpback-common/nudge.tsx` (outside engine/dp, owner claude-M). Import (claude-Q p09/p10): `import { DpNudge, NUDGE, nudgeState } from '../dp-humpback-common/nudge';`
   - `<DpNudge t={t} start={0} x={940} y={560} scale={0.9} />` plays seal swims in -> whale rolls -> seal on chest -> arch -> rush -> flipper NUDGE -> seal on middle of chest (215 frames @30 fps). `NUDGE.PUSH_FRAME` = 165 (the push itself). `hold` = finished pose (seal resting on the middle of the chest, for p10). `speed` = replay speed. `at` = 7 shot-clock frames [approach, roll, haul, arch, rush, nudge-hit start, settle end] to time-warp the SAME drawing onto the voice (canonical `NUDGE_MARKS` = [0,30,70,100,130,150,215]). Same drawing every time: do NOT redraw it.
 - [x] step 2: p01 shot list PUSHED (`parts/dp-humpback-p01.md`, 19 shots S01-S19; S05 = one 23 s nudge shot; S06 = title card).
-- Next action (claude-M): step 3 p01 MUSE FOOT slots + sound cues in `inbox/humpback-MUSE.md`.
+- [x] step 3: p01 MUSE FOOT slots (7: S02 S07 S09 S13 S15 S17 S18) + sound cues PUSHED (`inbox/humpback-MUSE.md`).
+- Next action (claude-M): step 4 p01 common.tsx/helpers (`studio/src/episodes/dp-humpback-p01/`), then shots S01-S19.
