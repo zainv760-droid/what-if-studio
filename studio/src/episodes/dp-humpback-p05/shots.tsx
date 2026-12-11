@@ -245,3 +245,75 @@ export const S12: React.FC<ShotProps> = ({ t, len }) => {
     </Cam>
   );
 };
+
+/** 39.82 "going by their bodies and how they behave when attacked." FOOT+LABEL: a humpback's fluke and body as an orca closes in (stand-in), dark teal grade, PUSH_IN. */
+export const S13: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 39.82;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S13" want="humpback's fluke and body as an orca closes in (place stand-in), dark teal grade" search="humpback fluke tail slap" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(40.28, s0), text: 'GOING BY THEIR BODIES', x: 960, y: 170 },
+          { at: ev(41.56, s0), text: 'HOW THEY BEHAVE WHEN ATTACKED', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 43.08 "What tips the scale?" ICON+LABEL: a big balance scale, tipping, centre frame. PUSH_IN. */
+export const S14: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 43.08;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={540}>
+      <DpMonterey t={t} dim={0.3} />
+      <ScaleIcon x={960} y={560} t={t} tilt={16} s={1.6} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(43.08, s0), text: 'WHAT TIPS THE SCALE?', x: 960, y: 170 },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 44.60 "To find out, you have to look at what the orcas want from them." FOOT+LABEL: an orca pod at sea, watching, closing slowly (stand-in), dark teal grade, PUSH_IN. */
+export const S15: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 44.6;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S15" want="orca pod at sea, watching, closing slowly (place stand-in), dark teal grade" search="orca pod watching ocean" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(44.6, s0), text: 'TO FIND OUT', x: 960, y: 170 },
+          { at: ev(46.57, s0), text: 'WHAT ORCAS WANT FROM THEM', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 48.36 "Orcas do hunt humpbacks, but mostly the young." FOOT+LABEL: a mother humpback with her calf at the surface (stand-in), dark teal grade, PUSH_IN. */
+export const S16: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 48.36;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S16" want="mother humpback with her calf at the surface (place stand-in), dark teal grade" search="mother humpback calf surface" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(48.36, s0), text: 'ORCAS DO HUNT HUMPBACKS', x: 960, y: 170 },
+          { at: ev(50.54, s0), text: 'BUT MOSTLY THE YOUNG', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
