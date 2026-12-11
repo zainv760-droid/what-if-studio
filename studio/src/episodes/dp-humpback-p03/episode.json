@@ -13,5 +13,260 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "card",
+   "set": "",
+   "note": "SOMETIMES THE COST IS ENORMOUS text"
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "set": "",
+   "note": "Monterey coast (FOOT)"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "gray whale and calf flee, orcas close in"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "calf drifts still, mother circles"
+  },
+  {
+   "id": "S05",
+   "size": "footage",
+   "set": "",
+   "note": "two humpbacks together (FOOT)"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "fourteen more arrive, ring forms"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "16 in a ring, HourClock, MORE THAN 6 HOURS"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "set": "",
+   "note": "humpbacks crowd between orcas and calf"
+  },
+  {
+   "id": "S09",
+   "size": "footage",
+   "set": "",
+   "note": "group of humpbacks, big 16 (FOOT)"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "gray whale calf beside big humpback"
+  },
+  {
+   "id": "S11",
+   "size": "card",
+   "set": "",
+   "note": "AN AFTERNOON WITH NOTHING TO GAIN"
+  },
+  {
+   "id": "S12",
+   "size": "data",
+   "set": "",
+   "note": "115 dots, 48 turn orange"
+  },
+  {
+   "id": "S13",
+   "size": "footage",
+   "set": "",
+   "note": "Monterey coast, boats/kelp (FOOT)"
+  },
+  {
+   "id": "S14",
+   "size": "icon",
+   "set": "",
+   "note": "toggle switch OFF to ON"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "far orcas, far humpback, dotted distance line"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "orca pod glides toward seal"
+  },
+  {
+   "id": "S17",
+   "size": "footage",
+   "set": "",
+   "note": "killer whale pod at sea (FOOT)"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "",
+   "note": "seal and dolphin, faint rings at heads"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "",
+   "note": "orcas hunt in near silence"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "",
+   "note": "orcas get noisy, seal bolts"
+  },
+  {
+   "id": "S21",
+   "size": "footage",
+   "set": "",
+   "note": "orcas surfacing fast chase (FOOT)"
+  },
+  {
+   "id": "S22",
+   "size": "data",
+   "set": "",
+   "note": "AIR/WATER tracks, ROUGHLY 4X"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "set": "",
+   "note": "orca call rings across kilometres"
+  },
+  {
+   "id": "S24",
+   "size": "footage",
+   "set": "",
+   "note": "humpback in dark murky water (FOOT)"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "set": "",
+   "note": "humpback head close, ring ping at ear"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "And"
+  },
+  {
+   "shot": "S02",
+   "at": "In"
+  },
+  {
+   "shot": "S03",
+   "at": "orcas"
+  },
+  {
+   "shot": "S04",
+   "at": "and#2"
+  },
+  {
+   "shot": "S05",
+   "at": "Two"
+  },
+  {
+   "shot": "S06",
+   "at": "At"
+  },
+  {
+   "shot": "S07",
+   "at": "Together"
+  },
+  {
+   "shot": "S08",
+   "at": "apparently"
+  },
+  {
+   "shot": "S09",
+   "at": "Sixteen"
+  },
+  {
+   "shot": "S10",
+   "at": "A"
+  },
+  {
+   "shot": "S11",
+   "at": "An"
+  },
+  {
+   "shot": "S12",
+   "at": "Monterey"
+  },
+  {
+   "shot": "S13",
+   "at": "more"
+  },
+  {
+   "shot": "S14",
+   "at": "So"
+  },
+  {
+   "shot": "S15",
+   "at": "and"
+  },
+  {
+   "shot": "S16",
+   "at": "The"
+  },
+  {
+   "shot": "S17",
+   "at": "Mammal"
+  },
+  {
+   "shot": "S18",
+   "at": "Seals"
+  },
+  {
+   "shot": "S19",
+   "at": "So"
+  },
+  {
+   "shot": "S20",
+   "at": "and"
+  },
+  {
+   "shot": "S21",
+   "at": "calling"
+  },
+  {
+   "shot": "S22",
+   "at": "Underwater"
+  },
+  {
+   "shot": "S23",
+   "at": "and"
+  },
+  {
+   "shot": "S24",
+   "at": "A"
+  },
+  {
+   "shot": "S25",
+   "at": "It"
+  }
+ ],
+ "fx": []
 }

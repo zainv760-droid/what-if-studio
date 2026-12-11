@@ -1,0 +1,437 @@
+{
+ "slug": "dp-humpback-p03",
+ "title": "",
+ "fps": 30,
+ "total": 2176,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 100,
+   "t0": 0,
+   "t1": 100,
+   "line": "And sometimes the cost is enormous."
+  },
+  {
+   "shot": "S02",
+   "a": 100,
+   "b": 201,
+   "t0": 0,
+   "t1": 101,
+   "line": "In May 2012, in Monterey Bay, California,"
+  },
+  {
+   "shot": "S03",
+   "a": 201,
+   "b": 284,
+   "t0": 0,
+   "t1": 83,
+   "line": "orcas attacked a gray whale and her calf,"
+  },
+  {
+   "shot": "S04",
+   "a": 284,
+   "b": 333,
+   "t0": 0,
+   "t1": 49,
+   "line": "and the calf died."
+  },
+  {
+   "shot": "S05",
+   "a": 333,
+   "b": 408,
+   "t0": 0,
+   "t1": 75,
+   "line": "Two humpbacks were already nearby."
+  },
+  {
+   "shot": "S06",
+   "a": 408,
+   "b": 480,
+   "t0": 0,
+   "t1": 72,
+   "line": "At least fourteen more arrived."
+  },
+  {
+   "shot": "S07",
+   "a": 480,
+   "b": 604,
+   "t0": 0,
+   "t1": 124,
+   "line": "Together, they stayed around the orcas for more than six hours,"
+  },
+  {
+   "shot": "S08",
+   "a": 604,
+   "b": 702,
+   "t0": 0,
+   "t1": 98,
+   "line": "apparently trying to stop them from feeding on the body."
+  },
+  {
+   "shot": "S09",
+   "a": 702,
+   "b": 761,
+   "t0": 0,
+   "t1": 59,
+   "line": "Sixteen humpbacks."
+  },
+  {
+   "shot": "S10",
+   "a": 761,
+   "b": 828,
+   "t0": 0,
+   "t1": 67,
+   "line": "A calf from a different species."
+  },
+  {
+   "shot": "S11",
+   "a": 828,
+   "b": 910,
+   "t0": 0,
+   "t1": 82,
+   "line": "An afternoon with nothing to gain."
+  },
+  {
+   "shot": "S12",
+   "a": 910,
+   "b": 1070,
+   "t0": 0,
+   "t1": 160,
+   "line": "Monterey Bay alone accounts for 48 of the 115 recorded encounters,"
+  },
+  {
+   "shot": "S13",
+   "a": 1070,
+   "b": 1123,
+   "t0": 0,
+   "t1": 53,
+   "line": "more than anywhere else."
+  },
+  {
+   "shot": "S14",
+   "a": 1123,
+   "b": 1208,
+   "t0": 0,
+   "t1": 85,
+   "line": "So something is switching these whales on,"
+  },
+  {
+   "shot": "S15",
+   "a": 1208,
+   "b": 1265,
+   "t0": 0,
+   "t1": 57,
+   "line": "and it works from a distance."
+  },
+  {
+   "shot": "S16",
+   "a": 1265,
+   "b": 1365,
+   "t0": 0,
+   "t1": 100,
+   "line": "The best clue is hiding in how orcas hunt."
+  },
+  {
+   "shot": "S17",
+   "a": 1365,
+   "b": 1447,
+   "t0": 0,
+   "t1": 82,
+   "line": "Mammal- eating killer whales have a problem."
+  },
+  {
+   "shot": "S18",
+   "a": 1447,
+   "b": 1540,
+   "t0": 0,
+   "t1": 93,
+   "line": "Seals and dolphins are excellent listeners."
+  },
+  {
+   "shot": "S19",
+   "a": 1540,
+   "b": 1673,
+   "t0": 0,
+   "t1": 133,
+   "line": "So studies suggest these pods tend to hunt in near silence,"
+  },
+  {
+   "shot": "S20",
+   "a": 1673,
+   "b": 1764,
+   "t0": 0,
+   "t1": 91,
+   "line": "and get noisy only once the attack begins,"
+  },
+  {
+   "shot": "S21",
+   "a": 1764,
+   "b": 1849,
+   "t0": 0,
+   "t1": 85,
+   "line": "calling to each other as the chase breaks open."
+  },
+  {
+   "shot": "S22",
+   "a": 1849,
+   "b": 1987,
+   "t0": 0,
+   "t1": 138,
+   "line": "Underwater, sound travels roughly four times faster than it does in air,"
+  },
+  {
+   "shot": "S23",
+   "a": 1987,
+   "b": 2056,
+   "t0": 0,
+   "t1": 69,
+   "line": "and it can carry for kilometres."
+  },
+  {
+   "shot": "S24",
+   "a": 2056,
+   "b": 2129,
+   "t0": 0,
+   "t1": 73,
+   "line": "A humpback doesn't need to see a hunt."
+  },
+  {
+   "shot": "S25",
+   "a": 2129,
+   "b": 2176,
+   "t0": 0,
+   "t1": 47,
+   "line": "It can hear one begin."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "card",
+   "key": 50,
+   "len": 100,
+   "first": 0,
+   "line": "And sometimes the cost is enormous.",
+   "note": "SOMETIMES THE COST IS ENORMOUS text"
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "key": 50,
+   "len": 101,
+   "first": 100,
+   "line": "In May 2012, in Monterey Bay, California,",
+   "note": "Monterey coast (FOOT)"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 41,
+   "len": 83,
+   "first": 201,
+   "line": "orcas attacked a gray whale and her calf,",
+   "note": "gray whale and calf flee, orcas close in"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 24,
+   "len": 49,
+   "first": 284,
+   "line": "and the calf died.",
+   "note": "calf drifts still, mother circles"
+  },
+  {
+   "id": "S05",
+   "size": "footage",
+   "key": 37,
+   "len": 75,
+   "first": 333,
+   "line": "Two humpbacks were already nearby.",
+   "note": "two humpbacks together (FOOT)"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 36,
+   "len": 72,
+   "first": 408,
+   "line": "At least fourteen more arrived.",
+   "note": "fourteen more arrive, ring forms"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 62,
+   "len": 124,
+   "first": 480,
+   "line": "Together, they stayed around the orcas for more than six hours,",
+   "note": "16 in a ring, HourClock, MORE THAN 6 HOURS"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 49,
+   "len": 98,
+   "first": 604,
+   "line": "apparently trying to stop them from feeding on the body.",
+   "note": "humpbacks crowd between orcas and calf"
+  },
+  {
+   "id": "S09",
+   "size": "footage",
+   "key": 29,
+   "len": 59,
+   "first": 702,
+   "line": "Sixteen humpbacks.",
+   "note": "group of humpbacks, big 16 (FOOT)"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 33,
+   "len": 67,
+   "first": 761,
+   "line": "A calf from a different species.",
+   "note": "gray whale calf beside big humpback"
+  },
+  {
+   "id": "S11",
+   "size": "card",
+   "key": 41,
+   "len": 82,
+   "first": 828,
+   "line": "An afternoon with nothing to gain.",
+   "note": "AN AFTERNOON WITH NOTHING TO GAIN"
+  },
+  {
+   "id": "S12",
+   "size": "data",
+   "key": 80,
+   "len": 160,
+   "first": 910,
+   "line": "Monterey Bay alone accounts for 48 of the 115 recorded encounters,",
+   "note": "115 dots, 48 turn orange"
+  },
+  {
+   "id": "S13",
+   "size": "footage",
+   "key": 26,
+   "len": 53,
+   "first": 1070,
+   "line": "more than anywhere else.",
+   "note": "Monterey coast, boats/kelp (FOOT)"
+  },
+  {
+   "id": "S14",
+   "size": "icon",
+   "key": 42,
+   "len": 85,
+   "first": 1123,
+   "line": "So something is switching these whales on,",
+   "note": "toggle switch OFF to ON"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 28,
+   "len": 57,
+   "first": 1208,
+   "line": "and it works from a distance.",
+   "note": "far orcas, far humpback, dotted distance line"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 50,
+   "len": 100,
+   "first": 1265,
+   "line": "The best clue is hiding in how orcas hunt.",
+   "note": "orca pod glides toward seal"
+  },
+  {
+   "id": "S17",
+   "size": "footage",
+   "key": 41,
+   "len": 82,
+   "first": 1365,
+   "line": "Mammal- eating killer whales have a problem.",
+   "note": "killer whale pod at sea (FOOT)"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 46,
+   "len": 93,
+   "first": 1447,
+   "line": "Seals and dolphins are excellent listeners.",
+   "note": "seal and dolphin, faint rings at heads"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 66,
+   "len": 133,
+   "first": 1540,
+   "line": "So studies suggest these pods tend to hunt in near silence,",
+   "note": "orcas hunt in near silence"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 45,
+   "len": 91,
+   "first": 1673,
+   "line": "and get noisy only once the attack begins,",
+   "note": "orcas get noisy, seal bolts"
+  },
+  {
+   "id": "S21",
+   "size": "footage",
+   "key": 42,
+   "len": 85,
+   "first": 1764,
+   "line": "calling to each other as the chase breaks open.",
+   "note": "orcas surfacing fast chase (FOOT)"
+  },
+  {
+   "id": "S22",
+   "size": "data",
+   "key": 69,
+   "len": 138,
+   "first": 1849,
+   "line": "Underwater, sound travels roughly four times faster than it does in air,",
+   "note": "AIR/WATER tracks, ROUGHLY 4X"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 34,
+   "len": 69,
+   "first": 1987,
+   "line": "and it can carry for kilometres.",
+   "note": "orca call rings across kilometres"
+  },
+  {
+   "id": "S24",
+   "size": "footage",
+   "key": 36,
+   "len": 73,
+   "first": 2056,
+   "line": "A humpback doesn't need to see a hunt.",
+   "note": "humpback in dark murky water (FOOT)"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "key": 23,
+   "len": 47,
+   "first": 2129,
+   "line": "It can hear one begin.",
+   "note": "humpback head close, ring ping at ear"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}
