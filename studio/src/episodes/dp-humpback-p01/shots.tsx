@@ -263,3 +263,36 @@ export const S16: React.FC<ShotProps> = ({ t, len }) => {
     </Cam>
   );
 };
+
+// ---------------------------------------------------------------- THE SUNFISH + END (74.10 - 84.5)
+
+/** 74.10 "Then there's the ocean sunfish, a fish that is basically" FOOT: ocean sunfish, side view (real stand-in). */
+export const S17: React.FC<ShotProps> = ({ t, len }) => (
+  <g>
+    <DpFootageSlot slug={SLUG} id="S17" want="Ocean sunfish swimming, side view, dark teal grade" search="ocean sunfish swimming" t={t} len={len} />
+    <DpLabelChip x={960} y={880} text="OCEAN SUNFISH" t={t - ev(75.08, 74.1)} size={54} />
+  </g>
+);
+
+/** 78.00 "a swimming head and is hardly built for fighting or running." FOOT: ocean sunfish close-up (second clip, a different one from S17). */
+export const S18: React.FC<ShotProps> = ({ t, len }) => (
+  <DpFootageSlot slug={SLUG} id="S18" want="Ocean sunfish close-up of the face and fin, dark grade" search="ocean sunfish face close up" t={t} len={len} zoom={[1, 1.08]} />
+);
+
+/** 81.38 "Humpbacks have apparently gone to bat for those too." ANIM+LABEL: a humpback glides toward camera, a small ghost round shape ahead of it (no hero glow). */
+export const S19: React.FC<ShotProps> = ({ t, len }) => {
+  const k = clamp(t / Math.max(1, len));
+  const out = easeInOut(clamp((t - (len - 26)) / 26));
+  const sc = 1 + 0.12 * k - 0.1 * out;
+  return (
+    <g transform={`translate(960 540) scale(${sc}) translate(-960 -540)`}>
+      <DpOcean t={t} tone="deep" />
+      <g opacity={0.5}>
+        <ellipse cx={1500} cy={560 + Math.sin(t / 24) * 6} rx={110} ry={104} fill="none" stroke={DP.white} strokeWidth={5} strokeDasharray="16 12" />
+      </g>
+      <DpHumpback x={lerp(760, 940, k)} y={560} scale={lerp(0.62, 0.84, k)} t={t} />
+      <DpLabelChip x={960} y={930} text="HUMPBACKS HAVE APPARENTLY GONE TO BAT" t={t - ev(82.03, 81.38)} size={46} />
+      <DpGrade vignette={false} tint={0.1} />
+    </g>
+  );
+};

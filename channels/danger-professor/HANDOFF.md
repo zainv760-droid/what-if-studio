@@ -249,5 +249,5 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] step 2: p01 shot list PUSHED (`parts/dp-humpback-p01.md`, 19 shots S01-S19; S05 = one 23 s nudge shot; S06 = title card).
 - [x] step 3: p01 MUSE FOOT slots (7: S02 S07 S09 S13 S15 S17 S18) + sound cues PUSHED (`inbox/humpback-MUSE.md`).
 - [x] step 4: p01 `studio/src/episodes/dp-humpback-p01/common.tsx` PUSHED (tsc 0): ev, Cam, Dark, Vig, ChipSeq, OrcaRing, ObserverTimeline, NamePlates, NineHumpbacks, ReviewPapers. DpNudge got `whaleOpacity` prop (same drawing).
-- [~] step 5: p01 `shots.tsx` S01-S16 written (tsc 0; S05 = DpNudge on voice marks). Next shots: S17-S19. Episode not registered in episodes/index.ts yet (step 6).
-- Next action (claude-M): write S17-S19 in `dp-humpback-p01/shots.tsx`, push; then step 6 (episode.json shots+edit, timeline via plan.py, register in episodes/index.ts).
+- [x] step 5: p01 `shots.tsx` S01-S19 ALL written (tsc 0; S05 = DpNudge on voice marks). Episode not registered in episodes/index.ts yet (step 6).
+- Next action (claude-M): step 6 (episode.json shots+edit, timeline via plan.py, register in episodes/index.ts).
