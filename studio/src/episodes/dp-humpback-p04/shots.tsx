@@ -5,7 +5,7 @@ import {
   DP, DPFONT, DpFootageSlot, DpGrade, DpGrayWhale, DpHumpback, DpMonterey, DpOrca, DpSeal, DpSoundWave, DpTextCard, dpWords,
 } from '../../engine/dp';
 import {
-  Cam, CallTimeline, ChipSeq, CommentBubbles, Dark, QuestionMark, SLUG, Sunfish, Vig, ev, popIn,
+  Cam, CallTimeline, ChipSeq, CommentBubbles, CrackCard, Dark, QuestionMark, SLUG, Sunfish, Vig, ev, popIn,
 } from './common';
 
 // dp-humpback-p04: Pitman's team noticed a pattern, hydrophones recorded the orcas calling before any humpbacks had arrived, the proposal: humpbacks may first respond to the sound of an attacking orca.
@@ -248,6 +248,87 @@ export const S12: React.FC<ShotProps> = ({ t, len }) => {
         chips={[
           { at: ev(39.48, s0), text: 'TELL ME WHERE YOU LAND', x: 960, y: 170 },
           { at: ev(40.48, s0), text: 'IN THE COMMENTS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 41.59 "But that explanation has a problem." ANIM+LABEL: the proposal card cracks, an orca call ring fades unanswered, the humpbacks hold. PUSH_IN. */
+export const S13: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 41.59;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.3}>
+        <DpHumpback uid="h1" x={700} y={820} scale={0.55} t={t} swim={0.2} />
+        <DpHumpback uid="h2" x={1220} y={820} scale={0.55} t={t + 12} swim={0.2} />
+      </DpMonterey>
+      <DpSoundWave x={500} y={700} t={t} angle={0} spread={50} len={800} life={140} kind="call" opacity={0.4} source={false} />
+      <CrackCard t={t} x={960} y={480} crackAt={ev(42.7, s0)} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(41.59, s0), text: 'BUT THAT EXPLANATION', x: 960, y: 170 },
+          { at: ev(42.7, s0), text: 'HAS A PROBLEM', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 43.85 "If humpbacks sprinted toward every orca sound, they'd be reckless." FOOT+LABEL: humpbacks sprinting at the surface toward every orca sound (stand-in), dark teal grade, PUSH_IN. */
+export const S14: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 43.85;
+  return (
+    <Cam t={t} len={len} from={1} to={1.1} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S14" want="humpbacks sprinting at the surface toward every orca sound (place stand-in), dark teal grade" search="humpback whales sprinting surface" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(44.52, s0), text: 'SPRINTED TOWARD EVERY ORCA SOUND', x: 960, y: 170 },
+          { at: ev(46.73, s0), text: "THEY'D BE RECKLESS", x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 47.98 "And the evidence says they aren't." ANIM+LABEL: humpbacks hold their ground, orca call rings pass, they do not sprint. PUSH_IN. */
+export const S15: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 47.98;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25}>
+        <DpHumpback uid="h1" x={700} y={620} scale={0.6} t={t} swim={0.15} />
+        <DpHumpback uid="h2" x={1100} y={760} scale={0.55} t={t + 12} swim={0.15} />
+      </DpMonterey>
+      <DpSoundWave x={1700} y={620} t={t} angle={180} spread={30} len={1400} life={120} kind="call" opacity={0.5} source={false} target={{ x: 300, y: 620 }} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(48.36, s0), text: 'THE EVIDENCE SAYS', x: 960, y: 170 },
+          { at: ev(48.98, s0), text: "THEY AREN'T", x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 49.83 "In the northeast Atlantic, researchers fitted humpbacks with tags" FOOT+LABEL: a tagging boat in the northeast Atlantic, researchers tagging a humpback (stand-in), dark teal grade, PUSH_IN. */
+export const S16: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 49.83;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S16" want="tagging boat in the northeast Atlantic, researchers tagging a humpback (place stand-in), dark teal grade" search="whale tagging research boat" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(50.29, s0), text: 'IN THE NORTHEAST ATLANTIC', x: 960, y: 170 },
+          { at: ev(51.37, s0), text: 'FITTED HUMPBACKS WITH TAGS', x: 960, y: 170, accent: true },
         ]}
       />
       <DpGrade vignette={false} tint={0.1} />
