@@ -5,7 +5,7 @@ import {
   DP, DPFONT, DpFootageSlot, DpGrade, DpGrayWhale, DpHumpback, DpMonterey, DpOcean, DpOrca, DpTextCard, dpWords,
 } from '../../engine/dp';
 import {
-  Cam, ChipSeq, Dark, FlipperLabel, GhostCompare, MobCrowd, RakeBar, RakeMarks, SLUG, Vig, WarningMark, ev, popIn,
+  Cam, ChipSeq, Dark, FlipperLabel, GhostCompare, MobBirds, MobCrowd, RakeBar, RakeMarks, SLUG, Vig, WarningMark, ev, popIn,
 } from './common';
 
 // dp-humpback-p06: Adults are another matter — a humpback is around fifteen metres long and weighs thirty tonnes or more, about three cars end to end, with the weight of five or six elephants, and it carries weapons.
@@ -333,6 +333,118 @@ export const S16: React.FC<ShotProps> = ({ t, len }) => {
         chips={[
           { at: ev(58.95, s0), text: 'IN MORE THAN HALF', x: 960, y: 170 },
           { at: ev(60.02, s0), text: 'OF THE FIFTY-SIX INTERACTIONS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 61.19 "where they engaged an attacking pod." ANIM+LABEL: humpbacks engage an attacking orca pod, the pod turns. PUSH_IN. */
+export const S17: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 61.19;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25} />
+      <MobCrowd t={t} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(61.62, s0), text: 'WHERE THEY ENGAGED', x: 960, y: 170 },
+          { at: ev(62.32, s0), text: 'AN ATTACKING POD', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 63.38 "Biologists have a word for it: mobbing." TEXT (black card, slow PUSH_IN). */
+export const S18: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 63.38;
+  const k = clamp(t / Math.max(1, len));
+  return (
+    <g transform={`translate(960 540) scale(${1 + 0.05 * k}) translate(-960 -540)`}>
+      <DpTextCard
+        t={t}
+        bg="black"
+        size={170}
+        lines={dpWords('BIOLOGISTS HAVE / A WORD FOR IT: *MOBBING*', [ev(63.38, s0), ev(63.91, s0), ev(64.14, s0), ev(64.38, s0), ev(64.61, s0), ev(64.85, s0), ev(65.4, s0)])}
+      />
+    </g>
+  );
+};
+
+/** 66.49 "Small birds do it to hawks, swarming until the predator gives up." ANIM+LABEL: small birds swarm a hawk until it gives up. PUSH_IN. */
+export const S19: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 66.49;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25} />
+      <MobBirds t={t} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(66.78, s0), text: 'SMALL BIRDS DO IT TO HAWKS', x: 960, y: 170 },
+          { at: ev(68.41, s0), text: 'SWARMING UNTIL THE PREDATOR GIVES UP', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 70.81 "Pilot whales mob orcas too." FOOT+LABEL: pilot whales mobbing orcas at sea (stand-in), dark teal grade, PUSH_IN. */
+export const S20: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 70.81;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S20" want="pilot whales mobbing orcas at sea (place stand-in), dark teal grade" search="pilot whales mobbing orcas" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(71.76, s0), text: 'PILOT WHALES MOB ORCAS TOO', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 73.22 "So the humpbacks may not be winning fights." ANIM+LABEL: humpbacks mob, the orca turns away, no win claimed. PUSH_IN. */
+export const S21: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 73.22;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25} />
+      <MobCrowd t={t} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(74.23, s0), text: 'MAY NOT BE WINNING FIGHTS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 76.06 "They may simply be making the hunt too much trouble." ANIM+LABEL: the orca gives up and swims away, the humpbacks hold, slow PUSH_IN, tail into p07. */
+export const S22: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 76.06;
+  const k = easeOut(clamp(t / Math.max(1, len)));
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25}>
+        <DpHumpback uid="h1" x={700} y={620} scale={0.6} t={t} swim={0.2} />
+        <DpHumpback uid="h2" x={1100} y={760} scale={0.55} t={t + 12} swim={0.2} />
+        <DpOrca uid="o1" flip x={lerp(1200, 1800, k)} y={560 + Math.sin(t / 16) * 12} scale={0.55} t={t} mouth={0.15} opacity={0.8} />
+      </DpMonterey>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(76.28, s0), text: 'THEY MAY SIMPLY BE MAKING', x: 960, y: 170, accent: true },
+          { at: ev(77.66, s0), text: 'THE HUNT TOO MUCH TROUBLE', x: 960, y: 170 },
         ]}
       />
       <DpGrade vignette={false} tint={0.1} />
