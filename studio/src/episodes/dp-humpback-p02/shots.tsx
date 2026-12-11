@@ -92,3 +92,47 @@ export const S04: React.FC<ShotProps> = ({ t, len }) => {
     </Cam>
   );
 };
+
+// ---------------------------------------------------------------- 12.64 - 26.25: who the orcas were, and what they were doing
+
+/** 12.64 "The killer whales involved were almost all the mammal-eating kind," FOOT+LABEL. */
+export const S05: React.FC<ShotProps> = ({ t, len }) => (
+  <g>
+    <DpFootageSlot slug={SLUG} id="S05" want="killer whale pod hunting at sea (mammal-eating type stand-in), dark teal grade" search="killer whales ocean" t={t} len={len} />
+    <DpLabelChip x={960} y={860} text="MAMMAL-EATING KILLER WHALES" t={t - ev(15.27, 12.64)} size={54} />
+  </g>
+);
+
+/** 16.53 "and when humpbacks approached," FOOT: a humpback swimming toward the camera. */
+export const S06: React.FC<ShotProps> = ({ t, len }) => (
+  <DpFootageSlot slug={SLUG} id="S06" want="humpback swimming toward camera or toward a boat, dark teal grade" search="humpback whale ocean" t={t} len={len} />
+);
+
+/** 18.12 "more than 87 percent of those orcas were in the middle of an attack or a meal." DATA+LABEL: cyan gauge sweeps to 87%, small orca beside it. */
+export const S07: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 18.12;
+  const tNum = ev(18.66, s0);
+  const num = easeOut(clamp((t - tNum) / 8));
+  const jaw = clamp((t - ev(21.17, s0)) / 12);
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpOcean t={t} tone="deep" dim={0.4} />
+      <DpGauge x={700} y={780} r={330} value={0.87} t={Math.max(0, t - 4)} />
+      <g opacity={num} transform={`translate(1370 0)`} fontFamily={DPFONT} fontWeight={900}>
+        <text y={400 - (1 - num) * 20} textAnchor="middle" fontSize={64} letterSpacing={8} fill={DP.white} stroke={DP.ink} strokeWidth={6} paintOrder="stroke">MORE THAN</text>
+        <text y={640 - (1 - num) * 20} textAnchor="middle" fontSize={270} fill={DP.orange} stroke={DP.ink} strokeWidth={8} paintOrder="stroke" letterSpacing={4}>87%</text>
+      </g>
+      <DpOrca uid="o" x={1400} y={850} scale={0.34} t={t} mouth={0.2 + 0.6 * jaw} flip />
+      <DpLabelChip x={960} y={170} text="IN THE MIDDLE OF AN ATTACK OR A MEAL" t={t - ev(21.17, s0)} size={46} />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 23.14 "The humpbacks were turning up at hunts." FOOT: orcas hunting a seal or sea lion, splashes. */
+export const S08: React.FC<ShotProps> = ({ t, len }) => (
+  <g>
+    <DpFootageSlot slug={SLUG} id="S08" want="orcas hunting a seal or sea lion, splashes at the surface (stand-in), dark teal grade" search="orca hunting" t={t} len={len} />
+    <DpLabelChip x={960} y={860} text="TURNING UP AT HUNTS" t={t - ev(24.77, 23.14)} size={54} />
+  </g>
+);
