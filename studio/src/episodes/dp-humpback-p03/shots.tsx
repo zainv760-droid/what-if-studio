@@ -89,3 +89,98 @@ export const S04: React.FC<ShotProps> = ({ t, len }) => {
     </Cam>
   );
 };
+
+// ---------------------------------------------------------------- 11.16 - 23.45: two humpbacks, fourteen more, six hours around the orcas
+
+/** The scene the ring surrounds: the calf's still body on the seabed side, two orcas close by. Shared by S06 / S07 so the drawing never changes. */
+const Centre: React.FC<{ t: number; spread?: number; mouth?: number }> = ({ t, spread = 0, mouth = 0.15 }) => (
+  <g>
+    <DpGrayWhale uid="calf" flip x={960} y={800} scale={0.6} t={t} swim={0.04} rot={-12} />
+    <DpOrca uid="c1" x={880 - spread} y={620 + Math.sin(t / 20) * 8} scale={0.5} t={t} mouth={mouth} />
+    <DpOrca uid="c2" flip x={1060 + spread} y={668 + Math.sin(t / 23) * 8} scale={0.46} t={t + 9} male={false} mouth={mouth} />
+  </g>
+);
+
+/** 11.16 "Two humpbacks were already nearby." FOOT+LABEL: two humpbacks swimming together (stand-in). */
+export const S05: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 11.16;
+  return (
+    <g>
+      <DpFootageSlot slug={SLUG} id="S05" want="two humpbacks surfacing or swimming together (modern stand-in), dark green-teal grade" search="humpback whale surfacing" t={t} len={len} />
+      <g transform="translate(0 0)">
+        <ChipSeq
+          t={t}
+          chips={[
+            { at: ev(11.46, s0), text: 'TWO HUMPBACKS', x: 960, y: 860 },
+            { at: ev(12.23, s0), text: 'ALREADY NEARBY', x: 960, y: 860, accent: true },
+          ]}
+        />
+      </g>
+    </g>
+  );
+};
+
+/** 13.66 "At least fourteen more arrived." ANIM+LABEL: the two stay, fourteen more swim in from both edges, one every couple of frames. PULL_OUT. */
+export const S06: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 13.66;
+  return (
+    <Cam t={t} len={len} from={1.14} to={1} cx={960} cy={640}>
+      <DpMonterey t={t}>
+        <HumpbackRing t={t} baseScale={0.3} arrive={{ at: 2, stagger: 2, dur: 34, first: 2 }}>
+          <Centre t={t} />
+        </HumpbackRing>
+      </DpMonterey>
+      <DpLabelChip x={960} y={170} text="AT LEAST FOURTEEN MORE" t={t - ev(14.29, s0)} size={58} accent />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 16.07 "Together, they stayed around the orcas for more than six hours," ANIM+LABEL: all 16 in a slow ring around the orcas and the calf, a clock sweeps. */
+export const S07: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 16.07;
+  return (
+    <Cam t={t} len={len} from={1} to={1.1} cx={960} cy={640}>
+      <DpMonterey t={t}>
+        <HumpbackRing t={t} baseScale={0.3} spin={t * 0.004}>
+          <Centre t={t} />
+        </HumpbackRing>
+      </DpMonterey>
+      <HourClock x={1700} y={330} p={t / Math.max(1, len)} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(16.07, s0), text: 'TOGETHER', x: 960, y: 170 },
+          { at: ev(18.83, s0), text: 'MORE THAN 6 HOURS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 20.18 "apparently trying to stop them from feeding on the body." ANIM+LABEL: humpbacks crowd between the orcas and the calf's body, the orcas keep their distance. */
+export const S08: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 20.18;
+  const k = easeInOut(clamp(t / Math.max(1, len)));
+  return (
+    <Cam t={t} len={len} from={1} to={1.12} cx={900} cy={680}>
+      <DpMonterey t={t}>
+        <DpGrayWhale uid="calf" flip x={600} y={830} scale={0.7} t={t} swim={0.04} rot={-12} />
+        <DpOrca uid="e1" flip x={1560 + 50 * k} y={560 + Math.sin(t / 18) * 10} scale={0.55} t={t} mouth={0.3} />
+        <DpOrca uid="e2" flip x={1700 + 40 * k} y={760 + Math.sin(t / 21) * 10} scale={0.48} t={t + 12} male={false} mouth={0.2} />
+        <DpHumpback uid="w1" x={lerp(900, 960, k)} y={520} scale={0.56} t={t} opacity={0.85} />
+        <DpHumpback uid="w2" x={lerp(1040, 1100, k)} y={640} scale={0.6} t={t + 14} />
+        <DpHumpback uid="w3" x={lerp(960, 1020, k)} y={780} scale={0.62} t={t + 27} />
+      </DpMonterey>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(20.18, s0), text: 'APPARENTLY TRYING TO STOP THEM', x: 1100, y: 170 },
+          { at: ev(21.7, s0), text: 'FROM FEEDING ON THE BODY', x: 700, y: 170, tx: 600, ty: 790, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
