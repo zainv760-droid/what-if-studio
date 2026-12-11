@@ -2,10 +2,10 @@ import React from 'react';
 import { ShotProps } from '../../engine/episode';
 import { clamp, easeInOut, easeOut, lerp } from '../../engine/anim';
 import {
-  DP, DPFONT, DpFootageSlot, DpGrade, DpHumpback, DpMonterey, DpOcean, DpOrca, DpTextCard, dpWords,
+  DP, DPFONT, DpFootageSlot, DpGrade, DpGrayWhale, DpHumpback, DpMonterey, DpOcean, DpOrca, DpTextCard, dpWords,
 } from '../../engine/dp';
 import {
-  Cam, ChipSeq, Dark, FlipperLabel, GhostCompare, RakeBar, RakeMarks, SLUG, Vig, WarningMark, ev, popIn,
+  Cam, ChipSeq, Dark, FlipperLabel, GhostCompare, MobCrowd, RakeBar, RakeMarks, SLUG, Vig, WarningMark, ev, popIn,
 } from './common';
 
 // dp-humpback-p06: Adults are another matter — a humpback is around fifteen metres long and weighs thirty tonnes or more, about three cars end to end, with the weight of five or six elephants, and it carries weapons.
@@ -251,6 +251,88 @@ export const S12: React.FC<ShotProps> = ({ t, len }) => {
         t={t}
         chips={[
           { at: ev(44.43, s0), text: 'NOW THE CAVEAT', x: 960, y: 170 },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 45.98 "The review reports no confirmed case of a humpback landing a clear blow on an orca." TEXT (black card, slow PUSH_IN). */
+export const S13: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 45.98;
+  const k = clamp(t / Math.max(1, len));
+  return (
+    <g transform={`translate(960 540) scale(${1 + 0.05 * k}) translate(-960 -540)`}>
+      <DpTextCard
+        t={t}
+        bg="black"
+        size={170}
+        lines={dpWords('THE REVIEW REPORTS / NO CONFIRMED *BLOW*', [ev(45.98, s0), ev(46.22, s0), ev(46.62, s0), ev(47.01, s0), ev(47.25, s0), ev(47.79, s0), ev(48.03, s0), ev(48.27, s0), ev(48.51, s0), ev(48.9, s0), ev(49.3, s0), ev(49.54, s0), ev(49.78, s0), ev(50.02, s0), ev(50.26, s0), ev(50.5, s0)])}
+      />
+    </g>
+  );
+};
+
+/** 51.31 "What humpbacks do instead is crowd in, lunge, slap the water," ANIM+LABEL: humpbacks crowd in, lunge and slap the water around an orca. PUSH_IN. */
+export const S14: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 51.31;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25} />
+      <MobCrowd t={t} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(53.26, s0), text: 'CROWD IN', x: 960, y: 170 },
+          { at: ev(54.02, s0), text: 'LUNGE', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 54.77 "slap the water, and get in the way." ANIM+LABEL: humpbacks slap the water and get between the orca and the calf. PUSH_IN. */
+export const S15: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 54.77;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25}>
+        <DpGrayWhale uid="calf" x={960} y={820} scale={0.4} t={t} swim={0.5} />
+      </DpMonterey>
+      <MobCrowd t={t} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(54.77, s0), text: 'SLAP THE WATER', x: 960, y: 170 },
+          { at: ev(56.18, s0), text: 'AND GET IN THE WAY', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 57.39 "They did something like that in more than half of the fifty- six interactions" ANIM+LABEL: humpbacks mob again and again, big 56 INTERACTIONS. PUSH_IN. */
+export const S16: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 57.39;
+  const n = popIn(t, ev(60.02, s0), 8);
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25} />
+      <MobCrowd t={t} />
+      <g opacity={clamp(n)} transform={`translate(960 ${920 - (1 - clamp(n)) * 22})`}>
+        <text textAnchor="middle" fontFamily={DPFONT} fontWeight={900} stroke={DP.ink} strokeWidth={8} paintOrder="stroke" letterSpacing={4}>
+          <tspan fontSize={200} fill={DP.orange}>56</tspan>
+          <tspan fontSize={110} fill={DP.white} dx={24}>INTERACTIONS</tspan>
+        </text>
+      </g>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(58.95, s0), text: 'IN MORE THAN HALF', x: 960, y: 170 },
+          { at: ev(60.02, s0), text: 'OF THE FIFTY-SIX INTERACTIONS', x: 960, y: 170, accent: true },
         ]}
       />
       <DpGrade vignette={false} tint={0.1} />
