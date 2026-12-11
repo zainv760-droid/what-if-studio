@@ -259,3 +259,4 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] p02 step 4: `studio/src/episodes/dp-humpback-p02/common.tsx` PUSHED (tsc 0): re-exports p01 ev/Cam/Dark/Vig/ChipSeq/ReviewPapers + ApproachBar (57%), OrcaPod, ThoughtBubble, KrillSealPanels.
 - Mixcheck SKIP (stems nahi, Muse banata hai): mixcheck column = `blocked-muse`.
 - Next action (claude-M): p02 `shots.tsx` S01-S19 (3-4 shots per push), then episode.json/words.json/timeline.json/index.tsx + register in episodes/index.ts.
+- [x] p02 shots S01-S04 PUSHED (tsc 0). Next action: shots S05-S08 in `dp-humpback-p02/shots.tsx` (append; FOOT S05 S06 S08 + DATA gauge S07 87%).
