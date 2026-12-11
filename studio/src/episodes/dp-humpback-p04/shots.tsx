@@ -2,10 +2,10 @@ import React from 'react';
 import { ShotProps } from '../../engine/episode';
 import { clamp, easeInOut, easeOut, lerp } from '../../engine/anim';
 import {
-  DP, DPFONT, DpFootageSlot, DpGrade, DpHumpback, DpMonterey, DpOrca, DpSoundWave,
+  DP, DPFONT, DpFootageSlot, DpGrade, DpGrayWhale, DpHumpback, DpMonterey, DpOrca, DpSeal, DpSoundWave, DpTextCard, dpWords,
 } from '../../engine/dp';
 import {
-  Cam, CallTimeline, ChipSeq, Dark, SLUG, Vig, ev, popIn,
+  Cam, CallTimeline, ChipSeq, Dark, SLUG, Sunfish, Vig, ev, popIn,
 } from './common';
 
 // dp-humpback-p04: Pitman's team noticed a pattern, hydrophones recorded the orcas calling before any humpbacks had arrived, the proposal: humpbacks may first respond to the sound of an attacking orca.
@@ -99,5 +99,79 @@ export const S04: React.FC<ShotProps> = ({ t, len }) => {
       />
       <DpGrade vignette={false} tint={0.1} />
     </Cam>
+  );
+};
+
+/** 16.32 "Read that again, because it changes the whole story." TEXT (black card, slow PUSH_IN). */
+export const S05: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 16.32;
+  const k = clamp(t / Math.max(1, len));
+  return (
+    <g transform={`translate(960 540) scale(${1 + 0.05 * k}) translate(-960 -540)`}>
+      <DpTextCard
+        t={t}
+        bg="black"
+        size={170}
+        lines={dpWords('READ THAT AGAIN / IT CHANGES THE *WHOLE STORY', [ev(16.32, s0), ev(16.59, s0), ev(16.85, s0), ev(17.83, s0), ev(18.06, s0), ev(18.42, s0), ev(18.65, s0), ev(19.02, s0)])}
+      />
+    </g>
+  );
+};
+
+/** 19.79 "When a humpback charges into a hunt, it may have no idea whether the victim is a" FOOT+LABEL: a humpback charging / lunging fast (stand-in), dark teal grade, PUSH_FAST on "charges". */
+export const S06: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 19.79;
+  return (
+    <Cam t={t} len={len} from={1} to={1.14} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S06" want="humpback charging / lunging fast (place stand-in), dark teal grade" search="humpback whale lunging fast" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(20.25, s0), text: 'A HUMPBACK CHARGES INTO A HUNT', x: 960, y: 170 },
+          { at: ev(22.27, s0), text: 'MAY HAVE NO IDEA', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 24.73 "seal, a sunfish, or its own calf." ANIM+LABEL: three possible victims in a row — a seal, a sunfish, its own calf; the humpback pauses between them. PUSH_IN. */
+export const S07: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 24.73;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25}>
+        <DpHumpback uid="h" x={960} y={420} scale={0.62} t={t} swim={0.3} />
+        <DpSeal uid="seal" x={500} y={750} scale={0.6} t={t} pose="swim" opacity={clamp(popIn(t, ev(24.73, s0), 8))} />
+        <Sunfish x={960} y={750} scale={0.9} t={t} opacity={clamp(popIn(t, ev(25.44, s0), 8))} />
+        <DpGrayWhale uid="calf" x={1420} y={750} scale={0.35} t={t} swim={0.5} opacity={clamp(popIn(t, ev(26.42, s0), 8))} />
+      </DpMonterey>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(24.73, s0), text: 'A SEAL', x: 500, y: 170, tx: 500, ty: 700 },
+          { at: ev(25.44, s0), text: 'A SUNFISH', x: 960, y: 170, tx: 960, ty: 700, accent: true },
+          { at: ev(26.42, s0), text: 'OR ITS OWN CALF', x: 1420, y: 170, tx: 1420, ty: 700 },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 27.66 "It's like hearing a scream down your street." TEXT (black card, slow PUSH_IN). */
+export const S08: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 27.66;
+  const k = clamp(t / Math.max(1, len));
+  return (
+    <g transform={`translate(960 540) scale(${1 + 0.05 * k}) translate(-960 -540)`}>
+      <DpTextCard
+        t={t}
+        bg="black"
+        size={170}
+        lines={dpWords("IT'S LIKE HEARING / A *SCREAM DOWN YOUR STREET", [ev(27.66, s0), ev(27.92, s0), ev(28.17, s0), ev(28.58, s0), ev(28.83, s0), ev(29.08, s0), ev(29.33, s0), ev(29.58, s0)])}
+      />
+    </g>
   );
 };
