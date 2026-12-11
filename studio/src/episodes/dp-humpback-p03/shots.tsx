@@ -184,3 +184,84 @@ export const S08: React.FC<ShotProps> = ({ t, len }) => {
     </Cam>
   );
 };
+
+// ---------------------------------------------------------------- 23.45 - 35.73: sixteen humpbacks, another species' calf, nothing to gain, 48 of 115
+
+/** 23.45 "Sixteen humpbacks." FOOT+LABEL: a group of humpbacks at the surface (stand-in), big 16. */
+export const S09: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 23.45;
+  const n = popIn(t, ev(23.45, s0), 8);
+  return (
+    <g>
+      <DpFootageSlot slug={SLUG} id="S09" want="several humpbacks together at the surface, a group (a different clip from S05), dark green-teal grade" search="humpback whales ocean" t={t} len={len} />
+      <g opacity={clamp(n)} transform={`translate(960 ${520 - (1 - clamp(n)) * 24})`}>
+        <text textAnchor="middle" fontFamily={DPFONT} fontWeight={900} fontSize={360} fill={DP.orange} stroke={DP.ink} strokeWidth={10} paintOrder="stroke" letterSpacing={6}>16</text>
+      </g>
+      <DpLabelChip x={960} y={700} text="HUMPBACKS" t={t - ev(24.26, s0)} size={64} />
+    </g>
+  );
+};
+
+/** 25.42 "A calf from a different species." ANIM+LABEL: the small gray whale calf beside a big humpback. */
+export const S10: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 25.42;
+  return (
+    <Cam t={t} len={len} from={1} to={1.1} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.15}>
+        <DpHumpback uid="h" x={600} y={620} scale={0.72} t={t} swim={0.6} />
+        <DpGrayWhale uid="calf" flip x={1330} y={720} scale={0.62} t={t} swim={0.5} />
+      </DpMonterey>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(25.42, s0), text: 'A CALF', x: 1330, y: 230, tx: 1330, ty: 650 },
+          { at: ev(26.39, s0), text: 'A DIFFERENT SPECIES', x: 960, y: 230, tx: 700, ty: 560, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 27.67 "An afternoon with nothing to gain." TEXT (black card with grid, slow PUSH_IN). */
+export const S11: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 27.67;
+  const k = clamp(t / Math.max(1, len));
+  return (
+    <g transform={`translate(960 540) scale(${1 + 0.05 * k}) translate(-960 -540)`}>
+      <DpTextCard
+        t={t}
+        bg="grid"
+        size={160}
+        lines={dpWords('AN AFTERNOON / WITH *NOTHING TO GAIN', [ev(27.67, s0), ev(27.97, s0), ev(28.64, s0), ev(28.94, s0), ev(29.42, s0), ev(29.72, s0)])}
+      />
+    </g>
+  );
+};
+
+/** 30.40 "Monterey Bay alone accounts for 48 of the 115 recorded encounters," DATA+LABEL: 115 dots, 48 turn orange. */
+export const S12: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 30.4;
+  const tNum = ev(32.53, s0);
+  const num = easeOut(clamp((t - tNum) / 8));
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={620}>
+      <DpOcean t={t} tone="deep" dim={0.45} />
+      <EncounterDots t={t} p={(t - 2) / 98} litAt={tNum} />
+      <g opacity={num} transform={`translate(960 ${520 - (1 - num) * 22})`}>
+        <text textAnchor="middle" fontFamily={DPFONT} fontWeight={900} stroke={DP.ink} strokeWidth={8} paintOrder="stroke">
+          <tspan fontSize={280} fill={DP.orange}>48</tspan>
+          <tspan fontSize={150} fill={DP.white} dx={28}>OF 115</tspan>
+        </text>
+      </g>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(30.4, s0), text: 'MONTEREY BAY ALONE', x: 960, y: 170 },
+          { at: ev(34.2, s0), text: 'RECORDED ENCOUNTERS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
