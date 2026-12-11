@@ -39,6 +39,11 @@ Steps megalodon ke jaise hain: `inbox/megalodon-MUSE.md` ke Step 0–10 ko slug 
 | p05 | S15 | FOOT | an orca pod at sea, watching, closing slowly (modern real stand-in) | orca pod watching ocean / killer whale pod swimming / orcas at sea surface | killer whale pod ocean | 44.60-48.36 | dark teal, vignette, PUSH_IN |
 | p05 | S16 | FOOT | a mother humpback with her calf at the surface (modern real stand-in; a different clip from S12) | mother humpback calf surface / humpback mother calf swimming / humpback calf beside mother | humpback mother calf | 48.36-51.87 | dark teal, vignette, PUSH_IN |
 | p05 | S20 | FOOT | a small calf beside a big adult humpback (modern real stand-in; a different clip from S12/S16) | small humpback calf adult / humpback calf beside adult / baby humpback whale | humpback calf | 64.28-66.75 | dark teal, vignette, PUSH_IN |
+| p06 | S02 | FOOT | a humpback full body at the surface (modern real stand-in) | humpback full body surface / humpback whale whole body / humpback whale surfacing | humpback whale ocean | 2.48-7.38 | dark teal, vignette, PUSH_IN |
+| p06 | S05 | FOOT | a humpback's long flippers underwater (modern real stand-in; a different clip from S02) | humpback flippers underwater / humpback whale pectoral fin / humpback long flipper | humpback whale underwater | 14.31-20.04 | dark teal, vignette, PUSH_IN |
+| p06 | S07 | FOOT | a flipper's knobbly front edge close up, barnacles (modern real stand-in; a different clip from S02/S05) | humpback flipper barnacles close up / whale flipper knobbly edge / barnacle whale flipper | humpback flipper close up | 24.27-28.68 | dark teal, vignette, PUSH_IN |
+| p06 | S11 | FOOT | rake marks close up, parallel scratches on skin (modern real stand-in; a different clip from S02/S05/S07) | humpback rake marks skin / whale scar marks close up / orca rake marks whale | whale rake marks | 40.91-44.43 | dark teal, vignette, PUSH_IN |
+| p06 | S20 | FOOT | pilot whales mobbing orcas at sea (modern real stand-in) | pilot whales mobbing orcas / pilot whale pod ocean / pilot whales orca encounter | pilot whales ocean | 70.81-73.22 | dark teal, vignette, PUSH_IN |
 
 ## Sound cue summary
 
@@ -77,3 +82,11 @@ Steps megalodon ke jaise hain: `inbox/megalodon-MUSE.md` ke Step 0–10 ko slug 
 - S05 11.80 recorded orca calls, low pressure note · S06 16.36 fast whoosh, low hit · S07 18.45 two whooshes, one near, one far · S08 21.09 soft pings, low drone · S09 26.74 silence-drop, word-in ticks · S10 29.13 soft tick, low swell
 - S11 32.68 word-in ticks, low hit on "fight" (34.34) and "flight" (35.46) · S12 36.17 low drone, soft surf · S13 39.82 tension note, tail slap · S14 43.08 soft tick, low swell · S15 44.60 low drone, soft surf
 - S16 48.36 low drone, soft surf · S17 51.87 tension riser starts, water whoosh · S18 56.66 soft hit on 16 (58.45), riser peaks · S19 60.35 low pressure, soft thuds · S20 64.28 soft tick, low drone · S21 66.75 low drone, tail into p06
+
+### p06 sound cues (dp-humpback-p06, part clock s; Muse generates, Claude writes cues only)
+- Part bed: cold dark underscore continues from p05 (low strings + sub drone, no melody), ducked -18 to -22 dB under voice; ambience (surf, water, bubbles) under -30 dB. It goes almost silent for the caveat TEXT card (S13, NO CONFIRMED BLOW) and the mobbing word beat (S18).
+- S01 0.23 silence-drop, word-in ticks · S02 2.48 low drone, soft surf · S03 7.38 soft ticks, low drone · S04 12.31 low hit, tension note · S05 14.31 low drone, water whoosh
+- S06 20.04 soft tick on 5 m (21.25), low drone · S07 24.27 soft tick, low pressure · S08 28.68 low hits, tension note · S09 33.94 soft tick, low drone · S10 36.40 tick burst while the bar fills, soft hit on the fraction (38.47)
+- S11 40.91 soft tick, low pressure · S12 44.43 soft tick, low swell · S13 45.98 silence-drop, word-in ticks · S14 51.31 splash, low hits · S15 54.77 soft thuds, low drone
+- S16 57.39 tick burst, soft hit on 56 (60.36) · S17 61.19 tension riser, water whoosh · S18 63.38 word-in ticks, soft hit on "mobbing" (65.40) · S19 66.49 bird chatter, wing whooshes · S20 70.81 low drone, soft surf
+- S21 73.22 low drone, riser cut · S22 76.06 low drone, tail into p07
