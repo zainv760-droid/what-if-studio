@@ -1,0 +1,3 @@
+source: https://github.com/bangtutorial/bang-motion
+license: MIT
+copied: 2026-12-11 (text/markdown files only, no media, no code)

@@ -1,0 +1,3 @@
+source: https://github.com/remotion-dev/remotion (packages/skills)
+license: Remotion License (free for individuals/small teams; see remotion.dev/license; the repo already uses Remotion)
+copied: 2026-12-11 (markdown only)

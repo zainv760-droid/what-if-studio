@@ -3,6 +3,9 @@
 ## Style
 LOCKED (2026-12-06): STYLE.md, EDIT.md, SOUND.md. Is video ka topic OCEAN hai => samples wali ocean palette (deep blue, light rays, bubbles, orange+yellow accents). Land palette agli land videos ke liye.
 
+## Skills (naye videos ke liye)
+`channels/danger-professor/SKILLS.md` parho: madadgar skills (Remotion, shotcraft camera/text cards, ffmpeg, color grade, beat sync) channel ke `skills/` mein hain. STYLE/EDIT/SOUND hamesha upar. Sample frames: `channels/danger-professor/reference/`. Agla video: topic owner dega.
+
 ## Current video
 - **Slug:** `dp-megalodon` (episodes `dp-megalodon-p01` … `p17`), voice 17:36 (1056.8 s), 2894 words
 - **Title (proposal, owner confirm):** WHAT IF YOU HAD TO KEEP A MEGALODON / IN AN AQUARIUM?  (title card sirf p01 mein; abhi episode.json mein placeholder)

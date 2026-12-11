@@ -1,0 +1,3 @@
+source: https://github.com/nateherkai/herk-edit-kit
+license: MIT (only MOTION_PHILOSOPHY, video-storytelling, hyperframes-video-beats)
+copied: 2026-12-11 (text/markdown files only, no media, no code)
