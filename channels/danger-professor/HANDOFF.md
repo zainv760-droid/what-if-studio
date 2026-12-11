@@ -18,8 +18,9 @@ LOCKED (2026-12-06): STYLE.md, EDIT.md, SOUND.md. Is video ka topic OCEAN hai =>
 - [x] DpOrca (`engine/dp/orca.tsx`, tsc 0 errors; same unit scale as DpHumpback, orca ~0.45x length). Props: x y scale flip t mouth swim rot opacity male uid ghost.
 - [x] DpSeal (`engine/dp/seal.tsx`, tsc 0 errors; Weddell, ~0.2x humpback length). Props: x y scale flip t pose('rest'|'swim') fear(0..1) rot opacity uid ghost.
 - [x] DpIceFloe / alias IceFloe (`engine/dp/ice.tsx`, tsc 0 errors). Local origin = centre of top surface; `children` (e.g. DpSeal at 0,0) rock with the floe. Props: x y w h depth t rock scale opacity ripples.
-- [ ] DpSoundWave  - [ ] DpMonterey sea set  - [ ] demo composition DpKit2 (`engine/dp/demo2.tsx`)
-- Next action: DpSoundWave (`engine/dp/soundwave.tsx`) likhna, tsc, push.
+- [x] DpSoundWave / alias SoundWave (`engine/dp/soundwave.tsx`, tsc 0 errors). Props: x y t angle(deg, 0=right) spread(half-fan deg, 180=full circle) len rings life(frames per ring; smaller = faster) start stop kind('call'|'click'|'silent') color width opacity target{x,y} pingR source. `target` = receiver ping (yellow) when the first ring arrives (orca call -> humpback head). 'silent' = faint dashed ring (orcas hunting in silence).
+- [ ] DpMonterey sea set  - [ ] demo composition DpKit2 (`engine/dp/demo2.tsx`)
+- Next action: DpMonterey sea set (`engine/dp/monterey.tsx`) likhna, tsc, push; phir demo2.tsx (DpKit2) + register in episodes/index.ts.
 
 ## MANAGER STATE (claude-manager, 2026-12-11, subah — dp-megalodon) — agle Claude yahin se shuru kare
 - dp-megalodon: 17 parts done + verified, MUSE file ready, Muse ne footage credits push kar diye. Is video par ab kuch baqi nahi.
