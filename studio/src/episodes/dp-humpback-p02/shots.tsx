@@ -264,3 +264,57 @@ export const S16: React.FC<ShotProps> = ({ t, len }) => {
     </g>
   );
 };
+
+// ---------------------------------------------------------------- 51.35 - 61.70: the cost is real
+
+/** 51.35 "The cost, on the other hand, is real." ANIM+LABEL: a humpback swimming hard, fluke beating fast, bubble trail. */
+export const S17: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 51.35;
+  const k = clamp(t / Math.max(1, len));
+  return (
+    <Cam t={t} len={len} from={1} to={1.12} cx={900} cy={560}>
+      <DpOcean t={t} tone="deep" bubbles={70} />
+      <DpHumpback uid="h" x={lerp(540, 700, k)} y={560 + Math.sin(t / 9) * 10} scale={0.8} t={t} swim={2.6} rot={-3} />
+      <DpLabelChip x={960} y={900} text="THE COST IS REAL" t={t - ev(53.24, s0)} size={58} accent />
+      <DpGrade vignette={false} tint={0.12} />
+    </Cam>
+  );
+};
+
+/** 53.77 "Fights burn energy, and they put a" FOOT+LABEL, PUSH_FAST: whales fighting / a tail slap (stand-in, no fake fight). */
+export const S18: React.FC<ShotProps> = ({ t, len }) => (
+  <g>
+    <DpFootageSlot slug={SLUG} id="S18" want="whales fighting or a big tail slap, splashing sea (stand-in), dark teal grade" search="humpback tail slap" t={t} len={len} zoom={[1, 1.3]} />
+    <DpLabelChip x={960} y={860} text="FIGHTS BURN ENERGY" t={t - ev(54.11, 53.77)} size={54} />
+  </g>
+);
+
+/**
+ * 55.78 "thirty-tonne body beside the jaws of an animal that kills whales for a living." ANIM+LABEL:
+ * the humpback (big) beside an orca whose jaws open on "jaws" (57.87); a faint ghost humpback at orca length-scale shows the size gap.
+ * PUSH_FAST on "jaws", then hold.
+ */
+export const S19: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 55.78;
+  const tJaws = ev(57.87, s0);
+  const fast = easeOut(clamp((t - tJaws) / 22));
+  const sc = 1 + 0.05 * clamp(t / Math.max(1, len)) + 0.3 * fast;
+  const mouth = easeOut(clamp((t - tJaws) / 8)) * (0.85 + 0.15 * Math.sin(t / 5));
+  return (
+    <g transform={`translate(1320 620) scale(${sc}) translate(-1320 -620)`}>
+      <DpOcean t={t} tone="deep" />
+      <DpHumpback uid="h" x={600} y={560} scale={0.8} t={t} />
+      <DpHumpback uid="gh" x={1460} y={610} scale={0.55} t={t} flip ghost opacity={0.35} />
+      <DpOrca uid="o" x={1420} y={650} scale={0.62} t={t} flip mouth={mouth} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(55.78, s0), text: '30-TONNE BODY', x: 600, y: 190, tx: 600, ty: 500, accent: true },
+          { at: tJaws, text: 'JAWS', x: 1420, y: 190, tx: 1260, ty: 640 },
+          { at: ev(59.62, s0), text: 'KILLS WHALES FOR A LIVING', x: 1260, y: 190, tx: 1300, ty: 640, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.12} />
+    </g>
+  );
+};
