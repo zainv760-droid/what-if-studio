@@ -17,8 +17,9 @@ LOCKED (2026-12-06): STYLE.md, EDIT.md, SOUND.md. Is video ka topic OCEAN hai =>
 - [x] DpHumpback (`engine/dp/humpback.tsx`, tsc 0 errors). Props: x y scale flip t mouth flipper(0..1 nudge) roll(0..1 belly-up) swim rot opacity rake uid ghost. `HUMPBACK_CHEST` = chest point (local coords) for placing the seal.
 - [x] DpOrca (`engine/dp/orca.tsx`, tsc 0 errors; same unit scale as DpHumpback, orca ~0.45x length). Props: x y scale flip t mouth swim rot opacity male uid ghost.
 - [x] DpSeal (`engine/dp/seal.tsx`, tsc 0 errors; Weddell, ~0.2x humpback length). Props: x y scale flip t pose('rest'|'swim') fear(0..1) rot opacity uid ghost.
-- [ ] IceFloe  - [ ] DpSoundWave  - [ ] DpMonterey sea set  - [ ] demo composition DpKit2 (`engine/dp/demo2.tsx`)
-- Next action: IceFloe (`engine/dp/ice.tsx`) likhna, tsc, push.
+- [x] DpIceFloe / alias IceFloe (`engine/dp/ice.tsx`, tsc 0 errors). Local origin = centre of top surface; `children` (e.g. DpSeal at 0,0) rock with the floe. Props: x y w h depth t rock scale opacity ripples.
+- [ ] DpSoundWave  - [ ] DpMonterey sea set  - [ ] demo composition DpKit2 (`engine/dp/demo2.tsx`)
+- Next action: DpSoundWave (`engine/dp/soundwave.tsx`) likhna, tsc, push.
 
 ## MANAGER STATE (claude-manager, 2026-12-11, subah — dp-megalodon) — agle Claude yahin se shuru kare
 - dp-megalodon: 17 parts done + verified, MUSE file ready, Muse ne footage credits push kar diye. Is video par ab kuch baqi nahi.
