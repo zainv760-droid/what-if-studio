@@ -1,0 +1,386 @@
+{
+ "slug": "dp-humpback-p06",
+ "title": "",
+ "fps": 30,
+ "total": 2363,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 72,
+   "t0": 0,
+   "t1": 72,
+   "line": "Adults are another matter."
+  },
+  {
+   "shot": "S02",
+   "a": 72,
+   "b": 219,
+   "t0": 0,
+   "t1": 147,
+   "line": "A humpback is around fifteen metres long and weighs thirty tonnes or more."
+  },
+  {
+   "shot": "S03",
+   "a": 219,
+   "b": 367,
+   "t0": 0,
+   "t1": 148,
+   "line": "That's about three cars end to end, with the weight of five or six elephants."
+  },
+  {
+   "shot": "S04",
+   "a": 367,
+   "b": 427,
+   "t0": 0,
+   "t1": 60,
+   "line": "And it carries weapons."
+  },
+  {
+   "shot": "S05",
+   "a": 427,
+   "b": 599,
+   "t0": 0,
+   "t1": 172,
+   "line": "Its scientific name, Megaptera, means big wing, and the flippers earn it."
+  },
+  {
+   "shot": "S06",
+   "a": 599,
+   "b": 726,
+   "t0": 0,
+   "t1": 127,
+   "line": "Each one is about five metres long and heavier than a small car,"
+  },
+  {
+   "shot": "S07",
+   "a": 726,
+   "b": 858,
+   "t0": 0,
+   "t1": 132,
+   "line": "with a knobbly front edge crusted in barnacles that can tear flesh."
+  },
+  {
+   "shot": "S08",
+   "a": 858,
+   "b": 1016,
+   "t0": 0,
+   "t1": 158,
+   "line": "The review's authors call the flippers and flukes offensive and defensive weaponry."
+  },
+  {
+   "shot": "S09",
+   "a": 1016,
+   "b": 1090,
+   "t0": 0,
+   "t1": 74,
+   "line": "Humpbacks also wear the evidence."
+  },
+  {
+   "shot": "S10",
+   "a": 1090,
+   "b": 1225,
+   "t0": 0,
+   "t1": 135,
+   "line": "In some populations, between a fifth and two fifths of whales carry rake"
+  },
+  {
+   "shot": "S11",
+   "a": 1225,
+   "b": 1331,
+   "t0": 0,
+   "t1": 106,
+   "line": "marks, the parallel scratches left by orca teeth."
+  },
+  {
+   "shot": "S12",
+   "a": 1331,
+   "b": 1377,
+   "t0": 0,
+   "t1": 46,
+   "line": "Now the caveat."
+  },
+  {
+   "shot": "S13",
+   "a": 1377,
+   "b": 1537,
+   "t0": 0,
+   "t1": 160,
+   "line": "The review reports no confirmed case of a humpback landing a clear blow on an orca."
+  },
+  {
+   "shot": "S14",
+   "a": 1537,
+   "b": 1641,
+   "t0": 0,
+   "t1": 104,
+   "line": "What humpbacks do instead is crowd in, lunge,"
+  },
+  {
+   "shot": "S15",
+   "a": 1641,
+   "b": 1720,
+   "t0": 0,
+   "t1": 79,
+   "line": "slap the water, and get in the way."
+  },
+  {
+   "shot": "S16",
+   "a": 1720,
+   "b": 1834,
+   "t0": 0,
+   "t1": 114,
+   "line": "They did something like that in more than half of the fifty- six interactions"
+  },
+  {
+   "shot": "S17",
+   "a": 1834,
+   "b": 1899,
+   "t0": 0,
+   "t1": 65,
+   "line": "where they engaged an attacking pod."
+  },
+  {
+   "shot": "S18",
+   "a": 1899,
+   "b": 1993,
+   "t0": 0,
+   "t1": 94,
+   "line": "Biologists have a word for it: mobbing."
+  },
+  {
+   "shot": "S19",
+   "a": 1993,
+   "b": 2122,
+   "t0": 0,
+   "t1": 129,
+   "line": "Small birds do it to hawks, swarming until the predator gives up."
+  },
+  {
+   "shot": "S20",
+   "a": 2122,
+   "b": 2195,
+   "t0": 0,
+   "t1": 73,
+   "line": "Pilot whales mob orcas too."
+  },
+  {
+   "shot": "S21",
+   "a": 2195,
+   "b": 2280,
+   "t0": 0,
+   "t1": 85,
+   "line": "So the humpbacks may not be winning fights."
+  },
+  {
+   "shot": "S22",
+   "a": 2280,
+   "b": 2363,
+   "t0": 0,
+   "t1": 83,
+   "line": "They may simply be making the hunt too much trouble."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "card",
+   "key": 36,
+   "len": 72,
+   "first": 0,
+   "line": "Adults are another matter.",
+   "note": "TEXT card, slow PUSH_IN"
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "key": 73,
+   "len": 147,
+   "first": 72,
+   "line": "A humpback is around fifteen metres long and weighs thirty tonnes or more.",
+   "note": "FOOT+LABEL big AROUND 15 M / 30+ T"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 74,
+   "len": 148,
+   "first": 219,
+   "line": "That's about three cars end to end, with the weight of five or six elephants.",
+   "note": "ANIM GHOST_COMPARE 3 cars + elephants"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 30,
+   "len": 60,
+   "first": 367,
+   "line": "And it carries weapons.",
+   "note": "ANIM flipper/fluke outline"
+  },
+  {
+   "id": "S05",
+   "size": "footage",
+   "key": 86,
+   "len": 172,
+   "first": 427,
+   "line": "Its scientific name, Megaptera, means big wing, and the flippers earn it.",
+   "note": "FOOT flippers underwater"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 63,
+   "len": 127,
+   "first": 599,
+   "line": "Each one is about five metres long and heavier than a small car,",
+   "note": "ANIM big 5 M flipper"
+  },
+  {
+   "id": "S07",
+   "size": "footage",
+   "key": 66,
+   "len": 132,
+   "first": 726,
+   "line": "with a knobbly front edge crusted in barnacles that can tear flesh.",
+   "note": "FOOT knobbly edge + barnacles"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 79,
+   "len": 158,
+   "first": 858,
+   "line": "The review's authors call the flippers and flukes offensive and defensive weaponry.",
+   "note": "ANIM flipper/fluke strikes, orca keeps distance"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 37,
+   "len": 74,
+   "first": 1016,
+   "line": "Humpbacks also wear the evidence.",
+   "note": "ANIM flank + rake marks"
+  },
+  {
+   "id": "S10",
+   "size": "data",
+   "key": 67,
+   "len": 135,
+   "first": 1090,
+   "line": "In some populations, between a fifth and two fifths of whales carry rake",
+   "note": "DATA rake-mark fraction 1/5-2/5"
+  },
+  {
+   "id": "S11",
+   "size": "footage",
+   "key": 53,
+   "len": 106,
+   "first": 1225,
+   "line": "marks, the parallel scratches left by orca teeth.",
+   "note": "FOOT rake marks close up"
+  },
+  {
+   "id": "S12",
+   "size": "icon",
+   "key": 23,
+   "len": 46,
+   "first": 1331,
+   "line": "Now the caveat.",
+   "note": "ICON warning mark"
+  },
+  {
+   "id": "S13",
+   "size": "card",
+   "key": 80,
+   "len": 160,
+   "first": 1377,
+   "line": "The review reports no confirmed case of a humpback landing a clear blow on an orca.",
+   "note": "TEXT card NO CONFIRMED BLOW"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 52,
+   "len": 104,
+   "first": 1537,
+   "line": "What humpbacks do instead is crowd in, lunge,",
+   "note": "ANIM mobbing crowd in / lunge"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 39,
+   "len": 79,
+   "first": 1641,
+   "line": "slap the water, and get in the way.",
+   "note": "ANIM mobbing + calf"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 57,
+   "len": 114,
+   "first": 1720,
+   "line": "They did something like that in more than half of the fifty- six interactions",
+   "note": "ANIM mobbing, big 56 INTERACTIONS"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 32,
+   "len": 65,
+   "first": 1834,
+   "line": "where they engaged an attacking pod.",
+   "note": "ANIM engage attacking pod"
+  },
+  {
+   "id": "S18",
+   "size": "card",
+   "key": 47,
+   "len": 94,
+   "first": 1899,
+   "line": "Biologists have a word for it: mobbing.",
+   "note": "TEXT card MOBBING"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 64,
+   "len": 129,
+   "first": 1993,
+   "line": "Small birds do it to hawks, swarming until the predator gives up.",
+   "note": "ANIM birds vs hawk"
+  },
+  {
+   "id": "S20",
+   "size": "footage",
+   "key": 36,
+   "len": 73,
+   "first": 2122,
+   "line": "Pilot whales mob orcas too.",
+   "note": "FOOT pilot whales mob orcas"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 42,
+   "len": 85,
+   "first": 2195,
+   "line": "So the humpbacks may not be winning fights.",
+   "note": "ANIM mob, MAY NOT BE WINNING FIGHTS"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 41,
+   "len": 83,
+   "first": 2280,
+   "line": "They may simply be making the hunt too much trouble.",
+   "note": "ANIM orca gives up, tail into p07"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}
