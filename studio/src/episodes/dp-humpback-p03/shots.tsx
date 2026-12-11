@@ -352,3 +352,95 @@ export const S16: React.FC<ShotProps> = ({ t, len }) => {
     </Cam>
   );
 };
+
+// ---------------------------------------------------------------- 45.55 - 58.87: mammal-eating orcas have a problem, excellent listeners, near silence, then noisy
+
+/** 45.55 "Mammal-eating killer whales have a problem." FOOT+LABEL: killer whale pod at sea, dark teal grade, PUSH_IN. */
+export const S17: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 45.55;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S17" want="killer whale pod at sea, surfacing (place stand-in), dark teal grade" search="killer whale pod ocean" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(45.55, s0), text: 'MAMMAL-EATING KILLER WHALES', x: 960, y: 170 },
+          { at: ev(47.58, s0), text: 'A PROBLEM', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 48.31 "Seals and dolphins are excellent listeners." ANIM+LABEL: a seal and a dolphin in murky water; faint rings arrive at their heads. PUSH_IN. */
+export const S18: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 48.31;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.3}>
+        <DpSeal uid="seal" x={600} y={620} scale={0.6} t={t} pose="swim" fear={0.2} />
+        <Dolphin x={1300} y={600} scale={0.85} t={t} />
+      </DpMonterey>
+      <DpSoundWave x={180} y={560} t={t} angle={0} spread={30} len={900} life={120} kind="call" opacity={0.4} source={false} target={{ x: 560, y: 600 }} />
+      <DpSoundWave x={180} y={560} t={t} angle={0} spread={30} len={1400} life={120} start={ev(49.65, s0)} kind="call" opacity={0.4} source={false} target={{ x: 1260, y: 580 }} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(48.31, s0), text: 'SEALS AND DOLPHINS', x: 960, y: 170 },
+          { at: ev(49.65, s0), text: 'EXCELLENT LISTENERS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 51.41 "So studies suggest these pods tend to hunt in near silence," ANIM+LABEL: orca pod closing on a seal, only faint dashed 'silent' rings, no noise; slow PUSH_IN. */
+export const S19: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 51.41;
+  const k = easeOut(clamp(t / Math.max(1, len)));
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.35}>
+        <DpSeal uid="seal" x={1560} y={340} scale={0.55} t={t} pose="swim" fear={0.4} />
+        <DpOrca uid="o1" x={lerp(500, 900, k)} y={620 + Math.sin(t / 16) * 12} scale={0.58} t={t} mouth={0.1} />
+        <DpOrca uid="o2" x={lerp(620, 1020, k)} y={760 + Math.sin(t / 19) * 12} scale={0.52} t={t + 10} male={false} mouth={0.1} />
+        <DpOrca uid="o3" x={lerp(380, 780, k)} y={480 + Math.sin(t / 21) * 12} scale={0.48} t={t + 20} male={false} mouth={0.1} />
+      </DpMonterey>
+      <DpSoundWave x={780} y={620} t={t} angle={0} spread={120} len={600} life={140} kind="silent" source={false} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(51.73, s0), text: 'STUDIES SUGGEST', x: 960, y: 170 },
+          { at: ev(54.15, s0), text: 'HUNT IN NEAR SILENCE', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 55.83 "and get noisy only once the attack begins," ANIM+LABEL: same set as S19: the orcas open their mouths, bright call rings burst, the seal bolts; PUSH_FAST on "attack". */
+export const S20: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 55.83;
+  const k = easeOut(clamp(t / Math.max(1, len)));
+  return (
+    <Cam t={t} len={len} from={1} to={1.16} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.35}>
+        <DpSeal uid="seal" x={lerp(1560, 1850, k)} y={lerp(340, 260, k)} scale={0.55} t={t} pose="swim" fear={1} />
+        <DpOrca uid="o1" x={lerp(900, 1150, k)} y={620 + Math.sin(t / 16) * 12} scale={0.58} t={t} mouth={lerp(0.15, 0.7, k)} />
+        <DpOrca uid="o2" x={lerp(1020, 1270, k)} y={760 + Math.sin(t / 19) * 12} scale={0.52} t={t + 10} male={false} mouth={lerp(0.15, 0.65, k)} />
+        <DpOrca uid="o3" x={lerp(780, 1030, k)} y={480 + Math.sin(t / 21) * 12} scale={0.48} t={t + 20} male={false} mouth={lerp(0.1, 0.6, k)} />
+      </DpMonterey>
+      <DpSoundWave x={1050} y={600} t={t} angle={0} spread={42} len={1150} life={90} kind="call" target={{ x: 1700, y: 300 }} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(56.34, s0), text: 'NOISY ONLY ONCE THE ATTACK BEGINS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
