@@ -444,3 +444,107 @@ export const S20: React.FC<ShotProps> = ({ t, len }) => {
     </Cam>
   );
 };
+
+// ---------------------------------------------------------------- 58.87 - 72.55: the chase breaks open, sound travels roughly 4x faster, for kilometres, it can hear one begin
+
+/** 58.87 "calling to each other as the chase breaks open." FOOT+LABEL: orcas surfacing in a fast chase (stand-in), dark teal grade, PUSH_IN. */
+export const S21: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 58.87;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S21" want="orcas surfacing in a fast chase (place stand-in), dark teal grade" search="orcas chasing surfacing" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(58.87, s0), text: 'CALLING TO EACH OTHER', x: 960, y: 170 },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 61.70 "Underwater, sound travels roughly four times faster than it does in air," DATA+LABEL: two tracks AIR and WATER, a pulse races on each; the WATER pulse is ahead, ROUGHLY 4X. PUSH_IN. */
+export const S22: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 61.7;
+  const n = popIn(t, ev(63.67, s0), 8);
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={620}>
+      <DpOcean t={t} tone="deep" dim={0.45} />
+      <SoundRace t={t} />
+      <g opacity={clamp(n)} transform={`translate(960 ${360 - (1 - clamp(n)) * 22})`}>
+        <text textAnchor="middle" fontFamily={DPFONT} fontWeight={900} stroke={DP.ink} strokeWidth={8} paintOrder="stroke" letterSpacing={4}>
+          <tspan fontSize={110} fill={DP.white}>ROUGHLY </tspan>
+          <tspan fontSize={200} fill={DP.orange}>4X</tspan>
+          <tspan fontSize={110} fill={DP.white}> FASTER</tspan>
+        </text>
+      </g>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(61.7, s0), text: 'UNDERWATER', x: 960, y: 170 },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 66.31 "and it can carry for kilometres." ANIM+LABEL: very wide sea: an orca call travels as long rings across a scale bar of kilometres to a far humpback; PAN right. */
+export const S23: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 66.31;
+  return (
+    <Cam t={t} len={len} from={1} to={1.05} cx={960} cy={620} dx={-90}>
+      <DpMonterey t={t}>
+        <DpOrca uid="o1" x={260} y={600 + Math.sin(t / 16) * 12} scale={0.55} t={t} mouth={0.3} />
+        <DpHumpback uid="h" flip x={1640} y={620} scale={0.6} t={t} swim={0.4} />
+      </DpMonterey>
+      <DpSoundWave x={360} y={600} t={t} angle={0} spread={30} len={1400} life={120} kind="call" target={{ x: 1600, y: 600 }} />
+      <KmScale t={t} at={ev(67.58, s0)} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(67.58, s0), text: 'KILOMETRES', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 68.59 "A humpback doesn't need to see a hunt." FOOT+LABEL: humpback underwater in dark murky green water, nothing else in sight (stand-in), PUSH_IN. */
+export const S24: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 68.59;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S24" want="humpback underwater in dark murky green water, nothing else in sight (place stand-in), dark green-teal grade" search="humpback whale underwater dark" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(69.98, s0), text: "DOESN'T NEED TO SEE A HUNT", x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 71.03 "It can hear one begin." ANIM+LABEL: a humpback head close in the dark; a ring from far away reaches it, a yellow ping lights at the ear; PUSH_FAST on "hear". Tails into p04. */
+export const S25: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 71.03;
+  return (
+    <Cam t={t} len={len} from={1} to={1.16} cx={1100} cy={620}>
+      <DpMonterey t={t} dim={0.5}>
+        <DpHumpback uid="h" flip x={1150} y={620} scale={0.95} t={t} swim={0.2} />
+      </DpMonterey>
+      <DpSoundWave x={150} y={600} t={t} angle={0} spread={30} len={1500} life={110} kind="call" target={{ x: 1050, y: 600 }} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(71.58, s0), text: 'IT CAN HEAR ONE BEGIN', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
