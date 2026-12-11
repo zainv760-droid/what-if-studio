@@ -7,6 +7,7 @@ export * from './ocean';
 export * from './shark';
 export * from './humpback';
 export * from './orca';
+export * from './seal';
 export * from './director';
 export * from './sets';
 export * from './ui';
