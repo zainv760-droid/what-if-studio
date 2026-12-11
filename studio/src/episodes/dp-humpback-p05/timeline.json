@@ -1,0 +1,369 @@
+{
+ "slug": "dp-humpback-p05",
+ "title": "",
+ "fps": 30,
+ "total": 2063,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 61,
+   "t0": 0,
+   "t1": 61,
+   "line": "A later study went further."
+  },
+  {
+   "shot": "S02",
+   "a": 61,
+   "b": 150,
+   "t0": 0,
+   "t1": 89,
+   "line": "Humpbacks approached recordings of herring- eating orcas,"
+  },
+  {
+   "shot": "S03",
+   "a": 150,
+   "b": 229,
+   "t0": 0,
+   "t1": 79,
+   "line": "which compete for food but don't hunt whales,"
+  },
+  {
+   "shot": "S04",
+   "a": 229,
+   "b": 352,
+   "t0": 0,
+   "t1": 123,
+   "line": "in five of six trials, as if the sound were a dinner bell."
+  },
+  {
+   "shot": "S05",
+   "a": 352,
+   "b": 489,
+   "t0": 0,
+   "t1": 137,
+   "line": "With the calls of mammal- eating orcas, the reaction depended on the situation:"
+  },
+  {
+   "shot": "S06",
+   "a": 489,
+   "b": 552,
+   "t0": 0,
+   "t1": 63,
+   "line": "strong avoidance in some settings,"
+  },
+  {
+   "shot": "S07",
+   "a": 552,
+   "b": 631,
+   "t0": 0,
+   "t1": 79,
+   "line": "and a mix of approach and retreat in others."
+  },
+  {
+   "shot": "S08",
+   "a": 631,
+   "b": 800,
+   "t0": 0,
+   "t1": 169,
+   "line": "The researchers suggested that humpbacks may be able to tell orca types apart by sound alone."
+  },
+  {
+   "shot": "S09",
+   "a": 800,
+   "b": 872,
+   "t0": 0,
+   "t1": 72,
+   "line": "So this is no blind reflex."
+  },
+  {
+   "shot": "S10",
+   "a": 872,
+   "b": 978,
+   "t0": 0,
+   "t1": 106,
+   "line": "It looks more like a snap decision made on thin information,"
+  },
+  {
+   "shot": "S11",
+   "a": 978,
+   "b": 1083,
+   "t0": 0,
+   "t1": 105,
+   "line": "one that can tip toward fight or toward flight."
+  },
+  {
+   "shot": "S12",
+   "a": 1083,
+   "b": 1193,
+   "t0": 0,
+   "t1": 110,
+   "line": "Biologists often describe humpbacks as a fight species,"
+  },
+  {
+   "shot": "S13",
+   "a": 1193,
+   "b": 1290,
+   "t0": 0,
+   "t1": 97,
+   "line": "going by their bodies and how they behave when attacked."
+  },
+  {
+   "shot": "S14",
+   "a": 1290,
+   "b": 1336,
+   "t0": 0,
+   "t1": 46,
+   "line": "What tips the scale?"
+  },
+  {
+   "shot": "S15",
+   "a": 1336,
+   "b": 1449,
+   "t0": 0,
+   "t1": 113,
+   "line": "To find out, you have to look at what the orcas want from them."
+  },
+  {
+   "shot": "S16",
+   "a": 1449,
+   "b": 1554,
+   "t0": 0,
+   "t1": 105,
+   "line": "Orcas do hunt humpbacks, but mostly the young."
+  },
+  {
+   "shot": "S17",
+   "a": 1554,
+   "b": 1698,
+   "t0": 0,
+   "t1": 144,
+   "line": "In the 2016 review, when orcas approached humpbacks and calves were present,"
+  },
+  {
+   "shot": "S18",
+   "a": 1698,
+   "b": 1809,
+   "t0": 0,
+   "t1": 111,
+   "line": "attacks followed in at least sixteen of seventeen cases,"
+  },
+  {
+   "shot": "S19",
+   "a": 1809,
+   "b": 1926,
+   "t0": 0,
+   "t1": 117,
+   "line": "and in at least twelve of those, the calf seemed to be the target."
+  },
+  {
+   "shot": "S20",
+   "a": 1926,
+   "b": 2000,
+   "t0": 0,
+   "t1": 74,
+   "line": "A calf is smaller, slower and more"
+  },
+  {
+   "shot": "S21",
+   "a": 2000,
+   "b": 2063,
+   "t0": 0,
+   "t1": 63,
+   "line": "easily worn down than an adult."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "card",
+   "key": 30,
+   "len": 61,
+   "first": 0,
+   "line": "A later study went further.",
+   "note": "TEXT black card: A LATER STUDY / WENT FURTHER"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 44,
+   "len": 89,
+   "first": 61,
+   "line": "Humpbacks approached recordings of herring- eating orcas,",
+   "note": "ANIM Speaker + 2 humpbacks approach"
+  },
+  {
+   "id": "S03",
+   "size": "footage",
+   "key": 39,
+   "len": 79,
+   "first": 150,
+   "line": "which compete for food but don't hunt whales,",
+   "note": "FOOT orcas chasing herring school"
+  },
+  {
+   "id": "S04",
+   "size": "data",
+   "key": 61,
+   "len": 123,
+   "first": 229,
+   "line": "in five of six trials, as if the sound were a dinner bell.",
+   "note": "DATA TrialDots 5 OF 6"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 68,
+   "len": 137,
+   "first": 352,
+   "line": "With the calls of mammal- eating orcas, the reaction depended on the situation:",
+   "note": "ANIM Speaker + 2 hesitating humpbacks"
+  },
+  {
+   "id": "S06",
+   "size": "footage",
+   "key": 31,
+   "len": 63,
+   "first": 489,
+   "line": "strong avoidance in some settings,",
+   "note": "FOOT humpback fleeing PUSH_FAST"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 39,
+   "len": 79,
+   "first": 552,
+   "line": "and a mix of approach and retreat in others.",
+   "note": "ANIM Speaker + approach/retreat pair"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 84,
+   "len": 169,
+   "first": 631,
+   "line": "The researchers suggested that humpbacks may be able to tell orca types apart by sound alone.",
+   "note": "ANIM OrcaTypes: herring vs mammal-eating"
+  },
+  {
+   "id": "S09",
+   "size": "card",
+   "key": 36,
+   "len": 72,
+   "first": 800,
+   "line": "So this is no blind reflex.",
+   "note": "TEXT black card: SO THIS IS / NO BLIND REFLEX"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 53,
+   "len": 106,
+   "first": 872,
+   "line": "It looks more like a snap decision made on thin information,",
+   "note": "ANIM pausing humpback + thin ring + ScaleIcon"
+  },
+  {
+   "id": "S11",
+   "size": "card",
+   "key": 52,
+   "len": 105,
+   "first": 978,
+   "line": "one that can tip toward fight or toward flight.",
+   "note": "TEXT black card: FIGHT OR FLIGHT"
+  },
+  {
+   "id": "S12",
+   "size": "footage",
+   "key": 55,
+   "len": 110,
+   "first": 1083,
+   "line": "Biologists often describe humpbacks as a fight species,",
+   "note": "FOOT humpback at surface"
+  },
+  {
+   "id": "S13",
+   "size": "footage",
+   "key": 48,
+   "len": 97,
+   "first": 1193,
+   "line": "going by their bodies and how they behave when attacked.",
+   "note": "FOOT fluke/body as orca closes in"
+  },
+  {
+   "id": "S14",
+   "size": "icon",
+   "key": 23,
+   "len": 46,
+   "first": 1290,
+   "line": "What tips the scale?",
+   "note": "ICON big ScaleIcon: WHAT TIPS THE SCALE?"
+  },
+  {
+   "id": "S15",
+   "size": "footage",
+   "key": 56,
+   "len": 113,
+   "first": 1336,
+   "line": "To find out, you have to look at what the orcas want from them.",
+   "note": "FOOT orca pod watching"
+  },
+  {
+   "id": "S16",
+   "size": "footage",
+   "key": 52,
+   "len": 105,
+   "first": 1449,
+   "line": "Orcas do hunt humpbacks, but mostly the young.",
+   "note": "FOOT mother humpback + calf at surface"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 72,
+   "len": 144,
+   "first": 1554,
+   "line": "In the 2016 review, when orcas approached humpbacks and calves were present,",
+   "note": "ANIM orcas approach humpback + calf"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 55,
+   "len": 111,
+   "first": 1698,
+   "line": "attacks followed in at least sixteen of seventeen cases,",
+   "note": "ANIM TrialDots 16 OF 17"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 58,
+   "len": 117,
+   "first": 1809,
+   "line": "and in at least twelve of those, the calf seemed to be the target.",
+   "note": "ANIM orcas turn to calf, adult between"
+  },
+  {
+   "id": "S20",
+   "size": "footage",
+   "key": 37,
+   "len": 74,
+   "first": 1926,
+   "line": "A calf is smaller, slower and more",
+   "note": "FOOT small calf beside adult"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 31,
+   "len": 63,
+   "first": 2000,
+   "line": "easily worn down than an adult.",
+   "note": "ANIM OrcaCircle + tiring calf, tail into p06"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

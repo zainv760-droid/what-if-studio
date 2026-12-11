@@ -13,5 +13,220 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "card",
+   "set": "",
+   "note": "TEXT black card: A LATER STUDY / WENT FURTHER"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "ANIM Speaker + 2 humpbacks approach"
+  },
+  {
+   "id": "S03",
+   "size": "footage",
+   "set": "",
+   "note": "FOOT orcas chasing herring school"
+  },
+  {
+   "id": "S04",
+   "size": "data",
+   "set": "",
+   "note": "DATA TrialDots 5 OF 6"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "ANIM Speaker + 2 hesitating humpbacks"
+  },
+  {
+   "id": "S06",
+   "size": "footage",
+   "set": "",
+   "note": "FOOT humpback fleeing PUSH_FAST"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "ANIM Speaker + approach/retreat pair"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "set": "",
+   "note": "ANIM OrcaTypes: herring vs mammal-eating"
+  },
+  {
+   "id": "S09",
+   "size": "card",
+   "set": "",
+   "note": "TEXT black card: SO THIS IS / NO BLIND REFLEX"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "ANIM pausing humpback + thin ring + ScaleIcon"
+  },
+  {
+   "id": "S11",
+   "size": "card",
+   "set": "",
+   "note": "TEXT black card: FIGHT OR FLIGHT"
+  },
+  {
+   "id": "S12",
+   "size": "footage",
+   "set": "",
+   "note": "FOOT humpback at surface"
+  },
+  {
+   "id": "S13",
+   "size": "footage",
+   "set": "",
+   "note": "FOOT fluke/body as orca closes in"
+  },
+  {
+   "id": "S14",
+   "size": "icon",
+   "set": "",
+   "note": "ICON big ScaleIcon: WHAT TIPS THE SCALE?"
+  },
+  {
+   "id": "S15",
+   "size": "footage",
+   "set": "",
+   "note": "FOOT orca pod watching"
+  },
+  {
+   "id": "S16",
+   "size": "footage",
+   "set": "",
+   "note": "FOOT mother humpback + calf at surface"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "",
+   "note": "ANIM orcas approach humpback + calf"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "",
+   "note": "ANIM TrialDots 16 OF 17"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "",
+   "note": "ANIM orcas turn to calf, adult between"
+  },
+  {
+   "id": "S20",
+   "size": "footage",
+   "set": "",
+   "note": "FOOT small calf beside adult"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "set": "",
+   "note": "ANIM OrcaCircle + tiring calf, tail into p06"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "A"
+  },
+  {
+   "shot": "S02",
+   "at": "Humpbacks"
+  },
+  {
+   "shot": "S03",
+   "at": "which"
+  },
+  {
+   "shot": "S04",
+   "at": "in"
+  },
+  {
+   "shot": "S05",
+   "at": "With"
+  },
+  {
+   "shot": "S06",
+   "at": "strong"
+  },
+  {
+   "shot": "S07",
+   "at": "and"
+  },
+  {
+   "shot": "S08",
+   "at": "The"
+  },
+  {
+   "shot": "S09",
+   "at": "So"
+  },
+  {
+   "shot": "S10",
+   "at": "It"
+  },
+  {
+   "shot": "S11",
+   "at": "one"
+  },
+  {
+   "shot": "S12",
+   "at": "Biologists"
+  },
+  {
+   "shot": "S13",
+   "at": "going"
+  },
+  {
+   "shot": "S14",
+   "at": "What"
+  },
+  {
+   "shot": "S15",
+   "at": "To"
+  },
+  {
+   "shot": "S16",
+   "at": "Orcas#2"
+  },
+  {
+   "shot": "S17",
+   "at": "In"
+  },
+  {
+   "shot": "S18",
+   "at": "attacks"
+  },
+  {
+   "shot": "S19",
+   "at": "and"
+  },
+  {
+   "shot": "S20",
+   "at": "A"
+  },
+  {
+   "shot": "S21",
+   "at": "easily"
+  }
+ ],
+ "fx": []
 }
