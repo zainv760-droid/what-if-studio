@@ -1,0 +1,91 @@
+import React from 'react';
+import { ShotProps } from '../../engine/episode';
+import { clamp, easeInOut, easeOut, lerp } from '../../engine/anim';
+import {
+  DP, DPFONT, DpFootageSlot, DpGrade, DpGrayWhale, DpHumpback, DpLabelChip, DpMonterey, DpOcean, DpOrca, DpSeal, DpSoundWave, DpTextCard, dpWords, MONTEREY,
+} from '../../engine/dp';
+import {
+  Cam, ChipSeq, Dark, Dolphin, DottedSpan, EncounterDots, HourClock, HumpbackRing, KmScale, SLUG, SoundRace, SwitchIcon, ev, popIn,
+} from './common';
+
+// dp-humpback-p03 (2:23-3:36): Monterey Bay, May 2012: the calf dies, 16 humpbacks stay 6+ hours, 48 of 115 encounters, orcas hunt in near silence, sound carries.
+// Times in the comments are the voice's word starts (studio/out/dp-humpback-p03/words_raw.json); plan.py cuts 2 frames before each cue word,
+// so a shot's local clock t is 2 at its first word. ev(sec, shotStartSec) = local frame of a voice moment (S01 starts at frame 0: use ev(sec, 0) - 2).
+// Look: channels/danger-professor/STYLE.md (OCEAN, Monterey set = greener water). Shot list: channels/danger-professor/parts/dp-humpback-p03.md. Script words are never changed.
+// Hedges stay hedged on screen: APPARENTLY / AT LEAST / STUDIES SUGGEST / TEND TO / NEAR SILENCE / ROUGHLY 4X. Humpbacks are not heroes. The calf dies without gore.
+
+/** 0.26 "And sometimes the cost is enormous." TEXT (black card, PUSH_IN 100 -> 105%). */
+export const S01: React.FC<ShotProps> = ({ t, len }) => {
+  const k = clamp(t / Math.max(1, len));
+  const a = (sec: number) => ev(sec, 0) - 2;
+  return (
+    <g transform={`translate(960 540) scale(${1 + 0.05 * k}) translate(-960 -540)`}>
+      <DpTextCard
+        t={t}
+        bg="black"
+        size={170}
+        lines={dpWords('SOMETIMES THE COST / IS *ENORMOUS', [a(0.54), a(1.41), a(1.69), a(2.04), a(2.31)])}
+      />
+    </g>
+  );
+};
+
+/** 3.40 "In May 2012, in Monterey Bay, California," FOOT+LABEL: Monterey coast (stand-in), big MAY 2012 + sub line. */
+export const S02: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 3.4;
+  const n = popIn(t, ev(3.66, s0), 9);
+  return (
+    <g>
+      <DpFootageSlot slug={SLUG} id="S02" want="Monterey Bay coast, kelp and grey-green water, aerial or from the water (place stand-in), dark green-teal grade" search="california coast ocean" t={t} len={len} />
+      <g opacity={clamp(n)} transform={`translate(960 ${470 - (1 - clamp(n)) * 30})`}>
+        <text textAnchor="middle" fontFamily={DPFONT} fontWeight={900} fontSize={250} fill={DP.white} stroke={DP.ink} strokeWidth={9} paintOrder="stroke" letterSpacing={6}>
+          MAY <tspan fill={DP.orange}>2012</tspan>
+        </text>
+      </g>
+      <DpLabelChip x={960} y={640} text="MONTEREY BAY, CALIFORNIA" t={t - ev(4.91, s0)} size={58} />
+    </g>
+  );
+};
+
+/** 6.75 "orcas attacked a gray whale and her calf," ANIM+LABEL: Monterey sea, the gray whale and her calf flee left, two orcas close in. */
+export const S03: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 6.75;
+  const k = easeOut(clamp(t / Math.max(1, len)));
+  const ox = lerp(1960, 1330, k);
+  return (
+    <Cam t={t} len={len} from={1} to={1.1} cx={960} cy={560} dx={90}>
+      <DpMonterey t={t} canyon={false}>
+        <DpGrayWhale uid="mom" adult flip x={lerp(760, 640, k)} y={600} scale={0.5} t={t} fear={0.6} />
+        <DpGrayWhale uid="calf" flip x={lerp(1010, 880, k)} y={700} scale={0.72} t={t + 5} fear={1} />
+        <DpOrca uid="o1" flip x={ox} y={560 + Math.sin(t / 16) * 14} scale={0.62} t={t} mouth={0.25} />
+        <DpOrca uid="o2" flip x={ox + 230} y={760 + Math.sin(t / 18) * 14} scale={0.55} t={t + 11} male={false} mouth={0.2} />
+      </DpMonterey>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(6.75, s0), text: 'ORCAS ATTACKED', x: 1450, y: 190, tx: 1360, ty: 520, accent: true },
+          { at: ev(7.92, s0), text: 'A GRAY WHALE AND HER CALF', x: 760, y: 190, tx: 700, ty: 560 },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 9.52 "and the calf died." ANIM+LABEL: dim water, the calf drifts still and sinks slowly, the mother circles; the orcas are dashed ghosts. */
+export const S04: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 9.52;
+  const k = easeInOut(clamp(t / Math.max(1, len)));
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={900} cy={640}>
+      <DpMonterey t={t} dim={0.45}>
+        <DpOrca uid="g1" flip ghost x={1500} y={470} scale={0.6} t={t} opacity={0.4} />
+        <DpOrca uid="g2" flip ghost x={1700} y={640} scale={0.52} t={t + 9} male={false} opacity={0.4} />
+        <DpGrayWhale uid="mom" adult flip x={1130 - 60 * k} y={600 + Math.sin(t / 30) * 14} scale={0.5} t={t} swim={0.35} />
+        <DpGrayWhale uid="calf" flip x={860} y={lerp(560, 770, k)} scale={0.72} t={t} swim={0.04} rot={lerp(-8, -42, k)} />
+      </DpMonterey>
+      <DpLabelChip x={860} y={250} text="THE CALF DIED" t={t - ev(10.12, s0)} size={60} accent />
+      <DpGrade vignette={false} tint={0.12} />
+    </Cam>
+  );
+};
