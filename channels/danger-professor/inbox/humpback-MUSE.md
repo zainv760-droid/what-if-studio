@@ -32,6 +32,13 @@ Steps megalodon ke jaise hain: `inbox/megalodon-MUSE.md` ke Step 0–10 ko slug 
 | p04 | S16 | FOOT | tagging boat in the northeast Atlantic, researchers tagging a humpback (modern real stand-in) | whale tagging research boat / humpback whale tagging / marine researchers tagging whale | whale tagging boat | 49.83-53.36 | dark teal, vignette, PUSH_IN |
 | p04 | S18 | FOOT | humpback stops feeding and dives differently, dark murky green water (modern real stand-in) | humpback whale diving deep / humpback whale feeding underwater / humpback whale murky water | humpback whale underwater | 56.51-59.97 | dark green-teal, vignette, PUSH_IN |
 | p04 | S19 | FOOT | humpback swims rapidly away from the speaker (modern real stand-in) | humpback whale swimming away / humpback whale fleeing / humpback whale fast underwater | humpback whale swimming | 59.97-62.44 | dark teal, vignette, PUSH_FAST |
+| p05 | S03 | FOOT | orcas chasing a herring school, no whale in frame (modern real stand-in) | orcas chasing herring school / killer whales herring hunt / orca pod fish school | orca hunting fish | 5.08-7.71 | dark teal, vignette, PUSH_IN |
+| p05 | S06 | FOOT | a humpback swimming fast away from the speaker (modern real stand-in) | humpback whale swimming fast away / humpback fleeing underwater / humpback whale fast swimming | humpback whale swimming | 16.36-18.45 | dark teal, vignette, PUSH_FAST |
+| p05 | S12 | FOOT | a humpback at the surface, broad back and tail (modern real stand-in) | humpback whale surface broad back / humpback whale tail fluke surface / humpback whale back ocean | humpback whale ocean | 36.17-39.82 | dark teal, vignette, PUSH_IN |
+| p05 | S13 | FOOT | a humpback's fluke and body as an orca closes in (modern real stand-in; a different clip from S12) | humpback fluke tail slap / humpback whale body underwater / orca closing humpback | humpback tail slap | 39.82-43.08 | dark teal, vignette, PUSH_IN |
+| p05 | S15 | FOOT | an orca pod at sea, watching, closing slowly (modern real stand-in) | orca pod watching ocean / killer whale pod swimming / orcas at sea surface | killer whale pod ocean | 44.60-48.36 | dark teal, vignette, PUSH_IN |
+| p05 | S16 | FOOT | a mother humpback with her calf at the surface (modern real stand-in; a different clip from S12) | mother humpback calf surface / humpback mother calf swimming / humpback calf beside mother | humpback mother calf | 48.36-51.87 | dark teal, vignette, PUSH_IN |
+| p05 | S20 | FOOT | a small calf beside a big adult humpback (modern real stand-in; a different clip from S12/S16) | small humpback calf adult / humpback calf beside adult / baby humpback whale | humpback calf | 64.28-66.75 | dark teal, vignette, PUSH_IN |
 
 ## Sound cue summary
 
@@ -63,3 +70,10 @@ Steps megalodon ke jaise hain: `inbox/megalodon-MUSE.md` ke Step 0–10 ko slug 
 - S10 33.43 soft tick, low swell · S11 34.87 word-in ticks, soft hit on "rescue?" (38.84) · S12 39.48 soft pops, low drone · S13 41.59 low pressure note, crack tick · S14 43.85 fast whooshes, tension riser · S15 47.98 riser cut, near-silence
 - S16 49.83 boat engine, soft surf · S17 53.36 recorded orca calls, low drone · S18 56.51 feeding sounds cut, dive whoosh · S19 59.97 fast whoosh, low hit
 - S20 62.44 soft tick, low drone · S21 65.72 tick per turn · S22 68.99 near-silence, low drone, tail into p05
+
+### p05 sound cues (dp-humpback-p05, part clock s; Muse generates, Claude writes cues only)
+- Part bed: cold dark underscore continues from p04 (low strings + sub drone, no melody), ducked -18 to -22 dB under voice; ambience (surf, water, bubbles) under -30 dB. It goes almost silent for the "no blind reflex" TEXT card (S09) and the snap-decision beat (S10).
+- S01 0.22 silence-drop, word-in ticks · S02 2.10 playback beep, call rings · S03 5.08 fast whoosh, bubbles · S04 7.71 tick burst while the dots fill, soft hit on 5 (8.06), dinner-bell chime
+- S05 11.80 recorded orca calls, low pressure note · S06 16.36 fast whoosh, low hit · S07 18.45 two whooshes, one near, one far · S08 21.09 soft pings, low drone · S09 26.74 silence-drop, word-in ticks · S10 29.13 soft tick, low swell
+- S11 32.68 word-in ticks, low hit on "fight" (34.34) and "flight" (35.46) · S12 36.17 low drone, soft surf · S13 39.82 tension note, tail slap · S14 43.08 soft tick, low swell · S15 44.60 low drone, soft surf
+- S16 48.36 low drone, soft surf · S17 51.87 tension riser starts, water whoosh · S18 56.66 soft hit on 16 (58.45), riser peaks · S19 60.35 low pressure, soft thuds · S20 64.28 soft tick, low drone · S21 66.75 low drone, tail into p06

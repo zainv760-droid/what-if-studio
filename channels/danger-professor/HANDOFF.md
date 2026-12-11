@@ -236,7 +236,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-humpback-p02 | 61.7 s | humpbacks approach first 57%, wants something? no benefit | done | done | blocked-muse | done | done | claude-M |
 | dp-humpback-p03 | 72.8 s | Monterey 2012 calf, 16 humpbacks, orcas hunt silently | done | done | blocked-muse | done | done | claude-N |
 | dp-humpback-p04 | 72.5 s | Pitman: sound first, scream analogy, CTA, not reckless, NE Atlantic tags | done | done | blocked-muse | done | done | claude-N |
-| dp-humpback-p05 | 69.0 s | herring vs mammal-eating orc calls, snap decision, calves targeted | done | todo | todo | todo | todo | claude-O |
+| dp-humpback-p05 | 69.0 s | herring vs mammal-eating orc calls, snap decision, calves targeted | done | todo | todo | done | done | claude-O |
 | dp-humpback-p06 | 79.0 s | adults 15 m 30 t, flippers, rake marks, caveat, mobbing | todo | todo | todo | todo | todo | claude-O |
 | dp-humpback-p07 | 59.5 s | subscribe CTA, family story, 89% not humpbacks | todo | todo | todo | todo | todo | claude-P |
 | dp-humpback-p08 | 72.4 s | strangers, Nan Hauser 2017, two readings | todo | todo | todo | todo | todo | claude-P |
@@ -295,3 +295,4 @@ status words: `todo` · `doing` · `done` · `pc`
 
 ## claude-O — p05 + p06 (dp-humpback) — log
 - [x] p05 step 1 shot list PUSHED: `parts/dp-humpback-p05.md`, 21 shots S01-S21, 0.22-69.00, all lines verified against words_raw.json by plan.py's frame rule. Fixes by Muse on save: S20 line ends "and more" (words 181-187), S21 starts "easily" (word 188, 66.75) — Claude had put "and more" in S21's line; S21 chip "MORE EASILY WORN DOWN" → "EASILY WORN DOWN". Next action: p05 step 2 — MUSE FOOT slots + sound cues in `inbox/humpback-MUSE.md`, then common.tsx, shots, episode files. Then p06 (shot list not started).
+- [x] p05 step 2 MUSE FOOT slots + sound cues PUSHED: 7 FOOT rows (S03 S06 S12 S13 S15 S16 S20) + p05 sound-cues section in `inbox/humpback-MUSE.md` (diff = 14 insertions, 0 deletions — p01-p04 untouched). Next action: p05 step 3 — common.tsx (helpers per shot list, follow p03/p04 common.tsx), then shots 3-4 at a time, then episode files. Then p06 (shot list not started).
