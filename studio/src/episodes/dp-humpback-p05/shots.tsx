@@ -2,10 +2,10 @@ import React from 'react';
 import { ShotProps } from '../../engine/episode';
 import { clamp, easeInOut, easeOut, lerp } from '../../engine/anim';
 import {
-  DP, DPFONT, DpFootageSlot, DpGrade, DpHumpback, DpMonterey, DpOcean, DpSoundWave, DpTextCard, dpWords,
+  DP, DPFONT, DpFootageSlot, DpGrade, DpGrayWhale, DpHumpback, DpMonterey, DpOcean, DpOrca, DpSoundWave, DpTextCard, dpWords,
 } from '../../engine/dp';
 import {
-  Cam, ChipSeq, Dark, OrcaTypes, SLUG, ScaleIcon, Speaker, TrialDots, Vig, ev, popIn,
+  Cam, ChipSeq, Dark, OrcaCircle, OrcaTypes, SLUG, ScaleIcon, Speaker, TrialDots, Vig, ev, popIn,
 } from './common';
 
 // dp-humpback-p05: A later study went further — humpbacks approached herring-eating orca recordings in five of six trials, as if the sound were a dinner bell.
@@ -311,6 +311,116 @@ export const S16: React.FC<ShotProps> = ({ t, len }) => {
         chips={[
           { at: ev(48.36, s0), text: 'ORCAS DO HUNT HUMPBACKS', x: 960, y: 170 },
           { at: ev(50.54, s0), text: 'BUT MOSTLY THE YOUNG', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 51.87 "In the 2016 review, when orcas approached humpbacks and calves were present," ANIM+LABEL: orcas approach a humpback, a calf beside it, slow PUSH_IN, tension riser. */
+export const S17: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 51.87;
+  const k = easeOut(clamp(t / Math.max(1, len)));
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25}>
+        <DpHumpback uid="h" x={700} y={620} scale={0.65} t={t} swim={0.5} />
+        <DpGrayWhale uid="calf" x={950} y={760} scale={0.4} t={t} swim={0.5} />
+        <DpOrca uid="o1" x={lerp(1700, 1300, k)} y={560 + Math.sin(t / 16) * 12} scale={0.6} t={t} mouth={0.25} />
+        <DpOrca uid="o2" x={lerp(1800, 1450, k)} y={760 + Math.sin(t / 18) * 12} scale={0.55} t={t + 11} male={false} mouth={0.2} />
+      </DpMonterey>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(52.36, s0), text: 'IN THE 2016 REVIEW', x: 960, y: 170 },
+          { at: ev(55.44, s0), text: 'CALVES WERE PRESENT', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 56.66 "attacks followed in at least sixteen of seventeen cases," ANIM+LABEL: orcas close in, big 16 OF 17. PUSH_IN. */
+export const S18: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 56.66;
+  const k = easeOut(clamp(t / Math.max(1, len)));
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpOcean t={t} tone="deep" dim={0.45} />
+      <DpOrca uid="o1" x={lerp(1600, 1200, k)} y={420} scale={0.5} t={t} mouth={0.3} />
+      <DpOrca uid="o2" flip x={lerp(1750, 1400, k)} y={500} scale={0.45} t={t + 11} male={false} mouth={0.25} />
+      <TrialDots t={t} lit={16} total={17} litAt={ev(58.45, s0)} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(56.66, s0), text: 'ATTACKS FOLLOWED', x: 960, y: 170 },
+          { at: ev(58.19, s0), text: 'IN AT LEAST SIXTEEN OF SEVENTEEN CASES', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 60.35 "and in at least twelve of those, the calf seemed to be the target." ANIM+LABEL: the orcas turn toward the calf, the adult moves between them. PUSH_IN. */
+export const S19: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 60.35;
+  const k = easeOut(clamp(t / Math.max(1, len)));
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25}>
+        <DpGrayWhale uid="calf" x={1100} y={700} scale={0.4} t={t} swim={0.5} />
+        <DpHumpback uid="h" x={lerp(700, 900, k)} y={620} scale={0.65} t={t} swim={0.5} />
+        <DpOrca uid="o1" x={lerp(1600, 1350, k)} y={560 + Math.sin(t / 16) * 12} scale={0.6} t={t} mouth={0.3} />
+        <DpOrca uid="o2" x={lerp(1700, 1500, k)} y={760 + Math.sin(t / 18) * 12} scale={0.55} t={t + 11} male={false} mouth={0.25} />
+      </DpMonterey>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(61.3, s0), text: 'IN AT LEAST TWELVE OF THOSE', x: 960, y: 170 },
+          { at: ev(62.6, s0), text: 'THE CALF SEEMED TO BE THE TARGET', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 64.28 "A calf is smaller, slower and more" FOOT+LABEL: a small calf beside a big adult humpback (stand-in), dark teal grade, PUSH_IN. */
+export const S20: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 64.28;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S20" want="small calf beside a big adult humpback (place stand-in), dark teal grade" search="small humpback calf adult" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(64.56, s0), text: 'A CALF IS SMALLER', x: 960, y: 170 },
+          { at: ev(65.69, s0), text: 'SLOWER', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 66.75 "easily worn down than an adult." ANIM+LABEL: orcas circle the centre, a calf at the centre tiring and slowing, the adult far behind, slow PUSH_IN, tail into p06. */
+export const S21: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 66.75;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={640}>
+      <DpMonterey t={t} dim={0.35}>
+        <DpGrayWhale uid="calf" x={960} y={640} scale={0.4} t={t} swim={0.15} />
+        <DpHumpback uid="h" x={350} y={800} scale={0.5} t={t} swim={0.3} opacity={0.7} />
+      </DpMonterey>
+      <OrcaCircle t={t} cx={960} cy={640} r={420} scale={0.5} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(66.75, s0), text: 'EASILY WORN DOWN', x: 960, y: 170 },
+          { at: ev(67.85, s0), text: 'THAN AN ADULT', x: 960, y: 170, accent: true },
         ]}
       />
       <DpGrade vignette={false} tint={0.1} />
