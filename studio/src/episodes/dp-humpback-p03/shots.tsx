@@ -265,3 +265,90 @@ export const S12: React.FC<ShotProps> = ({ t, len }) => {
     </Cam>
   );
 };
+
+// ---------------------------------------------------------------- 35.73 - 45.55: more than anywhere else, something switches them on, from a distance, the best clue
+
+/** 35.73 "more than anywhere else." FOOT+LABEL: Monterey Bay coastline, fishing boats or kelp aerial stand-in, dark grade, PUSH_IN. */
+export const S13: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 35.73;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S13" want="Monterey Bay coastline, fishing boats or kelp, aerial (place stand-in), dark green-teal grade" search="monterey bay coast fishing boats" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(35.73, s0), text: 'MORE THAN ANYWHERE ELSE', x: 960, y: 860 },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 37.51 "So something is switching these whales on," ICON+LABEL: a big toggle switch, OFF flips to ON (orange) on "switching"; ghost humpbacks behind it; PUSH_IN. */
+export const S14: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 37.51;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={540}>
+      <DpMonterey t={t} dim={0.25}>
+        <DpHumpback uid="g1" x={420} y={760} scale={0.5} t={t} opacity={0.35} />
+        <DpHumpback uid="g2" flip x={1500} y={760} scale={0.5} t={t + 12} opacity={0.35} />
+      </DpMonterey>
+      <SwitchIcon x={960} y={500} t={t} flipAt={ev(38.65, s0)} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(38.65, s0), text: 'SOMETHING IS SWITCHING THEM ON', x: 960, y: 860, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 40.34 "and it works from a distance." ANIM+LABEL: far left orcas, far right a lone humpback, a dotted distance line between them; PAN right, slow. */
+export const S15: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 40.34;
+  const k = easeOut(clamp(t / Math.max(1, len)));
+  return (
+    <Cam t={t} len={len} from={1} to={1.05} cx={960} cy={620} dx={-90}>
+      <DpMonterey t={t}>
+        <DpOrca uid="o1" x={lerp(180, 300, k)} y={560 + Math.sin(t / 16) * 12} scale={0.55} t={t} mouth={0.1} />
+        <DpOrca uid="o2" x={lerp(360, 480, k)} y={740 + Math.sin(t / 19) * 12} scale={0.48} t={t + 10} male={false} mouth={0.1} />
+        <DpHumpback uid="h" flip x={1620} y={620} scale={0.6} t={t} swim={0.4} />
+      </DpMonterey>
+      <DottedSpan x0={520} x1={1480} y={620} p={clamp(t / Math.max(1, len))} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(41.51, s0), text: 'FROM A DISTANCE', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 42.23 "The best clue is hiding in how orcas hunt." ANIM+LABEL: dark water, a pod of orcas glides toward a seal at the surface, almost silhouettes; slow PUSH_IN. */
+export const S16: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 42.23;
+  const k = easeOut(clamp(t / Math.max(1, len)));
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.45}>
+        <DpSeal uid="seal" x={1560} y={340} scale={0.55} t={t} />
+        <DpOrca uid="o1" x={lerp(420, 820, k)} y={620 + Math.sin(t / 16) * 12} scale={0.58} t={t} mouth={0.15} />
+        <DpOrca uid="o2" x={lerp(560, 960, k)} y={760 + Math.sin(t / 19) * 12} scale={0.52} t={t + 10} male={false} mouth={0.15} />
+        <DpOrca uid="o3" x={lerp(300, 700, k)} y={480 + Math.sin(t / 21) * 12} scale={0.48} t={t + 20} male={false} mouth={0.1} />
+      </DpMonterey>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(42.23, s0), text: 'THE BEST CLUE', x: 960, y: 170 },
+          { at: ev(44.46, s0), text: 'HOW ORCAS HUNT', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
