@@ -2,7 +2,7 @@ import React from 'react';
 import { ShotProps } from '../../engine/episode';
 import { clamp } from '../../engine/anim';
 import { DP, DPFONT, DpFootageSlot, DpGrade, DpMonterey, DpOcean, DpTextCard, dpWords } from '../../engine/dp';
-import { Cam, ChipSeq, Dark, GuardQuestion, GuardStranger, RarotongaScene, SLUG, TigerShark, TimerBar, Vig, ev, popIn } from './common';
+import { Cam, ChipSeq, Dark, GuardQuestion, GuardStranger, RarotongaScene, SLUG, ShieldScene, SlapWhale, TigerShark, TimerBar, Vig, ev, popIn } from './common';
 
 // dp-humpback-p08: Defending family makes sense. Defending a stranger of another species, for hours, is the part science can't yet explain.
 // Times in the comments are the voice's word starts (studio/out/dp-humpback-p08/words_raw.json); plan.py cuts 2 frames before each cue word,
@@ -181,6 +181,99 @@ export const S08: React.FC<ShotProps> = ({ t, len }) => {
           { at: ev(27.71, s0), text: 'ONLY THEN SHE NOTICED', x: 960, y: 170 },
           { at: ev(29.45, s0), text: 'A TIGER SHARK', x: 960, y: 170 },
           { at: ev(30.25, s0), text: 'ABOUT FOUR AND A HALF METRES LONG', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 32.61 "She believes the whale was shielding her," ANIM+LABEL (humpback between diver and shark, as she believes it). */
+export const S09: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 32.61;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+        <DpMonterey t={t} dim={0.25} />
+        <ShieldScene t={t} cx={960} cy={620} />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[{ at: ev(32.82, s0), text: 'SHE BELIEVES IT WAS SHIELDING HER', x: 960, y: 170, accent: true }]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 34.85 "and says a second whale was slapping the water near the shark." ANIM+LABEL (second humpback slaps the water). */
+export const S10: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 34.85;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+        <DpMonterey t={t} dim={0.25} />
+        <SlapWhale t={t} cx={960} cy={620} />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(35.06, s0), text: 'SAYS A SECOND WHALE', x: 960, y: 170 },
+          { at: ev(36.43, s0), text: 'SLAPPING THE WATER NEAR THE SHARK', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 38.39 "The footage went around the world." FOOT+LABEL (whale and diver footage replaying, place stand-in). */
+export const S11: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 38.39;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+        <DpFootageSlot
+          slug={SLUG}
+          id="S11"
+          want="whale and diver footage replaying (modern real stand-in; a different clip from S04/S05)"
+          search="whale diver footage"
+          t={t}
+          len={len}
+        />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(38.66, s0), text: 'FOOTAGE WENT', x: 960, y: 170 },
+          { at: ev(39.36, s0), text: 'AROUND THE WORLD', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 40.78 "But other whale researchers were not convinced." FOOT+LABEL (researchers on a boat, watching, place stand-in). */
+export const S12: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 40.78;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+        <DpFootageSlot
+          slug={SLUG}
+          id="S12"
+          want="whale researchers on a boat, watching (modern real stand-in)"
+          search="research boat whales"
+          t={t}
+          len={len}
+        />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(41.01, s0), text: 'OTHER WHALE RESEARCHERS', x: 960, y: 170 },
+          { at: ev(42.26, s0), text: 'WERE NOT CONVINCED', x: 960, y: 170, accent: true },
         ]}
       />
       <DpGrade vignette={false} tint={0.1} />

@@ -327,3 +327,4 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] p08 common.tsx PUSHED (tsc 0) — GuardStranger, GuardQuestion, RarotongaScene, TimerBar (ROUGHLY 10 MIN), TigerShark (ABOUT 4.5 M), ShieldScene, SlapWhale, ReplayQuestion, AccountCard, SharkPassing, GuardianWish, DistanceIcon, popIn. Next action: p08 step 4 — shots.tsx S01-S04 first.
 - [x] p08 shots S01-S04 PUSHED (tsc 0) — S01 TEXT, S02 ANIM GuardStranger, S03 ANIM GuardQuestion, S04 FOOT diver+whale. Fix on save: `<DpMonterey t={t} dim={0.25} />` (t prop required). Next action: shots S05-S08.
 - [x] p08 shots S05-S08 PUSHED (tsc 0) — S05 FOOT whale+diver, S06 ANIM RarotongaScene, S07 DATA TimerBar (ROUGHLY kept), S08 ANIM TigerShark (ABOUT kept). Next action: shots S09-S12.
+- [x] p08 shots S09-S12 PUSHED (tsc 0) — S09 ANIM ShieldScene (SHE BELIEVES kept), S10 ANIM SlapWhale, S11 FOOT footage replaying, S12 FOOT researchers boat. Next action: shots S13-S16.
