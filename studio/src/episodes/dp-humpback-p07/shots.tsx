@@ -5,7 +5,7 @@ import {
   DP, DPFONT, DpFootageSlot, DpGrade, DpMonterey, DpTextCard, dpWords,
 } from '../../engine/dp';
 import {
-  Cam, ChipSeq, Dark, MobQuestion, SLUG, SubscribeIcon, Vig, ev, popIn,
+  Cam, ChipSeq, Dark, FamilyLine, FamilyMap, HelpLine, MobQuestion, SLUG, SubscribeIcon, Vig, ev, popIn,
 } from './common';
 
 // dp-humpback-p07: If you're enjoying questions like this, where the real answer is stranger than the question, subscribing is the easiest way to catch the next one. Mobbing explains the how. It doesn't explain the who.
@@ -78,6 +78,82 @@ export const S04: React.FC<ShotProps> = ({ t, len }) => {
         t={t}
         chips={[
           { at: ev(12.73, s0), text: 'IF HUMPBACKS ARE GUARDING CALVES', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 14.70 "evolution has an easy story to tell." ANIM+LABEL: a mother and calf, relatives around them, a simple family line. PUSH_IN. */
+export const S05: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 14.7;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25} />
+      <FamilyLine t={t} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(14.7, s0), text: 'EVOLUTION HAS AN EASY STORY', x: 960, y: 170 },
+          { at: ev(16.7, s0), text: 'TO TELL', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 17.32 "Pitman has pointed out that calves tend to return to their mothers' feeding grounds," ANIM+LABEL: family map — a calf track returns to its mother's feeding grounds, slow PUSH_IN. */
+export const S06: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 17.32;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25} />
+      <FamilyMap t={t} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(17.32, s0), text: 'PITMAN HAS POINTED OUT', x: 960, y: 170 },
+          { at: ev(19.09, s0), text: 'CALVES TEND TO RETURN', x: 960, y: 170 },
+          { at: ev(20.35, s0), text: "TO THEIR MOTHERS' FEEDING GROUNDS", x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 21.52 "so the whales around them are often relatives or familiar neighbours," FOOT+LABEL: a group of humpbacks together at the surface (stand-in), dark teal grade, PUSH_IN. */
+export const S07: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 21.52;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S07" want="a group of humpbacks together at the surface (place stand-in), dark teal grade" search="humpback whales group" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(23.13, s0), text: 'OFTEN RELATIVES', x: 960, y: 170 },
+          { at: ev(24.35, s0), text: 'OR FAMILIAR NEIGHBOURS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 25.42 "and helping them could pay off down the line." ANIM+LABEL: an adult helps a calf, a line runs forward to the next generation. PUSH_IN. */
+export const S08: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 25.42;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25} />
+      <HelpLine t={t} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(25.66, s0), text: 'HELPING THEM COULD PAY OFF', x: 960, y: 170 },
+          { at: ev(27, s0), text: 'DOWN THE LINE', x: 960, y: 170, accent: true },
         ]}
       />
       <DpGrade vignette={false} tint={0.1} />
