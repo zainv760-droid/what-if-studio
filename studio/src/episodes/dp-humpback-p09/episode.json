@@ -1,17 +1,162 @@
 {
- "id": "DpHumpbackP09",
- "slug": "dp-humpback-p09",
- "part": 9,
- "parts": 10,
- "script": [
-  {
-   "beat": "part 9",
-   "text": "So, back to the nudge. The sound- trigger idea does a good job of explaining why a humpback swims toward an orca attack. It's much weaker at explaining what happens after the whale arrives. By then, it's close enough to see the seal. In that Antarctic encounter, it did more than scare off orcas. It rolled over, took the seal onto its chest, lifted it out of the water, and corrected the seal's position when it began to slip. A reflex that has already done its job doesn't need to do that. The authors of the 2016 review did not claim to know what the whales intend. Their cautious conclusion was that interspecific altruism, even if unintentional, could not be ruled out. Some cetacean researchers go further, and argue that animals with brains this large and this social could be responding to distress, not only to noise."
-  }
- ],
- "voice": {
-  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
- },
- "title": [],
- "tail": 0.0
+  "id": "DpHumpbackP09",
+  "slug": "dp-humpback-p09",
+  "part": 9,
+  "parts": 10,
+  "script": [
+    {
+      "beat": "part 9",
+      "text": "So, back to the nudge. The sound- trigger idea does a good job of explaining why a humpback swims toward an orca attack. It's much weaker at explaining what happens after the whale arrives. By then, it's close enough to see the seal. In that Antarctic encounter, it did more than scare off orcas. It rolled over, took the seal onto its chest, lifted it out of the water, and corrected the seal's position when it began to slip. A reflex that has already done its job doesn't need to do that. The authors of the 2016 review did not claim to know what the whales intend. Their cautious conclusion was that interspecific altruism, even if unintentional, could not be ruled out. Some cetacean researchers go further, and argue that animals with brains this large and this social could be responding to distress, not only to noise."
+    }
+  ],
+  "voice": {
+    "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+  },
+  "title": [],
+  "tail": 0.0,
+  "shots": [
+    {
+      "id": "S01",
+      "size": "card",
+      "set": "",
+      "note": "TEXT: So, back to the nudge."
+    },
+    {
+      "id": "S02",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM+LABEL: sound-trigger arrival, humpback swims toward the orca attack."
+    },
+    {
+      "id": "S03",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM+LABEL: arrival beside the seal, rings fade, much weaker."
+    },
+    {
+      "id": "S04",
+      "size": "footage",
+      "set": "",
+      "note": "FOOT+LABEL: humpback close beside a seal at the surface."
+    },
+    {
+      "id": "S05",
+      "size": "footage",
+      "set": "",
+      "note": "FOOT+LABEL: Antarctic encounter, humpback among ice with orcas nearby."
+    },
+    {
+      "id": "S06",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM+LABEL: DpNudge replay, rolled over, seal onto chest, lifted out."
+    },
+    {
+      "id": "S07",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM+LABEL: DpNudge replay continues, corrected position as it began to slip."
+    },
+    {
+      "id": "S08",
+      "size": "card",
+      "set": "",
+      "note": "TEXT: a reflex that has already done its job."
+    },
+    {
+      "id": "S09",
+      "size": "footage",
+      "set": "",
+      "note": "FOOT+LABEL: authors of the 2016 review, researchers on a boat."
+    },
+    {
+      "id": "S10",
+      "size": "data",
+      "set": "",
+      "note": "DATA+LABEL: cautious balance, interspecific altruism held back."
+    },
+    {
+      "id": "S11",
+      "size": "card",
+      "set": "",
+      "note": "TEXT: even if unintentional, could not be ruled out."
+    },
+    {
+      "id": "S12",
+      "size": "footage",
+      "set": "",
+      "note": "FOOT+LABEL: some cetacean researchers go further and argue."
+    },
+    {
+      "id": "S13",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM+LABEL: social group of humpbacks, brains this large and this social."
+    },
+    {
+      "id": "S14",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM+LABEL: could be responding to distress, not only to noise. Tail into p10."
+    }
+  ],
+  "edit": [
+    {
+      "shot": "S01",
+      "at": "So"
+    },
+    {
+      "shot": "S02",
+      "at": "The#2"
+    },
+    {
+      "shot": "S03",
+      "at": "It's"
+    },
+    {
+      "shot": "S04",
+      "at": "By"
+    },
+    {
+      "shot": "S05",
+      "at": "In"
+    },
+    {
+      "shot": "S06",
+      "at": "It#2"
+    },
+    {
+      "shot": "S07",
+      "at": "and"
+    },
+    {
+      "shot": "S08",
+      "at": "A"
+    },
+    {
+      "shot": "S09",
+      "at": "The"
+    },
+    {
+      "shot": "S10",
+      "at": "Their"
+    },
+    {
+      "shot": "S11",
+      "at": "even"
+    },
+    {
+      "shot": "S12",
+      "at": "Some"
+    },
+    {
+      "shot": "S13",
+      "at": "animals"
+    },
+    {
+      "shot": "S14",
+      "at": "could"
+    }
+  ],
+  "fx": []
 }

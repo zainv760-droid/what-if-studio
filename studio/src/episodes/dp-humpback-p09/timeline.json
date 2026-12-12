@@ -1,0 +1,250 @@
+{
+ "slug": "dp-humpback-p09",
+ "title": "",
+ "fps": 30,
+ "total": 1603,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 47,
+   "t0": 0,
+   "t1": 47,
+   "line": "So, back to the nudge."
+  },
+  {
+   "shot": "S02",
+   "a": 47,
+   "b": 251,
+   "t0": 0,
+   "t1": 204,
+   "line": "The sound- trigger idea does a good job of explaining why a humpback swims toward an orca attack."
+  },
+  {
+   "shot": "S03",
+   "a": 251,
+   "b": 372,
+   "t0": 0,
+   "t1": 121,
+   "line": "It's much weaker at explaining what happens after the whale arrives."
+  },
+  {
+   "shot": "S04",
+   "a": 372,
+   "b": 464,
+   "t0": 0,
+   "t1": 92,
+   "line": "By then, it's close enough to see the seal."
+  },
+  {
+   "shot": "S05",
+   "a": 464,
+   "b": 588,
+   "t0": 0,
+   "t1": 124,
+   "line": "In that Antarctic encounter, it did more than scare off orcas."
+  },
+  {
+   "shot": "S06",
+   "a": 588,
+   "b": 727,
+   "t0": 0,
+   "t1": 139,
+   "line": "It rolled over, took the seal onto its chest, lifted it out of the water,"
+  },
+  {
+   "shot": "S07",
+   "a": 727,
+   "b": 826,
+   "t0": 0,
+   "t1": 99,
+   "line": "and corrected the seal's position when it began to slip."
+  },
+  {
+   "shot": "S08",
+   "a": 826,
+   "b": 951,
+   "t0": 0,
+   "t1": 125,
+   "line": "A reflex that has already done its job doesn't need to do that."
+  },
+  {
+   "shot": "S09",
+   "a": 951,
+   "b": 1097,
+   "t0": 0,
+   "t1": 146,
+   "line": "The authors of the 2016 review did not claim to know what the whales intend."
+  },
+  {
+   "shot": "S10",
+   "a": 1097,
+   "b": 1206,
+   "t0": 0,
+   "t1": 109,
+   "line": "Their cautious conclusion was that interspecific altruism,"
+  },
+  {
+   "shot": "S11",
+   "a": 1206,
+   "b": 1304,
+   "t0": 0,
+   "t1": 98,
+   "line": "even if unintentional, could not be ruled out."
+  },
+  {
+   "shot": "S12",
+   "a": 1304,
+   "b": 1406,
+   "t0": 0,
+   "t1": 102,
+   "line": "Some cetacean researchers go further, and argue that"
+  },
+  {
+   "shot": "S13",
+   "a": 1406,
+   "b": 1487,
+   "t0": 0,
+   "t1": 81,
+   "line": "animals with brains this large and this social"
+  },
+  {
+   "shot": "S14",
+   "a": 1487,
+   "b": 1603,
+   "t0": 0,
+   "t1": 116,
+   "line": "could be responding to distress, not only to noise."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "card",
+   "key": 23,
+   "len": 47,
+   "first": 0,
+   "line": "So, back to the nudge.",
+   "note": "TEXT: So, back to the nudge."
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 102,
+   "len": 204,
+   "first": 47,
+   "line": "The sound- trigger idea does a good job of explaining why a humpback swims toward an orca attack.",
+   "note": "ANIM+LABEL: sound-trigger arrival, humpback swims toward the orca attack."
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 60,
+   "len": 121,
+   "first": 251,
+   "line": "It's much weaker at explaining what happens after the whale arrives.",
+   "note": "ANIM+LABEL: arrival beside the seal, rings fade, much weaker."
+  },
+  {
+   "id": "S04",
+   "size": "footage",
+   "key": 46,
+   "len": 92,
+   "first": 372,
+   "line": "By then, it's close enough to see the seal.",
+   "note": "FOOT+LABEL: humpback close beside a seal at the surface."
+  },
+  {
+   "id": "S05",
+   "size": "footage",
+   "key": 62,
+   "len": 124,
+   "first": 464,
+   "line": "In that Antarctic encounter, it did more than scare off orcas.",
+   "note": "FOOT+LABEL: Antarctic encounter, humpback among ice with orcas nearby."
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 69,
+   "len": 139,
+   "first": 588,
+   "line": "It rolled over, took the seal onto its chest, lifted it out of the water,",
+   "note": "ANIM+LABEL: DpNudge replay, rolled over, seal onto chest, lifted out."
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 49,
+   "len": 99,
+   "first": 727,
+   "line": "and corrected the seal's position when it began to slip.",
+   "note": "ANIM+LABEL: DpNudge replay continues, corrected position as it began to slip."
+  },
+  {
+   "id": "S08",
+   "size": "card",
+   "key": 62,
+   "len": 125,
+   "first": 826,
+   "line": "A reflex that has already done its job doesn't need to do that.",
+   "note": "TEXT: a reflex that has already done its job."
+  },
+  {
+   "id": "S09",
+   "size": "footage",
+   "key": 73,
+   "len": 146,
+   "first": 951,
+   "line": "The authors of the 2016 review did not claim to know what the whales intend.",
+   "note": "FOOT+LABEL: authors of the 2016 review, researchers on a boat."
+  },
+  {
+   "id": "S10",
+   "size": "data",
+   "key": 54,
+   "len": 109,
+   "first": 1097,
+   "line": "Their cautious conclusion was that interspecific altruism,",
+   "note": "DATA+LABEL: cautious balance, interspecific altruism held back."
+  },
+  {
+   "id": "S11",
+   "size": "card",
+   "key": 49,
+   "len": 98,
+   "first": 1206,
+   "line": "even if unintentional, could not be ruled out.",
+   "note": "TEXT: even if unintentional, could not be ruled out."
+  },
+  {
+   "id": "S12",
+   "size": "footage",
+   "key": 51,
+   "len": 102,
+   "first": 1304,
+   "line": "Some cetacean researchers go further, and argue that",
+   "note": "FOOT+LABEL: some cetacean researchers go further and argue."
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 40,
+   "len": 81,
+   "first": 1406,
+   "line": "animals with brains this large and this social",
+   "note": "ANIM+LABEL: social group of humpbacks, brains this large and this social."
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 58,
+   "len": 116,
+   "first": 1487,
+   "line": "could be responding to distress, not only to noise.",
+   "note": "ANIM+LABEL: could be responding to distress, not only to noise. Tail into p10."
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

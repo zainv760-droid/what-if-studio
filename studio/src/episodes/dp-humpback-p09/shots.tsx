@@ -3,7 +3,7 @@ import { ShotProps } from '../../engine/episode';
 import { clamp } from '../../engine/anim';
 import { DP, DPFONT, DpFootageSlot, DpGrade, DpMonterey, DpOcean, DpTextCard, dpWords } from '../../engine/dp';
 import { DpNudge } from '../dp-humpback-common/nudge';
-import { ArrivalFade, Cam, CautiousBalance, ChipSeq, Dark, SLUG, SoundArrival, Vig, ev, popIn } from './common';
+import { ArrivalFade, Cam, CautiousBalance, ChipSeq, Dark, DistressTurn, SLUG, SocialGroup, SoundArrival, Vig, ev, popIn } from './common';
 
 // dp-humpback-p09: So, back to the nudge. The sound-trigger idea does a good job of explaining why a humpback swims toward an orca attack.
 // Times in the comments are the voice's word starts (studio/out/dp-humpback-p09/words_raw.json); plan.py cuts 2 frames before each cue word,
@@ -266,5 +266,74 @@ export const S11: React.FC<ShotProps> = ({ t, len }) => {
         ])}
       />
     </g>
+  );
+};
+
+/** 43.54 "Some cetacean researchers go further, and argue that" FOOT+LABEL (researchers with humpbacks at sea, place stand-in). */
+export const S12: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 43.54;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+        <DpFootageSlot
+          slug={SLUG}
+          id="S12"
+          want="researchers with humpbacks at sea (modern real stand-in; a different clip from S09)"
+          search="whale research boat"
+          t={t}
+          len={len}
+        />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(43.82, s0), text: 'SOME CETACEAN RESEARCHERS', x: 960, y: 170 },
+          { at: ev(45.06, s0), text: 'GO FURTHER AND ARGUE', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 46.95 "animals with brains this large and this social" ANIM+LABEL (social group of humpbacks). */
+export const S13: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 46.95;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+        <DpMonterey t={t} dim={0.25} />
+        <SocialGroup t={t} cx={960} cy={620} />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(47.79, s0), text: 'BRAINS THIS LARGE', x: 960, y: 170 },
+          { at: ev(48.97, s0), text: 'AND THIS SOCIAL', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 49.65 "could be responding to distress, not only to noise." ANIM+LABEL (turn toward distress, noise rings pass). Tail into p10. */
+export const S14: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 49.65;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+        <DpMonterey t={t} dim={0.25} />
+        <DistressTurn t={t} cx={960} cy={620} />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(50.60, s0), text: 'COULD BE RESPONDING TO DISTRESS', x: 960, y: 170 },
+          { at: ev(52.25, s0), text: 'NOT ONLY TO NOISE', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
   );
 };
