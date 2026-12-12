@@ -2,7 +2,7 @@ import React from 'react';
 import { ShotProps } from '../../engine/episode';
 import { clamp } from '../../engine/anim';
 import { DP, DPFONT, DpFootageSlot, DpGrade, DpMonterey, DpOcean, DpTextCard, dpWords } from '../../engine/dp';
-import { Cam, ChipSeq, Dark, GuardQuestion, GuardStranger, RarotongaScene, SLUG, ShieldScene, SlapWhale, TigerShark, TimerBar, Vig, ev, popIn } from './common';
+import { AccountCard, Cam, ChipSeq, Dark, GuardQuestion, GuardStranger, RarotongaScene, ReplayQuestion, SLUG, SharkPassing, ShieldScene, SlapWhale, TigerShark, TimerBar, Vig, ev, popIn } from './common';
 
 // dp-humpback-p08: Defending family makes sense. Defending a stranger of another species, for hours, is the part science can't yet explain.
 // Times in the comments are the voice's word starts (studio/out/dp-humpback-p08/words_raw.json); plan.py cuts 2 frames before each cue word,
@@ -278,5 +278,93 @@ export const S12: React.FC<ShotProps> = ({ t, len }) => {
       />
       <DpGrade vignette={false} tint={0.1} />
     </>
+  );
+};
+
+/** 43.57 "One said he saw no obvious sign in the video that the whale was protecting her," ANIM+LABEL (scene replays, question mark). */
+export const S13: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 43.57;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+        <DpMonterey t={t} dim={0.25} />
+        <ReplayQuestion t={t} cx={960} cy={630} />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(44.50, s0), text: 'NO OBVIOUS SIGN', x: 960, y: 170 },
+          { at: ev(47.29, s0), text: 'WHALE WAS PROTECTING HER', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 48.26 "though he did not dismiss her account." ANIM+LABEL (account card stays, not crossed out). */
+export const S14: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 48.26;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+        <DpMonterey t={t} dim={0.25} />
+        <AccountCard t={t} x={960} y={620} />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(48.26, s0), text: 'THOUGH HE DID NOT DISMISS', x: 960, y: 170 },
+          { at: ev(49.51, s0), text: 'HER ACCOUNT', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 50.51 "The shark could simply have been passing." ANIM+LABEL (tiger shark swims past and away). */
+export const S15: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 50.51;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+        <DpMonterey t={t} dim={0.25} />
+        <SharkPassing t={t} cx={960} cy={620} />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(50.97, s0), text: 'SHARK COULD SIMPLY', x: 960, y: 170 },
+          { at: ev(51.57, s0), text: 'HAVE BEEN PASSING', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 52.89 "That is what honest science looks like here: a striking moment with more than one possible reading." TEXT (black card, slow PUSH_IN). */
+export const S16: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 52.89;
+  const k = clamp(t / Math.max(1, len));
+  return (
+    <g transform={`translate(960 540) scale(${1 + 0.05 * k}) translate(-960 -540)`}>
+      <DpTextCard
+        t={t}
+        bg="black"
+        size={170}
+        lines={dpWords('A STRIKING MOMENT / MORE THAN ONE POSSIBLE *READING', [
+          ev(55.72, s0),
+          ev(55.97, s0),
+          ev(56.39, s0),
+          ev(57.19, s0),
+          ev(57.45, s0),
+          ev(57.70, s0),
+          ev(57.96, s0),
+          ev(58.54, s0),
+        ])}
+      />
+    </g>
   );
 };
