@@ -1,0 +1,52 @@
+[
+ {
+  "id": "S04",
+  "kind": "video",
+  "want": "a mother humpback with her calf at the surface (modern real stand-in)",
+  "search": "mother humpback calf surface",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 1.97,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S07",
+  "kind": "video",
+  "want": "a group of humpbacks together at the surface (modern real stand-in; a different clip from S04)",
+  "search": "group humpbacks together surface",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 3.9,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S09",
+  "kind": "video",
+  "want": "Monterey Bay coast, humpbacks surfacing (modern real stand-in; a different clip from S04/S07)",
+  "search": "monterey bay humpbacks surfacing",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 4.42,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S12",
+  "kind": "video",
+  "want": "humpbacks and orcas together at sea (modern real stand-in)",
+  "search": "humpbacks orcas together sea",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 3.39,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S16",
+  "kind": "video",
+  "want": "humpbacks interfering with an orca hunt (modern real stand-in; a different clip from S04/S07/S09)",
+  "search": "humpbacks interfering orca hunt",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 4.98,
+  "license": "free to use / CC"
+ }
+]

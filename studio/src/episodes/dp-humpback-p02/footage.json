@@ -1,0 +1,62 @@
+[
+ {
+  "id": "S05",
+  "kind": "video",
+  "want": "killer whale pod hunting at sea (mammal-eating type stand-in, modern real footage)",
+  "search": "killer whale pod hunting",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 3.89,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S06",
+  "kind": "video",
+  "want": "a humpback swimming toward camera or toward a boat",
+  "search": "humpback whale approaching boat",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 1.59,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S08",
+  "kind": "video",
+  "want": "orcas hunting a seal or sea lion, splashes at the surface",
+  "search": "orca hunting seal",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 3.11,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S13",
+  "kind": "video",
+  "want": "krill swarm or herring school underwater (what humpbacks eat)",
+  "search": "krill swarm underwater",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 3.26,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S15",
+  "kind": "video",
+  "want": "killer whales hunting at sea (a different clip from S05)",
+  "search": "orca pod hunting open sea",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 2.68,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S18",
+  "kind": "video",
+  "want": "whales fighting or a big tail slap, splashing sea (stand-in; no fake fight)",
+  "search": "humpback tail slap",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 2.01,
+  "license": "free to use / CC"
+ }
+]

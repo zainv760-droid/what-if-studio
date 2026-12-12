@@ -1,0 +1,52 @@
+[
+ {
+  "id": "S02",
+  "kind": "video",
+  "want": "a humpback full body at the surface (modern real stand-in)",
+  "search": "humpback full body surface",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 4.9,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S05",
+  "kind": "video",
+  "want": "a humpback's long flippers underwater (modern real stand-in; a different clip from S02)",
+  "search": "humpback flippers underwater",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 5.73,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S07",
+  "kind": "video",
+  "want": "a flipper's knobbly front edge close up, barnacles (modern real stand-in; a different clip from S02/S05)",
+  "search": "humpback flipper barnacles close up",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 4.41,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S11",
+  "kind": "video",
+  "want": "rake marks close up, parallel scratches on skin (modern real stand-in; a different clip from S02/S05/S07)",
+  "search": "humpback rake marks skin",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 3.52,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S20",
+  "kind": "video",
+  "want": "pilot whales mobbing orcas at sea (modern real stand-in)",
+  "search": "pilot whales mobbing orcas",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 2.41,
+  "license": "free to use / CC"
+ }
+]

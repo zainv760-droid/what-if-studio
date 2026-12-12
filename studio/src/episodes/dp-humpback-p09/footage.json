@@ -1,0 +1,42 @@
+[
+ {
+  "id": "S04",
+  "kind": "video",
+  "want": "a humpback close beside a seal at the surface (modern real stand-in)",
+  "search": "humpback seal surface",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 3.06,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S05",
+  "kind": "video",
+  "want": "a humpback among ice with orcas nearby (modern real stand-in)",
+  "search": "humpback antarctic ice",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 4.16,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S09",
+  "kind": "video",
+  "want": "whale researchers watching from a boat (modern real stand-in)",
+  "search": "whale researchers boat",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 4.85,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S12",
+  "kind": "video",
+  "want": "researchers with humpbacks at sea (modern real stand-in; a different clip from S09)",
+  "search": "researchers humpback whales boat",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 3.41,
+  "license": "free to use / CC"
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "S04",
+  "kind": "video",
+  "want": "a diver with a whale nearby (modern real stand-in)",
+  "search": "diver with whale nearby",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 3.59,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S05",
+  "kind": "video",
+  "want": "whale and diver at sea, island coast behind (modern real stand-in; a different clip from S04)",
+  "search": "humpback diver ocean",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 6.98,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S11",
+  "kind": "video",
+  "want": "whale and diver footage replaying (modern real stand-in; a different clip from S04/S05)",
+  "search": "humpback whale diver underwater",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 2.39,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S12",
+  "kind": "video",
+  "want": "whale researchers on a boat, watching (modern real stand-in)",
+  "search": "whale researchers boat",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 2.79,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S19",
+  "kind": "video",
+  "want": "a big wild humpback close to camera (modern real stand-in; a different clip from S04/S05/S11)",
+  "search": "big humpback whale close up",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 5.74,
+  "license": "free to use / CC"
+ }
+]

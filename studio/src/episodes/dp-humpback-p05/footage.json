@@ -1,0 +1,72 @@
+[
+ {
+  "id": "S03",
+  "kind": "video",
+  "want": "orcas chasing a herring school, no whale in frame (modern real stand-in)",
+  "search": "orcas chasing herring school",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 2.63,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S06",
+  "kind": "video",
+  "want": "a humpback swimming fast away from the speaker (modern real stand-in)",
+  "search": "humpback whale swimming fast away",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 2.09,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S12",
+  "kind": "video",
+  "want": "a humpback at the surface, broad back and tail (modern real stand-in)",
+  "search": "humpback whale surface broad back",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 3.65,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S13",
+  "kind": "video",
+  "want": "a humpback's fluke and body as an orca closes in (modern real stand-in; a different clip from S12)",
+  "search": "humpback fluke tail slap",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 3.26,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S15",
+  "kind": "video",
+  "want": "an orca pod at sea, watching, closing slowly (modern real stand-in)",
+  "search": "orca pod watching ocean",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 3.76,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S16",
+  "kind": "video",
+  "want": "a mother humpback with her calf at the surface (modern real stand-in; a different clip from S12)",
+  "search": "mother humpback calf surface",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 3.51,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S20",
+  "kind": "video",
+  "want": "a small calf beside a big adult humpback (modern real stand-in; a different clip from S12/S16)",
+  "search": "small humpback calf adult",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 2.47,
+  "license": "free to use / CC"
+ }
+]

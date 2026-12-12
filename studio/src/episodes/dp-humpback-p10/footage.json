@@ -1,0 +1,52 @@
+[
+ {
+  "id": "S02",
+  "kind": "video",
+  "want": "orcas closing on a mother humpback and calf (modern real stand-in)",
+  "search": "orca humpback calf",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 3.67,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S06",
+  "kind": "video",
+  "want": "a humpback gentle beside a seal at the surface (modern real stand-in)",
+  "search": "humpback seal surface",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 3.73,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S09",
+  "kind": "video",
+  "want": "a humpback and seal at sea, no hero framing (modern real stand-in; a different clip from S06)",
+  "search": "humpback seal ocean",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 3.77,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S11",
+  "kind": "video",
+  "want": "a big humpback close to camera (modern real stand-in)",
+  "search": "humpback whale close up",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 2.67,
+  "license": "free to use / CC"
+ },
+ {
+  "id": "S13",
+  "kind": "video",
+  "want": "ocean animals together at sea (modern real stand-in)",
+  "search": "ocean animals together",
+  "source": "Pexels / Pixabay / Videvo / Wikimedia Commons",
+  "credit": "",
+  "seconds": 4.27,
+  "license": "free to use / CC"
+ }
+]

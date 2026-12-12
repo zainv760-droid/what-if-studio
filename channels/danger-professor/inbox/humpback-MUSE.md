@@ -1,6 +1,6 @@
 # MUSE: Danger Professor — "dp-humpback" ka final MP4 (SKELETON; parts ke Claudes slots jodte hain)
 
-STATUS: **NOT READY** — voice (`inbox/humpback.mp3`, 11:27) aur split ready hai, parts abhi shuru nahi hue.
+STATUS: **READY (manager ne 2026-12-12 ko saare 10 parts check kiye)**. Script ke lafz exact, parts p01-p10 ka code (`tsc` 0 errors, Claudes ke bayan par) aur 57 FOOT slots tayyar hain. Har part mein `footage.json` ab maujood hai (slots table se bana). Mixcheck abhi baqi hai: sound banne ke baad chalega. Title abhi proposal hai: WHY WOULD A HUMPBACK WHALE / SAVE A SEAL FROM ORCAS?
 Steps megalodon ke jaise hain: `inbox/megalodon-MUSE.md` ke Step 0–10 ko slug `dp-humpback` aur parts p01–p10 ke saath chalao (footage `studio/public/footage/dp-humpback-pNN/<shot id>.mp4`, credits `muse/humpback-credits.txt`). Script ke lafz aur timings kabhi mat badalna. Megalodon ya kisi bhi jaanwar ka nakli footage nahi, sirf asli stand-ins.
 
 ## Footage slots (part | shot | type | need | 3 keywords | fallback | in-out (s, part clock) | grade / camera)
