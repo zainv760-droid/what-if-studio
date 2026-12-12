@@ -238,7 +238,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-humpback-p04 | 72.5 s | Pitman: sound first, scream analogy, CTA, not reckless, NE Atlantic tags | done | done | blocked-muse | done | done | claude-N |
 | dp-humpback-p05 | 69.0 s | herring vs mammal-eating orc calls, snap decision, calves targeted | done | done | blocked-muse | done | done | claude-O |
 | dp-humpback-p06 | 79.0 s | adults 15 m 30 t, flippers, rake marks, caveat, mobbing | done | done | blocked-muse | done | done | claude-O |
-| dp-humpback-p07 | 59.5 s | subscribe CTA, family story, 89% not humpbacks | done | todo | todo | done | done | claude-P |
+| dp-humpback-p07 | 59.5 s | subscribe CTA, family story, 89% not humpbacks | done | done | blocked-muse | done | done | claude-P |
 | dp-humpback-p08 | 72.4 s | strangers, Nan Hauser 2017, two readings | todo | todo | todo | todo | todo | claude-P |
 | dp-humpback-p09 | 53.9 s | back to the nudge, authors, distress idea | todo | todo | todo | todo | todo | claude-Q |
 | dp-humpback-p10 | 62.3 s | honest answer in 3 points, seal on chest, outro CTA | todo | todo | todo | todo | todo | claude-Q |
@@ -321,3 +321,4 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] p07 shots S05-S08 PUSHED (tsc 0) — S05 ANIM FamilyLine, S06 ANIM FamilyMap (TEND TO kept), S07 FOOT group (OFTEN kept), S08 ANIM HelpLine (COULD kept). Diff = 77 insertions, only the import line changed (FamilyLine/FamilyMap/HelpLine added). Next action: p07 shots S09-S13.
 - [x] p07 shots S09-S13 PUSHED (tsc 0) — S09 FOOT Monterey, S10 ANIM ScarFlank (PERHAPS kept), S11 ANIM CrackedLine (no number yet), S12 FOOT humpbacks+orcas, S13 DATA VictimBar 89% VICTIMS NOT HUMPBACKS. Diff = 96 insertions, only the 2 import lines changed (DpOcean + ScarFlank/CrackedLine/VictimBar added). Next action: p07 shots S14-S17 (final batch), then episode files.
 - [x] p07 shots S14-S17 PUSHED (tsc 0) — S14 ANIM VictimRow from=0, S15 ANIM VictimRow from=2, S16 FOOT interfering (NO APPARENT BENEFIT kept), S17 ANIM HoldVictim, tail into p08. Diff = 77 insertions, only the import line changed (HoldVictim/VictimRow added). Shots S01-S17 COMPLETE. Next action: p07 step 5 — episode.json, words.json, timeline.json, index.tsx, register `dpHumpbackP07` in episodes/index.ts. Mixcheck SKIP, storyboard `blocked-muse`.
+- [x] p07 step 5 PUSHED (tsc 0) — p07 COMPLETE: words.json = words_raw.json (164 words, script match verified), episode.json shots/edit/fx added (17/17, no #N fixes needed), timeline.json via plan.py (17 segments, 1776 frames / 59.2 s, all 17 lines match shot list), index.tsx + registered `dpHumpbackP07` in episodes/index.ts. Mixcheck SKIP, storyboard `blocked-muse`. Next action: p08 (claude-P) — shot list first.

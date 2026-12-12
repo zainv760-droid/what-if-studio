@@ -1,0 +1,301 @@
+{
+ "slug": "dp-humpback-p07",
+ "title": "",
+ "fps": 30,
+ "total": 1776,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 148,
+   "t0": 0,
+   "t1": 148,
+   "line": "If you're enjoying questions like this, where the real answer is stranger than the question,"
+  },
+  {
+   "shot": "S02",
+   "a": 148,
+   "b": 252,
+   "t0": 0,
+   "t1": 104,
+   "line": "subscribing is the easiest way to catch the next one."
+  },
+  {
+   "shot": "S03",
+   "a": 252,
+   "b": 380,
+   "t0": 0,
+   "t1": 128,
+   "line": "Mobbing explains the how. It doesn't explain the who."
+  },
+  {
+   "shot": "S04",
+   "a": 380,
+   "b": 439,
+   "t0": 0,
+   "t1": 59,
+   "line": "If humpbacks are guarding calves,"
+  },
+  {
+   "shot": "S05",
+   "a": 439,
+   "b": 518,
+   "t0": 0,
+   "t1": 79,
+   "line": "evolution has an easy story to tell."
+  },
+  {
+   "shot": "S06",
+   "a": 518,
+   "b": 644,
+   "t0": 0,
+   "t1": 126,
+   "line": "Pitman has pointed out that calves tend to return to their mothers' feeding grounds,"
+  },
+  {
+   "shot": "S07",
+   "a": 644,
+   "b": 761,
+   "t0": 0,
+   "t1": 117,
+   "line": "so the whales around them are often relatives or familiar neighbours,"
+  },
+  {
+   "shot": "S08",
+   "a": 761,
+   "b": 842,
+   "t0": 0,
+   "t1": 81,
+   "line": "and helping them could pay off down the line."
+  },
+  {
+   "shot": "S09",
+   "a": 842,
+   "b": 975,
+   "t0": 0,
+   "t1": 133,
+   "line": "One observer in Monterey noted that many of the humpbacks that interfere"
+  },
+  {
+   "shot": "S10",
+   "a": 975,
+   "b": 1115,
+   "t0": 0,
+   "t1": 140,
+   "line": "carry scars from earlier orca attacks, perhaps from when they were calves themselves."
+  },
+  {
+   "shot": "S11",
+   "a": 1115,
+   "b": 1209,
+   "t0": 0,
+   "t1": 94,
+   "line": "Now the number that breaks that tidy story."
+  },
+  {
+   "shot": "S12",
+   "a": 1209,
+   "b": 1310,
+   "t0": 0,
+   "t1": 101,
+   "line": "In the encounters where humpbacks dealt with attacking orcas,"
+  },
+  {
+   "shot": "S13",
+   "a": 1310,
+   "b": 1431,
+   "t0": 0,
+   "t1": 121,
+   "line": "89 percent of the victims were something other than a humpback."
+  },
+  {
+   "shot": "S14",
+   "a": 1431,
+   "b": 1494,
+   "t0": 0,
+   "t1": 63,
+   "line": "Gray whales. Sea lions."
+  },
+  {
+   "shot": "S15",
+   "a": 1494,
+   "b": 1559,
+   "t0": 0,
+   "t1": 65,
+   "line": "Seals. A sunfish."
+  },
+  {
+   "shot": "S16",
+   "a": 1559,
+   "b": 1708,
+   "t0": 0,
+   "t1": 149,
+   "line": "And the authors note there was no apparent benefit to humpbacks for continuing to interfere"
+  },
+  {
+   "shot": "S17",
+   "a": 1708,
+   "b": 1776,
+   "t0": 0,
+   "t1": 68,
+   "line": "once the victim was not one of their own."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "card",
+   "key": 74,
+   "len": 148,
+   "first": 0,
+   "line": "If you're enjoying questions like this, where the real answer is stranger than the question,",
+   "note": "TEXT card, slow PUSH_IN"
+  },
+  {
+   "id": "S02",
+   "size": "icon",
+   "key": 52,
+   "len": 104,
+   "first": 148,
+   "line": "subscribing is the easiest way to catch the next one.",
+   "note": "ICON subscribe button + bell"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 64,
+   "len": 128,
+   "first": 252,
+   "line": "Mobbing explains the how. It doesn't explain the who.",
+   "note": "ANIM MobQuestion"
+  },
+  {
+   "id": "S04",
+   "size": "footage",
+   "key": 29,
+   "len": 59,
+   "first": 380,
+   "line": "If humpbacks are guarding calves,",
+   "note": "FOOT mother + calf"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 39,
+   "len": 79,
+   "first": 439,
+   "line": "evolution has an easy story to tell.",
+   "note": "ANIM FamilyLine"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 63,
+   "len": 126,
+   "first": 518,
+   "line": "Pitman has pointed out that calves tend to return to their mothers' feeding grounds,",
+   "note": "ANIM FamilyMap"
+  },
+  {
+   "id": "S07",
+   "size": "footage",
+   "key": 58,
+   "len": 117,
+   "first": 644,
+   "line": "so the whales around them are often relatives or familiar neighbours,",
+   "note": "FOOT group of humpbacks"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 40,
+   "len": 81,
+   "first": 761,
+   "line": "and helping them could pay off down the line.",
+   "note": "ANIM HelpLine"
+  },
+  {
+   "id": "S09",
+   "size": "footage",
+   "key": 66,
+   "len": 133,
+   "first": 842,
+   "line": "One observer in Monterey noted that many of the humpbacks that interfere",
+   "note": "FOOT Monterey Bay"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 70,
+   "len": 140,
+   "first": 975,
+   "line": "carry scars from earlier orca attacks, perhaps from when they were calves themselves.",
+   "note": "ANIM ScarFlank"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 47,
+   "len": 94,
+   "first": 1115,
+   "line": "Now the number that breaks that tidy story.",
+   "note": "ANIM CrackedLine"
+  },
+  {
+   "id": "S12",
+   "size": "footage",
+   "key": 50,
+   "len": 101,
+   "first": 1209,
+   "line": "In the encounters where humpbacks dealt with attacking orcas,",
+   "note": "FOOT humpbacks + orcas"
+  },
+  {
+   "id": "S13",
+   "size": "data",
+   "key": 60,
+   "len": 121,
+   "first": 1310,
+   "line": "89 percent of the victims were something other than a humpback.",
+   "note": "DATA VictimBar 89%"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 31,
+   "len": 63,
+   "first": 1431,
+   "line": "Gray whales. Sea lions.",
+   "note": "ANIM VictimRow gray whales + sea lions"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 32,
+   "len": 65,
+   "first": 1494,
+   "line": "Seals. A sunfish.",
+   "note": "ANIM VictimRow seals + sunfish"
+  },
+  {
+   "id": "S16",
+   "size": "footage",
+   "key": 74,
+   "len": 149,
+   "first": 1559,
+   "line": "And the authors note there was no apparent benefit to humpbacks for continuing to interfere",
+   "note": "FOOT interfering"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 34,
+   "len": 68,
+   "first": 1708,
+   "line": "once the victim was not one of their own.",
+   "note": "ANIM HoldVictim, tail into p08"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

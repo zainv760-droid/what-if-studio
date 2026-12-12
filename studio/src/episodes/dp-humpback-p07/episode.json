@@ -1,17 +1,192 @@
 {
- "id": "DpHumpbackP07",
- "slug": "dp-humpback-p07",
- "part": 7,
- "parts": 10,
- "script": [
-  {
-   "beat": "part 7",
-   "text": "If you're enjoying questions like this, where the real answer is stranger than the question, subscribing is the easiest way to catch the next one. Mobbing explains the how. It doesn't explain the who. If humpbacks are guarding calves, evolution has an easy story to tell. Pitman has pointed out that calves tend to return to their mothers' feeding grounds, so the whales around them are often relatives or familiar neighbours, and helping them could pay off down the line. One observer in Monterey noted that many of the humpbacks that interfere carry scars from earlier orca attacks, perhaps from when they were calves themselves. Now the number that breaks that tidy story. In the encounters where humpbacks dealt with attacking orcas, 89 percent of the victims were something other than a humpback. Gray whales. Sea lions. Seals. A sunfish. And the authors note there was no apparent benefit to humpbacks for continuing to interfere once the victim was not one of their own."
-  }
- ],
- "voice": {
-  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
- },
- "title": [],
- "tail": 0.0
+  "id": "DpHumpbackP07",
+  "slug": "dp-humpback-p07",
+  "part": 7,
+  "parts": 10,
+  "script": [
+    {
+      "beat": "part 7",
+      "text": "If you're enjoying questions like this, where the real answer is stranger than the question, subscribing is the easiest way to catch the next one. Mobbing explains the how. It doesn't explain the who. If humpbacks are guarding calves, evolution has an easy story to tell. Pitman has pointed out that calves tend to return to their mothers' feeding grounds, so the whales around them are often relatives or familiar neighbours, and helping them could pay off down the line. One observer in Monterey noted that many of the humpbacks that interfere carry scars from earlier orca attacks, perhaps from when they were calves themselves. Now the number that breaks that tidy story. In the encounters where humpbacks dealt with attacking orcas, 89 percent of the victims were something other than a humpback. Gray whales. Sea lions. Seals. A sunfish. And the authors note there was no apparent benefit to humpbacks for continuing to interfere once the victim was not one of their own."
+    }
+  ],
+  "voice": {
+    "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+  },
+  "title": [],
+  "tail": 0.0,
+  "shots": [
+    {
+      "id": "S01",
+      "size": "card",
+      "set": "",
+      "note": "TEXT card, slow PUSH_IN"
+    },
+    {
+      "id": "S02",
+      "size": "icon",
+      "set": "",
+      "note": "ICON subscribe button + bell"
+    },
+    {
+      "id": "S03",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM MobQuestion"
+    },
+    {
+      "id": "S04",
+      "size": "footage",
+      "set": "",
+      "note": "FOOT mother + calf"
+    },
+    {
+      "id": "S05",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM FamilyLine"
+    },
+    {
+      "id": "S06",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM FamilyMap"
+    },
+    {
+      "id": "S07",
+      "size": "footage",
+      "set": "",
+      "note": "FOOT group of humpbacks"
+    },
+    {
+      "id": "S08",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM HelpLine"
+    },
+    {
+      "id": "S09",
+      "size": "footage",
+      "set": "",
+      "note": "FOOT Monterey Bay"
+    },
+    {
+      "id": "S10",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM ScarFlank"
+    },
+    {
+      "id": "S11",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM CrackedLine"
+    },
+    {
+      "id": "S12",
+      "size": "footage",
+      "set": "",
+      "note": "FOOT humpbacks + orcas"
+    },
+    {
+      "id": "S13",
+      "size": "data",
+      "set": "",
+      "note": "DATA VictimBar 89%"
+    },
+    {
+      "id": "S14",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM VictimRow gray whales + sea lions"
+    },
+    {
+      "id": "S15",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM VictimRow seals + sunfish"
+    },
+    {
+      "id": "S16",
+      "size": "footage",
+      "set": "",
+      "note": "FOOT interfering"
+    },
+    {
+      "id": "S17",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM HoldVictim, tail into p08"
+    }
+  ],
+  "edit": [
+    {
+      "shot": "S01",
+      "at": "If"
+    },
+    {
+      "shot": "S02",
+      "at": "subscribing"
+    },
+    {
+      "shot": "S03",
+      "at": "Mobbing"
+    },
+    {
+      "shot": "S04",
+      "at": "If"
+    },
+    {
+      "shot": "S05",
+      "at": "evolution"
+    },
+    {
+      "shot": "S06",
+      "at": "Pitman"
+    },
+    {
+      "shot": "S07",
+      "at": "so"
+    },
+    {
+      "shot": "S08",
+      "at": "and"
+    },
+    {
+      "shot": "S09",
+      "at": "One"
+    },
+    {
+      "shot": "S10",
+      "at": "carry"
+    },
+    {
+      "shot": "S11",
+      "at": "Now"
+    },
+    {
+      "shot": "S12",
+      "at": "In"
+    },
+    {
+      "shot": "S13",
+      "at": "89"
+    },
+    {
+      "shot": "S14",
+      "at": "Gray"
+    },
+    {
+      "shot": "S15",
+      "at": "Seals."
+    },
+    {
+      "shot": "S16",
+      "at": "And"
+    },
+    {
+      "shot": "S17",
+      "at": "once"
+    }
+  ],
+  "fx": []
 }

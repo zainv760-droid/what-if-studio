@@ -66,6 +66,7 @@ import { dpHumpbackP03 } from './dp-humpback-p03';
 import { dpHumpbackP04 } from './dp-humpback-p04';
 import { dpHumpbackP05 } from './dp-humpback-p05';
 import { dpHumpbackP06 } from './dp-humpback-p06';
+import { dpHumpbackP07 } from './dp-humpback-p07';
 import { dpMegalodonP02 } from './dp-megalodon-p02';
 import { dpMegalodonP03 } from './dp-megalodon-p03';
 import { dpMegalodonP04 } from './dp-megalodon-p04';
@@ -83,4 +84,4 @@ import { dpMegalodonP15 } from './dp-megalodon-p15';
 import { dpMegalodonP16 } from './dp-megalodon-p16';
 import { dpMegalodonP17 } from './dp-megalodon-p17';
 
-export const EPISODES = [dpKitDemo, dpKit2Demo, rewind, copyPaste, girlForADay, wakeP01, wakeP02, wakeP03, wakeP04, bunkerP01, bunkerP02, bunkerP03, bunkerP04, bunkerP05, bunkerP06, bunkerP07, bunkerP08, bunkerP09, bunkerP10, bunkerP11, bunkerP12, bunkerP13, jungleP01, iceageP01, iceageP02, iceageP03, iceageP04, iceageP05, iceageP06, iceageP07, iceageP08, iceageP09, iceageP10, iceageP11, iceageP12, iceageP13, iceageP14, iceageP15, iceageP16, iceageP17, iceageP18, iceageP19, iceageP20, crushP01, groceryP01, groceryP02, groceryP03, groceryP04, groceryP05, groceryP06, groceryP07, groceryP08, groceryP09, groceryP10, groceryP11, groceryP12, groceryP13, groceryP14, groceryP15, survivronTest, dpMegalodonP01, dpMegalodonP02, dpMegalodonP03, dpMegalodonP04, dpMegalodonP05, dpMegalodonP06, dpMegalodonP07, dpMegalodonP08, dpMegalodonP09, dpMegalodonP10, dpMegalodonP11, dpMegalodonP12, dpMegalodonP13, dpMegalodonP14, dpMegalodonP15, dpMegalodonP16, dpMegalodonP17, dpHumpbackP01, dpHumpbackP02, dpHumpbackP03, dpHumpbackP04, dpHumpbackP05, dpHumpbackP06];
+export const EPISODES = [dpKitDemo, dpKit2Demo, rewind, copyPaste, girlForADay, wakeP01, wakeP02, wakeP03, wakeP04, bunkerP01, bunkerP02, bunkerP03, bunkerP04, bunkerP05, bunkerP06, bunkerP07, bunkerP08, bunkerP09, bunkerP10, bunkerP11, bunkerP12, bunkerP13, jungleP01, iceageP01, iceageP02, iceageP03, iceageP04, iceageP05, iceageP06, iceageP07, iceageP08, iceageP09, iceageP10, iceageP11, iceageP12, iceageP13, iceageP14, iceageP15, iceageP16, iceageP17, iceageP18, iceageP19, iceageP20, crushP01, groceryP01, groceryP02, groceryP03, groceryP04, groceryP05, groceryP06, groceryP07, groceryP08, groceryP09, groceryP10, groceryP11, groceryP12, groceryP13, groceryP14, groceryP15, survivronTest, dpMegalodonP01, dpMegalodonP02, dpMegalodonP03, dpMegalodonP04, dpMegalodonP05, dpMegalodonP06, dpMegalodonP07, dpMegalodonP08, dpMegalodonP09, dpMegalodonP10, dpMegalodonP11, dpMegalodonP12, dpMegalodonP13, dpMegalodonP14, dpMegalodonP15, dpMegalodonP16, dpMegalodonP17, dpHumpbackP01, dpHumpbackP02, dpHumpbackP03, dpHumpbackP04, dpHumpbackP05, dpHumpbackP06, dpHumpbackP07];
