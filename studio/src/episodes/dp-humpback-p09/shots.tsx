@@ -1,7 +1,8 @@
 import React from 'react';
 import { ShotProps } from '../../engine/episode';
 import { clamp } from '../../engine/anim';
-import { DP, DPFONT, DpFootageSlot, DpGrade, DpMonterey, DpTextCard, dpWords } from '../../engine/dp';
+import { DP, DPFONT, DpFootageSlot, DpGrade, DpMonterey, DpOcean, DpTextCard, dpWords } from '../../engine/dp';
+import { DpNudge } from '../dp-humpback-common/nudge';
 import { ArrivalFade, Cam, ChipSeq, Dark, SLUG, SoundArrival, Vig, ev, popIn } from './common';
 
 // dp-humpback-p09: So, back to the nudge. The sound-trigger idea does a good job of explaining why a humpback swims toward an orca attack.
@@ -94,5 +95,102 @@ export const S04: React.FC<ShotProps> = ({ t, len }) => {
       />
       <DpGrade vignette={false} tint={0.1} />
     </>
+  );
+};
+
+/** 15.52 "In that Antarctic encounter, it did more than scare off orcas." FOOT+LABEL (humpback among ice, orcas nearby, place stand-in). */
+export const S05: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 15.52;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+        <DpFootageSlot
+          slug={SLUG}
+          id="S05"
+          want="a humpback among ice with orcas nearby (modern real stand-in)"
+          search="antarctic whale ice"
+          t={t}
+          len={len}
+        />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(16.00, s0), text: 'ANTARCTIC ENCOUNTER', x: 960, y: 170 },
+          { at: ev(17.81, s0), text: 'MORE THAN SCARE OFF ORCAS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 19.68 "It rolled over, took the seal onto its chest, lifted it out of the water," ANIM+LABEL (DpNudge replay, first half). */
+export const S06: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 19.68;
+  const at = [ev(19.68, s0), ev(19.91, s0), ev(21.38, s0), ev(22.78, s0), ev(25.98, s0), ev(26.43, s0), ev(27.61, s0)];
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.18} cx={1000} cy={520}>
+        <DpOcean t={t} tone="deep" dim={0.18} />
+        <DpNudge t={t} x={940} y={560} scale={0.9} at={at} />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(19.91, s0), text: 'ROLLED OVER', x: 960, y: 170 },
+          { at: ev(21.38, s0), text: 'SEAL ONTO ITS CHEST', x: 960, y: 170 },
+          { at: ev(22.78, s0), text: 'LIFTED IT OUT OF THE WATER', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 24.31 "and corrected the seal's position when it began to slip." ANIM+LABEL (DpNudge replay continues, same absolute marks). */
+export const S07: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 24.31;
+  const at = [ev(19.68, s0), ev(19.91, s0), ev(21.38, s0), ev(22.78, s0), ev(25.98, s0), ev(26.43, s0), ev(27.61, s0)];
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.18} cx={1000} cy={520}>
+        <DpOcean t={t} tone="deep" dim={0.18} />
+        <DpNudge t={t} x={940} y={560} scale={0.9} at={at} />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(24.53, s0), text: "CORRECTED THE SEAL'S POSITION", x: 960, y: 170 },
+          { at: ev(25.98, s0), text: 'WHEN IT BEGAN TO SLIP', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 27.61 "A reflex that has already done its job doesn't need to do that." TEXT (black card, slow PUSH_IN). */
+export const S08: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 27.61;
+  const k = clamp(t / Math.max(1, len));
+  return (
+    <g transform={`translate(960 540) scale(${1 + 0.05 * k}) translate(-960 -540)`}>
+      <DpTextCard
+        t={t}
+        bg="black"
+        size={170}
+        lines={dpWords('A REFLEX THAT HAS ALREADY / DONE ITS *JOB', [
+          ev(27.61, s0),
+          ev(27.86, s0),
+          ev(28.27, s0),
+          ev(28.52, s0),
+          ev(28.77, s0),
+          ev(29.33, s0),
+          ev(29.57, s0),
+          ev(29.82, s0),
+        ])}
+      />
+    </g>
   );
 };

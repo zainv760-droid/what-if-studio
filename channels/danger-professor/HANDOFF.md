@@ -337,3 +337,4 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] p09 MUSE FOOT + sound PUSHED — 4 FOOT rows (S04 humpback beside seal, S05 Antarctic ice orcas, S09 researchers boat, S12 researchers at sea, different clip from S09) + p09 sound-cues section appended. Diff = 11 insertions, 0 deletions. Next action: p09 step 3 — common.tsx/helpers.
 - [x] p09 common.tsx PUSHED (tsc 0) — SoundArrival, ArrivalFade, CautiousBalance, SocialGroup, DistressTurn, popIn. DpNudge replay not wrapped. Next action: p09 step 4 — shots.tsx S01-S04 first.
 - [x] p09 shots S01-S04 PUSHED (tsc 0) — S01 TEXT back to the nudge, S02 ANIM SoundArrival, S03 ANIM ArrivalFade (MUCH WEAKER kept), S04 FOOT humpback beside seal. Next action: shots S05-S08 (DpNudge replay S06-S07).
+- [x] p09 shots S05-S08 PUSHED (tsc 0) — S05 FOOT Antarctic ice, S06-S07 ANIM DpNudge replay (shared drawing, same absolute at marks in both shots, S07 picks up mid-scene), S08 TEXT reflex card. Next action: shots S09-S11.
