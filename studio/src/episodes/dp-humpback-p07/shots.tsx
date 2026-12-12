@@ -2,10 +2,10 @@ import React from 'react';
 import { ShotProps } from '../../engine/episode';
 import { clamp, easeInOut, easeOut, lerp } from '../../engine/anim';
 import {
-  DP, DPFONT, DpFootageSlot, DpGrade, DpMonterey, DpTextCard, dpWords,
+  DP, DPFONT, DpFootageSlot, DpGrade, DpMonterey, DpOcean, DpTextCard, dpWords,
 } from '../../engine/dp';
 import {
-  Cam, ChipSeq, Dark, FamilyLine, FamilyMap, HelpLine, MobQuestion, SLUG, SubscribeIcon, Vig, ev, popIn,
+  Cam, ChipSeq, CrackedLine, Dark, FamilyLine, FamilyMap, HelpLine, MobQuestion, SLUG, ScarFlank, SubscribeIcon, VictimBar, Vig, ev, popIn,
 } from './common';
 
 // dp-humpback-p07: If you're enjoying questions like this, where the real answer is stranger than the question, subscribing is the easiest way to catch the next one. Mobbing explains the how. It doesn't explain the who.
@@ -154,6 +154,100 @@ export const S08: React.FC<ShotProps> = ({ t, len }) => {
         chips={[
           { at: ev(25.66, s0), text: 'HELPING THEM COULD PAY OFF', x: 960, y: 170 },
           { at: ev(27, s0), text: 'DOWN THE LINE', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 28.13 "One observer in Monterey noted that many of the humpbacks that interfere" FOOT+LABEL: Monterey Bay coast, humpbacks surfacing (stand-in), dark teal grade, PUSH_IN. */
+export const S09: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 28.13;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S09" want="Monterey Bay coast, humpbacks surfacing (place stand-in), dark teal grade" search="monterey bay whales" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(28.13, s0), text: 'ONE OBSERVER IN MONTEREY', x: 960, y: 170 },
+          { at: ev(30.34, s0), text: 'MANY THAT INTERFERE', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 32.55 "carry scars from earlier orca attacks, perhaps from when they were calves themselves." ANIM+LABEL: rake marks on a humpback's flank, a ghost calf beside it. PUSH_IN. */
+export const S10: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 32.55;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25} />
+      <ScarFlank t={t} at={ev(32.55, s0)} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(32.55, s0), text: 'CARRY SCARS', x: 960, y: 170 },
+          { at: ev(33.43, s0), text: 'FROM EARLIER ORCA ATTACKS', x: 960, y: 170 },
+          { at: ev(34.85, s0), text: 'PERHAPS AS CALVES THEMSELVES', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 37.23 "Now the number that breaks that tidy story." ANIM+LABEL: the tidy family line cracks, a big number looms. PUSH_IN. */
+export const S11: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 37.23;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25} />
+      <CrackedLine t={t} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(37.23, s0), text: 'NOW THE NUMBER', x: 960, y: 170 },
+          { at: ev(38.44, s0), text: 'BREAKS THAT TIDY STORY', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 40.35 "In the encounters where humpbacks dealt with attacking orcas," FOOT+LABEL: humpbacks and orcas together at sea (stand-in), dark teal grade, PUSH_IN. */
+export const S12: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 40.35;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S12" want="humpbacks and orcas together at sea (place stand-in), dark teal grade" search="humpback orca encounter" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(40.35, s0), text: 'IN THE ENCOUNTERS', x: 960, y: 170 },
+          { at: ev(42.07, s0), text: 'DEALT WITH ATTACKING ORCAS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 43.74 "89 percent of the victims were something other than a humpback." DATA+LABEL: a bar fills to 89%, big 89% VICTIMS NOT HUMPBACKS. PUSH_IN. */
+export const S13: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 43.74;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={620}>
+      <DpOcean t={t} tone="deep" dim={0.45} />
+      <VictimBar t={t} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(43.74, s0), text: '89 PERCENT OF THE VICTIMS', x: 960, y: 170 },
+          { at: ev(45.59, s0), text: 'SOMETHING OTHER THAN A HUMPBACK', x: 960, y: 170, accent: true },
         ]}
       />
       <DpGrade vignette={false} tint={0.1} />
