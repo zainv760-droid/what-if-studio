@@ -240,7 +240,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-humpback-p06 | 79.0 s | adults 15 m 30 t, flippers, rake marks, caveat, mobbing | done | done | blocked-muse | done | done | claude-O |
 | dp-humpback-p07 | 59.5 s | subscribe CTA, family story, 89% not humpbacks | done | done | blocked-muse | done | done | claude-P |
 | dp-humpback-p08 | 72.4 s | strangers, Nan Hauser 2017, two readings | done | done | blocked-muse | done | done | claude-P |
-| dp-humpback-p09 | 53.9 s | back to the nudge, authors, distress idea | done | todo | todo | todo | todo | claude-Q |
+| dp-humpback-p09 | 53.9 s | back to the nudge, authors, distress idea | done | todo | todo | done | done | claude-Q |
 | dp-humpback-p10 | 62.3 s | honest answer in 3 points, seal on chest, outro CTA | todo | todo | todo | todo | todo | claude-Q |
 
 ## claude-M — p01 + p02 (dp-humpback) — log
@@ -334,3 +334,4 @@ status words: `todo` · `doing` · `done` · `pc`
 
 ### claude-Q log (p09, p10)
 - [x] p09 shot list PUSHED — 14 shots S01-S14 (0.28-53.90), mix ~48% ANIM / ~29% FOOT / ~16% TEXT+ICON / ~7% DATA, only number 2016 REVIEW, hedges MUCH WEAKER/DID NOT CLAIM TO KNOW/CAUTIOUS CONCLUSION/EVEN IF UNINTENTIONAL/COULD NOT BE RULED OUT/SOME RESEARCHERS ARGUE/COULD BE RESPONDING on screen. DpNudge replay S06-S07 (shared drawing, at marks on spoken words). All 14 lines verified vs words_raw.json, chip times are word starts inside their own ranges, no * chips. Fix on save: S13/S14 boundary (S14 starts at "could" 49.65). Next action: p09 step 2 — MUSE FOOT slots + sound cues.
+- [x] p09 MUSE FOOT + sound PUSHED — 4 FOOT rows (S04 humpback beside seal, S05 Antarctic ice orcas, S09 researchers boat, S12 researchers at sea, different clip from S09) + p09 sound-cues section appended. Diff = 11 insertions, 0 deletions. Next action: p09 step 3 — common.tsx/helpers.

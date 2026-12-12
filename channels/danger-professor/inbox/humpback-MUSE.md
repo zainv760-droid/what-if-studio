@@ -54,6 +54,10 @@ Steps megalodon ke jaise hain: `inbox/megalodon-MUSE.md` ke Step 0–10 ko slug 
 | p08 | S11 | FOOT | whale and diver footage replaying (modern real stand-in; a different clip from S04/S05) | humpback whale diver underwater / whale swimmer footage / diver humpback encounter | whale diver footage | 38.39-40.78 | dark teal, vignette, PUSH_IN |
 | p08 | S12 | FOOT | whale researchers on a boat, watching (modern real stand-in) | whale researchers boat / marine scientists research vessel / whale watching researchers boat | research boat whales | 40.78-43.57 | dark teal, vignette, PUSH_IN |
 | p08 | S19 | FOOT | a big wild humpback close to camera (modern real stand-in; a different clip from S04/S05/S11) | big humpback whale close up / wild humpback whale surface / humpback whale close camera | humpback whale close up | 66.66-72.40 | dark teal, vignette, PUSH_IN |
+| p09 | S04 | FOOT | a humpback close beside a seal at the surface (modern real stand-in) | humpback seal surface / whale seal close / humpback beside seal | whale seal ocean | 12.46-15.52 | dark teal, vignette, PUSH_IN |
+| p09 | S05 | FOOT | a humpback among ice with orcas nearby (modern real stand-in) | humpback antarctic ice / whale ice orcas / antarctic humpback sea ice | antarctic whale ice | 15.52-19.68 | dark teal, vignette, PUSH_IN |
+| p09 | S09 | FOOT | whale researchers watching from a boat (modern real stand-in) | whale researchers boat / marine biologists watching whales / research boat whale watching | research boat ocean | 31.78-36.63 | dark teal, vignette, PUSH_IN |
+| p09 | S12 | FOOT | researchers with humpbacks at sea (modern real stand-in; a different clip from S09) | researchers humpback whales boat / whale scientists at sea / humpback research vessel | whale research boat | 43.54-46.95 | dark teal, vignette, PUSH_IN |
 
 ## Sound cue summary
 
@@ -114,3 +118,10 @@ Steps megalodon ke jaise hain: `inbox/megalodon-MUSE.md` ke Step 0–10 ko slug 
 - S06 19.56 water whoosh, low pressure · S07 24.72 tick burst while the bar fills, soft tick on "ten" (25.38) · S08 27.71 tension note, soft tick on "shark" (29.85) · S09 32.61 low drone, soft tick · S10 34.85 splash, low hits
 - S11 38.39 soft whoosh, low drone · S12 40.78 low pressure, soft surf · S13 43.57 soft tick, low drone · S14 48.26 soft tick, low swell · S15 50.51 water whoosh, low drone
 - S16 52.89 silence-drop, word-in ticks · S17 59.39 low drone, soft tick · S18 63.42 soft tick, low swell · S19 66.66 low drone, tail into p09
+
+### p09 sound cues (dp-humpback-p09, part clock s; Muse generates, Claude writes cues only)
+- Part bed: cold dark underscore continues from p08 (low strings + sub drone, no melody), ducked -18 to -22 dB under voice; ambience under -30 dB; near-silence under the S01, S08 and S11 text cards.
+- S01 0.28 silence-drop, word-in ticks, soft tick on "nudge" (1.47) · S02 1.64 orca calls, low drone · S03 8.43 rings fade, low swell · S04 12.46 soft surf, low drone
+- S05 15.52 cold wind, soft surf, low drone · S06 19.68 water whoosh, soft lift swell · S07 24.31 small splash, soft tick on "slip" (27.01) · S08 27.61 silence-drop, word-in ticks
+- S09 31.78 soft surf, low pressure · S10 36.63 soft ticks, low swell · S11 40.25 silence-drop, word-in ticks · S12 43.54 soft surf, low drone
+- S13 46.95 soft calls, low drone · S14 49.65 faint rings fade, near-silence, tail into p10
