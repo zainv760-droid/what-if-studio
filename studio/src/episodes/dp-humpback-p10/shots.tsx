@@ -3,7 +3,7 @@ import { ShotProps } from '../../engine/episode';
 import { clamp } from '../../engine/anim';
 import { DP, DPFONT, DpFootageSlot, DpGrade, DpMonterey, DpOcean, DpTextCard, dpWords } from '../../engine/dp';
 import { DpNudge } from '../dp-humpback-common/nudge';
-import { AlarmElsewhere, AttackSoundTurn, Cam, ChipSeq, Dark, Mobbing, SLUG, ThreePointFrame, Vig, ev, popIn } from './common';
+import { AlarmElsewhere, AttackSoundTurn, Cam, ChipSeq, CommentBubbles, Dark, Mobbing, NextVideoCard, SLUG, ThreePointFrame, Vig, ev, popIn } from './common';
 
 // dp-humpback-p10: So here is the most honest answer. First, orcas do kill humpback calves, and that threat may have shaped how humpbacks respond.
 // Times in the comments are the voice's word starts (studio/out/dp-humpback-p10/words_raw.json); plan.py cuts 2 frames before each cue word,
@@ -290,5 +290,98 @@ export const S12: React.FC<ShotProps> = ({ t, len }) => {
       />
       <DpGrade vignette={false} tint={0.1} />
     </>
+  );
+};
+
+/** 47.41 "If you want to keep exploring the strange ways ocean animals treat each other," FOOT+LABEL (ocean animals together, place stand-in). */
+export const S13: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 47.41;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+        <DpFootageSlot
+          slug={SLUG}
+          id="S13"
+          want="ocean animals together at sea (modern real stand-in)"
+          search="ocean animals whale"
+          t={t}
+          len={len}
+        />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(48.28, s0), text: 'KEEP EXPLORING', x: 960, y: 170 },
+          { at: ev(49.21, s0), text: 'STRANGE WAYS OCEAN ANIMALS TREAT EACH OTHER', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 51.68 "the next video on your screen is a good place to go." ICON+LABEL (next-video card with a play mark). */
+export const S14: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 51.68;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+        <DpOcean t={t} tone="deep" dim={0.45} />
+        <NextVideoCard t={t} x={960} y={580} />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(51.90, s0), text: 'NEXT VIDEO ON YOUR SCREEN', x: 960, y: 170 },
+          { at: ev(53.55, s0), text: 'A GOOD PLACE TO GO', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 54.99 "And if you have a question about the sea that nobody seems able to answer, leave it in the comments." ANIM+LABEL (comment bubbles over the sea). */
+export const S15: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 54.99;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+        <DpMonterey t={t} dim={0.25} />
+        <CommentBubbles t={t} cx={960} cy={620} />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(55.74, s0), text: 'A QUESTION ABOUT THE SEA', x: 960, y: 170 },
+          { at: ev(57.10, s0), text: 'NOBODY SEEMS ABLE TO ANSWER', x: 960, y: 170 },
+          { at: ev(58.94, s0), text: 'LEAVE IT IN THE COMMENTS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 60.56 "It might be the next one." TEXT (black card, slow PUSH_IN). End of episode. */
+export const S16: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 60.56;
+  const k = clamp(t / Math.max(1, len));
+  return (
+    <g transform={`translate(960 540) scale(${1 + 0.05 * k}) translate(-960 -540)`}>
+      <DpTextCard
+        t={t}
+        bg="black"
+        size={170}
+        lines={dpWords('IT MIGHT BE / THE NEXT *ONE', [
+          ev(60.56, s0),
+          ev(60.77, s0),
+          ev(60.98, s0),
+          ev(61.19, s0),
+          ev(61.40, s0),
+          ev(61.60, s0),
+        ])}
+      />
+    </g>
   );
 };

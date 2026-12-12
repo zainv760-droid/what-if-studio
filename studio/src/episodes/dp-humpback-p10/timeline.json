@@ -1,0 +1,284 @@
+{
+ "slug": "dp-humpback-p10",
+ "title": "",
+ "fps": 30,
+ "total": 1884,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 89,
+   "t0": 0,
+   "t1": 89,
+   "line": "So here is the most honest answer."
+  },
+  {
+   "shot": "S02",
+   "a": 89,
+   "b": 199,
+   "t0": 0,
+   "t1": 110,
+   "line": "First, orcas do kill humpback calves,"
+  },
+  {
+   "shot": "S03",
+   "a": 199,
+   "b": 291,
+   "t0": 0,
+   "t1": 92,
+   "line": "and that threat may have shaped how humpbacks respond."
+  },
+  {
+   "shot": "S04",
+   "a": 291,
+   "b": 464,
+   "t0": 0,
+   "t1": 173,
+   "line": "Second, the whales seem to react to the sound of an attack before they know who the victim is."
+  },
+  {
+   "shot": "S05",
+   "a": 464,
+   "b": 571,
+   "t0": 0,
+   "t1": 107,
+   "line": "Third, once they're in the middle of it, they mob,"
+  },
+  {
+   "shot": "S06",
+   "a": 571,
+   "b": 683,
+   "t0": 0,
+   "t1": 112,
+   "line": "and sometimes they do something that looks very much like care."
+  },
+  {
+   "shot": "S07",
+   "a": 683,
+   "b": 812,
+   "t0": 0,
+   "t1": 129,
+   "line": "Whether that care is intended, nobody can say for sure."
+  },
+  {
+   "shot": "S08",
+   "a": 812,
+   "b": 981,
+   "t0": 0,
+   "t1": 169,
+   "line": "Which leaves that seal, on that chest, in Antarctica in 2009."
+  },
+  {
+   "shot": "S09",
+   "a": 981,
+   "b": 1094,
+   "t0": 0,
+   "t1": 113,
+   "line": "It was probably not rescued by a hero who knew its name."
+  },
+  {
+   "shot": "S10",
+   "a": 1094,
+   "b": 1200,
+   "t0": 0,
+   "t1": 106,
+   "line": "It may have been saved by an alarm meant for someone else,"
+  },
+  {
+   "shot": "S11",
+   "a": 1200,
+   "b": 1280,
+   "t0": 0,
+   "t1": 80,
+   "line": "and by an animal big enough to answer it."
+  },
+  {
+   "shot": "S12",
+   "a": 1280,
+   "b": 1420,
+   "t0": 0,
+   "t1": 140,
+   "line": "And maybe, in that last small nudge, by something more."
+  },
+  {
+   "shot": "S13",
+   "a": 1420,
+   "b": 1548,
+   "t0": 0,
+   "t1": 128,
+   "line": "If you want to keep exploring the strange ways ocean animals treat each other,"
+  },
+  {
+   "shot": "S14",
+   "a": 1548,
+   "b": 1648,
+   "t0": 0,
+   "t1": 100,
+   "line": "the next video on your screen is a good place to go."
+  },
+  {
+   "shot": "S15",
+   "a": 1648,
+   "b": 1815,
+   "t0": 0,
+   "t1": 167,
+   "line": "And if you have a question about the sea that nobody seems able to answer, leave it in the comments."
+  },
+  {
+   "shot": "S16",
+   "a": 1815,
+   "b": 1884,
+   "t0": 0,
+   "t1": 69,
+   "line": "It might be the next one."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "card",
+   "key": 44,
+   "len": 89,
+   "first": 0,
+   "line": "So here is the most honest answer.",
+   "note": "TEXT: so here is the most honest answer."
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "key": 55,
+   "len": 110,
+   "first": 89,
+   "line": "First, orcas do kill humpback calves,",
+   "note": "FOOT+LABEL: first, orcas closing on a mother humpback and calf."
+  },
+  {
+   "id": "S03",
+   "size": "data",
+   "key": 46,
+   "len": 92,
+   "first": 199,
+   "line": "and that threat may have shaped how humpbacks respond.",
+   "note": "DATA+LABEL: three-point frame, that threat may have shaped how humpbacks respond."
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 86,
+   "len": 173,
+   "first": 291,
+   "line": "Second, the whales seem to react to the sound of an attack before they know who the victim is.",
+   "note": "ANIM+LABEL: second, seem to react to the sound of an attack, victim unseen."
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 53,
+   "len": 107,
+   "first": 464,
+   "line": "Third, once they're in the middle of it, they mob,",
+   "note": "ANIM+LABEL: third, in the middle of it, they mob."
+  },
+  {
+   "id": "S06",
+   "size": "footage",
+   "key": 56,
+   "len": 112,
+   "first": 571,
+   "line": "and sometimes they do something that looks very much like care.",
+   "note": "FOOT+LABEL: sometimes something that looks very much like care."
+  },
+  {
+   "id": "S07",
+   "size": "card",
+   "key": 64,
+   "len": 129,
+   "first": 683,
+   "line": "Whether that care is intended, nobody can say for sure.",
+   "note": "TEXT: whether that care is intended, nobody can say for sure."
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 84,
+   "len": 169,
+   "first": 812,
+   "line": "Which leaves that seal, on that chest, in Antarctica in 2009.",
+   "note": "ANIM+LABEL: DpNudge hold, that seal on that chest, Antarctica in 2009."
+  },
+  {
+   "id": "S09",
+   "size": "footage",
+   "key": 56,
+   "len": 113,
+   "first": 981,
+   "line": "It was probably not rescued by a hero who knew its name.",
+   "note": "FOOT+LABEL: probably not rescued by a hero who knew its name."
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 53,
+   "len": 106,
+   "first": 1094,
+   "line": "It may have been saved by an alarm meant for someone else,",
+   "note": "ANIM+LABEL: may have been saved by an alarm meant for someone else."
+  },
+  {
+   "id": "S11",
+   "size": "footage",
+   "key": 40,
+   "len": 80,
+   "first": 1200,
+   "line": "and by an animal big enough to answer it.",
+   "note": "FOOT+LABEL: an animal big enough to answer it."
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 70,
+   "len": 140,
+   "first": 1280,
+   "line": "And maybe, in that last small nudge, by something more.",
+   "note": "ANIM+LABEL: DpNudge hold, and maybe that last small nudge, by something more."
+  },
+  {
+   "id": "S13",
+   "size": "footage",
+   "key": 64,
+   "len": 128,
+   "first": 1420,
+   "line": "If you want to keep exploring the strange ways ocean animals treat each other,",
+   "note": "FOOT+LABEL: keep exploring the strange ways ocean animals treat each other."
+  },
+  {
+   "id": "S14",
+   "size": "icon",
+   "key": 50,
+   "len": 100,
+   "first": 1548,
+   "line": "the next video on your screen is a good place to go.",
+   "note": "ICON+LABEL: next video on your screen, a good place to go."
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 83,
+   "len": 167,
+   "first": 1648,
+   "line": "And if you have a question about the sea that nobody seems able to answer, leave it in the comments.",
+   "note": "ANIM+LABEL: a question about the sea, leave it in the comments."
+  },
+  {
+   "id": "S16",
+   "size": "card",
+   "key": 34,
+   "len": 69,
+   "first": 1815,
+   "line": "It might be the next one.",
+   "note": "TEXT: it might be the next one. End of episode."
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

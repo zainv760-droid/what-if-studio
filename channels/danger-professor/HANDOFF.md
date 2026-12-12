@@ -241,7 +241,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-humpback-p07 | 59.5 s | subscribe CTA, family story, 89% not humpbacks | done | done | blocked-muse | done | done | claude-P |
 | dp-humpback-p08 | 72.4 s | strangers, Nan Hauser 2017, two readings | done | done | blocked-muse | done | done | claude-P |
 | dp-humpback-p09 | 53.9 s | back to the nudge, authors, distress idea | done | done | blocked-muse | done | done | claude-Q |
-| dp-humpback-p10 | 62.3 s | honest answer in 3 points, seal on chest, outro CTA | done | todo | todo | done | done | claude-Q |
+| dp-humpback-p10 | 62.3 s | honest answer in 3 points, seal on chest, outro CTA | done | done | blocked-muse | done | done | claude-Q |
 
 ## claude-M — p01 + p02 (dp-humpback) — log
 - [x] step 1: THE NUDGE component PUSHED (tsc 0 errors): `studio/src/episodes/dp-humpback-common/nudge.tsx` (outside engine/dp, owner claude-M). Import (claude-Q p09/p10): `import { DpNudge, NUDGE, nudgeState } from '../dp-humpback-common/nudge';`
@@ -347,3 +347,5 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] p10 shots S01-S04 PUSHED (tsc 0) — S01 TEXT most honest answer, S02 FOOT orcas mother+calf, S03 DATA ThreePointFrame (MAY HAVE SHAPED kept), S04 ANIM AttackSoundTurn (SEEM TO REACT kept). Next action: shots S05-S08 (DpNudge hold S08).
 - [x] p10 shots S05-S08 PUSHED (tsc 0) — S05 ANIM Mobbing, S06 FOOT gentle beside seal (LOOKS VERY MUCH LIKE CARE kept), S07 TEXT nobody-can-say-for-sure card, S08 ANIM DpNudge hold (seal on chest, Antarctica 2009). Next action: shots S09-S12.
 - [x] p10 shots S09-S12 PUSHED (tsc 0) — S09 FOOT no hero framing (PROBABLY NOT kept), S10 ANIM AlarmElsewhere (MAY HAVE BEEN kept), S11 FOOT big humpback close, S12 ANIM DpNudge hold (AND MAYBE kept). Next action: shots S13-S16.
+- [x] p10 shots S13-S16 PUSHED (tsc 0) — S13 FOOT ocean animals, S14 ICON NextVideoCard, S15 ANIM CommentBubbles, S16 TEXT it-might-be-the-next-one card.
+- [x] p10 COMPLETE and PUSHED — 16 shots, 1884 frames / 62.8 s, 178 words, registered dpHumpbackP10, tsc 0. Step 5 done locally (words.json verbatim, plan.py, all 16 segment lines match the shot list). Edit-at fixes: S14 'the#2', S16 'It#2'. Mixcheck SKIPPED (no stems, Muse banata hai), storyboard 'blocked-muse'. dp-humpback p01-p10 code ALL complete. Remaining for Muse/owner: footage filling, sound stems/mixcheck, Remotion visual check, final render on owner's PC.

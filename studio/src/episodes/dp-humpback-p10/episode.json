@@ -1,17 +1,182 @@
 {
- "id": "DpHumpbackP10",
- "slug": "dp-humpback-p10",
- "part": 10,
- "parts": 10,
- "script": [
-  {
-   "beat": "part 10",
-   "text": "So here is the most honest answer. First, orcas do kill humpback calves, and that threat may have shaped how humpbacks respond. Second, the whales seem to react to the sound of an attack before they know who the victim is. Third, once they're in the middle of it, they mob, and sometimes they do something that looks very much like care. Whether that care is intended, nobody can say for sure. Which leaves that seal, on that chest, in Antarctica in 2009. It was probably not rescued by a hero who knew its name. It may have been saved by an alarm meant for someone else, and by an animal big enough to answer it. And maybe, in that last small nudge, by something more. If you want to keep exploring the strange ways ocean animals treat each other, the next video on your screen is a good place to go. And if you have a question about the sea that nobody seems able to answer, leave it in the comments. It might be the next one."
-  }
- ],
- "voice": {
-  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
- },
- "title": [],
- "tail": 1.0
+  "id": "DpHumpbackP10",
+  "slug": "dp-humpback-p10",
+  "part": 10,
+  "parts": 10,
+  "script": [
+    {
+      "beat": "part 10",
+      "text": "So here is the most honest answer. First, orcas do kill humpback calves, and that threat may have shaped how humpbacks respond. Second, the whales seem to react to the sound of an attack before they know who the victim is. Third, once they're in the middle of it, they mob, and sometimes they do something that looks very much like care. Whether that care is intended, nobody can say for sure. Which leaves that seal, on that chest, in Antarctica in 2009. It was probably not rescued by a hero who knew its name. It may have been saved by an alarm meant for someone else, and by an animal big enough to answer it. And maybe, in that last small nudge, by something more. If you want to keep exploring the strange ways ocean animals treat each other, the next video on your screen is a good place to go. And if you have a question about the sea that nobody seems able to answer, leave it in the comments. It might be the next one."
+    }
+  ],
+  "voice": {
+    "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+  },
+  "title": [],
+  "tail": 1.0,
+  "shots": [
+    {
+      "id": "S01",
+      "size": "card",
+      "set": "",
+      "note": "TEXT: so here is the most honest answer."
+    },
+    {
+      "id": "S02",
+      "size": "footage",
+      "set": "",
+      "note": "FOOT+LABEL: first, orcas closing on a mother humpback and calf."
+    },
+    {
+      "id": "S03",
+      "size": "data",
+      "set": "",
+      "note": "DATA+LABEL: three-point frame, that threat may have shaped how humpbacks respond."
+    },
+    {
+      "id": "S04",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM+LABEL: second, seem to react to the sound of an attack, victim unseen."
+    },
+    {
+      "id": "S05",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM+LABEL: third, in the middle of it, they mob."
+    },
+    {
+      "id": "S06",
+      "size": "footage",
+      "set": "",
+      "note": "FOOT+LABEL: sometimes something that looks very much like care."
+    },
+    {
+      "id": "S07",
+      "size": "card",
+      "set": "",
+      "note": "TEXT: whether that care is intended, nobody can say for sure."
+    },
+    {
+      "id": "S08",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM+LABEL: DpNudge hold, that seal on that chest, Antarctica in 2009."
+    },
+    {
+      "id": "S09",
+      "size": "footage",
+      "set": "",
+      "note": "FOOT+LABEL: probably not rescued by a hero who knew its name."
+    },
+    {
+      "id": "S10",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM+LABEL: may have been saved by an alarm meant for someone else."
+    },
+    {
+      "id": "S11",
+      "size": "footage",
+      "set": "",
+      "note": "FOOT+LABEL: an animal big enough to answer it."
+    },
+    {
+      "id": "S12",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM+LABEL: DpNudge hold, and maybe that last small nudge, by something more."
+    },
+    {
+      "id": "S13",
+      "size": "footage",
+      "set": "",
+      "note": "FOOT+LABEL: keep exploring the strange ways ocean animals treat each other."
+    },
+    {
+      "id": "S14",
+      "size": "icon",
+      "set": "",
+      "note": "ICON+LABEL: next video on your screen, a good place to go."
+    },
+    {
+      "id": "S15",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM+LABEL: a question about the sea, leave it in the comments."
+    },
+    {
+      "id": "S16",
+      "size": "card",
+      "set": "",
+      "note": "TEXT: it might be the next one. End of episode."
+    }
+  ],
+  "edit": [
+    {
+      "shot": "S01",
+      "at": "So"
+    },
+    {
+      "shot": "S02",
+      "at": "First"
+    },
+    {
+      "shot": "S03",
+      "at": "and"
+    },
+    {
+      "shot": "S04",
+      "at": "Second"
+    },
+    {
+      "shot": "S05",
+      "at": "Third"
+    },
+    {
+      "shot": "S06",
+      "at": "and"
+    },
+    {
+      "shot": "S07",
+      "at": "Whether"
+    },
+    {
+      "shot": "S08",
+      "at": "Which"
+    },
+    {
+      "shot": "S09",
+      "at": "It"
+    },
+    {
+      "shot": "S10",
+      "at": "It"
+    },
+    {
+      "shot": "S11",
+      "at": "and"
+    },
+    {
+      "shot": "S12",
+      "at": "And"
+    },
+    {
+      "shot": "S13",
+      "at": "If"
+    },
+    {
+      "shot": "S14",
+      "at": "the#2"
+    },
+    {
+      "shot": "S15",
+      "at": "And"
+    },
+    {
+      "shot": "S16",
+      "at": "It#2"
+    }
+  ],
+  "fx": []
 }
