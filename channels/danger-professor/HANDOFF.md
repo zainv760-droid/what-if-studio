@@ -338,3 +338,4 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] p09 common.tsx PUSHED (tsc 0) — SoundArrival, ArrivalFade, CautiousBalance, SocialGroup, DistressTurn, popIn. DpNudge replay not wrapped. Next action: p09 step 4 — shots.tsx S01-S04 first.
 - [x] p09 shots S01-S04 PUSHED (tsc 0) — S01 TEXT back to the nudge, S02 ANIM SoundArrival, S03 ANIM ArrivalFade (MUCH WEAKER kept), S04 FOOT humpback beside seal. Next action: shots S05-S08 (DpNudge replay S06-S07).
 - [x] p09 shots S05-S08 PUSHED (tsc 0) — S05 FOOT Antarctic ice, S06-S07 ANIM DpNudge replay (shared drawing, same absolute at marks in both shots, S07 picks up mid-scene), S08 TEXT reflex card. Next action: shots S09-S11.
+- [x] p09 shots S09-S11 PUSHED (tsc 0) — S09 FOOT researchers boat (DID NOT CLAIM TO KNOW kept), S10 DATA CautiousBalance, S11 TEXT could-not-be-ruled-out card. Next action: shots S12-S14.

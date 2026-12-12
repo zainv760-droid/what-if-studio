@@ -3,7 +3,7 @@ import { ShotProps } from '../../engine/episode';
 import { clamp } from '../../engine/anim';
 import { DP, DPFONT, DpFootageSlot, DpGrade, DpMonterey, DpOcean, DpTextCard, dpWords } from '../../engine/dp';
 import { DpNudge } from '../dp-humpback-common/nudge';
-import { ArrivalFade, Cam, ChipSeq, Dark, SLUG, SoundArrival, Vig, ev, popIn } from './common';
+import { ArrivalFade, Cam, CautiousBalance, ChipSeq, Dark, SLUG, SoundArrival, Vig, ev, popIn } from './common';
 
 // dp-humpback-p09: So, back to the nudge. The sound-trigger idea does a good job of explaining why a humpback swims toward an orca attack.
 // Times in the comments are the voice's word starts (studio/out/dp-humpback-p09/words_raw.json); plan.py cuts 2 frames before each cue word,
@@ -189,6 +189,80 @@ export const S08: React.FC<ShotProps> = ({ t, len }) => {
           ev(29.33, s0),
           ev(29.57, s0),
           ev(29.82, s0),
+        ])}
+      />
+    </g>
+  );
+};
+
+/** 31.78 "The authors of the 2016 review did not claim to know what the whales intend." FOOT+LABEL (researchers watching from a boat, place stand-in). */
+export const S09: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 31.78;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+        <DpFootageSlot
+          slug={SLUG}
+          id="S09"
+          want="whale researchers watching from a boat (modern real stand-in)"
+          search="research boat ocean"
+          t={t}
+          len={len}
+        />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(32.01, s0), text: 'AUTHORS OF THE 2016 REVIEW', x: 960, y: 170 },
+          { at: ev(34.09, s0), text: 'DID NOT CLAIM TO KNOW', x: 960, y: 170 },
+          { at: ev(35.00, s0), text: 'WHAT THE WHALES INTEND', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 36.63 "Their cautious conclusion was that interspecific altruism," DATA+LABEL (cautious balance, words held back). */
+export const S10: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 36.63;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+        <DpOcean t={t} tone="deep" dim={0.45} />
+        <CautiousBalance t={t} x={960} y={650} />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(36.90, s0), text: 'CAUTIOUS CONCLUSION', x: 960, y: 170 },
+          { at: ev(38.49, s0), text: 'INTERSPECIFIC ALTRUISM', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 40.25 "even if unintentional, could not be ruled out." TEXT (black card, slow PUSH_IN). */
+export const S11: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 40.25;
+  const k = clamp(t / Math.max(1, len));
+  return (
+    <g transform={`translate(960 540) scale(${1 + 0.05 * k}) translate(-960 -540)`}>
+      <DpTextCard
+        t={t}
+        bg="black"
+        size={170}
+        lines={dpWords('EVEN IF UNINTENTIONAL / COULD NOT BE *RULED OUT', [
+          ev(40.25, s0),
+          ev(40.59, s0),
+          ev(40.80, s0),
+          ev(41.90, s0),
+          ev(42.11, s0),
+          ev(42.32, s0),
+          ev(42.53, s0),
+          ev(42.87, s0),
         ])}
       />
     </g>
