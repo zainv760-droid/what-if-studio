@@ -44,6 +44,11 @@ Steps megalodon ke jaise hain: `inbox/megalodon-MUSE.md` ke Step 0–10 ko slug 
 | p06 | S07 | FOOT | a flipper's knobbly front edge close up, barnacles (modern real stand-in; a different clip from S02/S05) | humpback flipper barnacles close up / whale flipper knobbly edge / barnacle whale flipper | humpback flipper close up | 24.27-28.68 | dark teal, vignette, PUSH_IN |
 | p06 | S11 | FOOT | rake marks close up, parallel scratches on skin (modern real stand-in; a different clip from S02/S05/S07) | humpback rake marks skin / whale scar marks close up / orca rake marks whale | whale rake marks | 40.91-44.43 | dark teal, vignette, PUSH_IN |
 | p06 | S20 | FOOT | pilot whales mobbing orcas at sea (modern real stand-in) | pilot whales mobbing orcas / pilot whale pod ocean / pilot whales orca encounter | pilot whales ocean | 70.81-73.22 | dark teal, vignette, PUSH_IN |
+| p07 | S04 | FOOT | a mother humpback with her calf at the surface (modern real stand-in) | mother humpback calf surface / humpback mother calf swimming / humpback calf beside mother | humpback mother calf | 12.73-14.70 | dark teal, vignette, PUSH_IN |
+| p07 | S07 | FOOT | a group of humpbacks together at the surface (modern real stand-in; a different clip from S04) | group humpbacks together surface / humpback whales group ocean / many humpbacks feeding together | humpback whales group | 21.52-25.42 | dark teal, vignette, PUSH_IN |
+| p07 | S09 | FOOT | Monterey Bay coast, humpbacks surfacing (modern real stand-in; a different clip from S04/S07) | monterey bay humpbacks surfacing / monterey bay coast whales / humpback whales monterey bay | monterey bay whales | 28.13-32.55 | dark teal, vignette, PUSH_IN |
+| p07 | S12 | FOOT | humpbacks and orcas together at sea (modern real stand-in) | humpbacks orcas together sea / humpback killer whale encounter / orca humpback ocean | humpback orca encounter | 40.35-43.74 | dark teal, vignette, PUSH_IN |
+| p07 | S16 | FOOT | humpbacks interfering with an orca hunt (modern real stand-in; a different clip from S04/S07/S09) | humpbacks interfering orca hunt / humpback mobbing orcas / humpback orca chase | humpback orca interaction | 52.03-57.01 | dark teal, vignette, PUSH_IN |
 
 ## Sound cue summary
 
@@ -90,3 +95,10 @@ Steps megalodon ke jaise hain: `inbox/megalodon-MUSE.md` ke Step 0–10 ko slug 
 - S11 40.91 soft tick, low pressure · S12 44.43 soft tick, low swell · S13 45.98 silence-drop, word-in ticks · S14 51.31 splash, low hits · S15 54.77 soft thuds, low drone
 - S16 57.39 tick burst, soft hit on 56 (60.36) · S17 61.19 tension riser, water whoosh · S18 63.38 word-in ticks, soft hit on "mobbing" (65.40) · S19 66.49 bird chatter, wing whooshes · S20 70.81 low drone, soft surf
 - S21 73.22 low drone, riser cut · S22 76.06 low drone, tail into p07
+
+### p07 sound cues (dp-humpback-p07, part clock s; Muse generates, Claude writes cues only)
+- Part bed: cold dark underscore continues from p06 (low strings + sub drone, no melody), ducked -18 to -22 dB under voice; ambience (surf, gulls, water) under -30 dB. It goes almost silent under the S01 text card and the S13 89% hit.
+- S01 0.24 silence-drop, word-in ticks · S02 4.99 soft tick on "subscribing" (4.99), low swell · S03 8.47 low drone, soft tick · S04 12.73 low drone, soft surf · S05 14.70 soft tick, low drone
+- S06 17.32 soft ticks, low drone · S07 21.52 low drone, soft surf · S08 25.42 soft tick, low swell · S09 28.13 gull + soft surf, low drone · S10 32.55 soft tick, low pressure
+- S11 37.23 crack tick, low swell · S12 40.35 tension riser, water whoosh · S13 43.74 tick burst while the bar fills, soft tick on "89" (43.74), near-silence · S14 47.76 soft tick per victim, low drone · S15 49.86 soft tick per victim, low drone
+- S16 52.03 low pressure, soft thuds · S17 57.01 low drone, tail into p08

@@ -238,7 +238,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-humpback-p04 | 72.5 s | Pitman: sound first, scream analogy, CTA, not reckless, NE Atlantic tags | done | done | blocked-muse | done | done | claude-N |
 | dp-humpback-p05 | 69.0 s | herring vs mammal-eating orc calls, snap decision, calves targeted | done | done | blocked-muse | done | done | claude-O |
 | dp-humpback-p06 | 79.0 s | adults 15 m 30 t, flippers, rake marks, caveat, mobbing | done | done | blocked-muse | done | done | claude-O |
-| dp-humpback-p07 | 59.5 s | subscribe CTA, family story, 89% not humpbacks | done | todo | todo | todo | todo | claude-P |
+| dp-humpback-p07 | 59.5 s | subscribe CTA, family story, 89% not humpbacks | done | todo | todo | done | done | claude-P |
 | dp-humpback-p08 | 72.4 s | strangers, Nan Hauser 2017, two readings | todo | todo | todo | todo | todo | claude-P |
 | dp-humpback-p09 | 53.9 s | back to the nudge, authors, distress idea | todo | todo | todo | todo | todo | claude-Q |
 | dp-humpback-p10 | 62.3 s | honest answer in 3 points, seal on chest, outro CTA | todo | todo | todo | todo | todo | claude-Q |
@@ -315,3 +315,4 @@ status words: `todo` · `doing` · `done` · `pc`
 
 ## claude-P log (p07, p08)
 - [x] p07 shot list PUSHED — 17 shots S01-S17 (0.24-59.50), mix ~48% ANIM / ~31% FOOT / ~14% TEXT+ICON / ~7% DATA, numbers 89% VICTIMS NOT HUMPBACKS only, hedges OFTEN/COULD/PERHAPS/NO APPARENT BENEFIT on screen. All 17 lines verified vs words_raw.json, chip times are word starts inside their own ranges, no * chips. Next action: p07 step 2 — MUSE FOOT slots + sound cues.
+- [x] p07 MUSE FOOT + sound PUSHED — 5 FOOT rows (S04 mother+calf, S07 group, S09 Monterey, S12 humpbacks+orcas, S16 interfering, all different clips) + p07 sound-cues section appended. Diff = 12 insertions, 0 deletions. Next action: p07 step 3 — common.tsx/helpers.
