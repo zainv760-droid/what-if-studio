@@ -345,3 +345,4 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] p10 step 2 MUSE FOOT slots + sound cues PUSHED — 5 FOOT rows (S02, S06, S09, S11, S13) + p10 sound-cues section. Next action: p10 step 3 — common.tsx helpers.
 - [x] p10 common.tsx PUSHED (tsc 0) — ThreePointFrame, AttackSoundTurn, Mobbing, AlarmElsewhere, NextVideoCard, CommentBubbles, popIn. DpNudge hold not wrapped. Next action: p10 step 4 — shots.tsx S01-S04 first.
 - [x] p10 shots S01-S04 PUSHED (tsc 0) — S01 TEXT most honest answer, S02 FOOT orcas mother+calf, S03 DATA ThreePointFrame (MAY HAVE SHAPED kept), S04 ANIM AttackSoundTurn (SEEM TO REACT kept). Next action: shots S05-S08 (DpNudge hold S08).
+- [x] p10 shots S05-S08 PUSHED (tsc 0) — S05 ANIM Mobbing, S06 FOOT gentle beside seal (LOOKS VERY MUCH LIKE CARE kept), S07 TEXT nobody-can-say-for-sure card, S08 ANIM DpNudge hold (seal on chest, Antarctica 2009). Next action: shots S09-S12.

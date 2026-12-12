@@ -2,7 +2,8 @@ import React from 'react';
 import { ShotProps } from '../../engine/episode';
 import { clamp } from '../../engine/anim';
 import { DP, DPFONT, DpFootageSlot, DpGrade, DpMonterey, DpOcean, DpTextCard, dpWords } from '../../engine/dp';
-import { AttackSoundTurn, Cam, ChipSeq, Dark, SLUG, ThreePointFrame, Vig, ev, popIn } from './common';
+import { DpNudge } from '../dp-humpback-common/nudge';
+import { AttackSoundTurn, Cam, ChipSeq, Dark, Mobbing, SLUG, ThreePointFrame, Vig, ev, popIn } from './common';
 
 // dp-humpback-p10: So here is the most honest answer. First, orcas do kill humpback calves, and that threat may have shaped how humpbacks respond.
 // Times in the comments are the voice's word starts (studio/out/dp-humpback-p10/words_raw.json); plan.py cuts 2 frames before each cue word,
@@ -91,6 +92,103 @@ export const S04: React.FC<ShotProps> = ({ t, len }) => {
           { at: ev(11.31, s0), text: 'SEEM TO REACT', x: 960, y: 170 },
           { at: ev(12.33, s0), text: 'TO THE SOUND OF AN ATTACK', x: 960, y: 170 },
           { at: ev(13.42, s0), text: 'BEFORE THEY KNOW WHO THE VICTIM IS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 15.54 "Third, once they're in the middle of it, they mob," ANIM+LABEL (humpbacks crowd in around an orca). */
+export const S05: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 15.54;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+        <DpMonterey t={t} dim={0.25} />
+        <Mobbing t={t} cx={960} cy={620} />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(15.54, s0), text: 'THIRD', x: 960, y: 170 },
+          { at: ev(16.48, s0), text: 'IN THE MIDDLE OF IT', x: 960, y: 170 },
+          { at: ev(18.04, s0), text: 'THEY MOB', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 19.11 "and sometimes they do something that looks very much like care." FOOT+LABEL (humpback gentle beside a seal, place stand-in). */
+export const S06: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 19.11;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+        <DpFootageSlot
+          slug={SLUG}
+          id="S06"
+          want="a humpback gentle beside a seal at the surface (modern real stand-in)"
+          search="humpback whale seal"
+          t={t}
+          len={len}
+        />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(19.33, s0), text: 'SOMETIMES', x: 960, y: 170 },
+          { at: ev(21.09, s0), text: 'LOOKS VERY MUCH LIKE CARE', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 22.84 "Whether that care is intended, nobody can say for sure." TEXT (black card, slow PUSH_IN). */
+export const S07: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 22.84;
+  const k = clamp(t / Math.max(1, len));
+  return (
+    <g transform={`translate(960 540) scale(${1 + 0.05 * k}) translate(-960 -540)`}>
+      <DpTextCard
+        t={t}
+        bg="black"
+        size={170}
+        lines={dpWords('WHETHER THAT CARE IS INTENDED / NOBODY CAN SAY FOR *SURE', [
+          ev(22.84, s0),
+          ev(23.26, s0),
+          ev(23.51, s0),
+          ev(23.77, s0),
+          ev(24.02, s0),
+          ev(24.80, s0),
+          ev(25.38, s0),
+          ev(25.64, s0),
+          ev(25.90, s0),
+          ev(26.15, s0),
+        ])}
+      />
+    </g>
+  );
+};
+
+/** 27.13 "Which leaves that seal, on that chest, in Antarctica in 2009." ANIM+LABEL (DpNudge hold, seal on chest). */
+export const S08: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 27.13;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.18} cx={1000} cy={520}>
+        <DpOcean t={t} tone="deep" dim={0.18} />
+        <DpNudge t={t} x={940} y={560} scale={0.9} hold />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(27.87, s0), text: 'THAT SEAL, ON THAT CHEST', x: 960, y: 170 },
+          { at: ev(30.28, s0), text: 'ANTARCTICA IN 2009', x: 960, y: 170, accent: true },
         ]}
       />
       <DpGrade vignette={false} tint={0.1} />
