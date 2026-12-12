@@ -2,7 +2,7 @@ import React from 'react';
 import { ShotProps } from '../../engine/episode';
 import { clamp } from '../../engine/anim';
 import { DP, DPFONT, DpFootageSlot, DpGrade, DpMonterey, DpOcean, DpTextCard, dpWords } from '../../engine/dp';
-import { AccountCard, Cam, ChipSeq, Dark, GuardQuestion, GuardStranger, RarotongaScene, ReplayQuestion, SLUG, SharkPassing, ShieldScene, SlapWhale, TigerShark, TimerBar, Vig, ev, popIn } from './common';
+import { AccountCard, Cam, ChipSeq, Dark, DistanceIcon, GuardQuestion, GuardStranger, GuardianWish, RarotongaScene, ReplayQuestion, SLUG, SharkPassing, ShieldScene, SlapWhale, TigerShark, TimerBar, Vig, ev, popIn } from './common';
 
 // dp-humpback-p08: Defending family makes sense. Defending a stranger of another species, for hours, is the part science can't yet explain.
 // Times in the comments are the voice's word starts (studio/out/dp-humpback-p08/words_raw.json); plan.py cuts 2 frames before each cue word,
@@ -366,5 +366,75 @@ export const S16: React.FC<ShotProps> = ({ t, len }) => {
         ])}
       />
     </g>
+  );
+};
+
+/** 59.39 "It also shows how badly we want these whales to be guardians." ANIM+LABEL (watchers; guardian outline only in our heads). */
+export const S17: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 59.39;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+        <DpMonterey t={t} dim={0.25} />
+        <GuardianWish t={t} cx={960} cy={610} />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(60.32, s0), text: 'HOW BADLY WE WANT', x: 960, y: 170 },
+          { at: ev(61.51, s0), text: 'THESE WHALES TO BE GUARDIANS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 63.42 "And it is no invitation to swim up to one." ICON+LABEL (distance-rule sign, swimmer crossed out). */
+export const S18: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 63.42;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+        <DpMonterey t={t} dim={0.3} />
+        <DistanceIcon x={960} y={560} t={t} s={1.05} />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(64.13, s0), text: 'NO INVITATION', x: 960, y: 170 },
+          { at: ev(65.30, s0), text: 'TO SWIM UP TO ONE', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 66.66 "A wild humpback is a thirty- tonne animal, and the distance rules exist for a reason." FOOT+LABEL (big wild humpback close to camera, place stand-in). Tail into p09. */
+export const S19: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 66.66;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+        <DpFootageSlot
+          slug={SLUG}
+          id="S19"
+          want="a big wild humpback close to camera (modern real stand-in; a different clip from S04/S05/S11)"
+          search="humpback whale close up"
+          t={t}
+          len={len}
+        />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(66.92, s0), text: 'A WILD HUMPBACK', x: 960, y: 170 },
+          { at: ev(68.16, s0), text: 'A THIRTY-TONNE ANIMAL', x: 960, y: 170 },
+          { at: ev(70.14, s0), text: 'DISTANCE RULES EXIST FOR A REASON', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
   );
 };
