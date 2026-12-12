@@ -49,6 +49,11 @@ Steps megalodon ke jaise hain: `inbox/megalodon-MUSE.md` ke Step 0–10 ko slug 
 | p07 | S09 | FOOT | Monterey Bay coast, humpbacks surfacing (modern real stand-in; a different clip from S04/S07) | monterey bay humpbacks surfacing / monterey bay coast whales / humpback whales monterey bay | monterey bay whales | 28.13-32.55 | dark teal, vignette, PUSH_IN |
 | p07 | S12 | FOOT | humpbacks and orcas together at sea (modern real stand-in) | humpbacks orcas together sea / humpback killer whale encounter / orca humpback ocean | humpback orca encounter | 40.35-43.74 | dark teal, vignette, PUSH_IN |
 | p07 | S16 | FOOT | humpbacks interfering with an orca hunt (modern real stand-in; a different clip from S04/S07/S09) | humpbacks interfering orca hunt / humpback mobbing orcas / humpback orca chase | humpback orca interaction | 52.03-57.01 | dark teal, vignette, PUSH_IN |
+| p08 | S04 | FOOT | a diver with a whale nearby (modern real stand-in) | diver with whale nearby / freediver humpback whale / swimmer whale ocean | diver whale | 8.99-12.58 | dark teal, vignette, PUSH_IN |
+| p08 | S05 | FOOT | whale and diver at sea, island coast behind (modern real stand-in; a different clip from S04) | humpback diver ocean / whale swimmer island coast / marine biologist filming whales | whale diver ocean | 12.58-19.56 | dark teal, vignette, PUSH_IN |
+| p08 | S11 | FOOT | whale and diver footage replaying (modern real stand-in; a different clip from S04/S05) | humpback whale diver underwater / whale swimmer footage / diver humpback encounter | whale diver footage | 38.39-40.78 | dark teal, vignette, PUSH_IN |
+| p08 | S12 | FOOT | whale researchers on a boat, watching (modern real stand-in) | whale researchers boat / marine scientists research vessel / whale watching researchers boat | research boat whales | 40.78-43.57 | dark teal, vignette, PUSH_IN |
+| p08 | S19 | FOOT | a big wild humpback close to camera (modern real stand-in; a different clip from S04/S05/S11) | big humpback whale close up / wild humpback whale surface / humpback whale close camera | humpback whale close up | 66.66-72.40 | dark teal, vignette, PUSH_IN |
 
 ## Sound cue summary
 
@@ -102,3 +107,10 @@ Steps megalodon ke jaise hain: `inbox/megalodon-MUSE.md` ke Step 0–10 ko slug 
 - S06 17.32 soft ticks, low drone · S07 21.52 low drone, soft surf · S08 25.42 soft tick, low swell · S09 28.13 gull + soft surf, low drone · S10 32.55 soft tick, low pressure
 - S11 37.23 crack tick, low swell · S12 40.35 tension riser, water whoosh · S13 43.74 tick burst while the bar fills, soft tick on "89" (43.74), near-silence · S14 47.76 soft tick per victim, low drone · S15 49.86 soft tick per victim, low drone
 - S16 52.03 low pressure, soft thuds · S17 57.01 low drone, tail into p08
+
+### p08 sound cues (dp-humpback-p08, part clock s; Muse generates, Claude writes cues only)
+- Part bed: cold dark underscore continues from p07 (low strings + sub drone, no melody), ducked -18 to -22 dB under voice; ambience (surf, water, bubbles) under -30 dB. It goes almost silent under the S01 and S16 text cards.
+- S01 0.28 silence-drop, word-in ticks · S02 2.53 low drone, soft tick · S03 6.07 soft tick, low swell · S04 8.99 low drone, soft surf · S05 12.58 soft surf, low drone
+- S06 19.56 water whoosh, low pressure · S07 24.72 tick burst while the bar fills, soft tick on "ten" (25.38) · S08 27.71 tension note, soft tick on "shark" (29.85) · S09 32.61 low drone, soft tick · S10 34.85 splash, low hits
+- S11 38.39 soft whoosh, low drone · S12 40.78 low pressure, soft surf · S13 43.57 soft tick, low drone · S14 48.26 soft tick, low swell · S15 50.51 water whoosh, low drone
+- S16 52.89 silence-drop, word-in ticks · S17 59.39 low drone, soft tick · S18 63.42 soft tick, low swell · S19 66.66 low drone, tail into p09

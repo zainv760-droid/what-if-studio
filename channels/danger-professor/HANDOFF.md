@@ -239,7 +239,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-humpback-p05 | 69.0 s | herring vs mammal-eating orc calls, snap decision, calves targeted | done | done | blocked-muse | done | done | claude-O |
 | dp-humpback-p06 | 79.0 s | adults 15 m 30 t, flippers, rake marks, caveat, mobbing | done | done | blocked-muse | done | done | claude-O |
 | dp-humpback-p07 | 59.5 s | subscribe CTA, family story, 89% not humpbacks | done | done | blocked-muse | done | done | claude-P |
-| dp-humpback-p08 | 72.4 s | strangers, Nan Hauser 2017, two readings | done | todo | todo | todo | todo | claude-P |
+| dp-humpback-p08 | 72.4 s | strangers, Nan Hauser 2017, two readings | done | todo | todo | done | done | claude-P |
 | dp-humpback-p09 | 53.9 s | back to the nudge, authors, distress idea | todo | todo | todo | todo | todo | claude-Q |
 | dp-humpback-p10 | 62.3 s | honest answer in 3 points, seal on chest, outro CTA | todo | todo | todo | todo | todo | claude-Q |
 
@@ -323,3 +323,4 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] p07 shots S14-S17 PUSHED (tsc 0) — S14 ANIM VictimRow from=0, S15 ANIM VictimRow from=2, S16 FOOT interfering (NO APPARENT BENEFIT kept), S17 ANIM HoldVictim, tail into p08. Diff = 77 insertions, only the import line changed (HoldVictim/VictimRow added). Shots S01-S17 COMPLETE. Next action: p07 step 5 — episode.json, words.json, timeline.json, index.tsx, register `dpHumpbackP07` in episodes/index.ts. Mixcheck SKIP, storyboard `blocked-muse`.
 - [x] p07 step 5 PUSHED (tsc 0) — p07 COMPLETE: words.json = words_raw.json (164 words, script match verified), episode.json shots/edit/fx added (17/17, no #N fixes needed), timeline.json via plan.py (17 segments, 1776 frames / 59.2 s, all 17 lines match shot list), index.tsx + registered `dpHumpbackP07` in episodes/index.ts. Mixcheck SKIP, storyboard `blocked-muse`. Next action: p08 (claude-P) — shot list first.
 - [x] p08 shot list PUSHED — 19 shots S01-S19 (0.28-72.40), mix ~49% ANIM / ~30% FOOT / ~17% TEXT+ICON / ~4% DATA, numbers SEPT 2017 / RAROTONGA / ROUGHLY TEN MINUTES / TIGER SHARK ABOUT FOUR AND A HALF METRES / 30 T only, hedges ROUGHLY/ABOUT/SHE BELIEVES/NO OBVIOUS SIGN/COULD SIMPLY/MORE THAN ONE POSSIBLE READING on screen. All 19 lines verified vs words_raw.json, chip times are word starts inside their own ranges, no * chips. Next action: p08 step 2 — MUSE FOOT slots + sound cues.
+- [x] p08 MUSE FOOT + sound PUSHED — 5 FOOT rows (S04 diver+whale, S05 whale+diver island coast, S11 footage replaying, S12 researchers boat, S19 big humpback close, all different clips) + p08 sound-cues section appended. Diff = 12 insertions, 0 deletions. Next action: p08 step 3 — common.tsx/helpers.
