@@ -3,7 +3,7 @@ import { ShotProps } from '../../engine/episode';
 import { clamp } from '../../engine/anim';
 import { DP, DPFONT, DpFootageSlot, DpGrade, DpMonterey, DpOcean, DpTextCard, dpWords } from '../../engine/dp';
 import { DpNudge } from '../dp-humpback-common/nudge';
-import { AttackSoundTurn, Cam, ChipSeq, Dark, Mobbing, SLUG, ThreePointFrame, Vig, ev, popIn } from './common';
+import { AlarmElsewhere, AttackSoundTurn, Cam, ChipSeq, Dark, Mobbing, SLUG, ThreePointFrame, Vig, ev, popIn } from './common';
 
 // dp-humpback-p10: So here is the most honest answer. First, orcas do kill humpback calves, and that threat may have shaped how humpbacks respond.
 // Times in the comments are the voice's word starts (studio/out/dp-humpback-p10/words_raw.json); plan.py cuts 2 frames before each cue word,
@@ -189,6 +189,103 @@ export const S08: React.FC<ShotProps> = ({ t, len }) => {
         chips={[
           { at: ev(27.87, s0), text: 'THAT SEAL, ON THAT CHEST', x: 960, y: 170 },
           { at: ev(30.28, s0), text: 'ANTARCTICA IN 2009', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 32.75 "It was probably not rescued by a hero who knew its name." FOOT+LABEL (humpback and seal at sea, no hero framing, place stand-in). */
+export const S09: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 32.75;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+        <DpFootageSlot
+          slug={SLUG}
+          id="S09"
+          want="a humpback and seal at sea, no hero framing (modern real stand-in; a different clip from S06)"
+          search="whale seal ocean"
+          t={t}
+          len={len}
+        />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(33.20, s0), text: 'PROBABLY NOT RESCUED BY A HERO', x: 960, y: 170 },
+          { at: ev(35.10, s0), text: 'WHO KNEW ITS NAME', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 36.52 "It may have been saved by an alarm meant for someone else," ANIM+LABEL (alarm rings toward a distant calf, seal nearby). */
+export const S10: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 36.52;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+        <DpMonterey t={t} dim={0.25} />
+        <AlarmElsewhere t={t} cx={960} cy={620} />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(36.75, s0), text: 'MAY HAVE BEEN SAVED', x: 960, y: 170 },
+          { at: ev(38.23, s0), text: 'BY AN ALARM MEANT FOR SOMEONE ELSE', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 40.05 "and by an animal big enough to answer it." FOOT+LABEL (big humpback close to camera, place stand-in). */
+export const S11: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 40.05;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+        <DpFootageSlot
+          slug={SLUG}
+          id="S11"
+          want="a big humpback close to camera (modern real stand-in)"
+          search="humpback whale close"
+          t={t}
+          len={len}
+        />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(40.63, s0), text: 'AN ANIMAL BIG ENOUGH', x: 960, y: 170 },
+          { at: ev(41.76, s0), text: 'TO ANSWER IT', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 42.72 "And maybe, in that last small nudge, by something more." ANIM+LABEL (DpNudge hold again, scene quiets). */
+export const S12: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 42.72;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.18} cx={1000} cy={520}>
+        <DpOcean t={t} tone="deep" dim={0.18} />
+        <DpNudge t={t} x={940} y={560} scale={0.9} hold />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(43.08, s0), text: 'AND MAYBE', x: 960, y: 170 },
+          { at: ev(44.36, s0), text: 'THAT LAST SMALL NUDGE', x: 960, y: 170 },
+          { at: ev(45.92, s0), text: 'BY SOMETHING MORE', x: 960, y: 170, accent: true },
         ]}
       />
       <DpGrade vignette={false} tint={0.1} />
