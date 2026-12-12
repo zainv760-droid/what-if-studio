@@ -241,7 +241,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-humpback-p07 | 59.5 s | subscribe CTA, family story, 89% not humpbacks | done | done | blocked-muse | done | done | claude-P |
 | dp-humpback-p08 | 72.4 s | strangers, Nan Hauser 2017, two readings | done | done | blocked-muse | done | done | claude-P |
 | dp-humpback-p09 | 53.9 s | back to the nudge, authors, distress idea | done | done | blocked-muse | done | done | claude-Q |
-| dp-humpback-p10 | 62.3 s | honest answer in 3 points, seal on chest, outro CTA | done | todo | todo | todo | todo | claude-Q |
+| dp-humpback-p10 | 62.3 s | honest answer in 3 points, seal on chest, outro CTA | done | todo | todo | done | done | claude-Q |
 
 ## claude-M — p01 + p02 (dp-humpback) — log
 - [x] step 1: THE NUDGE component PUSHED (tsc 0 errors): `studio/src/episodes/dp-humpback-common/nudge.tsx` (outside engine/dp, owner claude-M). Import (claude-Q p09/p10): `import { DpNudge, NUDGE, nudgeState } from '../dp-humpback-common/nudge';`
@@ -342,3 +342,4 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] p09 shots S12-S14 PUSHED (tsc 0) — S12 FOOT researchers at sea, S13 ANIM SocialGroup, S14 ANIM DistressTurn (COULD BE RESPONDING kept, tail into p10).
 - [x] p09 COMPLETE and PUSHED — 14 shots, 1603 frames / 53.4 s, 147 words, registered dpHumpbackP09, tsc 0. Step 5 done locally (words.json verbatim, plan.py, all 14 segment lines match the shot list). Edit-at fixes: S02 'The#2', S06 'It#2'. Mixcheck SKIPPED (no stems, Muse banata hai), storyboard 'blocked-muse'. Remaining for Muse/owner: footage filling, sound stems/mixcheck, Remotion visual check, final render on owner's PC. Next action: p10 step 1 — shot list.
 - [x] p10 step 1 shot list PUSHED — 16 shots S01-S16, 0.49-62.30, mix ~47% ANIM / ~29% FOOT / ~19% TEXT+ICON / ~5% DATA; three points First/Second/Third, DpNudge hold S08+S12, outro CTA S14-S16; only number 2009; hedges kept. Next action: p10 step 2 — MUSE FOOT slots + sound cues.
+- [x] p10 step 2 MUSE FOOT slots + sound cues PUSHED — 5 FOOT rows (S02, S06, S09, S11, S13) + p10 sound-cues section. Next action: p10 step 3 — common.tsx helpers.

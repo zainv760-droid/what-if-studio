@@ -58,6 +58,11 @@ Steps megalodon ke jaise hain: `inbox/megalodon-MUSE.md` ke Step 0–10 ko slug 
 | p09 | S05 | FOOT | a humpback among ice with orcas nearby (modern real stand-in) | humpback antarctic ice / whale ice orcas / antarctic humpback sea ice | antarctic whale ice | 15.52-19.68 | dark teal, vignette, PUSH_IN |
 | p09 | S09 | FOOT | whale researchers watching from a boat (modern real stand-in) | whale researchers boat / marine biologists watching whales / research boat whale watching | research boat ocean | 31.78-36.63 | dark teal, vignette, PUSH_IN |
 | p09 | S12 | FOOT | researchers with humpbacks at sea (modern real stand-in; a different clip from S09) | researchers humpback whales boat / whale scientists at sea / humpback research vessel | whale research boat | 43.54-46.95 | dark teal, vignette, PUSH_IN |
+| p10 | S02 | FOOT | orcas closing on a mother humpback and calf (modern real stand-in) | orca humpback calf / killer whales mother calf / orcas chasing humpback calf | orca whale calf | 3.04-6.71 | dark teal, vignette, PUSH_IN |
+| p10 | S06 | FOOT | a humpback gentle beside a seal at the surface (modern real stand-in) | humpback seal surface / whale beside seal / humpback gentle seal | humpback whale seal | 19.11-22.84 | dark teal, vignette, PUSH_IN |
+| p10 | S09 | FOOT | a humpback and seal at sea, no hero framing (modern real stand-in; a different clip from S06) | humpback seal ocean / whale seal sea / seal beside humpback | whale seal ocean | 32.75-36.52 | dark teal, vignette, PUSH_IN |
+| p10 | S11 | FOOT | a big humpback close to camera (modern real stand-in) | humpback whale close up / big humpback surface / humpback whale near boat | humpback whale close | 40.05-42.72 | dark teal, vignette, PUSH_IN |
+| p10 | S13 | FOOT | ocean animals together at sea (modern real stand-in) | ocean animals together / whales dolphins sea / marine animals ocean surface | ocean animals whale | 47.41-51.68 | dark teal, vignette, PUSH_IN |
 
 ## Sound cue summary
 
@@ -125,3 +130,10 @@ Steps megalodon ke jaise hain: `inbox/megalodon-MUSE.md` ke Step 0–10 ko slug 
 - S05 15.52 cold wind, soft surf, low drone · S06 19.68 water whoosh, soft lift swell · S07 24.31 small splash, soft tick on "slip" (27.01) · S08 27.61 silence-drop, word-in ticks
 - S09 31.78 soft surf, low pressure · S10 36.63 soft ticks, low swell · S11 40.25 silence-drop, word-in ticks · S12 43.54 soft surf, low drone
 - S13 46.95 soft calls, low drone · S14 49.65 faint rings fade, near-silence, tail into p10
+
+### p10 sound cues (dp-humpback-p10, part clock s; Muse generates, Claude writes cues only)
+- Part bed: cold dark underscore continues from p09 (low strings + sub drone, no melody), ducked -18 to -22 dB under voice; ambience under -30 dB; near-silence under the S01, S07 and S16 text cards.
+- S01 0.49 silence-drop, word-in ticks · S02 3.04 low drone, soft surf · S03 6.71 soft ticks, low swell · S04 9.76 orca calls, low drone
+- S05 15.54 splashes, low hits · S06 19.11 soft surf, low drone · S07 22.84 silence-drop, word-in ticks · S08 27.13 near-silence, soft water
+- S09 32.75 low drone, soft surf · S10 36.52 faint call rings, low swell · S11 40.05 low drone, soft surf · S12 42.72 near-silence, soft water, soft tick on "nudge" (45.02)
+- S13 47.41 soft surf, low drone · S14 51.68 soft tick, low swell · S15 54.99 soft pops, low drone · S16 60.56 silence-drop, word-in ticks, end of episode tail
