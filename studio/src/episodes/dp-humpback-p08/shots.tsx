@@ -1,8 +1,8 @@
 import React from 'react';
 import { ShotProps } from '../../engine/episode';
 import { clamp } from '../../engine/anim';
-import { DP, DPFONT, DpFootageSlot, DpGrade, DpMonterey, DpTextCard, dpWords } from '../../engine/dp';
-import { Cam, ChipSeq, Dark, GuardQuestion, GuardStranger, SLUG, Vig, ev, popIn } from './common';
+import { DP, DPFONT, DpFootageSlot, DpGrade, DpMonterey, DpOcean, DpTextCard, dpWords } from '../../engine/dp';
+import { Cam, ChipSeq, Dark, GuardQuestion, GuardStranger, RarotongaScene, SLUG, TigerShark, TimerBar, Vig, ev, popIn } from './common';
 
 // dp-humpback-p08: Defending family makes sense. Defending a stranger of another species, for hours, is the part science can't yet explain.
 // Times in the comments are the voice's word starts (studio/out/dp-humpback-p08/words_raw.json); plan.py cuts 2 frames before each cue word,
@@ -89,6 +89,98 @@ export const S04: React.FC<ShotProps> = ({ t, len }) => {
         chips={[
           { at: ev(9.21, s0), text: 'MOST FAMOUS VERSION', x: 960, y: 170 },
           { at: ev(11.01, s0), text: 'INVOLVES A PERSON', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 12.58 "In September 2017, off Rarotonga in the Cook Islands, marine biologist Nan Hauser was filming whales" FOOT+LABEL (whale and diver at sea, island coast behind, place stand-in). */
+export const S05: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 12.58;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+        <DpFootageSlot
+          slug={SLUG}
+          id="S05"
+          want="whale and diver at sea, island coast behind (modern real stand-in; a different clip from S04)"
+          search="whale diver ocean"
+          t={t}
+          len={len}
+        />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(12.87, s0), text: 'SEPT 2017', x: 960, y: 170 },
+          { at: ev(14.47, s0), text: 'OFF RAROTONGA, COOK ISLANDS', x: 960, y: 170 },
+          { at: ev(17.75, s0), text: 'NAN HAUSER FILMING WHALES', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 19.56 "when a humpback began pushing her around, lifting her and nudging her through the water" ANIM+LABEL (Rarotonga scene). */
+export const S06: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 19.56;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+        <DpMonterey t={t} dim={0.25} />
+        <RarotongaScene t={t} x={960} y={620} />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(20.22, s0), text: 'HUMPBACK BEGAN PUSHING HER', x: 960, y: 170 },
+          { at: ev(22.55, s0), text: 'LIFTING AND NUDGING HER', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 24.72 "for roughly ten minutes, back toward her boat." DATA+LABEL (timer bar, ROUGHLY 10 MIN). */
+export const S07: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 24.72;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+        <DpOcean t={t} tone="deep" dim={0.45} />
+        <TimerBar t={t} x={960} y={620} />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(24.94, s0), text: 'ROUGHLY TEN MINUTES', x: 960, y: 170 },
+          { at: ev(26.24, s0), text: 'BACK TOWARD HER BOAT', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </>
+  );
+};
+
+/** 27.71 "Only then did she notice a tiger shark, about four and a half metres long." ANIM+LABEL (tiger shark, ABOUT 4.5 M). */
+export const S08: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 27.71;
+  return (
+    <>
+      <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+        <DpMonterey t={t} dim={0.25} />
+        <TigerShark t={t} x={960} y={600} />
+      </Cam>
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(27.71, s0), text: 'ONLY THEN SHE NOTICED', x: 960, y: 170 },
+          { at: ev(29.45, s0), text: 'A TIGER SHARK', x: 960, y: 170 },
+          { at: ev(30.25, s0), text: 'ABOUT FOUR AND A HALF METRES LONG', x: 960, y: 170, accent: true },
         ]}
       />
       <DpGrade vignette={false} tint={0.1} />
