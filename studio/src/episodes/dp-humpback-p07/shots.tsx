@@ -5,7 +5,7 @@ import {
   DP, DPFONT, DpFootageSlot, DpGrade, DpMonterey, DpOcean, DpTextCard, dpWords,
 } from '../../engine/dp';
 import {
-  Cam, ChipSeq, CrackedLine, Dark, FamilyLine, FamilyMap, HelpLine, MobQuestion, SLUG, ScarFlank, SubscribeIcon, VictimBar, Vig, ev, popIn,
+  Cam, ChipSeq, CrackedLine, Dark, FamilyLine, FamilyMap, HelpLine, HoldVictim, MobQuestion, SLUG, ScarFlank, SubscribeIcon, VictimBar, VictimRow, Vig, ev, popIn,
 } from './common';
 
 // dp-humpback-p07: If you're enjoying questions like this, where the real answer is stranger than the question, subscribing is the easiest way to catch the next one. Mobbing explains the how. It doesn't explain the who.
@@ -248,6 +248,82 @@ export const S13: React.FC<ShotProps> = ({ t, len }) => {
         chips={[
           { at: ev(43.74, s0), text: '89 PERCENT OF THE VICTIMS', x: 960, y: 170 },
           { at: ev(45.59, s0), text: 'SOMETHING OTHER THAN A HUMPBACK', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 47.76 "Gray whales. Sea lions." ANIM+LABEL: an icon row — a gray whale, then a sea lion appear. PUSH_IN. */
+export const S14: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 47.76;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25} />
+      <VictimRow t={t} from={0} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(47.76, s0), text: 'GRAY WHALES', x: 960, y: 170 },
+          { at: ev(48.84, s0), text: 'SEA LIONS', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 49.86 "Seals. A sunfish." ANIM+LABEL: an icon row — a seal, then a sunfish appear. PUSH_IN. */
+export const S15: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 49.86;
+  return (
+    <Cam t={t} len={len} from={1} to={1.08} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25} />
+      <VictimRow t={t} from={2} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(49.86, s0), text: 'SEALS', x: 960, y: 170 },
+          { at: ev(50.77, s0), text: 'A SUNFISH', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 52.03 "And the authors note there was no apparent benefit to humpbacks for continuing to interfere" FOOT+LABEL: humpbacks interfering with an orca hunt (stand-in), dark teal grade, PUSH_IN. */
+export const S16: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 52.03;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={540}>
+      <DpFootageSlot slug={SLUG} id="S16" want="humpbacks interfering with an orca hunt (place stand-in), dark teal grade" search="humpback orca interaction" t={t} len={len} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(52.49, s0), text: 'AUTHORS NOTE', x: 960, y: 170 },
+          { at: ev(53.54, s0), text: 'NO APPARENT BENEFIT', x: 960, y: 170 },
+          { at: ev(55.63, s0), text: 'CONTINUING TO INTERFERE', x: 960, y: 170, accent: true },
+        ]}
+      />
+      <DpGrade vignette={false} tint={0.1} />
+    </Cam>
+  );
+};
+
+/** 57.01 "once the victim was not one of their own." ANIM+LABEL: the victim is another species, the humpbacks hold anyway, slow PUSH_IN, tail into p08. */
+export const S17: React.FC<ShotProps> = ({ t, len }) => {
+  const s0 = 57.01;
+  return (
+    <Cam t={t} len={len} from={1} to={1.06} cx={960} cy={620}>
+      <DpMonterey t={t} dim={0.25} />
+      <HoldVictim t={t} />
+      <ChipSeq
+        t={t}
+        chips={[
+          { at: ev(57.01, s0), text: 'ONCE THE VICTIM', x: 960, y: 170 },
+          { at: ev(58.07, s0), text: 'WAS NOT ONE OF THEIR OWN', x: 960, y: 170, accent: true },
         ]}
       />
       <DpGrade vignette={false} tint={0.1} />
