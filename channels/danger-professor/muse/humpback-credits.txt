@@ -1,0 +1,59 @@
+# dp-humpback footage credits (part | shot | author | site | link)
+
+p01 | S02 | Mikhail Nilov | Pexels | https://www.pexels.com/video/8318700/
+p01 | S07 | Zlatin Georgiev | Pexels | https://www.pexels.com/video/5607993/
+p01 | S09 | JIUN-JE LIN | Pexels | https://www.pexels.com/video/28224355/
+p01 | S13 | Bhumik Photography | Pexels | https://www.pexels.com/video/6625561/
+p01 | S15 | Peechie247 | Pexels | https://www.pexels.com/video/5130986/
+p01 | S17 | Marcelo Merlo | Pexels | https://www.pexels.com/video/35790681/
+p01 | S18 | Marcelo Merlo | Pexels | https://www.pexels.com/video/35790681/
+p02 | S05 | Fair Projects | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Killer_whales_swimming_in_the_wild.webm
+p02 | S06 | Adrien JACTA | Pexels | https://www.pexels.com/video/15546563/
+p02 | S08 | Fair Projects | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Woman_swims_with_killer_whales_in_the_wild.webm
+p02 | S13 | JUN HO LEE | Pexels | https://www.pexels.com/video/34046687/
+p02 | S15 | Zlatin Georgiev | Pexels | https://www.pexels.com/video/5607993/
+p02 | S18 | Eclipse Chasers | Pexels | https://www.pexels.com/video/18680289/
+p03 | S02 | Vision plug | Pexels | https://www.pexels.com/video/15698548/
+p03 | S05 | Stockfilm.com | Pexels | https://www.pexels.com/video/11279748/
+p03 | S09 | Sergio Benitez | Pexels | https://www.pexels.com/video/36004277/
+p03 | S13 | RDNE Stock project | Pexels | https://www.pexels.com/video/8438425/
+p03 | S17 | Fair Projects | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Killer_whales_swimming_in_the_wild.webm
+p03 | S21 | Fair Projects | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Woman_swims_with_killer_whales_in_the_wild.webm
+p03 | S24 | Sebastien Vincon | Pexels | https://www.pexels.com/video/10377082/
+p04 | S01 | Ronald Hayward | Pexels | https://www.pexels.com/video/3932140/
+p04 | S06 | Los Muertos Crew | Pexels | https://www.pexels.com/video/8906187/
+p04 | S14 | Michal Vasko | Pexels | https://www.pexels.com/video/31873891/
+p04 | S16 | JIUN-JE LIN | Pexels | https://www.pexels.com/video/28224355/
+p04 | S18 | ArtHouse Studio | Pexels | https://www.pexels.com/video/4332085/
+p04 | S19 | Davis Arenas | Pexels | https://www.pexels.com/video/11521069/
+p05 | S03 | JUN HO LEE | Pexels | https://www.pexels.com/video/33179659/
+p05 | S06 | Davis Arenas | Pexels | https://www.pexels.com/video/11521069/
+p05 | S12 | ArtHouse Studio | Pexels | https://www.pexels.com/video/4332085/
+p05 | S13 | Los Muertos Crew | Pexels | https://www.pexels.com/video/8906187/
+p05 | S15 | Zlatin Georgiev | Pexels | https://www.pexels.com/video/5607993/
+p05 | S16 | Ix Tv | Pexels | https://www.pexels.com/video/7102652/
+p05 | S20 | Sergio Benitez | Pexels | https://www.pexels.com/video/36004277/
+p06 | S02 | Bhumik Photography | Pexels | https://www.pexels.com/video/6625561/
+p06 | S05 | Adrien JACTA | Pexels | https://www.pexels.com/video/15546563/
+p06 | S07 | Adrien JACTA | Pexels | https://www.pexels.com/video/15546563/
+p06 | S11 | Bhumik Photography | Pexels | https://www.pexels.com/video/6625561/
+p06 | S20 | Vasco Marques | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Baleia_piloto_no_Funchal_-_Pilote_whales_madeira_island.webm
+p07 | S04 | Ix Tv | Pexels | https://www.pexels.com/video/7102652/
+p07 | S07 | Sergio Benitez | Pexels | https://www.pexels.com/video/36004277/
+p07 | S09 | Logan Voss | Pexels | https://www.pexels.com/video/30670791/
+p07 | S12 | Fair Projects | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Killer_whales_swimming_in_the_wild.webm
+p07 | S16 | Fair Projects | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Woman_swims_with_killer_whales_in_the_wild.webm
+p08 | S04 | Sebastien Vincon | Pexels | https://www.pexels.com/video/10377084/
+p08 | S05 | Sebastien Vincon | Pexels | https://www.pexels.com/video/10377449/
+p08 | S11 | Sebastien Vincon | Pexels | https://www.pexels.com/video/10377082/
+p08 | S12 | JIUN-JE LIN | Pexels | https://www.pexels.com/video/28224355/
+p08 | S19 | Adrien JACTA | Pexels | https://www.pexels.com/video/15546563/
+p09 | S04 | Bil Hinton | Pexels | https://www.pexels.com/video/35254732/
+p09 | S05 | Karson | Pexels | https://www.pexels.com/video/6299732/
+p09 | S09 | Steven HAuse | Pexels | https://www.pexels.com/video/15924008/
+p09 | S12 | JIUN-JE LIN | Pexels | https://www.pexels.com/video/28224355/
+p10 | S02 | Fair Projects | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Killer_whales_swimming_in_the_wild.webm
+p10 | S06 | Bil Hinton | Pexels | https://www.pexels.com/video/35254732/
+p10 | S09 | Peechie247 | Pexels | https://www.pexels.com/video/5130986/
+p10 | S11 | Stockfilm.com | Pexels | https://www.pexels.com/video/11279748/
+p10 | S13 | JUN HO LEE | Pexels | https://www.pexels.com/video/34046687/
