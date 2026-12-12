@@ -1,17 +1,212 @@
 {
- "id": "DpHumpbackP08",
- "slug": "dp-humpback-p08",
- "part": 8,
- "parts": 10,
- "script": [
-  {
-   "beat": "part 8",
-   "text": "Defending family makes sense. Defending a stranger of another species, for hours, is the part science can't yet explain. The most famous version of this idea involves a person. In September 2017, off Rarotonga in the Cook Islands, marine biologist Nan Hauser was filming whales when a humpback began pushing her around, lifting her and nudging her through the water for roughly ten minutes, back toward her boat. Only then did she notice a tiger shark, about four and a half metres long. She believes the whale was shielding her, and says a second whale was slapping the water near the shark. The footage went around the world. But other whale researchers were not convinced. One said he saw no obvious sign in the video that the whale was protecting her, though he did not dismiss her account. The shark could simply have been passing. That is what honest science looks like here: a striking moment with more than one possible reading. It also shows how badly we want these whales to be guardians. And it is no invitation to swim up to one. A wild humpback is a thirty- tonne animal, and the distance rules exist for a reason."
-  }
- ],
- "voice": {
-  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
- },
- "title": [],
- "tail": 0.0
+  "id": "DpHumpbackP08",
+  "slug": "dp-humpback-p08",
+  "part": 8,
+  "parts": 10,
+  "script": [
+    {
+      "beat": "part 8",
+      "text": "Defending family makes sense. Defending a stranger of another species, for hours, is the part science can't yet explain. The most famous version of this idea involves a person. In September 2017, off Rarotonga in the Cook Islands, marine biologist Nan Hauser was filming whales when a humpback began pushing her around, lifting her and nudging her through the water for roughly ten minutes, back toward her boat. Only then did she notice a tiger shark, about four and a half metres long. She believes the whale was shielding her, and says a second whale was slapping the water near the shark. The footage went around the world. But other whale researchers were not convinced. One said he saw no obvious sign in the video that the whale was protecting her, though he did not dismiss her account. The shark could simply have been passing. That is what honest science looks like here: a striking moment with more than one possible reading. It also shows how badly we want these whales to be guardians. And it is no invitation to swim up to one. A wild humpback is a thirty- tonne animal, and the distance rules exist for a reason."
+    }
+  ],
+  "voice": {
+    "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+  },
+  "title": [],
+  "tail": 0.0,
+  "shots": [
+    {
+      "id": "S01",
+      "size": "card",
+      "set": "",
+      "note": "TEXT card, slow PUSH_IN"
+    },
+    {
+      "id": "S02",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM GuardStranger"
+    },
+    {
+      "id": "S03",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM GuardQuestion"
+    },
+    {
+      "id": "S04",
+      "size": "footage",
+      "set": "",
+      "note": "FOOT diver with whale nearby"
+    },
+    {
+      "id": "S05",
+      "size": "footage",
+      "set": "",
+      "note": "FOOT whale and diver, island coast"
+    },
+    {
+      "id": "S06",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM RarotongaScene"
+    },
+    {
+      "id": "S07",
+      "size": "data",
+      "set": "",
+      "note": "DATA TimerBar ROUGHLY 10 MIN"
+    },
+    {
+      "id": "S08",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM TigerShark ABOUT 4.5 M"
+    },
+    {
+      "id": "S09",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM ShieldScene, SHE BELIEVES"
+    },
+    {
+      "id": "S10",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM SlapWhale"
+    },
+    {
+      "id": "S11",
+      "size": "footage",
+      "set": "",
+      "note": "FOOT footage replaying"
+    },
+    {
+      "id": "S12",
+      "size": "footage",
+      "set": "",
+      "note": "FOOT researchers on a boat"
+    },
+    {
+      "id": "S13",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM ReplayQuestion"
+    },
+    {
+      "id": "S14",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM AccountCard"
+    },
+    {
+      "id": "S15",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM SharkPassing"
+    },
+    {
+      "id": "S16",
+      "size": "card",
+      "set": "",
+      "note": "TEXT two-readings card"
+    },
+    {
+      "id": "S17",
+      "size": "wide",
+      "set": "",
+      "note": "ANIM GuardianWish"
+    },
+    {
+      "id": "S18",
+      "size": "icon",
+      "set": "",
+      "note": "ICON DistanceIcon"
+    },
+    {
+      "id": "S19",
+      "size": "footage",
+      "set": "",
+      "note": "FOOT big wild humpback, tail into p09"
+    }
+  ],
+  "edit": [
+    {
+      "shot": "S01",
+      "at": "Defending"
+    },
+    {
+      "shot": "S02",
+      "at": "Defending"
+    },
+    {
+      "shot": "S03",
+      "at": "is"
+    },
+    {
+      "shot": "S04",
+      "at": "The#2"
+    },
+    {
+      "shot": "S05",
+      "at": "In"
+    },
+    {
+      "shot": "S06",
+      "at": "when"
+    },
+    {
+      "shot": "S07",
+      "at": "for"
+    },
+    {
+      "shot": "S08",
+      "at": "Only"
+    },
+    {
+      "shot": "S09",
+      "at": "She#2"
+    },
+    {
+      "shot": "S10",
+      "at": "and"
+    },
+    {
+      "shot": "S11",
+      "at": "The#3"
+    },
+    {
+      "shot": "S12",
+      "at": "But"
+    },
+    {
+      "shot": "S13",
+      "at": "One"
+    },
+    {
+      "shot": "S14",
+      "at": "though"
+    },
+    {
+      "shot": "S15",
+      "at": "The"
+    },
+    {
+      "shot": "S16",
+      "at": "That"
+    },
+    {
+      "shot": "S17",
+      "at": "It"
+    },
+    {
+      "shot": "S18",
+      "at": "And"
+    },
+    {
+      "shot": "S19",
+      "at": "A"
+    }
+  ],
+  "fx": []
 }

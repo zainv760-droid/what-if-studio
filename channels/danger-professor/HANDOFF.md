@@ -239,7 +239,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-humpback-p05 | 69.0 s | herring vs mammal-eating orc calls, snap decision, calves targeted | done | done | blocked-muse | done | done | claude-O |
 | dp-humpback-p06 | 79.0 s | adults 15 m 30 t, flippers, rake marks, caveat, mobbing | done | done | blocked-muse | done | done | claude-O |
 | dp-humpback-p07 | 59.5 s | subscribe CTA, family story, 89% not humpbacks | done | done | blocked-muse | done | done | claude-P |
-| dp-humpback-p08 | 72.4 s | strangers, Nan Hauser 2017, two readings | done | todo | todo | done | done | claude-P |
+| dp-humpback-p08 | 72.4 s | strangers, Nan Hauser 2017, two readings | done | done | blocked-muse | done | done | claude-P |
 | dp-humpback-p09 | 53.9 s | back to the nudge, authors, distress idea | todo | todo | todo | todo | todo | claude-Q |
 | dp-humpback-p10 | 62.3 s | honest answer in 3 points, seal on chest, outro CTA | todo | todo | todo | todo | todo | claude-Q |
 
@@ -330,3 +330,4 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] p08 shots S09-S12 PUSHED (tsc 0) — S09 ANIM ShieldScene (SHE BELIEVES kept), S10 ANIM SlapWhale, S11 FOOT footage replaying, S12 FOOT researchers boat. Next action: shots S13-S16.
 - [x] p08 shots S13-S16 PUSHED (tsc 0) — S13 ANIM ReplayQuestion (NO OBVIOUS SIGN kept), S14 ANIM AccountCard, S15 ANIM SharkPassing (COULD SIMPLY kept), S16 TEXT two-readings card. Next action: shots S17-S19.
 - [x] p08 shots S17-S19 PUSHED (tsc 0) — S17 ANIM GuardianWish, S18 ICON DistanceIcon, S19 FOOT big humpback, tail into p09. Shots S01-S19 COMPLETE. Next action: p08 step 5 — episode.json, words.json, timeline.json, index.tsx, register `dpHumpbackP08` in episodes/index.ts. Mixcheck SKIP, storyboard `blocked-muse`.
+- [x] p08 step 5 PUSHED (tsc 0) — p08 COMPLETE: words.json = words_raw.json (200 words, script match verified), episode.json shots/edit/fx added (19/19; edit-at fixes S04 The#2, S09 She#2, S11 The#3), timeline.json via plan.py (19 segments, 2163 frames / 72.1 s, all 19 lines match shot list), index.tsx + registered `dpHumpbackP08` in episodes/index.ts. Mixcheck SKIP, storyboard `blocked-muse`. claude-P assignment (p07 + p08) COMPLETE. Next: p09-p10 (claude-Q).

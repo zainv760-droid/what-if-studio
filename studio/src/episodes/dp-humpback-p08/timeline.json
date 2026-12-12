@@ -1,0 +1,335 @@
+{
+ "slug": "dp-humpback-p08",
+ "title": "",
+ "fps": 30,
+ "total": 2163,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 74,
+   "t0": 0,
+   "t1": 74,
+   "line": "Defending family makes sense."
+  },
+  {
+   "shot": "S02",
+   "a": 74,
+   "b": 180,
+   "t0": 0,
+   "t1": 106,
+   "line": "Defending a stranger of another species, for hours,"
+  },
+  {
+   "shot": "S03",
+   "a": 180,
+   "b": 268,
+   "t0": 0,
+   "t1": 88,
+   "line": "is the part science can't yet explain."
+  },
+  {
+   "shot": "S04",
+   "a": 268,
+   "b": 375,
+   "t0": 0,
+   "t1": 107,
+   "line": "The most famous version of this idea involves a person."
+  },
+  {
+   "shot": "S05",
+   "a": 375,
+   "b": 585,
+   "t0": 0,
+   "t1": 210,
+   "line": "In September 2017, off Rarotonga in the Cook Islands, marine biologist Nan Hauser was filming whales"
+  },
+  {
+   "shot": "S06",
+   "a": 585,
+   "b": 740,
+   "t0": 0,
+   "t1": 155,
+   "line": "when a humpback began pushing her around, lifting her and nudging her through the water"
+  },
+  {
+   "shot": "S07",
+   "a": 740,
+   "b": 829,
+   "t0": 0,
+   "t1": 89,
+   "line": "for roughly ten minutes, back toward her boat."
+  },
+  {
+   "shot": "S08",
+   "a": 829,
+   "b": 976,
+   "t0": 0,
+   "t1": 147,
+   "line": "Only then did she notice a tiger shark, about four and a half metres long."
+  },
+  {
+   "shot": "S09",
+   "a": 976,
+   "b": 1043,
+   "t0": 0,
+   "t1": 67,
+   "line": "She believes the whale was shielding her,"
+  },
+  {
+   "shot": "S10",
+   "a": 1043,
+   "b": 1150,
+   "t0": 0,
+   "t1": 107,
+   "line": "and says a second whale was slapping the water near the shark."
+  },
+  {
+   "shot": "S11",
+   "a": 1150,
+   "b": 1221,
+   "t0": 0,
+   "t1": 71,
+   "line": "The footage went around the world."
+  },
+  {
+   "shot": "S12",
+   "a": 1221,
+   "b": 1305,
+   "t0": 0,
+   "t1": 84,
+   "line": "But other whale researchers were not convinced."
+  },
+  {
+   "shot": "S13",
+   "a": 1305,
+   "b": 1446,
+   "t0": 0,
+   "t1": 141,
+   "line": "One said he saw no obvious sign in the video that the whale was protecting her,"
+  },
+  {
+   "shot": "S14",
+   "a": 1446,
+   "b": 1513,
+   "t0": 0,
+   "t1": 67,
+   "line": "though he did not dismiss her account."
+  },
+  {
+   "shot": "S15",
+   "a": 1513,
+   "b": 1585,
+   "t0": 0,
+   "t1": 72,
+   "line": "The shark could simply have been passing."
+  },
+  {
+   "shot": "S16",
+   "a": 1585,
+   "b": 1780,
+   "t0": 0,
+   "t1": 195,
+   "line": "That is what honest science looks like here: a striking moment with more than one possible reading."
+  },
+  {
+   "shot": "S17",
+   "a": 1780,
+   "b": 1901,
+   "t0": 0,
+   "t1": 121,
+   "line": "It also shows how badly we want these whales to be guardians."
+  },
+  {
+   "shot": "S18",
+   "a": 1901,
+   "b": 1998,
+   "t0": 0,
+   "t1": 97,
+   "line": "And it is no invitation to swim up to one."
+  },
+  {
+   "shot": "S19",
+   "a": 1998,
+   "b": 2163,
+   "t0": 0,
+   "t1": 165,
+   "line": "A wild humpback is a thirty- tonne animal, and the distance rules exist for a reason."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "card",
+   "key": 37,
+   "len": 74,
+   "first": 0,
+   "line": "Defending family makes sense.",
+   "note": "TEXT card, slow PUSH_IN"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 53,
+   "len": 106,
+   "first": 74,
+   "line": "Defending a stranger of another species, for hours,",
+   "note": "ANIM GuardStranger"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 44,
+   "len": 88,
+   "first": 180,
+   "line": "is the part science can't yet explain.",
+   "note": "ANIM GuardQuestion"
+  },
+  {
+   "id": "S04",
+   "size": "footage",
+   "key": 53,
+   "len": 107,
+   "first": 268,
+   "line": "The most famous version of this idea involves a person.",
+   "note": "FOOT diver with whale nearby"
+  },
+  {
+   "id": "S05",
+   "size": "footage",
+   "key": 105,
+   "len": 210,
+   "first": 375,
+   "line": "In September 2017, off Rarotonga in the Cook Islands, marine biologist Nan Hauser was filming whales",
+   "note": "FOOT whale and diver, island coast"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 77,
+   "len": 155,
+   "first": 585,
+   "line": "when a humpback began pushing her around, lifting her and nudging her through the water",
+   "note": "ANIM RarotongaScene"
+  },
+  {
+   "id": "S07",
+   "size": "data",
+   "key": 44,
+   "len": 89,
+   "first": 740,
+   "line": "for roughly ten minutes, back toward her boat.",
+   "note": "DATA TimerBar ROUGHLY 10 MIN"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 73,
+   "len": 147,
+   "first": 829,
+   "line": "Only then did she notice a tiger shark, about four and a half metres long.",
+   "note": "ANIM TigerShark ABOUT 4.5 M"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 33,
+   "len": 67,
+   "first": 976,
+   "line": "She believes the whale was shielding her,",
+   "note": "ANIM ShieldScene, SHE BELIEVES"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 53,
+   "len": 107,
+   "first": 1043,
+   "line": "and says a second whale was slapping the water near the shark.",
+   "note": "ANIM SlapWhale"
+  },
+  {
+   "id": "S11",
+   "size": "footage",
+   "key": 35,
+   "len": 71,
+   "first": 1150,
+   "line": "The footage went around the world.",
+   "note": "FOOT footage replaying"
+  },
+  {
+   "id": "S12",
+   "size": "footage",
+   "key": 42,
+   "len": 84,
+   "first": 1221,
+   "line": "But other whale researchers were not convinced.",
+   "note": "FOOT researchers on a boat"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 70,
+   "len": 141,
+   "first": 1305,
+   "line": "One said he saw no obvious sign in the video that the whale was protecting her,",
+   "note": "ANIM ReplayQuestion"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 33,
+   "len": 67,
+   "first": 1446,
+   "line": "though he did not dismiss her account.",
+   "note": "ANIM AccountCard"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 36,
+   "len": 72,
+   "first": 1513,
+   "line": "The shark could simply have been passing.",
+   "note": "ANIM SharkPassing"
+  },
+  {
+   "id": "S16",
+   "size": "card",
+   "key": 97,
+   "len": 195,
+   "first": 1585,
+   "line": "That is what honest science looks like here: a striking moment with more than one possible reading.",
+   "note": "TEXT two-readings card"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 60,
+   "len": 121,
+   "first": 1780,
+   "line": "It also shows how badly we want these whales to be guardians.",
+   "note": "ANIM GuardianWish"
+  },
+  {
+   "id": "S18",
+   "size": "icon",
+   "key": 48,
+   "len": 97,
+   "first": 1901,
+   "line": "And it is no invitation to swim up to one.",
+   "note": "ICON DistanceIcon"
+  },
+  {
+   "id": "S19",
+   "size": "footage",
+   "key": 82,
+   "len": 165,
+   "first": 1998,
+   "line": "A wild humpback is a thirty- tonne animal, and the distance rules exist for a reason.",
+   "note": "FOOT big wild humpback, tail into p09"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}
