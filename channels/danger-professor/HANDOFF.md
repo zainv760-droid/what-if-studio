@@ -344,3 +344,4 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] p10 step 1 shot list PUSHED — 16 shots S01-S16, 0.49-62.30, mix ~47% ANIM / ~29% FOOT / ~19% TEXT+ICON / ~5% DATA; three points First/Second/Third, DpNudge hold S08+S12, outro CTA S14-S16; only number 2009; hedges kept. Next action: p10 step 2 — MUSE FOOT slots + sound cues.
 - [x] p10 step 2 MUSE FOOT slots + sound cues PUSHED — 5 FOOT rows (S02, S06, S09, S11, S13) + p10 sound-cues section. Next action: p10 step 3 — common.tsx helpers.
 - [x] p10 common.tsx PUSHED (tsc 0) — ThreePointFrame, AttackSoundTurn, Mobbing, AlarmElsewhere, NextVideoCard, CommentBubbles, popIn. DpNudge hold not wrapped. Next action: p10 step 4 — shots.tsx S01-S04 first.
+- [x] p10 shots S01-S04 PUSHED (tsc 0) — S01 TEXT most honest answer, S02 FOOT orcas mother+calf, S03 DATA ThreePointFrame (MAY HAVE SHAPED kept), S04 ANIM AttackSoundTurn (SEEM TO REACT kept). Next action: shots S05-S08 (DpNudge hold S08).
