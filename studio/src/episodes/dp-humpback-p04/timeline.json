@@ -382,5 +382,9 @@
   }
  ],
  "fx": [],
- "audio": {}
+ "audio": {
+  "voice": "dp-humpback-p04/voice.wav",
+  "sfx": "dp-humpback-p04/sfx.wav",
+  "music": "dp-humpback-p04/music.wav"
+ }
 }

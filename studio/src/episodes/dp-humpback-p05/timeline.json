@@ -365,5 +365,9 @@
   }
  ],
  "fx": [],
- "audio": {}
+ "audio": {
+  "voice": "dp-humpback-p05/voice.wav",
+  "sfx": "dp-humpback-p05/sfx.wav",
+  "music": "dp-humpback-p05/music.wav"
+ }
 }
