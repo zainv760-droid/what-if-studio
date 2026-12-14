@@ -1,0 +1,10 @@
+# Worker prompt template (manager fills <...>; owner pastes into a NEW Claude chat together with the token)
+
+Tum RAIL STUDIO ke worker ho. Part: **<pNN>** (sirf yahi part; kisi aur part ko haath nahi lagana).
+Token: <TOKEN>   (kabhi print/commit/save mat karna)
+1. Setup: `git clone -b rail --single-branch https://github.com/zainv760-droid/what-if-studio.git rail && cd rail && export CLAUDE_NAME=<naam> && bash tools/setup.sh && export GH_TOKEN=<TOKEN>`
+2. Padho: CLAUDE.md, LOOK.md, docs/ENGINE.md, HANDOFF.md, parts/<pNN>/{script.txt,words.json,meta.json}, parts/_template/*, references/demo-stills/*.jpg (dekho!).
+3. HANDOFF mein apni row mein `who` = tumhara naam likho, `bash tools/push.sh "[claude-<naam>] <pNN>: claimed"`.
+4. CLAUDE.md ki pipeline follow karo: SHOTLIST -> scenes.py -> sheet dekho -> render -> check_part (FLAGS: none) -> push. **Har step ke baad push** (limit kabhi bhi hit ho sakti hai). Limit se pehle HANDOFF mein "Next action" likho aur push karo.
+5. Rules: script words mat badalna, LOOK locked, engine/core.py ke characters mat badalna, ek hi worker per part, owner se kuch mat maangna.
+Done = `out/<pNN>.mp4` pushed, check_part no flags, HANDOFF row done.
