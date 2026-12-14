@@ -3,7 +3,8 @@
 import json, os, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 idx = json.load(open(os.path.join(ROOT, 'parts', 'index.json')))
-files = [os.path.join(ROOT, 'out', p['name'] + '.mp4') for p in idx['parts']]
+import re
+files = [os.path.join(ROOT, 'out', p['name'] + '.mp4') for p in sorted(idx['parts'], key=lambda p: p['name']) if re.fullmatch(r'p\d+', p['name'])]  # only p01, p02... (demo parts are ignored)
 missing = [f for f in files if not os.path.exists(f)]
 if missing: sys.exit('missing: ' + ', '.join(os.path.basename(f) for f in missing))
 lst = os.path.join(ROOT, 'out', 'concat.txt'); open(lst, 'w').write(''.join(f"file '{f}'\n" for f in files))

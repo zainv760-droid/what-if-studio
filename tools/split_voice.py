@@ -89,6 +89,8 @@ def main():
         sfrac.append(acc / S); acc += sw[k]
     # DP: match each sentence start to a speech onset (increasing), or leave it unsnapped (penalty)
     M, N, PEN, SKIP = len(onsets), len(sents), 0.05, 0.04
+    GAPW = 0.04   # longer pause before an onset = more likely a sentence start
+    gaps = [0.0] + [segs[k][0] - segs[k - 1][1] for k in range(1, len(segs))]
     INF = 1e9
     best = [[INF] * (M + 1) for _ in range(N)]   # index M = "unsnapped"
     back = [[None] * (M + 1) for _ in range(N)]
@@ -96,7 +98,7 @@ def main():
     for i in range(1, N):
         for j in range(M + 1):
             if j < M:
-                cost = abs(sfrac[i] - ofrac[j])
+                cost = abs(sfrac[i] - ofrac[j]) - GAPW * min(gaps[j], 1.5)
                 for pj in range(0, j):
                     c2 = best[i - 1][pj] + cost + SKIP * (j - pj - 1)
                     if c2 < best[i][j]: best[i][j] = c2; back[i][j] = pj

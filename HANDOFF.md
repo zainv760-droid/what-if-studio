@@ -5,14 +5,15 @@ Owner gives voice-over mp3 + script -> manager puts them in `inbox/` and runs `p
 One worker Claude per part (see CLAUDE.md pipeline) -> `out/pNN.mp4` pushed. Manager checks every part (`check_part.py` + contact sheet), concatenates, delivers `out/final.mp4` to the owner.
 
 ## Status
-Look: LOCKED (demo approved). Engine + tools ready and tested on `demo`. Waiting for the owner's long voice + script.
+Look: LOCKED. Cast added (hero, Lily, doctors, old woman). Owner sent a NEW story (Lily / iron anklet): first a ~30 s demo text (`demo2`), then the full 10+ min script (will become p01...).
 
 | part | seconds | shotlist | coded | sheet checked | render | check_part | who |
 |---|---|---|---|---|---|---|---|
-| demo | 24.0 | done | done | done | done | no flags | manager (reference, owner-approved) |
+| demo | 24.0 | done | done | done | done | no flags | manager (old rail demo, reference only) |
+| demo2 | 30.6 | todo | todo | todo | todo | todo | (free) — story demo: Day 3652 / Lily / iron anklet |
 
 ## Next action
-Owner sends long voice + script -> manager runs split_voice, fills the table, writes one worker prompt per part (docs/PROMPTS.md has the template).
+1) A worker builds `demo2` (new envs: porch, bedroom, hospital corridor, bus stop night + anklet prop, run landscape at night). 2) Owner approves demo2 -> sends full voice+script -> manager runs split_voice (parts p01..), one worker per part.
 
 ## Log (append only)
 - 2026-12-14 [claude-manager] rail-studio branch created: engine, tools, LOOK, demo part, docs.

@@ -468,7 +468,23 @@ def shoe(img, cam, ankle, ang, bs):
     poly(img, tr([(-10, 6), (21, 6), (21, 10), (-10, 10)]), (60, 58, 64))
     poly(img, tr([(-9, -9), (5, -9), (6, -4), (-9, -4)]), (40, 40, 46))
 
-def stick(img, cam, x, gy, s, pose, face='worry', lift=0.0, bsz=0.9, weighted=True, label=False, t=0.0):
+OUTFITS = {   # body colour, shade, hem extension (x leg length), sleeves
+    'hoodie': dict(col=YEL, shade=YELD, ext=0.0),
+    'dress':  dict(col=(190, 150, 250), shade=(140, 100, 205), ext=0.0),      # Lily: pink dress
+    'coat':   dict(col=(240, 238, 240), shade=(190, 186, 196), ext=0.55),     # doctor: white coat
+    'shawl':  dict(col=(120, 96, 140), shade=(84, 64, 100), ext=0.95),        # old woman: purple-grey robe/shawl
+}
+HAIRS = {  # style -> colour (BGR)
+    'spiky': HAIR, 'pigtails': (50, 90, 150), 'bun': (206, 204, 208), 'short': (40, 34, 38),
+}
+
+def stick(img, cam, x, gy, s, pose, face='worry', lift=0.0, bsz=0.9, weighted=True, label=False, t=0.0,
+          outfit='hoodie', hair='spiky', glasses=False):
+    """outfit: hoodie (HERO, default) | dress (Lily) | coat (doctor) | shawl (old woman).
+    hair: spiky (hero) | pigtails (Lily) | bun (old woman) | short (doctor). faces: worry scared strain happy calm.
+    Only the hero (outfit='hoodie') has black shorts + 500 LB ankle weights."""
+    OF = OUTFITS[outfit]; BODY, SHADE = OF['col'], OF['shade']
+    if outfit != 'hoodie': weighted = False
     L = 42 * s; T = 58 * s; UA = 30 * s; HR = 20 * s
     lean = pose.get('lean', 0.05); tilt = pose.get('tilt', 0.0)
     la = pose.get('la', [0.05, -0.05]); lb = pose.get('lb', [0.05, -0.05])
@@ -500,34 +516,51 @@ def stick(img, cam, x, gy, s, pose, face='worry', lift=0.0, bsz=0.9, weighted=Tr
                 cc = cam.p((c1[0] + c2[0]) / 2, (c1[1] + c2[1]) / 2)
                 add_text("500LB", cc, 6.2 * s * cam.z, (235, 235, 235))
         shoe(img, cam, a, lb[k] * 0.3, bs)
-    for k in range(2):  # shorts
-        stroke(img, cam, [hip, (lerp(hip[0], knees[k][0], .6), lerp(hip[1], knees[k][1], .6))], 15 * s, SHORTS, SHORTS_OL)
-    circ(img, cam.p(*hip), 12 * s * cam.z, SHORTS)
+    if outfit == 'hoodie':
+        for k in range(2):  # shorts
+            stroke(img, cam, [hip, (lerp(hip[0], knees[k][0], .6), lerp(hip[1], knees[k][1], .6))], 15 * s, SHORTS, SHORTS_OL)
+        circ(img, cam.p(*hip), 12 * s * cam.z, SHORTS)
     # back arm (sleeve), hood, hoodie
-    stroke(img, cam, [sh, elbows[0], hands[0]], 10 * s, YEL, INK)
+    stroke(img, cam, [sh, elbows[0], hands[0]], 10 * s, BODY, INK)
     circ(img, cam.p(*hands[0]), 4.6 * s * cam.z, (238, 238, 240))
     hood_c = (sh[0] + ux * 4 * s - nx * 11 * s, sh[1] + uy * 4 * s - ny * 11 * s)
-    circ(img, cam.p(*hood_c), 12.5 * s * cam.z + 3 * cam.z * s, INK); circ(img, cam.p(*hood_c), 12.5 * s * cam.z, YELD)
-    hem = (hip[0] - ux * 8 * s, hip[1] - uy * 8 * s)
+    if outfit == 'hoodie':
+        circ(img, cam.p(*hood_c), 12.5 * s * cam.z + 3 * cam.z * s, INK); circ(img, cam.p(*hood_c), 12.5 * s * cam.z, YELD)
+    ext = OF['ext'] * 84 * s
+    hem = (hip[0] - ux * (8 * s + ext), hip[1] - uy * (8 * s + ext))
+    if outfit == 'dress':
+        sk = [cam.p(hem[0] + nx * 19 * s, hem[1] + ny * 19 * s), cam.p(hem[0] - nx * 19 * s, hem[1] - ny * 19 * s),
+              cam.p(hem[0] - ux * 20 * s - nx * 31 * s, hem[1] - uy * 20 * s - ny * 31 * s), cam.p(hem[0] - ux * 20 * s + nx * 31 * s, hem[1] - uy * 20 * s + ny * 31 * s)]
+        polyl(img, sk, INK, 6 * cam.z * s); poly(img, sk, BODY)
     body = [(sh[0] - nx * 15 * s, sh[1] - ny * 15 * s), (sh[0] + nx * 15 * s, sh[1] + ny * 15 * s),
             (hem[0] + nx * 19 * s, hem[1] + ny * 19 * s), (hem[0] - nx * 19 * s, hem[1] - ny * 19 * s)]
     bs_ = [cam.p(*q) for q in body]
-    polyl(img, bs_, INK, 7 * cam.z * s); poly(img, bs_, YEL)
+    polyl(img, bs_, INK, 7 * cam.z * s); poly(img, bs_, BODY)
+    if outfit == 'hoodie':
+      pass
+    HD = outfit == 'hoodie'
     pk = [(hem[0] + ux * 4 * s - nx * 13 * s, hem[1] + uy * 4 * s - ny * 13 * s), (hem[0] + ux * 4 * s + nx * 13 * s, hem[1] + uy * 4 * s + ny * 13 * s),
           (hem[0] + ux * 18 * s + nx * 11 * s, hem[1] + uy * 18 * s + ny * 11 * s), (hem[0] + ux * 18 * s - nx * 11 * s, hem[1] + uy * 18 * s - ny * 11 * s)]
-    poly(img, [cam.p(*q) for q in pk], YELD)
-    polyl(img, [cam.p(*q) for q in pk], INK, 1.8 * cam.z * s)
-    poly(img, [cam.p(*hem) for _ in range(1)] + [cam.p(hem[0] + nx * 19 * s, hem[1] + ny * 19 * s), cam.p(hem[0] - nx * 19 * s, hem[1] - ny * 19 * s)], YELD)
-    for sg in (-1, 1):
-        c0 = (sh[0] + nx * sg * 4 * s, sh[1] + ny * sg * 4 * s)
-        line(img, cam.p(*c0), cam.p(c0[0] - ux * 14 * s + nx * sg * 1.5 * s, c0[1] - uy * 14 * s), 1.6 * cam.z * s, (240, 240, 240))
+    if HD:
+        poly(img, [cam.p(*q) for q in pk], YELD)
+        polyl(img, [cam.p(*q) for q in pk], INK, 1.8 * cam.z * s)
+        for sg in (-1, 1):
+            c0 = (sh[0] + nx * sg * 4 * s, sh[1] + ny * sg * 4 * s)
+            line(img, cam.p(*c0), cam.p(c0[0] - ux * 14 * s + nx * sg * 1.5 * s, c0[1] - uy * 14 * s), 1.6 * cam.z * s, (240, 240, 240))
+    elif outfit in ('coat', 'shawl'):
+        line(img, cam.p(sh[0], sh[1]), cam.p(*hem), 2.2 * cam.z * s, SHADE)
+    if outfit == 'coat':
+        poly(img, [cam.p(sh[0] - nx * 6 * s, sh[1] - ny * 6 * s), cam.p(sh[0] + nx * 6 * s, sh[1] + ny * 6 * s), cam.p(sh[0] - ux * 22 * s, sh[1] - uy * 22 * s)], (200, 150, 90))
     # head + hair + face
     hs = cam.p(*hc)
     circ(img, hs, HR * cam.z + 3.2 * cam.z * s, INK); circ(img, hs, HR * cam.z, (238, 238, 242))
     ex = [(hc[0] + HR * .22, hc[1] - HR * .08), (hc[0] + HR * .68, hc[1] - HR * .08)]
     er = (3.9 if face == 'scared' else 2.8) * s
     for e in ex: circ(img, cam.p(*e), er * cam.z, INK)
-    if face in ('worry', 'scared'):
+    if face in ('happy', 'calm'):
+        b1 = [(ex[0][0] - 4 * s, ex[0][1] - 7 * s), (ex[0][0] + 3.5 * s, ex[0][1] - 7.5 * s)]
+        b2 = [(ex[1][0] - 3.5 * s, ex[1][1] - 7.5 * s), (ex[1][0] + 4 * s, ex[1][1] - 7 * s)]
+    elif face in ('worry', 'scared'):
         b1 = [(ex[0][0] - 4 * s, ex[0][1] - 5.5 * s), (ex[0][0] + 3.5 * s, ex[0][1] - 9 * s)]
         b2 = [(ex[1][0] - 3.5 * s, ex[1][1] - 9 * s), (ex[1][0] + 4 * s, ex[1][1] - 5.5 * s)]
     else:
@@ -537,21 +570,38 @@ def stick(img, cam, x, gy, s, pose, face='worry', lift=0.0, bsz=0.9, weighted=Tr
     my = (hc[0] + HR * .42, hc[1] + HR * .5)
     if face in ('scared', 'strain'):
         cv2.ellipse(img, P(cam.p(*my)), (int(4.2 * s * cam.z * 16), int((5.5 if face == 'scared' else 3.5) * s * cam.z * 16)), 0, 0, 360, INK, -1, cv2.LINE_AA, 4)
+    elif face == 'happy':
+        polyl(img, [cam.p(my[0] - 5 * s, my[1] - 1.0 * s), cam.p(my[0], my[1] + 2.5 * s), cam.p(my[0] + 5 * s, my[1] - 1.0 * s)], INK, 1.9 * s * cam.z, closed=False)
+    elif face == 'calm':
+        line(img, cam.p(my[0] - 4 * s, my[1]), cam.p(my[0] + 4 * s, my[1]), 1.9 * s * cam.z, INK)
     else:
         polyl(img, [cam.p(my[0] - 5 * s, my[1] + 1.5 * s), cam.p(my[0], my[1] - 1.5 * s), cam.p(my[0] + 5 * s, my[1] + 1.5 * s)], INK, 1.9 * s * cam.z, closed=False)
     at = lean + tilt; ca, sa = math.cos(at), math.sin(at)
     def hl(px, py): return cam.p(hc[0] + (px * ca - py * sa) * HR, hc[1] + (px * sa + py * ca) * HR)
-    hair = []
+    HC = HAIRS[hair]
+    if hair == 'bun':
+        circ(img, hl(-0.6, -1.25), 0.55 * HR * cam.z + 2.5 * cam.z * s, INK); circ(img, hl(-0.6, -1.25), 0.55 * HR * cam.z, HC)
+    if hair == 'pigtails':
+        for px, py in ((-1.25, 0.1), (-1.05, 0.85)):
+            circ(img, hl(px, py), 0.5 * HR * cam.z + 2.5 * cam.z * s, INK); circ(img, hl(px, py), 0.5 * HR * cam.z, HC)
+    hair_pts = []
+    spk = {'spiky': 0.42, 'pigtails': 0.06, 'bun': 0.04, 'short': 0.08}[hair]
     for i in range(9):
-        a_ = math.radians(180 + i * 17.5); sp_ = 0.42 if i % 2 else 0.05
-        hair.append(hl(math.cos(a_) * (1.04 + sp_), math.sin(a_) * (1.04 + sp_)))
-    hair += [hl(0.92, -0.52), hl(0.4, -0.72), hl(-0.25, -0.58), hl(-0.98, -0.12)]
-    poly(img, hair, HAIR); polyl(img, hair, INK, 2.2 * cam.z * s)
+        a_ = math.radians(180 + i * 17.5); sp_ = spk if i % 2 else 0.04
+        hair_pts.append(hl(math.cos(a_) * (1.04 + sp_), math.sin(a_) * (1.04 + sp_)))
+    hair_pts += [hl(0.92, -0.52), hl(0.4, -0.72), hl(-0.25, -0.58), hl(-0.98, -0.12)]
+    poly(img, hair_pts, HC); polyl(img, hair_pts, INK, 2.2 * cam.z * s)
+    if hair == 'pigtails':
+        circ(img, hl(-1.1, 0.05), 0.16 * HR * cam.z, (60, 60, 230))
+    if glasses:
+        for e in ex:
+            circ(img, cam.p(*e), 5.6 * s * cam.z, INK, 1.6 * s * cam.z)
+        line(img, cam.p(ex[0][0] + 5.6 * s, ex[0][1]), cam.p(ex[1][0] - 5.6 * s, ex[1][1]), 1.4 * s * cam.z, INK)
     if pose.get('sweat'):
         for i in range(3):
             ph = (t * 1.6 + i * .37) % 1
             circ(img, cam.p(hc[0] - HR * (1.0 + ph * .6), hc[1] - HR * .5 + ph * HR * 1.8), (3.0 - ph) * s * cam.z, (235, 205, 120))
-    stroke(img, cam, [sh, elbows[1], hands[1]], 10 * s, YEL, INK)
+    stroke(img, cam, [sh, elbows[1], hands[1]], 10 * s, BODY, INK)
     circ(img, cam.p(*hands[1]), 4.6 * s * cam.z, (238, 238, 240))
     return dict(hip=hip, sh=sh, hc=hc, knees=knees, ankles=ankles, hands=hands)
 
