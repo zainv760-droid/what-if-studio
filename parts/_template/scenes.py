@@ -27,9 +27,15 @@ def s_run(c):               # example: running through a live landscape (tod 0..
     return img
 
 
-SHOTS = [            # (start, end, fn) in seconds inside THIS part, contiguous, last end == TOTAL
-    (0.0, 2.0, s_wide_gym),
-    (2.0, 3.5, s_hero_closeup),
-    (3.5, TOTAL, s_run),
+WORDS = json.load(open(os.path.join(HERE, 'words.json')))   # automatic captions (keep ON)
+
+def s_chip_demo(c):         # text overlay example: only words/numbers from the script
+    chip(c, 'DAY 3,652', anim='pop', t0=0.2)
+    return s_wide_gym(c)
+
+SHOTS = [            # (start, end, fn, opts) seconds inside THIS part, contiguous, last end == TOTAL. opts: see docs/SOUND.md
+    (0.0, 2.0, s_chip_demo, dict(amb='wind', sfx=[(0.25, 'ping', -17), (0.5, 'heavy_step', -15)])),
+    (2.0, 3.5, s_hero_closeup, dict(trans='zoom', amb='room', sfx=[(0.1, 'heartbeat', -14), (0.9, 'heartbeat', -14)])),
+    (3.5, TOTAL, s_run, dict(trans='whip', amb='crickets', sfx=[(0.3, 'heavy_step', -15)])),
 ]
-render = make_render(SHOTS, TOTAL)
+render = make_render(SHOTS, TOTAL, words=WORDS)

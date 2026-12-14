@@ -2,6 +2,8 @@
 Screen 1280x720, world = screen at zoom 1. Horizon y=`HZ`=470, ground line `GY`=610 (characters stand here), hero default x=`STX`=250, lifter x=`LX0`=950.
 **Colours inside drawing code are BGR (OpenCV). `add_text` colour is RGB.**
 
+## Sound, transitions, text: READ docs/SOUND.md (mandatory). `chip()`, captions (`words=`), `opts` with trans/amb/sfx.
+
 ## Shots
 `SHOTS=[(t0,t1,fn),...]`, `render=make_render(SHOTS,TOTAL)`. `fn(c)->img`. `c.t` secs in part, `c.lt` secs in shot, `c.u` 0..1 progress, `c.dur`, `c.fx` dict(flash,fade,red,shake,speed), `c.flick`.
 `c.cam(z=(a,b),cx=(a,b),cy=(a,b),shake=px)` -> `Cam` (moves a->b over the shot). Zoom is crisp: characters are vector-drawn at zoom.

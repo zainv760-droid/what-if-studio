@@ -10,7 +10,10 @@ Look: LOCKED. Cast added (hero, Lily, doctors, old woman). Owner sent a NEW stor
 | part | seconds | shotlist | coded | sheet checked | render | check_part | who |
 |---|---|---|---|---|---|---|---|
 | demo | 24.0 | done | done | done | done | no flags | manager (old rail demo, reference only) |
-| demo2 | 30.6 | done | done | done | done | no flags | worker1 — DONE: out/demo2.mp4 (22 shots) |
+| demo2 | 30.6 | done | done | done | v2 done: sound+transitions+captions+chips | check_part none, mixcheck none | worker1 built v1; manager upgraded to v2 (owner feedback: no sfx/transitions/text) |
+
+## Owner feedback 2026-12-14 (applies to ALL parts)
+Demo2 v1 had no sound effects, no transitions, too few text overlays. Fixed in engine (engine/sfx.py, transitions, chips, captions, tools/mix_audio.py, tools/mixcheck.py). Every part must follow docs/SOUND.md.
 
 ## Next action
 1) A worker builds `demo2` (new envs: porch, bedroom, hospital corridor, bus stop night + anklet prop, run landscape at night). 2) Owner approves demo2 -> sends full voice+script -> manager runs split_voice (parts p01..), one worker per part.
@@ -20,3 +23,5 @@ Look: LOCKED. Cast added (hero, Lily, doctors, old woman). Owner sent a NEW stor
 - 2026-12-14 [claude-worker1] demo2 claimed.
 - 2026-12-14 [claude-worker1] demo2 DONE: out/demo2.mp4, check FLAGS none. New envs + anklet + fig() (mirror/rotate without touching core) in parts/demo2/props.py. Next action: manager reviews demo2, then owner approval.
 - 2026-12-14 [claude-worker1] demo2: owner asked for SFX + music + text overlays. Added parts/demo2/captions.py (word captions) and parts/demo2/audio.py (synth music+SFX, voice on top). Re-render order: tools/render_part.py demo2, THEN python3 parts/demo2/audio.py (render alone = voice only). Next action: owner review; manager decide if full video gets the same.
+- 2026-12-14 [claude-manager] demo2 v2: added SFX/ambience/drone mix, 6 transition types, animated chips, auto captions; tools/mixcheck.py; docs/SOUND.md. mixcheck: -16.6 LUFS, 67 cues, 19 beds.
+- 2026-12-14 [claude-manager] merged with worker1's demo2 sfx/captions commit: the generic engine solution (engine/sfx.py + tools/mix_audio.py + engine captions/chips/transitions) is now the STANDARD for every part; worker1's parts/demo2/audio.py + captions.py were removed as superseded (render_part now mixes the sound itself, no post step).

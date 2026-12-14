@@ -420,8 +420,10 @@ def landscape(lt, tod, sf, v):
 
 # ---------------------------------------------------------------- props
 TEXTS = []
-def add_text(text, pos, size, col=(255, 255, 255), stroke=0):
-    TEXTS.append(dict(text=text, pos=pos, size=size, col=col, stroke=stroke))
+def add_text(text, pos, size, col=(255, 255, 255), stroke=0, alpha=1.0, box=False, parts=None):
+    """Text chip (screen coords, centred, colours RGB). alpha 0..1; box=True adds a dark rounded pill;
+    parts=[(word, (R,G,B)), ...] draws a multi-colour line (used by captions)."""
+    TEXTS.append(dict(text=text, pos=pos, size=size, col=col, stroke=stroke, alpha=alpha, box=box, parts=parts))
 
 def shadow(img, cam, x, y, rx, ry):
     c = cam.p(x, y)
@@ -758,10 +760,26 @@ def finish(img, fx, t):
     if fx.get('flash', 0) > 0:
         img = cv2.addWeighted(img, 1 - fx['flash'], np.full_like(img, 255), fx['flash'], 0)
     if TEXTS:
-        pil = Image.fromarray(img[:, :, ::-1]); d = ImageDraw.Draw(pil)
+        pil = Image.fromarray(img[:, :, ::-1]).convert('RGBA'); ov = Image.new('RGBA', pil.size, (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
         for tx in TEXTS:
-            d.text(tx['pos'], tx['text'], font=font(tx['size']), fill=tx['col'], anchor='mm', stroke_width=tx['stroke'], stroke_fill=(12, 12, 16))
-        img = np.array(pil)[:, :, ::-1].copy()
+            al = clamp(tx.get('alpha', 1.0))
+            if al <= 0.01: continue
+            a8 = int(255 * al); f = font(tx['size']); sk = (12, 12, 16, a8)
+            if tx.get('parts'):
+                gap = f.getlength(' ')
+                ws = [f.getlength(w) for w, _ in tx['parts']]; tot = sum(ws) + gap * (len(ws) - 1)
+                x0 = tx['pos'][0] - tot / 2; y = tx['pos'][1]
+                if tx.get('box'):
+                    d.rounded_rectangle((x0 - 22, y - tx['size'] * .72, x0 + tot + 22, y + tx['size'] * .72), radius=int(tx['size'] * .45), fill=(0, 0, 0, int(150 * al)))
+                x = x0
+                for (w, col), wl in zip(tx['parts'], ws):
+                    d.text((x, y), w, font=f, fill=tuple(col) + (a8,), anchor='lm', stroke_width=tx['stroke'], stroke_fill=sk); x += wl + gap
+            else:
+                if tx.get('box'):
+                    bb = d.textbbox(tx['pos'], tx['text'], font=f, anchor='mm'); pad = int(tx['size'] * .35)
+                    d.rounded_rectangle((bb[0] - pad, bb[1] - pad * .6, bb[2] + pad, bb[3] + pad * .6), radius=pad, fill=(0, 0, 0, int(150 * al)))
+                d.text(tx['pos'], tx['text'], font=f, fill=tuple(tx['col']) + (a8,), anchor='mm', stroke_width=tx['stroke'], stroke_fill=sk)
+        img = np.array(Image.alpha_composite(pil, ov).convert('RGB'))[:, :, ::-1].copy()
     if fx.get('fade', 1) < 1:
         img = (img.astype(np.float32) * fx['fade']).astype(np.uint8)
     return img

@@ -12,7 +12,7 @@ from PIL import Image, ImageDraw
 
 ap = argparse.ArgumentParser()
 ap.add_argument('part'); ap.add_argument('--stills', default=''); ap.add_argument('--sheet', action='store_true')
-ap.add_argument('--out', default='')
+ap.add_argument('--out', default=''); ap.add_argument('--no-sound', action='store_true')
 a = ap.parse_args()
 pdir = os.path.join(ROOT, 'parts', a.part)
 sp = importlib.util.spec_from_file_location('scenes_' + a.part, os.path.join(pdir, 'scenes.py'))
@@ -36,9 +36,13 @@ if a.sheet:
     sheet.save(os.path.join(d, a.part + '.jpg'), quality=85); print('sheet ->', d); sys.exit()
 
 out = a.out or os.path.join(ROOT, 'out', a.part + '.mp4'); os.makedirs(os.path.dirname(out), exist_ok=True)
+audio = os.path.join(pdir, 'voice.mp3')
+if not a.no_sound:
+    sys.path.insert(0, os.path.join(ROOT, 'tools')); import mix_audio
+    audio = mix_audio.build(a.part)
 n = int(round(m.TOTAL * FPS))
 cmd = ['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-       '-i', os.path.join(pdir, 'voice.mp3'), '-c:v', 'libx264', '-preset', 'medium', '-crf', '24', '-maxrate', '3500k', '-bufsize', '7000k',
+       '-i', audio, '-c:v', 'libx264', '-preset', 'medium', '-crf', '24', '-maxrate', '3500k', '-bufsize', '7000k',
        '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-shortest', out]
 pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
 for i in range(n):
