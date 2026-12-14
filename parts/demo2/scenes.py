@@ -5,6 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(HERE)))
 sys.path.insert(0, HERE)
 from engine.shots import *
 from props import anklet, fig
+from captions import caption
 
 TOTAL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'meta.json')))['duration']
 LS, L6 = 0.92, 0.62
@@ -379,4 +380,8 @@ CUTS = [0.0, 1.4, 2.86, 4.0, 4.89, 7.28, 8.7, 10.12, 11.45, 13.28, 14.69, 16.0, 
         22.82, 24.25, 25.45, 27.08, 28.6, 29.7, TOTAL]
 FNS = [s01, s02, s03, s04, s05, s06, s07, s08, s09, s10, s11, s12, s13, s14, s15, s16, s17, s18, s19, s20, s21, s22]
 SHOTS = [(CUTS[i], CUTS[i + 1], f) for i, f in enumerate(FNS)]
-render = make_render(SHOTS, TOTAL)
+_frames = make_render(SHOTS, TOTAL)
+
+
+def render(t):
+    return caption(_frames(t), t)

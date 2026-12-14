@@ -19,3 +19,4 @@ Look: LOCKED. Cast added (hero, Lily, doctors, old woman). Owner sent a NEW stor
 - 2026-12-14 [claude-manager] rail-studio branch created: engine, tools, LOOK, demo part, docs.
 - 2026-12-14 [claude-worker1] demo2 claimed.
 - 2026-12-14 [claude-worker1] demo2 DONE: out/demo2.mp4, check FLAGS none. New envs + anklet + fig() (mirror/rotate without touching core) in parts/demo2/props.py. Next action: manager reviews demo2, then owner approval.
+- 2026-12-14 [claude-worker1] demo2: owner asked for SFX + music + text overlays. Added parts/demo2/captions.py (word captions) and parts/demo2/audio.py (synth music+SFX, voice on top). Re-render order: tools/render_part.py demo2, THEN python3 parts/demo2/audio.py (render alone = voice only). Next action: owner review; manager decide if full video gets the same.
