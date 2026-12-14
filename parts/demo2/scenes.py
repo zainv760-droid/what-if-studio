@@ -322,7 +322,7 @@ def s19(c):
     man(c, img, cam, 575, 1.0, pose(lean=.1), 'scared' if turned else 'worry', weighted=False, sh=False)
     a = sm(.45, .7, c.lt)
     man(c, img, cam, 708, 1.0, pose(tilt=.45 * a, lean=.04), 'calm', flip=not turned, glasses=True, sh=False, **DOC)
-    c.fx['fade'] = 1 - .7 * sm(c.dur - .4, c.dur, c.lt)
+    c.fx['fade'] = 1 - .45 * sm(c.dur - .4, c.dur, c.lt)
     return img
 
 
@@ -340,7 +340,7 @@ def s20(c):
     a = sm(0, 1.25, c.lt)
     man(c, img, cam, lerp(430, 560, a), 1.0, walk(c.t, 1.5, .34) if a < .97 else pose_stand(c.t), 'worry', weighted=False)
     granny(c, img, cam, 760, sm(1.0, 1.45, c.lt))
-    c.fx['fade'] = sm(0, .35, c.lt)
+    c.fx['fade'] = .5 + .5 * sm(0, .35, c.lt)
     return img
 
 

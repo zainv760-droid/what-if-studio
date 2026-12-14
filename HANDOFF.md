@@ -10,7 +10,7 @@ Look: LOCKED. Cast added (hero, Lily, doctors, old woman). Owner sent a NEW stor
 | part | seconds | shotlist | coded | sheet checked | render | check_part | who |
 |---|---|---|---|---|---|---|---|
 | demo | 24.0 | done | done | done | done | no flags | manager (old rail demo, reference only) |
-| demo2 | 30.6 | todo | todo | todo | todo | todo | worker1 — story demo: Day 3652 / Lily / iron anklet |
+| demo2 | 30.6 | done | done | done | done | no flags | worker1 — DONE: out/demo2.mp4 (22 shots) |
 
 ## Next action
 1) A worker builds `demo2` (new envs: porch, bedroom, hospital corridor, bus stop night + anklet prop, run landscape at night). 2) Owner approves demo2 -> sends full voice+script -> manager runs split_voice (parts p01..), one worker per part.
@@ -18,3 +18,4 @@ Look: LOCKED. Cast added (hero, Lily, doctors, old woman). Owner sent a NEW stor
 ## Log (append only)
 - 2026-12-14 [claude-manager] rail-studio branch created: engine, tools, LOOK, demo part, docs.
 - 2026-12-14 [claude-worker1] demo2 claimed.
+- 2026-12-14 [claude-worker1] demo2 DONE: out/demo2.mp4, check FLAGS none. New envs + anklet + fig() (mirror/rotate without touching core) in parts/demo2/props.py. Next action: manager reviews demo2, then owner approval.
