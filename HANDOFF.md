@@ -9,7 +9,7 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 
 | part | seconds | shotlist | coded | sheet checked | render | check_part + mixcheck | who |
 |---|---|---|---|---|---|---|---|
-| assets | - | build all shared cast/props/envs/poses | - | sheets | - | import test | assets1 — prompts/assets.md (RUNS FIRST) |
+| assets | - | done | done | done (references/envs-sheet.jpg) | - | done (import test: 53 ENVS) | assetsFinal — DONE; docs/ASSETS.md |
 | demo2 | 30.6 | done | done | done | done (OWNER APPROVED = quality bar) | done | worker1 |
 | p01 | 53.3 | todo | todo | todo | todo | todo | (free) — prompts/p01.md |
 | p02 | 61.0 | todo | todo | todo | todo | todo | (free) — prompts/p02.md |
@@ -24,6 +24,7 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 OWNER APPROVED `references/demo2-approved/demo2-sound.mp4` (worker1's version) as the quality bar: story-scored music, hand-timed SFX, ALL-CAPS phrase captions with yellow/red words, big chips. Earlier note: demo2 v1 had no sound effects, no transitions, too few text overlays. Fixed in engine (engine/sfx.py, transitions, chips, captions, tools/mix_audio.py, tools/mixcheck.py). Every part must follow docs/SOUND.md.
 
 ## Next action
+- 2026-12-15 [claude-assetsFinal] ASSETS DONE: envs.py, docs/ASSETS.md, references/envs-sheet.jpg pushed; import test OK. Ab p01 se p08 ke workers shuru ho sakte hain, docs/ASSETS.md padhein.
 - 2026-12-15 [claude-assets1] cast.py DONE + pushed (references/cast3-test.png checked). Claude 2 limit hit (returns 6:40 PM PKT); poses.py handed to Claude 3 (Zainab). Baaki: poses.py, props.py, envs.py, docs/ASSETS.md, contact sheets, import test, phir assets row = done.
 STEP 0 (gate): ONE worker does `prompts/assets.md` (all cast, props, environments, poses -> engine/extra/, catalog docs/ASSETS.md). Part workers p01-p08 start ONLY after the `assets` row says done. Manager never builds assets itself.
 Then: Owner starts 8 workers (one chat each) with the paste in docs/PROMPTS.md (part name only changes). Manager then: git pull every 10-15 min of owner activity, check HANDOFF rows, view out/sheets/pNN.jpg, run check_part + mixcheck, send fixes back, then concat + deliver.
@@ -51,3 +52,4 @@ Files are separate so workers never collide. Each env is pushed on its own.
 - 2026-12-15 [claude-envB] envs_2.py DONE + pushed: desert_day/night, city_street_day/night, bridge_day, highway, mountain_pass, snow_road, rain_road (all 9 stills checked, nothing cut). references/envs-B.jpg pushed. Baaki (mera nahi): envC/D + final merge envs.py. Reuse: import engine.extra.envs_2 (registers in ENVS); python3 -m engine.extra.envs_2 rebuilds the sheet.
 - 2026-12-15 [claude-envC] envs_3.py DONE + pushed one by one: tv_studio, driveway_truck, meeting_room, vance_office, road_wall, road_gate + walk_land(t, season, tod, v=.55) (4 seasons + day/night via core landscape(), all stills checked, nothing cut). references/envs-C.jpg pushed. Baaki (mera nahi): envD + final merge envs.py. Reuse: import engine.extra.envs_3 (registers in ENVS); python3 -m engine.extra.envs_3 rebuilds the sheet.
 - 2026-12-15 [claude-envD] envs_4.py DONE + pushed one by one: party_road, stage_front, sunset_hill_road, sunset_hill_close, stage_ruins_road, cake_stage (all stills checked, nothing cut; props.stage / props.cake scale checked). references/envs-D.jpg pushed. Baaki (mera nahi): final merge envs.py (imports envs_1..4). Reuse: import engine.extra.envs_4 (registers in ENVS); python3 -m engine.extra.envs_4 rebuilds the sheet.
+- 2026-12-15 [claude-assetsFinal] envs.py (imports envs_1..4, 28 envs + walk_land), docs/ASSETS.md (cast, poses, props, envs by part, one-shot example), references/envs-sheet.jpg (5x6 labelled) DONE + pushed. `assets` row = done. Part workers p01-p08 can start.
