@@ -24,6 +24,7 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 OWNER APPROVED `references/demo2-approved/demo2-sound.mp4` (worker1's version) as the quality bar: story-scored music, hand-timed SFX, ALL-CAPS phrase captions with yellow/red words, big chips. Earlier note: demo2 v1 had no sound effects, no transitions, too few text overlays. Fixed in engine (engine/sfx.py, transitions, chips, captions, tools/mix_audio.py, tools/mixcheck.py). Every part must follow docs/SOUND.md.
 
 ## Next action
+- 2026-12-15 [claude-assets1] cast.py DONE + pushed (references/cast3-test.png checked). Claude 2 limit hit (returns 6:40 PM PKT); poses.py handed to Claude 3 (Zainab). Baaki: poses.py, props.py, envs.py, docs/ASSETS.md, contact sheets, import test, phir assets row = done.
 STEP 0 (gate): ONE worker does `prompts/assets.md` (all cast, props, environments, poses -> engine/extra/, catalog docs/ASSETS.md). Part workers p01-p08 start ONLY after the `assets` row says done. Manager never builds assets itself.
 Then: Owner starts 8 workers (one chat each) with the paste in docs/PROMPTS.md (part name only changes). Manager then: git pull every 10-15 min of owner activity, check HANDOFF rows, view out/sheets/pNN.jpg, run check_part + mixcheck, send fixes back, then concat + deliver.
 
