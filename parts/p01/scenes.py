@@ -247,6 +247,115 @@ def s22(c):                                   # 30.7-32.8 "Ten years on your fee
     return img
 
 
+# ---------------- 23-34: the warning, the Click, the morning
+def s23(c):                                   # 32.8-34.9 Lily's lit window, hero small
+    cam = c.cam(z=(1.0, 1.15), cx=(640, 600), cy=(470, 470))
+    img = bg(c, 'lawn_ring_night', cam, dark=1.0)
+    shadow(img, cam, 420, GY + 2, 52, 8)
+    put(img, cam, HERO_18, 420, GY, pose_stand(c.t, .05), 'worry', t=c.t)
+    return img
+
+
+def s24(c):                                   # 34.9-38.0 Lily sick, red flicker
+    cam = c.cam(z=(1.6, 1.9), cx=(640, 650), cy=(500, 500))
+    img = bg(c, 'bedroom', cam)
+    put(img, cam, LILY_6, 640, GY - 40, DOWN_L(c.t), 'scared', deg=-84, t=c.t)
+    fl = .5 + .5 * math.sin(c.lt * 9 + 2 * math.sin(c.lt * 3))
+    c.fx['red'] = .12 + .18 * fl
+    chip(c, 'STOP ONCE', anim='shake', t0=0.1)
+    return img
+
+
+def s25(c):                                   # 38.0-39.7 you think she is crazy
+    cam = c.cam(z=(1.5, 1.7), cx=(640, 650), cy=(475, 475))
+    img = bg(c, 'night_street', cam)
+    shadow(img, cam, 640, GY + 2, 52, 8)
+    p = pose_stand(c.t); p['tilt'] = .12 * math.sin(c.lt * 2.5)
+    put(img, cam, HERO_18, 640, GY, p, 'worry', t=c.t)
+    return img
+
+
+def s26(c):                                   # 39.7-42.2 coughing through the window, light flickers
+    cam = c.cam(z=(1.0, 1.4), cx=(640, 600), cy=(470, 450))
+    fl = 1.0 - .35 * (math.sin(c.lt * 23) > .4)
+    img = bg(c, 'lawn_ring_night', cam, dark=fl)
+    shadow(img, cam, 520, GY + 2, 52, 8)
+    put(img, cam, HERO_18, 520, GY, pose_stand(c.t, .06), 'scared', t=c.t)
+    return img
+
+
+def s27(c):                                   # 42.2-43.0 CLICK: the anklet locks
+    cam = c.cam(z=(1.0, 1.15), cx=(640, 640), cy=(400, 400), shake=10 * max(0, 1 - c.lt / .3))
+    img = bg(c, 'lamp_alley', cam)
+    anklet(img, cam, (640, 400), 100 - 12 * sm(0, .12, c.lt), c.t)
+    c.fx['flash'] = .6 * max(0, 1 - max(0, c.lt - .1) / .1) if c.lt > .1 else 0
+    return img
+
+
+def s28(c):                                   # 43.0-44.5 right foot moves by itself
+    cam = c.cam(z=(2.3, 2.5), cx=(640, 650), cy=(GY - 90, GY - 90))
+    img = bg(c, 'night_street', cam)
+    k = sm(.3, .9, c.lt)
+    p = walk_steady(c.t) if k > .5 else pose_stand(c.t)
+    shadow(img, cam, 640, GY + 2, 52, 8)
+    put(img, cam, HERO_18W, 640, GY, p, 'scared', t=c.t)
+    return img
+
+
+def s29(c):                                   # 44.5-45.7 then the left
+    cam = c.cam(z=(2.3, 2.5), cx=(640, 650), cy=(GY - 90, GY - 90))
+    img = bg(c, 'night_street', cam, off=c.lt * 50)
+    shadow(img, cam, 640, GY + 2, 52, 8)
+    put(img, cam, HERO_18W, 640, GY, walk_steady(c.t), 'scared', t=c.t)
+    return img
+
+
+def s30(c):                                   # 45.7-47.5 you did not tell them to
+    cam = c.cam(z=(1.6, 1.8), cx=(640, 640), cy=(470, 470))
+    img = bg(c, 'night_road', cam, off=c.lt * 60)
+    shadow(img, cam, 640, GY + 2, 52, 8)
+    put(img, cam, HERO_18W, 640, GY, walk_steady(c.t), 'scared', t=c.t)
+    c.fx['red'] = .08
+    return img
+
+
+def s31(c):                                   # 47.5-48.9 by morning, sunrise walk
+    cam = Cam(1.0, W / 2, H / 2)
+    img = walk_land(c.lt, season=1.0, tod=.02 + .1 * c.u)
+    shadow(img, cam, 560, GY + 2, 52, 8)
+    put(img, cam, HERO_18W, 560, GY, walk_steady(c.t), 'worry', t=c.t)
+    chip(c, 'MORNING', anim='pop', t0=0.15)
+    return img
+
+
+def s32(c):                                   # 48.9-50.0 kitchen, Lily healthy
+    cam = c.cam(z=(1.2, 1.35), cx=(640, 650), cy=(470, 470))
+    img = bg(c, 'kitchen', cam)
+    shadow(img, cam, 700, GY + 2, 40, 7)
+    put(img, cam, LILY_6, 700, GY, pose_stand(c.t), 'happy', flip=True, t=c.t)
+    return img
+
+
+def s33(c):                                   # 50.0-51.6 she runs outside in her socks
+    cam = c.cam(z=(1.0, 1.1), cx=(640, 600), cy=(470, 470))
+    img = bg(c, 'lawn_ring_day', cam)
+    x = 980 - 380 * sm(0, 1.6, c.lt)
+    shadow(img, cam, x, GY + 2, 40, 7)
+    put(img, cam, LILY_6, x, GY, lily_run(c.t), 'happy', flip=True, t=c.t)
+    return img
+
+
+def s34(c):                                   # 51.6-53.33 arms open, hero still walking toward her
+    cam = c.cam(z=(1.0, 1.25), cx=(640, 660), cy=(470, 460))
+    img = bg(c, 'lawn_ring_day', cam)
+    shadow(img, cam, 760, GY + 2, 40, 7)
+    put(img, cam, LILY_6, 760, GY, open_arms(c.t, run=False), 'happy', flip=True, t=c.t)
+    hx = 120 + 170 * c.u
+    shadow(img, cam, hx, GY + 2, 52, 8)
+    put(img, cam, HERO_18W, hx, GY, walk_steady(c.t), 'worry', t=c.t)
+    return img
+
+
 SHOTS = [            # (start, end, fn, opts)
     (0.0, 1.7, s01, dict(amb='wind', sfx=[(0.25, 'ping', -17), (0.5, 'heavy_step', -15), (1.1, 'heavy_step', -15)])),
     (1.7, 4.0, s02, dict(trans='whip', amb='wind', sfx=[(0.3, 'heavy_step', -15), (1.0, 'heavy_step', -15), (1.7, 'heavy_step', -15)])),
@@ -270,6 +379,17 @@ SHOTS = [            # (start, end, fn, opts)
     (28.3, 29.6, s20, dict(trans='zoom', amb='crickets', sfx=[(0.3, 'bell', -18)])),
     (29.6, 30.7, s21, dict(trans='cut', amb='crickets', sfx=[(0.2, 'bell', -17), (0.5, 'clank', -18), (0.8, 'bell', -17)])),
     (30.7, 32.8, s22, dict(trans='whip', amb='crickets', sfx=[(0.35, 'ping', -17), (0.8, 'swell', -22)])),
-    (32.8, TOTAL, s22, dict(trans='cut', amb='crickets')),    # PLACEHOLDER until chunk 3
+    (32.8, 34.9, s23, dict(trans='dip', amb='crickets', sfx=[(0.3, 'swell', -22), (0.9, 'heartbeat', -14), (1.5, 'heartbeat', -14)])),
+    (34.9, 38.0, s24, dict(trans='whip', amb='room', sfx=[(0.1, 'ping', -17), (0.2, 'heartbeat', -12), (0.9, 'heartbeat', -12), (1.6, 'heartbeat', -12), (2.3, 'heartbeat', -12)])),
+    (38.0, 39.7, s25, dict(trans='cut', amb='crickets', sfx=[(0.5, 'wind', -26)])),
+    (39.7, 42.2, s26, dict(trans='push', amb='crickets', sfx=[(0.6, 'gasp', -16), (1.4, 'gasp', -16), (2.0, 'riser', -20)])),
+    (42.2, 43.0, s27, dict(trans='flashwhite', amb='hum', sfx=[(0.1, 'impact', -8), (0.15, 'clank', -9), (0.2, 'sting', -12)])),
+    (43.0, 44.5, s28, dict(trans='glitch', amb='crickets', sfx=[(0.4, 'heavy_step', -13), (1.1, 'heavy_step', -13)])),
+    (44.5, 45.7, s29, dict(trans='cut', amb='crickets', sfx=[(0.2, 'heavy_step', -13), (0.8, 'heavy_step', -13)])),
+    (45.7, 47.5, s30, dict(trans='glitch', amb='crickets', sfx=[(0.1, 'glitch', -16), (0.4, 'heavy_step', -13), (1.0, 'heavy_step', -13), (1.6, 'heavy_step', -13)])),
+    (47.5, 48.9, s31, dict(trans='dissolve', amb='birds', sfx=[(0.15, 'ping', -17), (0.5, 'heavy_step', -15), (1.1, 'heavy_step', -15)])),
+    (48.9, 50.0, s32, dict(trans='cut', amb='room', sfx=[(0.2, 'bell', -17), (0.6, 'spoon', -18)])),
+    (50.0, 51.6, s33, dict(trans='whip', amb='birds', sfx=[(0.2, 'step', -16), (0.5, 'step', -16), (0.8, 'step', -16), (1.1, 'step', -16)])),
+    (51.6, TOTAL, s34, dict(trans='cut', amb='birds', sfx=[(0.1, 'swell', -18), (0.4, 'heavy_step', -15), (1.0, 'heavy_step', -15), (1.5, 'heavy_step', -15)])),
 ]
 render = make_render(SHOTS, TOTAL, words=WORDS, hot={'fever', 'scream', 'anklet', 'falling', 'walking'})
