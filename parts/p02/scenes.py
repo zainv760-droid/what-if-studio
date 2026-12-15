@@ -509,7 +509,176 @@ def s30(c):                    # 46.8-49.0 Lily's job: on tiptoe, sandwiches hel
     sandwich_tray(img, cam, (hd[0][0] + hd[1][0]) / 2, (hd[0][1] + hd[1][1]) / 2 - 2 + 2 * math.sin(c.t * 9) * (c.lt > 1.2), s=.36, t=c.t)
     return img
 
-# ---------------------------------------------------------------- 31-37: placeholders (coded in steps 5-9)
+# ---------------------------------------------------------------- 31-37 (step 9)
+BONE = (232, 238, 232); XBLUE = (74, 46, 24); SOLDIER = (44, 62, 52)
+SKIN_D = (170, 200, 240)
+
+def zig(p0, p1, n=6, amp=10, seed=1, grow=1.0):
+    """jagged crack polyline from p0 towards p1 (grow 0..1 = how far it has run)."""
+    r = np.random.default_rng(seed); pts = [p0]
+    for k in range(1, n + 1):
+        f = k / n * grow
+        pts.append((lerp(p0[0], p1[0], f) + r.uniform(-amp, amp), lerp(p0[1], p1[1], f) + r.uniform(-amp, amp)))
+    return pts
+
+def polyline_w(img, cam, pts, col, w, ink=None):
+    q = [tuple(int(v) for v in cam.p(*p)) for p in pts]
+    if ink is not None:
+        cv2.polylines(img, [np.array(q, np.int32)], False, ink, int(w * cam.z) + 4, cv2.LINE_AA)
+    cv2.polylines(img, [np.array(q, np.int32)], False, col, max(1, int(w * cam.z)), cv2.LINE_AA)
+
+def xray_foot(img, cam, cx, cy, s=1.0, crack=0.0):
+    """side-on foot bones on a light box (white-blue bones). crack 0..1 = hairline on the 2nd metatarsal. Returns the crack spot (world)."""
+    o = X(cam, cx, cy, s)
+    o.ink(img, (-130, -190), (-112, -50), 34, BONE)            # tibia
+    o.ink(img, (-96, -190), (-86, -60), 20, BONE)              # fibula
+    o.circ(img, (-104, 4), 40, BONE, 2.4)                      # heel bone
+    o.circ(img, (-36, -14), 34, BONE, 2.4)                     # ankle / arch bones
+    o.circ(img, (10, 0), 26, BONE, 2.4)
+    for i, (ex, ey) in enumerate(((196, -22), (206, 0), (206, 22), (198, 42), (184, 60))):
+        o.ink(img, (28, -6 + i * 7), (ex - 56, ey), 13, BONE)  # metatarsals
+        o.ink(img, (ex - 52, ey), (ex, ey + 3), 10, BONE)      # toe bones
+    sx, sy = 150, -2
+    if crack > 0:
+        pts = zig((sx - 6, sy - 9), (sx + 8, sy + 14), 4, 3, 5, crack)
+        pl = [(cx + p[0] * s, cy + p[1] * s) for p in pts]
+        polyline_w(img, cam, pl, (30, 30, 190), 3.4 * s)
+    return (cx + sx * s, cy + sy * s)
+
+def light_panel(img, cam, cx, cy, w, h, t=0.0):
+    """glowing X-ray light box."""
+    q0 = cam.p(cx - w / 2, cy - h / 2); q1 = cam.p(cx + w / 2, cy + h / 2)
+    p0 = (int(q0[0]), int(q0[1])); p1 = (int(q1[0]), int(q1[1]))
+    cv2.rectangle(img, (p0[0] - 14, p0[1] - 14), (p1[0] + 14, p1[1] + 14), (36, 36, 42), -1)
+    cv2.rectangle(img, p0, p1, XBLUE, -1)
+    g = np.zeros_like(img, np.float32); g[p0[1]:p1[1], p0[0]:p1[0]] = (150, 110, 50)
+    g = cv2.GaussianBlur(g, (0, 0), 60 * cam.z)
+    img[:] = np.clip(img.astype(np.float32) + g * (.55 + .05 * math.sin(t * 40)), 0, 255).astype(np.uint8)
+    cv2.rectangle(img, (p0[0] - 14, p0[1] - 14), (p1[0] + 14, p1[1] + 14), (22, 22, 28), 8, cv2.LINE_AA)
+
+def pointing_hand(img, cam, tip, s=1.0, bob=0.0):
+    """doctor's hand from the right, index finger pointing at tip (world)."""
+    o = X(cam, tip[0] + 92 * s + bob, tip[1] - 22 * s, s)
+    o.rect(img, 60, -26, 220, 46, (250, 250, 252), 2.4)           # white coat sleeve
+    o.poly(img, ell(30, 6, 46, 34), SKIN_D, 2.4)                    # palm
+    o.ink(img, (14, -4), (-88, 20), 17, SKIN_D)                     # index finger
+    for k, dy in enumerate((16, 30, 44)): o.ink(img, (34, dy - 6), (8, dy + 6), 15, SKIN_D)
+
+def s31(c):                    # 49.0-51.0 Lily frowns hard, tray rock-steady; he passes and grabs a sandwich without looking
+    cam = c.cam(z=(1.55, 1.7), cx=(640, 640), cy=(470, 490))
+    img = bg(c, 'lawn_ring_day', cam)
+    lx = 640; hx = 140 + 1000 * sm(0, 2.0, c.lt)
+    grab = abs(hx - lx) < 150
+    p = walk_steady(c.t, lean=.06, arms='eat' if (hx > lx + 40) else 'swing')
+    if grab and hx <= lx + 40:
+        arm_to(p, 1, hx, GY, 1.0, (lx + 14, GY - 150))
+    hero(c, img, cam, hx, p=p, face='strain', s=.9)
+    q = pose_stand(c.t)
+    arm_to(q, 0, lx, GY, .62, (lx - 22, GY - 190)); arm_to(q, 1, lx, GY, .62, (lx + 22, GY - 190))
+    q['tilt'] = -.04
+    shadow(img, cam, lx, GY + 2, 40, 7)
+    info = put(img, cam, spec(LILY_6), lx, GY, q, 'strain', t=c.t)
+    hd = info['hands']
+    sandwich_tray(img, cam, (hd[0][0] + hd[1][0]) / 2, (hd[0][1] + hd[1][1]) / 2 - 2, s=.36, t=0)
+    if hx > lx + 20 and hx < lx + 200:
+        crumbs(img, cam, (hx + 20, GY - 170), c.lt - 1.2, 0, n=6, seed=8)
+    return img
+
+def s32(c):                    # 51.0-52.6 Week two: days flicker by, the dead ring keeps growing under his feet
+    cam = Cam(1.0, W / 2, H / 2)
+    img = walk_land(c.lt, season=1.0, tod=(.2 + c.u * 2.0) % 1.0)
+    r = 60 + 330 * eo(c.u)
+    ov = img.copy()
+    cv2.ellipse(ov, (640, GY + 10), (int(r * 1.3), int(r * .16)), 0, 0, 360, (80, 124, 160), -1, cv2.LINE_AA)
+    img[:] = cv2.addWeighted(ov, .8, img, .2, 0)
+    hero(c, img, cam, 640, face='strain', s=.8)
+    chip(c, 'WEEK 2', pos=(640, 100), size=104, anim='pop', t0=.1)
+    return img
+
+def s33(c):                    # 52.6-54.4 a sharp pain: white flash on the foot, red crack lines run up the leg, the limp begins
+    cam = c.cam(z=(2.5, 2.6), cx=(640, 650), cy=(GY - 95, GY - 95), shake=4 * (c.lt > .5))
+    img = bg(c, 'rain_road', cam, off=c.lt * 90)
+    HIT = .5
+    p = walk_steady(c.t) if c.lt < HIT else limp(c.t)
+    info = hero(c, img, cam, 640, p=p, face='strain' if c.lt < HIT else 'scared')
+    if c.lt >= HIT:
+        a = info['ankles'][1]; k = info['knees'][1]; d = c.lt - HIT
+        r = int((46 + 120 * sm(0, .25, d)) * cam.z); q = cam.p(a[0], a[1] - 14)
+        ov = img.copy(); cv2.circle(ov, (int(q[0]), int(q[1])), r, (255, 255, 255), -1, cv2.LINE_AA)
+        al = (1 - sm(0, .5, d)) * .85
+        img[:] = cv2.addWeighted(ov, al, img, 1 - al, 0)
+        grow = sm(.05, .8, d)
+        for j, off in enumerate((-6, 4, 12)):
+            pts = zig((a[0] + off, a[1] - 20), (k[0] + off * 2, k[1] - 40), 7, 6, 3 + j, grow * (1 - .15 * j))
+            polyline_w(img, cam, pts, (40, 36, 215), 3.2, ink=INK)
+        c.fx['flash'] = .45 * max(0, 1 - d / .12)
+    return img
+
+def s34(c):                    # 54.4-55.7 soldiers march in unison, he limps along beside them
+    cam = c.cam(z=(1.05, 1.15), cx=(560, 760), cy=(470, 470))
+    img = bg(c, 'mountain_pass', cam, off=c.lt * 30)
+    base = 120 + 330 * c.u
+    def col(im):
+        for k in range(7):
+            x = base + k * 130; p = walk_steady(c.t, rate=1.9, amp=.46)
+            p['aa'] = [.7, -.7]; p['ab'] = [.9, -.5]
+            i2 = put(im, cam, 'EXTRA_%d' % (k % 3 + 2), x, GY - 22, p, 'calm', t=c.t, s=.78)
+            q = cam.p(i2['hc'][0], i2['hc'][1] - 14)
+            cv2.ellipse(im, (int(q[0]), int(q[1])), (int(22 * cam.z), int(15 * cam.z)), 0, 180, 360, (30, 120, 40), -1, cv2.LINE_AA)
+    silhouette(img, col, col=SOLDIER, a=.93)
+    hero(c, img, cam, base + 3 * 130 + 62, p=limp(c.t), face='strain', s=1.0)
+    return img
+
+def s35(c):                    # 55.7-57.1 march fracture: lit X-ray of the foot, a finger points at the crack
+    cam = c.cam(z=(1.0, 1.1), cx=(640, 640), cy=(380, 370))
+    img = bg(c, 'exam_room', cam, dark=.55)
+    light_panel(img, cam, 640, 360, 640, 360, c.t)
+    spot = xray_foot(img, cam, 540, 420, 1.15, crack=sm(.1, .6, c.lt))
+    k = sm(.15, .7, c.lt)
+    q = cam.p(*spot); r = int((38 + 6 * math.sin(c.lt * 8)) * cam.z)
+    if k > .3: cv2.circle(img, (int(q[0]), int(q[1])), r, (60, 60, 230), 3, cv2.LINE_AA)
+    pointing_hand(img, cam, (spot[0] + 46, spot[1] - 4), 1.0, bob=lerp(160, 0, eo(k)) + 3 * math.sin(c.lt * 6))
+    chip(c, 'MARCH FRACTURE', pos=(640, 96), size=88, col=(255, 218, 50), anim='pop', t0=.25)
+    return img
+
+def s36(c):                    # 57.1-58.9 extreme close on one bone: the hairline grows a little on every step
+    cam = c.cam(z=(1.0, 1.07), cx=(640, 640), cy=(360, 360))
+    img = bg(c, 'corridor', cam, dark=.35)
+    cv2.GaussianBlur(img, (0, 0), 10, dst=img)
+    ov = np.zeros_like(img); ov[:] = XBLUE
+    img[:] = cv2.addWeighted(ov, .8, img, .2, 0)
+    o = X(cam, 640, 360, 1.0)
+    o.ink(img, (-470, -6), (470, 8), 150, BONE)               # the long bone
+    o.circ(img, (-486, -34), 82, BONE, 2.4); o.circ(img, (-486, 40), 82, BONE, 2.4)
+    o.circ(img, (486, -30), 86, BONE, 2.4); o.circ(img, (486, 44), 86, BONE, 2.4)
+    beats = [.15, .5, .85, 1.2, 1.55]
+    n = sum(1 for b in beats if c.lt >= b)
+    last = max([b for b in beats if c.lt >= b] or [-9])
+    grow = (n - 1 + sm(0, .12, c.lt - last)) / 5.0 if n else 0
+    if n:
+        pts = zig((-30, -80), (50, 76), 12, 7, 11, clamp(.18 + grow * 1.0))
+        polyline_w(img, cam, [(640 + p[0], 360 + p[1]) for p in pts], (28, 28, 40), 2.4 + 1.6 * grow, ink=None)
+        c.fx['flash'] = .12 * max(0, 1 - (c.lt - last) / .08) if c.lt >= last else 0
+    return img
+
+def s37(c):                    # 58.9-end after step: foot slams down, crack widens, pull back to him limping alone (hand-over to p03)
+    pull = sm(.95, 2.0, c.lt)
+    hit = (c.lt * 1.25 * 2) % 1.0
+    z = lerp(3.0, 1.0, eo(pull)); cyy = lerp(GY - 40, 470, eo(pull))
+    sh = 8 * (1 - pull) * (1 - hit) ** 2
+    cam = Cam(z, 640, cyy)
+    if sh > .2: cam.sx, cam.sy = shake_xy(c.t, sh)
+    img = bg(c, 'night_road', cam, dark=.8, off=c.lt * 110)
+    info = hero(c, img, cam, 640, p=limp(c.t), face='strain')
+    if pull < .98:
+        a = info['ankles'][1]; k = info['knees'][1]
+        w = 3.0 + 4.0 * clamp(c.lt / 1.0)
+        for j, off in enumerate((-6, 4, 12)):
+            pts = zig((a[0] + off, a[1] - 20), (k[0] + off * 2, k[1] - 40), 7, 6, 3 + j, 1 - .12 * j)
+            polyline_w(img, cam, pts, (40, 36, 215), w, ink=INK)
+    return img
+
+# ---------------------------------------------------------------- placeholders (none left) (coded in steps 5-9)
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -533,7 +702,7 @@ CUTS = [
     (57.1, 58.9, 'corridor'), (58.9, TOTAL, 'night_road'),
 ]
 assert len(CUTS) == 37 and abs(CUTS[-1][1] - TOTAL) < 1e-6
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24, 25: s25, 26: s26, 27: s27, 28: s28, 29: s29, 30: s30}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24, 25: s25, 26: s26, 27: s27, 28: s28, 29: s29, 30: s30, 31: s31, 32: s32, 33: s33, 34: s34, 35: s35, 36: s36, 37: s37}
 
 # per-shot opts (trans / ambience / hand-timed sfx). Shots 1-6 here; later shots filled in with their code.
 OPTS = {
@@ -567,6 +736,13 @@ OPTS = {
     28: dict(trans='whip', amb='birds', sfx=[(0.1, 'whoosh', -18), (0.25, 'tick', -14), (0.5, 'tick', -14), (0.75, 'tick', -14), (0.95, 'step', -18)]),
     29: dict(trans='cut', amb='room', sfx=[(0.1, 'spoon', -17), (0.5, 'heavy_step', -16), (1.0, 'heavy_step', -16), (1.1, 'ping', -14), (1.3, 'ping', -14), (1.5, 'ping', -13), (1.55, 'clank', -14), (2.0, 'heavy_step', -16)]),
     30: dict(trans='push', amb='birds', sfx=[(0.15, 'clank', -17), (0.6, 'clank', -18), (1.0, 'tick', -16), (1.4, 'clank', -18), (1.7, 'gasp', -22)]),
+    31: dict(trans='cut', amb='birds', sfx=[(0.2, 'heavy_step', -16), (0.7, 'heavy_step', -16), (1.0, 'whoosh', -15), (1.15, 'sting', -17), (1.3, 'spoon', -16), (1.5, 'tick', -16), (1.7, 'tick', -16)]),
+    32: dict(trans='whip', amb='wind', sfx=[(0.1, 'tick', -15), (0.4, 'tick', -15), (0.7, 'tick', -15), (1.0, 'tick', -15), (1.3, 'tick', -15), (0.1, 'swell', -22)]),
+    33: dict(trans='cut', amb='room', sfx=[(0.1, 'heavy_step', -15), (0.5, 'impact', -8), (0.52, 'sting', -12), (0.6, 'glitch', -18), (1.0, 'heavy_step', -17), (1.5, 'heavy_step', -17)]),
+    34: dict(trans='whip', amb='wind', sfx=[(0.1, 'heavy_step', -12), (0.4, 'heavy_step', -12), (0.7, 'heavy_step', -12), (1.0, 'heavy_step', -12), (1.3, 'heavy_step', -12)]),
+    35: dict(trans='cut', amb='monitor', sfx=[(0.05, 'hum', -22), (0.3, 'ping', -13), (0.35, 'tick', -12), (0.7, 'sting', -18)]),
+    36: dict(trans='cut', amb='hum', sfx=[(0.15, 'tick', -12), (0.5, 'tick', -12), (0.85, 'tick', -12), (1.2, 'tick', -12), (1.55, 'tick', -12), (0.2, 'drone', -24)]),
+    37: dict(trans='cut', amb='crickets', sfx=[(0.1, 'heavy_step', -10), (0.5, 'heavy_step', -10), (0.9, 'impact', -11), (1.3, 'heavy_step', -14), (1.7, 'heavy_step', -16), (1.1, 'drone', -22)]),
 }
 
 SHOTS = []
