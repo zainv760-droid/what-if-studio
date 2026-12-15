@@ -11,7 +11,7 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 |---|---|---|---|---|---|---|---|
 | assets | - | done | done | done (references/envs-sheet.jpg) | - | done (import test: 53 ENVS) | assetsFinal — DONE; docs/ASSETS.md |
 | demo2 | 30.6 | done | done | done | done (OWNER APPROVED = quality bar) | done | worker1 |
-| p01 | 53.3 | todo | todo | todo | todo | todo | (free) — prompts/p01.md |
+| p01 | 53.3 | todo | todo | todo | todo | todo | part1 — prompts/p01.md |
 | p02 | 61.0 | todo | todo | todo | todo | todo | (free) — prompts/p02.md |
 | p03 | 65.0 | todo | todo | todo | todo | todo | (free) — prompts/p03.md |
 | p04 | 53.2 | todo | todo | todo | todo | todo | (free) — prompts/p04.md |
@@ -53,3 +53,4 @@ Files are separate so workers never collide. Each env is pushed on its own.
 - 2026-12-15 [claude-envC] envs_3.py DONE + pushed one by one: tv_studio, driveway_truck, meeting_room, vance_office, road_wall, road_gate + walk_land(t, season, tod, v=.55) (4 seasons + day/night via core landscape(), all stills checked, nothing cut). references/envs-C.jpg pushed. Baaki (mera nahi): envD + final merge envs.py. Reuse: import engine.extra.envs_3 (registers in ENVS); python3 -m engine.extra.envs_3 rebuilds the sheet.
 - 2026-12-15 [claude-envD] envs_4.py DONE + pushed one by one: party_road, stage_front, sunset_hill_road, sunset_hill_close, stage_ruins_road, cake_stage (all stills checked, nothing cut; props.stage / props.cake scale checked). references/envs-D.jpg pushed. Baaki (mera nahi): final merge envs.py (imports envs_1..4). Reuse: import engine.extra.envs_4 (registers in ENVS); python3 -m engine.extra.envs_4 rebuilds the sheet.
 - 2026-12-15 [claude-assetsFinal] envs.py (imports envs_1..4, 28 envs + walk_land), docs/ASSETS.md (cast, poses, props, envs by part, one-shot example), references/envs-sheet.jpg (5x6 labelled) DONE + pushed. `assets` row = done. Part workers p01-p08 can start.
+- 2026-12-15 [claude-part1] p01 claimed.
