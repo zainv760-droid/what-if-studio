@@ -398,6 +398,65 @@ def _highway():
     return _finish(wall, mid, floor, lights)
 
 
+# ============================================================== MOUNTAIN PASS: layered peaks, pines, cliff, waterfall, stone wall
+def _peak(d, x, w, h, col, snow=None, base=HZ):
+    top = (x, base - h)
+    d.poly([(x - w, base), (x - w * .45, base - h * .62), (x - w * .15, base - h * .74), top, (x + w * .22, base - h * .7), (x + w * .5, base - h * .5), (x + w, base)], col)
+    if snow is not None:
+        d.poly([top, (x - w * .15, base - h * .74), (x - w * .32, base - h * .62), (x - w * .1, base - h * .66), (x, base - h * .56), (x + w * .12, base - h * .64), (x + w * .26, base - h * .6), (x + w * .22, base - h * .7)], snow)
+
+
+def _pine(d, x, base, h, col=(60, 110, 54), dk=(40, 80, 40)):
+    d.rect(x - 4, base - h * .18, x + 4, base, (40, 60, 90), _INK, 2)
+    for i in range(4):
+        yb = base - h * (.12 + i * .22); w = h * (.34 - i * .06)
+        d.poly([(x - w, yb), (x + w, yb), (x, yb - h * .34)], col if i % 2 == 0 else dk, _INK, 2)
+
+
+def _mountain_pass():
+    wall = _sky([(0, (200, 120, 60)), (.5, (240, 190, 130)), (1, (250, 230, 200))]); d = _D(wall); raw = _D(wall)
+    for cx, cy, a, b in ((420, 90, 190, 16), (1250, 150, 150, 14), (1900, 70, 200, 16), (2400, 160, 100, 12)):
+        raw.ell(cx, cy, a, b, (254, 250, 246)); raw.ell(cx + 40, cy - 10, a * .5, b, (254, 250, 246))
+    raw.circ(1600, 110, 44, (200, 240, 255)); raw.circ(1600, 110, 30, (150, 240, 255))
+    for x, w, h, c in ((140, 330, 300, (170, 120, 120)), (820, 380, 340, (160, 110, 110)), (1500, 360, 280, (170, 124, 120)), (2200, 390, 330, (160, 110, 112))):
+        _peak(d, x, w, h, c, (252, 248, 248))
+    for x, w, h, c in ((480, 280, 200, (130, 90, 90)), (1180, 300, 220, (124, 84, 90)), (1850, 280, 190, (130, 90, 94)), (2480, 260, 210, (126, 88, 92))):
+        _peak(d, x, w, h, c, None)
+    _band(d, 420, 18, 4, (84, 112, 70), 0.3)
+    for x in range(10, TW, 46): _pine(d, x, 440 + int(8 * math.sin(x / 70.0)), 60, (70, 120, 64), (50, 90, 50))
+    # ---- mid layer: left cliff w/ waterfall, big pines, boulders, stone wall, wooden sign
+    mid = np.zeros((HZ + 10, TW, 3), np.uint8); m = _D(mid)
+    ROCK, ROCK_L, ROCK_D = (110, 120, 150), (150, 160, 190), (80, 88, 112)
+    m.poly([(0, HZ + 8), (0, 40), (150, 20), (230, 110), (280, 200), (330, 300), (390, HZ + 8)], ROCK, _INK, 4)
+    for a, b in (((40, 100), (120, 90)), ((60, 200), (190, 188)), ((90, 300), (250, 290)), ((30, 380), (300, 372))): m.ln(a, b, ROCK_D, 4)
+    m.poly([(0, 40), (150, 20), (200, 80), (60, 100), (0, 90)], ROCK_L)
+    # waterfall
+    m.rect(176, 90, 206, 440, (255, 236, 200), None); m.rect(180, 90, 192, 440, (250, 250, 250))
+    m.ell(192, 440, 44, 10, (255, 240, 220))
+    # right-side rock + pine cluster
+    m.poly([(1000, HZ + 8), (1030, 300), (1100, 230), (1160, 250), (1200, 340), (1260, HZ + 8)], ROCK, _INK, 4)
+    m.poly([(1030, 300), (1100, 230), (1160, 250), (1130, 290), (1070, 280)], ROCK_L)
+    for x, h in ((1330, 280), (1420, 220), (1860, 300), (1960, 240), (2380, 270)): _pine(m, x, HZ + 6, h)
+    for x, w, h in ((620, 70, 44), (1640, 90, 54), (2140, 70, 40)):
+        m.poly([(x - w, HZ + 8), (x - w * .6, HZ + 8 - h), (x + w * .2, HZ + 8 - h - 10), (x + w, HZ + 8)], ROCK, _INK, 3)
+    # stone wall + sign
+    for x in range(0, TW, 60): m.rect(x + 2, HZ - 36, x + 58, HZ + 8, (150, 156, 176) if (x // 60) % 2 else (130, 136, 158), _INK, 2)
+    m.rect(780, HZ - 140, 792, HZ - 34, (52, 74, 110), _INK, 3); m.rect(730, HZ - 176, 842, HZ - 118, (84, 120, 176), _INK, 3)
+    cv2.putText(mid, 'PASS', (752, HZ - 138), cv2.FONT_HERSHEY_SIMPLEX, 0.8, (240, 240, 250), 3, cv2.LINE_AA)
+    # ---- floor: gravel road, rocky verge
+    ctx = _D(np.zeros((1, 1, 3), np.uint8))
+    floor = grad_img(FH, TW, (128, 130, 144), (84, 86, 100), 0.9)
+    cv2.rectangle(floor, (0, 0), (TW, 34), (90, 120, 100), -1)
+    _specks(floor, 300, [(70, 110, 80), (100, 140, 110)], (1, 4), 0, ctx) if False else None
+    for x in range(0, TW, 26): cv2.line(floor, (x, 34), (x + int(_R.integers(-5, 6)), 22), (70, 120, 80), 2, cv2.LINE_AA)
+    cv2.rectangle(floor, (0, 34), (TW, 42), (150, 156, 170), -1)
+    for x in range(0, TW, 280): cv2.rectangle(floor, (x, 150), (x + 130, 158), (170, 200, 220), -1)
+    _specks(floor, 1500, [(100, 104, 120), (160, 164, 180), (70, 72, 88)], (1, 4), 46, ctx)
+    for x in (300, 1100, 1900): cv2.ellipse(floor, (x, 190), (50, 9), 0, 0, 360, (96, 98, 112), -1, cv2.LINE_AA)
+    lights = np.zeros((H, W, 3), np.uint8); lights = _bloom(lights, [(1600, 110, 170)], (20, 60, 90), 80)
+    return _finish(wall, mid, floor, lights)
+
+
 # >>> ENVS (each one is pushed on its own)
 ENVS['desert_day'] = _desert(False)
 ENVS['desert_night'] = _desert(True)
@@ -405,6 +464,7 @@ ENVS['city_street_day'] = _city(False)
 ENVS['city_street_night'] = _city(True)
 ENVS['bridge_day'] = _bridge_day()
 ENVS['highway'] = _highway()
+ENVS['mountain_pass'] = _mountain_pass()
 
 # ============================================================== contact sheet: references/envs-B.jpg
 NAMES = ['desert_day', 'desert_night', 'city_street_day', 'city_street_night', 'bridge_day', 'highway', 'mountain_pass', 'snow_road', 'rain_road']
