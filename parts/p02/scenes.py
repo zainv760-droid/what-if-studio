@@ -105,7 +105,87 @@ def s06(c):   # 7.5-9.4 her arms are still open: close, trembling, a leaf lands
                 25 + 40 * math.sin(c.lt * 4), 0, 360, (40, 120, 70), -1, cv2.LINE_AA)
     return img
 
-# ---------------------------------------------------------------- 7-37: placeholders (coded in steps 5-9)
+# ---------------------------------------------------------------- 7-12 (step 5)
+import importlib.util as _ilu
+_sp = _ilu.spec_from_file_location('p02_props', os.path.join(HERE, 'props.py'))
+p02_props = _ilu.module_from_spec(_sp); _sp.loader.exec_module(p02_props)
+fingers = p02_props.fingers
+
+def blur_fg(img, draw, k=41):
+    """draw(img2) paints a foreground on a copy; it is blurred and composited (out-of-focus passer-by)."""
+    fg = img.copy(); draw(fg)
+    m = (cv2.absdiff(fg, img).sum(axis=2) > 0).astype(np.float32)
+    m = cv2.GaussianBlur(m, (k, k), 0)[..., None]
+    fgb = cv2.GaussianBlur(fg, (k, k), 0).astype(np.float32)
+    return (img.astype(np.float32) * (1 - m) + fgb * m).astype(np.uint8)
+
+def s07(c):   # 9.4-11.6 "When are you going to stop and hug me?" Lily's face, his legs blur through
+    cam = c.cam(z=(2.7, 2.95), cx=(640, 650), cy=(GY - 100, GY - 108))
+    img = bg(c, 'lawn_ring_day', cam)
+    p = open_arms(c.t, run=False)
+    p['tilt'] = -.05 + .03 * math.sin(c.lt * 9)   # head bobs with each word
+    lily(c, img, cam, 640, p=p, face='worry', flip=True)
+    k = sm(.9, 2.0, c.lt)
+    cam3 = Cam(3.2, 640, GY - 70)
+    def fg(im):
+        hero(c, im, cam3, 380 + 520 * k, sh=False, face='strain')
+    return blur_fg(img, fg) if 0 < k < 1 else img
+
+def s08(c):   # 11.6-13.1 "Ten years, Lil." he walks on, head turned down to her
+    cam = c.cam(z=(1.25, 1.4), cx=(660, 700), cy=(450, 445))
+    img = bg(c, 'porch', cam, off=c.lt * 40)
+    lily(c, img, cam, 900, flip=True, face='worry', p=pose_stand(c.t))
+    p = walk_steady(c.t, lean=.06)
+    p['tilt'] = .20
+    hero(c, img, cam, 560 + 40 * c.u, p=p, face='worry')
+    chip(c, '10 YEARS', pos=(640, 110), size=92, anim='pop', t0=0.2)
+    return img
+
+def s09(c):   # 13.1-14.6 she counts on her fingers: 1..10, faster each time
+    cam = c.cam(z=(1.0, 1.06), cx=(640, 640), cy=(400, 400))
+    img = bg(c, 'garden', cam)
+    cv2.GaussianBlur(img, (0, 0), 14, dst=img)
+    img[:] = (img * .72).astype(np.uint8)
+    ticks = [.10 + .115 * k for k in range(10)]
+    n = sum(1 for tk in ticks if c.lt >= tk)
+    fingers(img, cam, 640, 440, n, s=1.55, t=c.t)
+    for k, tk in enumerate(ticks, 1):
+        nxt = ticks[k] if k < 10 else c.dur
+        chip(c, str(k), pos=(640, 150), size=120, anim='pop', t0=tk, t1=nxt)
+    return img
+
+def s10(c):   # 14.6-16.0 she runs out of fingers: hands up, stares, shoulders sag
+    cam = c.cam(z=(2.3, 2.2), cx=(640, 640), cy=(GY - 85, GY - 85))
+    img = bg(c, 'street_am', cam)
+    k = sm(.75, 1.3, c.lt)
+    p = pose_stand(c.t, lerp(.03, .16, k))
+    a = lerp(1.85, .25, k)
+    p['aa'] = [a, a + .1]; p['ab'] = [a + .35, a + .4]
+    p['tilt'] = lerp(0, .24, k)
+    lily(c, img, cam, 640, p=p, face='worry', flip=False)
+    return img
+
+def s11(c):   # 16.0-17.3 Hour ten: small hero, new road
+    cam = c.cam(z=(1.0, 1.12), cx=(640, 660), cy=(470, 465))
+    img = bg(c, 'city_street_day', cam, off=c.lt * 110)
+    hero(c, img, cam, 520 + 60 * c.u, face='strain')
+    chip(c, 'HOUR 10', pos=(640, 100), size=96, anim='pop', t0=0.12)
+    return img
+
+def s12(c):   # 17.3-18.9 socks wet: a dark stain creeps up from both ankles
+    cam = c.cam(z=(2.6, 2.9), cx=(640, 650), cy=(GY - 70, GY - 70))
+    img = bg(c, 'bridge_day', cam, off=c.lt * 70)
+    info = hero(c, img, cam, 640, p=walk_steady(c.t), face='strain')
+    k = sm(.1, 1.3, c.lt)
+    for a in info['ankles']:
+        q = cam.p(a[0], a[1] - 12 - 8 * k)
+        ov = img.copy()
+        cv2.ellipse(ov, (int(q[0]), int(q[1])), (int(10 * cam.z), int((5 + 10 * k) * cam.z)),
+                    0, 0, 360, (88, 76, 62), -1, cv2.LINE_AA)
+        img[:] = cv2.addWeighted(ov, .7, img, .3, 0)
+    return img
+
+# ---------------------------------------------------------------- 13-37: placeholders (coded in steps 5-9)
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -129,7 +209,7 @@ CUTS = [
     (57.1, 58.9, 'corridor'), (58.9, TOTAL, 'night_road'),
 ]
 assert len(CUTS) == 37 and abs(CUTS[-1][1] - TOTAL) < 1e-6
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12}
 
 # per-shot opts (trans / ambience / hand-timed sfx). Shots 1-6 here; later shots filled in with their code.
 OPTS = {
@@ -139,6 +219,12 @@ OPTS = {
     4: dict(trans='zoom', amb='wind', sfx=[(0.1, 'swell', -22), (0.5, 'step', -18)]),
     5: dict(trans='whip', amb='birds', sfx=[(0.2, 'heavy_step', -15), (0.7, 'heavy_step', -15), (1.2, 'tick', -17)]),
     6: dict(trans='cut', amb='birds', sfx=[(0.3, 'swell', -22), (1.1, 'ping', -19)]),
+    7: dict(trans='cut', amb='wind', sfx=[(0.2, 'swell', -24), (1.0, 'heavy_step', -13), (1.5, 'heavy_step', -13)]),
+    8: dict(trans='push', amb='birds', sfx=[(0.2, 'ping', -16), (0.3, 'heavy_step', -15), (0.8, 'heavy_step', -15), (1.2, 'heavy_step', -15)]),
+    9: dict(trans='cut', amb='birds', sfx=[(.10 + .115 * k, 'tick', -15 + k // 3) for k in range(10)]),
+    10: dict(trans='cut', amb='birds', sfx=[(0.05, 'gasp', -17), (0.8, 'swell', -22)]),
+    11: dict(trans='whip', amb='traffic', sfx=[(0.12, 'ping', -16), (0.3, 'heavy_step', -15), (0.8, 'heavy_step', -15), (1.2, 'tick', -17)]),
+    12: dict(trans='cut', amb='wind', sfx=[(0.2, 'heavy_step', -14), (0.7, 'heavy_step', -14), (1.2, 'heavy_step', -14)]),
 }
 
 SHOTS = []
