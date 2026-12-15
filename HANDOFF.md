@@ -12,7 +12,7 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 | assets | - | done | done | done (references/envs-sheet.jpg) | - | done (import test: 53 ENVS) | assetsFinal — DONE; docs/ASSETS.md |
 | demo2 | 30.6 | done | done | done | done (OWNER APPROVED = quality bar) | done | worker1 |
 | p01 | 53.3 | done | done (34/34, sound.json done) | done | done | done (check_part FLAGS none, mixcheck FLAGS none) | part1 — DONE — prompts/p01.md |
-| p02 | 61.0 | claimed | todo | todo | todo | todo | part2 — claimed, step 2 next — prompts/p02.md |
+| p02 | 61.0 | claimed | todo | todo | todo | todo | part2 — shotlist A 19 shots, step 3 next — prompts/p02.md |
 | p03 | 65.0 | todo | todo | todo | todo | todo | (free) — prompts/p03.md |
 | p04 | 53.2 | todo | todo | todo | todo | todo | (free) — prompts/p04.md |
 | p05 | 63.0 | todo | todo | todo | todo | todo | (free) — prompts/p05.md |
