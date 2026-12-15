@@ -9,7 +9,7 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 
 | part | seconds | shotlist | coded | sheet checked | render | check_part + mixcheck | who |
 |---|---|---|---|---|---|---|---|
-| assets | - | build all shared cast/props/envs/poses | - | sheets | - | import test | (free) — prompts/assets.md (RUNS FIRST) |
+| assets | - | build all shared cast/props/envs/poses | - | sheets | - | import test | assets1 — prompts/assets.md (RUNS FIRST) |
 | demo2 | 30.6 | done | done | done | done (OWNER APPROVED = quality bar) | done | worker1 |
 | p01 | 53.3 | todo | todo | todo | todo | todo | (free) — prompts/p01.md |
 | p02 | 61.0 | todo | todo | todo | todo | todo | (free) — prompts/p02.md |
