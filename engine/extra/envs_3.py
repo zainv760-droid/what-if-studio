@@ -17,7 +17,7 @@ class _D:
         return None if col is None else tuple(int(max(6, min(255, v))) for v in col)
 
     def rect(s, x0, y0, x1, y1, col, ol=None, th=3):
-        cv2.rectangle(s.a, (int(x0), int(y0)), (int(x1), int(y1)), s.c(col), -1)
+        if col is not None: cv2.rectangle(s.a, (int(x0), int(y0)), (int(x1), int(y1)), s.c(col), -1)
         if ol is not None: cv2.rectangle(s.a, (int(x0), int(y0)), (int(x1), int(y1)), s.c(ol), th)
 
     def poly(s, pts, col, ol=None, th=3):
@@ -196,9 +196,122 @@ def _driveway_truck():
     return _finish(wall, mid, floor, lights)
 
 
+# ============================================================== MEETING ROOM (glass boardroom, daytime)
+def _meeting_room():
+    wall = _grad(HZ, _HW, (214, 206, 190), (232, 226, 214), 1.0)
+    mid = np.zeros((HZ + 10, _HW, 3), np.uint8)
+    floor = _grad(FH, _HW, (150, 118, 96), (110, 86, 72), 0.9)
+    lights = np.zeros((H, W, 3), np.uint8)
+    d = _D(wall)
+    # ceiling strip + panel lights
+    d.rect(0, 0, _HW, 36, (236, 232, 226), _INK, 3)
+    for x in range(70, _HW, 190): d.rect(x, 10, x + 110, 26, (250, 252, 255), (150, 150, 160), 2)
+    # glass window wall with the city (right)
+    d.rect(660, 66, 1250, 410, (80, 70, 60), _INK, 5)
+    sky = _grad(340, 580, (250, 214, 150), (252, 240, 214), 1.0)
+    wall[72:412 - 2, 666:1246] = sky[:338]
+    for i, x in enumerate(range(670, 1240, 46)):
+        hgt = 70 + int(_R.integers(0, 150))
+        d.rect(x, 408 - hgt, x + 40, 408, (176, 150, 134) if i % 2 else (196, 170, 150), (120, 100, 92), 2)
+        for wy in range(408 - hgt + 10, 400, 22):
+            if _R.random() < .6: d.rect(x + 8, wy, x + 30, wy + 8, (250, 240, 214))
+    for x in (856, 1052): d.rect(x, 66, x + 10, 410, (80, 70, 60), _INK, 3)       # window frames
+    d.ln((680, 360), (840, 90), (255, 252, 245), 6); d.ln((716, 380), (800, 250), (255, 252, 245), 4)   # glass shine
+    d.rect(660, 66, 1250, 410, None, _INK, 5)
+    # whiteboard with a rising ratings chart (left)
+    d.rect(70, 92, 560, 356, (252, 252, 252), (112, 112, 120), 8)
+    d.rect(76, 98, 554, 350, (250, 250, 250))
+    d.ln((110, 320), (110, 130), (90, 90, 100), 4); d.ln((110, 320), (520, 320), (90, 90, 100), 4)
+    for i, hh in enumerate((40, 62, 80, 112, 134, 170)):
+        x = 140 + i * 62
+        d.rect(x, 320 - hh, x + 40, 320, (70, 70, 230) if i == 5 else (200, 130, 60), _INK, 2)
+    pts = [(160 + i * 62, 320 - hh - 24) for i, hh in enumerate((40, 62, 80, 112, 134, 170))]
+    cv2.polylines(wall, [np.array(pts, np.int32)], False, (60, 160, 60), 5, cv2.LINE_AA)
+    cv2.arrowedLine(wall, pts[-2], (pts[-1][0] + 16, pts[-1][1] - 10), (60, 160, 60), 5, cv2.LINE_AA, tipLength=.6)
+    d.rect(140, 338, 300, 346, (150, 150, 158))   # marker tray
+    for k, c in enumerate(((60, 60, 230), (200, 120, 60), (60, 60, 60))): d.rect(320 + k * 24, 336, 336 + k * 24, 346, c, _INK, 1)
+    d.rect(0, HZ - 10, _HW, HZ, (170, 160, 150))
+    m = _D(mid)
+    # long conference table + chairs
+    m.rect(120, HZ - 96, 1160, HZ - 70, (120, 160, 210), _INK, 4)
+    m.rect(120, HZ - 70, 1160, HZ - 58, (80, 110, 160), _INK, 3)
+    m.rect(210, HZ - 58, 240, HZ - 2, (80, 80, 92), _INK, 3); m.rect(1040, HZ - 58, 1070, HZ - 2, (80, 80, 92), _INK, 3)
+    for x in range(170, 1130, 130):
+        m.rect(x, HZ - 150, x + 62, HZ - 112, (60, 74, 120), _INK, 3)      # chair backs
+        m.rect(x + 22, HZ - 112, x + 40, HZ - 96, (50, 50, 60), _INK, 2)
+    for x in (230, 560, 900):
+        m.poly([(x, HZ - 98), (x + 66, HZ - 98), (x + 56, HZ - 128), (x + 12, HZ - 128)], (200, 200, 210), _INK, 2)   # laptops
+    for x in (420, 760, 1050):
+        m.rect(x, HZ - 120, x + 20, HZ - 98, (240, 240, 246), _INK, 2)            # cups
+    m.rect(690, HZ - 118, 770, HZ - 98, (110, 150, 90), _INK, 2); m.circ(730, HZ - 126, 14, (90, 190, 100), _INK, 2)          # plant
+    f = _D(floor)
+    f.rect(0, 0, _HW, 10, (96, 74, 62))
+    for x in range(0, _HW, 180): cv2.line(floor, (x, 10), (x - 90, FH), (96, 74, 62), 2)
+    f.ell(640, 160, 420, 46, (132, 104, 88)); f.ell(640, 160, 300, 30, (146, 118, 100))
+    lights = _bloom(lights, [(950, 230, 200)], (70, 90, 110), 90)
+    for x in range(120, _HW, 190): _cone(lights, x + 55, 20, x - 20, x + 130, 240, (14, 14, 12))
+    return _finish(wall, mid, floor, lights)
+
+
+# ============================================================== VANCE'S OFFICE (rich, warm, night skyline)
+def _vance_office():
+    wall = _grad(HZ, _HW, (40, 30, 70), (64, 44, 118), 1.0)
+    mid = np.zeros((HZ + 10, _HW, 3), np.uint8)
+    floor = _grad(FH, _HW, (40, 34, 108), (24, 18, 62), 0.9)
+    lights = np.zeros((H, W, 3), np.uint8)
+    d = _D(wall)
+    # wood panelling
+    for x in range(0, _HW, 96):
+        d.rect(x, 0, x + 92, HZ, (44, 70, 132), None)
+        d.rect(x + 12, 50, x + 80, HZ - 50, (56, 88, 160), (30, 50, 100), 3)
+    d.rect(0, 0, _HW, 36, (30, 50, 100), _INK, 3); d.rect(0, HZ - 24, _HW, HZ, (30, 50, 100), _INK, 3)
+    # tall window with night skyline (centre-left)
+    d.rect(300, 70, 820, 440, (60, 40, 30), _INK, 6)
+    wall[78:434, 308:812] = _grad(356, 504, (70, 30, 20), (150, 80, 60), 1.0)
+    for x in range(322, 806, 4):
+        if _R.random() < .06: cv2.circle(wall, (x, int(_R.integers(90, 190))), 1, (230, 230, 240), -1)
+    d.circ(720, 140, 26, (220, 236, 246)); d.circ(710, 134, 6, (190, 204, 214))
+    for i, x in enumerate(range(312, 800, 52)):
+        hgt = 90 + int(_R.integers(0, 160))
+        d.rect(x, 432 - hgt, x + 46, 432, (60, 36, 40), None)
+        for wy in range(432 - hgt + 10, 424, 20):
+            for wx in (x + 8, x + 26):
+                if _R.random() < .5: d.rect(wx, wy, wx + 10, wy + 8, (120, 220, 250))
+    d.rect(300, 70, 820, 440, None, _INK, 6); d.rect(552, 70, 566, 440, (60, 40, 30), _INK, 3)
+    # framed TV screens + gold trophy shelf (right)
+    for i, (x, y) in enumerate(((900, 70), (1050, 70), (900, 210), (1050, 210))):
+        d.rect(x, y, x + 130, y + 110, (30, 26, 30), (110, 190, 230), 5)
+        d.rect(x + 8, y + 8, x + 122, y + 102, (170, 130, 80) if i % 2 else (90, 60, 140))
+        cv2.line(wall, (x + 65, y + 44), (x + 65, y + 82), (30, 215, 250), 4); cv2.circle(wall, (x + 65, y + 34), 9, (240, 240, 240), -1)
+    d.rect(0, HZ - 10, _HW, HZ, (30, 40, 90))
+    # big desk + leather chair + lamp + gold bars on wall
+    m = _D(mid)
+    m.rect(560, HZ - 104, 1130, HZ - 78, (40, 70, 140), _INK, 4)
+    m.rect(580, HZ - 78, 1110, HZ - 4, (50, 86, 168), _INK, 4)
+    m.rect(612, HZ - 66, 1078, HZ - 20, (44, 72, 150), (110, 190, 230), 3)
+    m.rect(870, HZ - 56, 940, HZ - 30, (60, 210, 250), _INK, 2)
+    m.rect(1000, HZ - 134, 1060, HZ - 104, (30, 50, 90), _INK, 3); m.rect(1010, HZ - 128, 1050, HZ - 108, (70, 200, 250))  # laptop
+    m.rect(640, HZ - 130, 676, HZ - 104, (200, 210, 230), _INK, 2); m.circ(658, HZ - 136, 10, (230, 240, 250), _INK, 2)     # globe-ish
+    m.rect(740, HZ - 128, 760, HZ - 104, (90, 90, 100), _INK, 2); m.poly([(716, HZ - 128), (784, HZ - 128), (760, HZ - 164), (740, HZ - 164)], (120, 220, 250), _INK, 3)  # lamp
+    m.rect(830, HZ - 274, 940, HZ - 108, (40, 36, 100), _INK, 5); m.rect(842, HZ - 262, 928, HZ - 124, (56, 50, 130)) # high-back chair
+    m.rect(1140, HZ - 140, 1200, HZ - 4, (60, 90, 80), _INK, 3); m.circ(1170, HZ - 160, 34, (80, 150, 90), _INK, 3); m.circ(1150, HZ - 138, 22, (70, 130, 80), _INK, 3)
+    # floor: red carpet + gold border + rug
+    f = _D(floor)
+    f.rect(0, 0, _HW, 14, (30, 50, 100), _INK, 2)
+    f.rect(120, 40, 1160, 220, (54, 40, 150), (90, 190, 240), 5)
+    f.rect(150, 62, 1130, 198, (60, 46, 170), (90, 190, 240), 2)
+    for x in range(180, 1130, 70): cv2.line(floor, (x, 70), (x, 190), (70, 56, 190), 2)
+    f.circ(640, 130, 48, (90, 190, 240), (50, 120, 190), 3); f.circ(640, 130, 26, (60, 46, 170))
+    lights = _bloom(lights, [(560, 250, 200), (1000, 260, 180)], (22, 40, 60), 90)
+    lights = _bloom(lights, [(750, 330, 40)], (30, 70, 90), 30)
+    return _finish(wall, mid, floor, lights)
+
+
 # >>> ENVS (each one is pushed on its own)
 ENVS['tv_studio'] = _tv_studio()
 ENVS['driveway_truck'] = _driveway_truck()
+ENVS['meeting_room'] = _meeting_room()
+ENVS['vance_office'] = _vance_office()
 
 
 # ============================================================== contact sheet: references/envs-C.jpg
