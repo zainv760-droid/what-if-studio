@@ -5,4 +5,3 @@ out/stills/
 .*.tmp.wav
 *.mix.wav
 out/*.mix.json
-out/chunks/

@@ -1,3 +1,12 @@
+# !!! STRICT RULE #1 (owner, 2026-12-16): SMALL STEPS, PUSH IMMEDIATELY !!!
+Your limit can hit at ANY second and unpushed work is LOST. Therefore:
+- Work in MICRO-STEPS of at most ~10 minutes (e.g. 6 shots, half a shotlist, half the sound score, ONE render chunk).
+- The moment a micro-step works: `bash tools/push.sh "[claude-<name>] pNN: <micro-step>"`, THEN start the next. Never do two micro-steps before a push.
+- After every push, update your HANDOFF row `who` cell with the progress marker (e.g. `part3 - scenes 12/30`) in the same push.
+- Render chunks (`out/chunks/*.mp4`) are pushed too (small): push after EACH chunk, so a dead session never repeats a finished chunk.
+- RESUME: if the part is already claimed/started (see HANDOFF row + `git log --oneline -- parts/pNN`), continue at the FIRST unfinished micro-step. Never redo finished steps, never restart the part.
+- Near your limit: push, write "Next action" in HANDOFF (exact next micro-step), push again.
+
 # RAIL STUDIO — instructions for EVERY Claude (manager and workers)
 
 Branch `rail` of github.com/zainv760-droid/what-if-studio. **Never touch branch `main` or any other project's files.** This branch is a separate, self-contained project.
