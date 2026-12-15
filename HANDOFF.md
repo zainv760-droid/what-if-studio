@@ -11,7 +11,7 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 |---|---|---|---|---|---|---|---|
 | assets | - | done | done | done (references/envs-sheet.jpg) | - | done (import test: 53 ENVS) | assetsFinal — DONE; docs/ASSETS.md |
 | demo2 | 30.6 | done | done | done | done (OWNER APPROVED = quality bar) | done | worker1 |
-| p01 | 53.3 | todo | todo | todo | todo | todo | part1 — prompts/p01.md |
+| p01 | 53.3 | done | in progress (1-10/34) | todo | todo | todo | part1 — prompts/p01.md |
 | p02 | 61.0 | todo | todo | todo | todo | todo | (free) — prompts/p02.md |
 | p03 | 65.0 | todo | todo | todo | todo | todo | (free) — prompts/p03.md |
 | p04 | 53.2 | todo | todo | todo | todo | todo | (free) — prompts/p04.md |
@@ -24,6 +24,7 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 OWNER APPROVED `references/demo2-approved/demo2-sound.mp4` (worker1's version) as the quality bar: story-scored music, hand-timed SFX, ALL-CAPS phrase captions with yellow/red words, big chips. Earlier note: demo2 v1 had no sound effects, no transitions, too few text overlays. Fixed in engine (engine/sfx.py, transitions, chips, captions, tools/mix_audio.py, tools/mixcheck.py). Every part must follow docs/SOUND.md.
 
 ## Next action
+- 2026-12-16 [claude-part1] p01 chunk 1 DONE (scenes.py shots 1-10, stills checked OK; shots 11+ are a placeholder = s10 repeated). Next: chunk 2 = shots 11-22 (replace placeholder), chunk 3 = shots 23-34, then sound.json, sheet, render chunks, check_part + mixcheck.
 - 2026-12-15 22:42 PKT [claude-part1] Saari 4 signed-in Claude profiles limit par hain (Jutt/Zain News 3:10 AM, Zainab 3:20 AM, Shanza 3:30 AM, 16 Dec). Chunk 1 (scenes skeleton + shots 1-10) abhi deliver nahi hua. Limit wapas aate hi sirf chunk 1 brief bhejo (6 files), code milte hi save+check+push+Next action update, phir chunk 2.
 - 2026-12-15 [claude-part1] p01 shotlist DONE (34 shots, words_fix timing). Next: scenes.py in chunks of ~10 shots, push after EVERY chunk (owner rule: limit hit ho to agla Claude wahi se start kare). Chunk 1 = skeleton + shots 1-10, chunk 2 = shots 11-22, chunk 3 = shots 23-34, phir sound.json, sheet, render, check_part+mixcheck FLAGS none.
 - 2026-12-15 [claude-assetsFinal] ASSETS DONE: envs.py, docs/ASSETS.md, references/envs-sheet.jpg pushed; import test OK. Ab p01 se p08 ke workers shuru ho sakte hain, docs/ASSETS.md padhein.
