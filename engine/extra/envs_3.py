@@ -307,11 +307,123 @@ def _vance_office():
     return _finish(wall, mid, floor, lights)
 
 
+# ============================================================== ROAD + WALL (cold grey morning, brick wall across the road)
+def _road_floor(floor, dashes=True, col_edge=(190, 190, 196)):
+    f = _D(floor)
+    f.rect(0, 0, _HW, 18, (82, 110, 86)); f.rect(0, 16, _HW, 26, col_edge, _INK, 2)
+    for _ in range(420):
+        x = int(_R.integers(0, _HW)); y = int(_R.integers(30, FH)); v = int(_R.integers(54, 108))
+        cv2.circle(floor, (x, y), int(_R.integers(1, 3)), (v, v + 2, v + 8), -1)
+    for x in range(0, _HW, 70): cv2.line(floor, (x, 26), (x - 6, FH), (58, 58, 66), 1)
+    if dashes:
+        for x in range(30, _HW, 190): f.rect(x, 188, x + 90, 198, (210, 226, 240))
+    f.rect(0, 238, _HW, FH, (40, 40, 48))
+
+
+def _road_wall():
+    wall = _grad(HZ, _HW, (170, 156, 150), (222, 214, 206), 1.0)      # cold overcast morning
+    mid = np.zeros((HZ + 10, _HW, 3), np.uint8)
+    floor = _grad(FH, _HW, (92, 90, 100), (60, 60, 70), 0.9)
+    lights = np.zeros((H, W, 3), np.uint8)
+    d = _D(wall)
+    for cx, cy, a in ((180, 90, 160), (620, 150, 200), (1100, 80, 170)):
+        d.ell(cx, cy, a, 26, (206, 200, 196)); d.ell(cx + 60, cy + 20, a // 2, 18, (190, 184, 180))
+    d.circ(300, 250, 44, (200, 232, 250)); d.circ(300, 250, 26, (232, 246, 255))
+    pts = [(x, 372 + 30 * math.sin(2 * math.pi * 2 * x / _HW + 1) + 14 * math.sin(2 * math.pi * 5 * x / _HW)) for x in range(0, _HW + 8, 8)]
+    d.poly(pts + [(_HW, HZ), (0, HZ)], (116, 130, 118))
+    pts = [(x, 420 + 18 * math.sin(2 * math.pi * 3 * x / _HW) + 8 * math.sin(2 * math.pi * 7 * x / _HW + 2)) for x in range(0, _HW + 8, 8)]
+    d.poly(pts + [(_HW, HZ), (0, HZ)], (96, 124, 96))
+    for x in range(40, _HW, 120):         # bare grey fence posts
+        d.rect(x, 430, x + 6, HZ, (120, 110, 104)); 
+    d.ln((0, 440), (_HW, 440), (130, 120, 112), 2); d.ln((0, 458), (_HW, 458), (130, 120, 112), 2)
+    m = _D(mid)
+    # the wall: tall brick wall standing across the road (right of centre)
+    X0, X1, Y0 = 640, 1240, HZ - 330
+    m.rect(X0, Y0, X1, HZ + 4, (60, 78, 160), _INK, 5)
+    for r, yy in enumerate(range(Y0 + 6, HZ, 32)):
+        m.ln((X0, yy), (X1, yy), (36, 44, 100), 3)
+        for xx in range(X0 + (0 if r % 2 else 30), X1, 60): m.ln((xx, yy), (xx, yy + 32), (36, 44, 100), 3)
+    m.rect(X0 - 12, Y0 - 22, X1 + 12, Y0 + 2, (150, 156, 168), _INK, 4)          # cap stones
+    for k in range(14):                                                             # hazard stripes at the base
+        x = X0 + k * 42
+        m.poly([(x, HZ - 40), (x + 21, HZ - 40), (x + 42, HZ), (x + 21, HZ)], (30, 210, 250), None)
+    m.rect(X0, HZ - 42, X1, HZ, None, _INK, 3)
+    m.rect(X0 + 250, Y0 + 60, X0 + 360, Y0 + 120, (40, 40, 220), _INK, 4)           # red STOP plate (no words)
+    m.rect(X0 + 266, Y0 + 84, X0 + 344, Y0 + 96, (240, 240, 244), None)
+    # cones + wooden sawhorse in front on both sides
+    for x in (560, 598):
+        m.poly([(x - 18, HZ - 2), (x + 18, HZ - 2), (x + 8, HZ - 50), (x - 8, HZ - 50)], (30, 130, 250), _INK, 3)
+        m.rect(x - 10, HZ - 30, x + 10, HZ - 22, (240, 240, 244), None)
+    # distant trucks / crows
+    for x, y in ((420, 140), (470, 112), (1180, 200)): d.ln((x - 14, y), (x, y - 8), (60, 56, 60), 3); d.ln((x, y - 8), (x + 14, y), (60, 56, 60), 3)
+    f = floor
+    _road_floor(f)
+    # the road bends around the wall: gravel detour path on the lawn strip
+    fd = _D(floor)
+    fd.poly([(620, 20), (1180, 20), (1230, 2), (560, 2)], (96, 130, 150))
+    for x in range(580, 1230, 26): cv2.circle(floor, (x, 12), 2, (140, 170, 190), -1)
+    lights = _bloom(lights, [(300, 250, 140)], (40, 56, 70), 80)
+    return _finish(wall, mid, floor, lights)
+
+
+# ============================================================== ROAD + CLOSED GATE (night, chain + padlock)
+def _road_gate():
+    wall = _grad(HZ, _HW, (40, 22, 14), (90, 56, 40), 1.2)
+    mid = np.zeros((HZ + 10, _HW, 3), np.uint8)
+    floor = _grad(FH, _HW, (62, 56, 54), (32, 28, 30), 0.9)
+    lights = np.zeros((H, W, 3), np.uint8)
+    d = _D(wall)
+    for _ in range(150):
+        cv2.circle(wall, (int(_R.integers(0, _HW)), int(_R.integers(4, 260))), int(_R.integers(1, 3)), (236, 226, 206), -1, cv2.LINE_AA)
+    d.circ(150, 90, 40, (200, 230, 240)); d.circ(138, 82, 10, (170, 196, 210))
+    pts = [(x, 380 + 34 * math.sin(2 * math.pi * 2 * x / _HW + 2) + 14 * math.sin(2 * math.pi * 6 * x / _HW)) for x in range(0, _HW + 8, 8)]
+    d.poly(pts + [(_HW, HZ), (0, HZ)], (46, 36, 34))
+    for x in range(30, _HW, 90):           # dark pines
+        h = 80 + int(_R.integers(0, 50))
+        d.poly([(x - 34, HZ), (x, HZ - h - 70), (x + 34, HZ)], (46, 60, 30)); d.poly([(x - 26, HZ - 50), (x, HZ - h - 100), (x + 26, HZ - 50)], (54, 72, 36))
+    m = _D(mid)
+    # compound: long fence both sides + the big steel gate across the road
+    GX0, GX1 = 560, 1000
+    for x in list(range(0, GX0 - 20, 34)) + list(range(GX1 + 40, _HW, 34)):
+        m.ln((x, HZ - 150), (x, HZ), (100, 100, 110), 3)
+    for yy in (HZ - 150, HZ - 100, HZ - 50): m.ln((0, yy), (GX0 - 20, yy), (100, 100, 110), 3); m.ln((GX1 + 40, yy), (_HW, yy), (100, 100, 110), 3)
+    for x in range(0, GX0 - 20, 20): m.ln((x, HZ - 150), (x + 20, HZ - 168), (110, 110, 120), 2)       # barbed wire
+    for x in range(GX1 + 40, _HW, 20): m.ln((x, HZ - 150), (x + 20, HZ - 168), (110, 110, 120), 2)
+    for px in (GX0 - 40, GX1 + 24):        # stone gate posts
+        m.rect(px, HZ - 330, px + 56, HZ + 2, (120, 130, 150), _INK, 5); m.rect(px - 8, HZ - 346, px + 64, HZ - 326, (160, 170, 190), _INK, 4)
+        m.circ(px + 28, HZ - 368, 22, (170, 190, 210), _INK, 3)
+    m.rect(GX0 + 16, HZ - 300, GX1 - 8, HZ - 280, (60, 70, 90), _INK, 4)       # top beam
+    for k, x in enumerate(range(GX0 + 20, GX1, 38)):
+        m.rect(x, HZ - 292, x + 14, HZ - 4, (66, 78, 100), _INK, 3); m.poly([(x - 4, HZ - 292), (x + 18, HZ - 292), (x + 7, HZ - 330)], (80, 96, 130), _INK, 2)
+    m.rect(GX0 + 16, HZ - 150, GX1 - 8, HZ - 136, (60, 70, 90), _INK, 3); m.rect(GX0 + 16, HZ - 60, GX1 - 8, HZ - 46, (60, 70, 90), _INK, 3)
+    m.ln((780, HZ - 292), (780, HZ - 4), (30, 26, 36), 6)                       # centre seam where the two leaves meet
+    # chain + big padlock at the seam
+    for i in range(8):
+        cx = 748 + i * 9; cy = HZ - 160 + 6 * math.sin(i)
+        m.ell(cx, cy, 8, 5, (90, 200, 240), 0, 0, 360, 2)
+    m.rect(766, HZ - 150, 796, HZ - 118, (40, 190, 240), _INK, 3); m.ell(781, HZ - 152, 9, 11, (40, 190, 240), 0, 180, 360, 4)
+    m.circ(781, HZ - 134, 3, (30, 26, 36))
+    m.rect(1030, HZ - 250, 1124, HZ - 190, (40, 40, 220), _INK, 4); m.rect(1044, HZ - 226, 1110, HZ - 214, (240, 240, 244), None)   # NO ENTRY plate
+    m.rect(1074, HZ - 190, 1080, HZ - 4, (100, 100, 110), _INK, 2)
+    # floodlight on a pole (left)
+    m.rect(450, HZ - 360, 458, HZ, (90, 90, 100), _INK, 3); m.rect(430, HZ - 372, 490, HZ - 354, (70, 70, 80), _INK, 3); m.circ(440, HZ - 364, 8, (190, 250, 255)); m.circ(480, HZ - 364, 8, (190, 250, 255))
+    _road_floor(floor, col_edge=(120, 120, 130))
+    for x in range(0, _HW, 90): cv2.line(floor, (x, 26), (x + 30, 120), (50, 46, 50), 1)
+    fd = _D(floor); fd.rect(0, 224, _HW, FH, (24, 22, 26))
+    lights = _bloom(lights, [(440, 106, 60), (480, 106, 60)], (90, 110, 120), 44)
+    lights = _bloom(lights, [(780, 330, 260)], (46, 36, 24), 110)
+    _cone(lights, 460, 112, 300, 700, 700, (30, 34, 40))
+    lights = _bloom(lights, [(150, 90, 120)], (40, 50, 60), 70)
+    return _finish(wall, mid, floor, lights)
+
+
 # >>> ENVS (each one is pushed on its own)
 ENVS['tv_studio'] = _tv_studio()
 ENVS['driveway_truck'] = _driveway_truck()
 ENVS['meeting_room'] = _meeting_room()
 ENVS['vance_office'] = _vance_office()
+ENVS['road_wall'] = _road_wall()
+ENVS['road_gate'] = _road_gate()
 
 
 # ============================================================== contact sheet: references/envs-C.jpg
