@@ -265,11 +265,72 @@ def _city(night):
     return _finish(wall, mid, floor, lights)
 
 
+# ============================================================== BRIDGE (day): big red suspension bridge over the sea
+def _gull(d, x, y, s=1.0, col=(250, 250, 252)):
+    for sg in (-1, 1):
+        pts = [(x, y)] + [(x + sg * i * 7 * s, y - 9 * s * math.sin(i * math.pi / 5) + i * 1.5 * s) for i in range(1, 6)]
+        cv2.polylines(d.a, [np.array(pts, np.int32)], False, d.c(col), 3, cv2.LINE_AA)
+
+
+def _bridge_day():
+    wall = _sky([(0, (236, 150, 54)), (.5, (246, 200, 120)), (1, (252, 238, 206))]); d = _D(wall); raw = _D(wall)
+    raw.circ(800, 110, 52, (170, 232, 255)); raw.circ(800, 110, 34, (120, 236, 255))
+    for cx, cy, a, b in ((1030, 100, 150, 20), (1500, 160, 120, 16), (2100, 90, 170, 20), (80, 190, 110, 14)):
+        raw.ell(cx, cy, a, b, (254, 252, 250)); raw.ell(cx + 46, cy - 12, a * .55, b, (254, 252, 250))
+    for gx, gy, sc in ((600, 220, 1.2), (690, 250, 1.0), (1700, 200, 1.1), (1180, 150, 0.9)): _gull(raw, gx, gy, sc)
+    # far shore (hazy city + hills) and the sea
+    _band(d, 330, 14, 4, (200, 190, 170), 0.5)
+    x = 40
+    while x < TW:
+        w = int(_R.integers(30, 60)); h = int(_R.integers(30, 90))
+        d.rect(x, 340 - h, x + w, 345, (206, 182, 170)); x += w + int(_R.integers(2, 20))
+    sea = grad_img(HZ - 345, TW, (200, 170, 70), (150, 110, 28), 1.0); wall[345:HZ] = sea
+    for y in range(352, HZ - 36, 10):
+        for x in range(int(_R.integers(0, 60)), TW, 90):
+            xx = x + (y * 7) % 50; cv2.line(wall, (xx, y), (xx + 24, y), (240, 214, 150), 2, cv2.LINE_AA)
+    for x, y in ((560, 378), (1480, 372), (2200, 380)):   # little sailboat
+        d.poly([(x - 30, y), (x + 30, y), (x + 20, y + 12), (x - 20, y + 12)], (70, 70, 190), _INK, 2); d.poly([(x, y - 4), (x, y - 46), (x + 26, y - 4)], (250, 250, 252), _INK, 2)
+    # ---- mid layer: three red towers, cables, hangers, railing
+    mid = np.zeros((HZ + 10, TW, 3), np.uint8); m = _D(mid)
+    RED, RED_D = (50, 74, 232), (36, 48, 176)
+    DECK = HZ - 36
+    for tx in (320, 1260, 2200):
+        for lx in (tx - 56, tx + 30):
+            m.rect(lx, 46, lx + 28, HZ + 8, RED, _INK, 3); m.rect(lx, 46, lx + 10, HZ + 8, RED_D)
+        for by in (96, 190, 290):
+            m.rect(tx - 56, by, tx + 58, by + 18, RED, _INK, 3)
+        m.rect(tx - 64, 30, tx - 20, 52, RED, _INK, 3); m.rect(tx + 22, 30, tx + 66, 52, RED, _INK, 3)
+    xs_t = [320, 1260, 2200, 320 + TW]
+    for i in range(3):
+        x0, x1 = xs_t[i], xs_t[i + 1]
+        # catenary: tower top (y=52) sagging to DECK-70 in the middle
+        pts = [(x0 + (x1 - x0) * u / 40, 52 + (DECK - 70 - 52) * (1 - (2 * u / 40 - 1) ** 2)) for u in range(41)]
+        cv2.polylines(mid, [np.array(pts, np.int32)], False, _INK, 9, cv2.LINE_AA); cv2.polylines(mid, [np.array(pts, np.int32)], False, RED, 5, cv2.LINE_AA)
+        for k, (hx, hy) in enumerate(pts):
+            if k % 2 == 1 and 8 < k < 33: cv2.line(mid, (int(hx), int(hy)), (int(hx), DECK), RED_D, 2, cv2.LINE_AA)
+    # deck + railing
+    m.rect(0, DECK, TW, HZ + 8, (150, 150, 170), _INK, 3)
+    m.rect(0, DECK, TW, DECK + 10, (190, 190, 206))
+    for x in range(0, TW, 40): m.rect(x, DECK - 34, x + 6, DECK, (200, 200, 214), _INK, 1)
+    m.rect(0, DECK - 36, TW, DECK - 28, (206, 206, 222), _INK, 2)
+    # ---- floor: asphalt lane
+    ctx = _D(np.zeros((1, 1, 3), np.uint8))
+    floor = grad_img(FH, TW, (116, 112, 122), (70, 66, 78), 0.9)
+    cv2.rectangle(floor, (0, 0), (TW, 22), (196, 196, 210), -1); cv2.line(floor, (0, 22), (TW, 22), (60, 58, 70), 3)
+    for x in range(0, TW, 220): cv2.rectangle(floor, (x, 150), (x + 110, 160), (80, 214, 248), -1)
+    for x in range(0, TW, 64): cv2.line(floor, (x, 22), (x - 8, 22 + 14), (150, 150, 164), 2)
+    _specks(floor, 800, [(96, 92, 104), (136, 132, 144), (64, 60, 72)], (1, 3), 30, ctx)
+    cv2.rectangle(floor, (0, 66), (TW, 74), (240, 240, 246), -1)
+    lights = np.zeros((H, W, 3), np.uint8); lights = _bloom(lights, [(800, 110, 150)], (14, 48, 80), 80)
+    return _finish(wall, mid, floor, lights)
+
+
 # >>> ENVS (each one is pushed on its own)
 ENVS['desert_day'] = _desert(False)
 ENVS['desert_night'] = _desert(True)
 ENVS['city_street_day'] = _city(False)
 ENVS['city_street_night'] = _city(True)
+ENVS['bridge_day'] = _bridge_day()
 
 # ============================================================== contact sheet: references/envs-B.jpg
 NAMES = ['desert_day', 'desert_night', 'city_street_day', 'city_street_night', 'bridge_day', 'highway', 'mountain_pass', 'snow_road', 'rain_road']
