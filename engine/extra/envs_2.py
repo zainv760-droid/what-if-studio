@@ -509,6 +509,70 @@ def _snow_road():
     return _finish(wall, mid, floor, lights)
 
 
+# ============================================================== RAIN ROAD: storm sky, lightning, wet road, gas station, poles
+def _rain_tree(d, x, base, s=1.0):
+    d.poly([(x - 8 * s, base), (x - 4 * s, base - 120 * s), (x + 6 * s, base - 120 * s), (x + 10 * s, base)], (44, 52, 70), _INK, 2)
+    for dx, dy, r in ((0, -150, 50), (-40, -120, 38), (42, -122, 38), (-10, -186, 34)):
+        d.circ(x + dx * s, base + dy * s, r * s, (70, 100, 70), _INK, 2)
+    d.circ(x - 14 * s, base - 160 * s, 24 * s, (92, 126, 88))
+
+
+def _rain_road():
+    wall = _sky([(0, (74, 66, 56)), (.5, (112, 104, 88)), (1, (150, 142, 120))]); d = _D(wall); raw = _D(wall)
+    for cx, cy, a, b in ((260, 70, 330, 50), (860, 110, 360, 56), (1500, 60, 340, 52), (2080, 120, 330, 52), (2500, 70, 280, 48)):
+        raw.ell(cx, cy, a, b, (92, 84, 72)); raw.ell(cx + 80, cy + 26, a * .7, b * .8, (112, 104, 92))
+    # lightning bolt + flash glow
+    bolt = [(1000, 0), (968, 96), (1004, 104), (950, 214), (1012, 196), (930, 330)]
+    cv2.polylines(wall, [np.array(bolt, np.int32)], False, (230, 250, 255), 6, cv2.LINE_AA)
+    g = np.zeros_like(wall); cv2.polylines(g, [np.array(bolt, np.int32)], False, (120, 90, 60), 18, cv2.LINE_AA)
+    wall[:] = cv2.add(wall, cv2.GaussianBlur(g, (0, 0), 22))
+    _band(d, 380, 24, 3, (92, 112, 100), 0.8); _band(d, 424, 16, 5, (70, 96, 78), 2.0, ol=(48, 66, 56))
+    for x in range(20, TW, 60): d.circ(x, 432 + int(8 * math.sin(x / 40.0)), int(_R.integers(14, 24)), (60, 86, 66))
+    # ---- mid layer: gas station (lit canopy), utility poles + wires, trees, bus sign
+    mid = np.zeros((HZ + 10, TW, 3), np.uint8); m = _D(mid); mr = _D(mid)
+    for x, sc in ((120, 1.0), (2300, 1.1), (1750, .9)): _rain_tree(m, x, HZ + 6, sc)
+    # gas station
+    sx = 560
+    m.rect(sx, HZ - 134, sx + 360, HZ - 100, (60, 60, 200), _INK, 3); m.rect(sx, HZ - 108, sx + 360, HZ - 100, (250, 250, 252))
+    cv2.putText(mid, 'GAS', (sx + 138, HZ - 112), cv2.FONT_HERSHEY_SIMPLEX, 0.8, (252, 252, 252), 3, cv2.LINE_AA)
+    for px in (sx + 20, sx + 330): m.rect(px, HZ - 100, px + 14, HZ + 8, (190, 190, 204), _INK, 3)
+    mr.rect(sx + 30, HZ - 99, sx + 330, HZ - 92, (170, 240, 255))
+    for px in (sx + 90, sx + 220):
+        m.rect(px, HZ - 74, px + 34, HZ + 6, (210, 210, 222), _INK, 3); m.rect(px + 5, HZ - 66, px + 29, HZ - 46, (110, 220, 250), _INK, 2)
+        m.rect(px + 34, HZ - 58, px + 50, HZ - 54, (40, 40, 52))
+    m.rect(sx + 292, HZ - 220, sx + 306, HZ - 134, (150, 150, 164), _INK, 2); m.rect(sx + 270, HZ - 252, sx + 330, HZ - 218, (60, 60, 200), _INK, 3)
+    cv2.putText(mid, 'OPEN', (sx + 274, HZ - 228), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (252, 252, 252), 2, cv2.LINE_AA)
+    # utility poles
+    for x in (260, 1180, 1520, 2060):
+        m.rect(x - 7, HZ - 300, x + 7, HZ + 8, (64, 80, 110), _INK, 3); m.rect(x - 46, HZ - 280, x + 46, HZ - 270, (64, 80, 110), _INK, 2); m.rect(x - 34, HZ - 244, x + 34, HZ - 236, (64, 80, 110), _INK, 2)
+    for xa, xb in ((260, 1180), (1180, 1520), (1520, 2060)):
+        for yy in (-275, -240):
+            pts = [(xa + (xb - xa) * u / 20, HZ + yy + 28 * math.sin(math.pi * u / 20)) for u in range(21)]
+            cv2.polylines(mid, [np.array(pts, np.int32)], False, _INK, 2, cv2.LINE_AA)
+    # bus stop sign
+    m.rect(1000, HZ - 150, 1010, HZ + 8, (150, 150, 164), _INK, 2); m.rect(978, HZ - 190, 1034, HZ - 140, (60, 190, 240), _INK, 3); cv2.putText(mid, 'BUS', (984, HZ - 156), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (50, 40, 50), 2, cv2.LINE_AA)
+    # ---- floor: wet asphalt with puddle reflections
+    floor = grad_img(FH, TW, (84, 80, 82), (46, 44, 52), 0.9)
+    cv2.rectangle(floor, (0, 0), (TW, 30), (110, 116, 120), -1); cv2.line(floor, (0, 30), (TW, 30), (40, 40, 50), 3)
+    for x in range(0, TW, 250): cv2.rectangle(floor, (x, 160), (x + 110, 168), (110, 200, 226), -1)
+    cv2.rectangle(floor, (0, 238), (TW, 244), (200, 200, 210), -1)
+    _specks(floor, 400, [(70, 68, 76), (100, 98, 106)], (1, 3), 36, None)
+    for x, y, a in ((300, 110, 120), (900, 190, 150), (1500, 120, 130), (2150, 200, 140)):
+        cv2.ellipse(floor, (x, y), (a, 16), 0, 0, 360, (96, 86, 78), -1, cv2.LINE_AA); cv2.ellipse(floor, (x - a // 3, y - 3), (a // 2, 5), 0, 0, 360, (150, 190, 214), -1, cv2.LINE_AA)
+        for k in range(3): cv2.ellipse(floor, (x + k * 34 - 30, y), (14 + k * 4, 4), 0, 0, 360, (140, 130, 120), 1, cv2.LINE_AA)
+    # warm reflection of the canopy on the wet road
+    gl = np.zeros_like(floor); cv2.rectangle(gl, (620, 44), (880, 86), (40, 70, 80), -1)
+    floor[:] = cv2.add(floor, cv2.GaussianBlur(gl, (0, 0), 14))
+    lights = np.zeros((H, W, 3), np.uint8)
+    lights = _bloom(lights, [(720, 370, 150), (1000, 110, 160)], (30, 84, 112), 56)
+    # rain streaks (baked: wall + mid so the still reads as heavy rain)
+    for img, hh in ((wall, HZ), (floor, FH)):
+        for _ in range(900 if img is wall else 360):
+            x = int(_R.integers(0, TW)); y = int(_R.integers(0, hh)); L = int(_R.integers(14, 30))
+            cv2.line(img, (x, y), (x - L // 3, y + L), (206, 196, 180), 1, cv2.LINE_AA)
+    return _finish(wall, mid, floor, lights)
+
+
 # >>> ENVS (each one is pushed on its own)
 ENVS['desert_day'] = _desert(False)
 ENVS['desert_night'] = _desert(True)
@@ -518,6 +582,7 @@ ENVS['bridge_day'] = _bridge_day()
 ENVS['highway'] = _highway()
 ENVS['mountain_pass'] = _mountain_pass()
 ENVS['snow_road'] = _snow_road()
+ENVS['rain_road'] = _rain_road()
 
 # ============================================================== contact sheet: references/envs-B.jpg
 NAMES = ['desert_day', 'desert_night', 'city_street_day', 'city_street_night', 'bridge_day', 'highway', 'mountain_pass', 'snow_road', 'rain_road']
