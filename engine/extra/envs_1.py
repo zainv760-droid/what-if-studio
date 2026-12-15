@@ -649,3 +649,32 @@ ENVS['kitchen'] = _kitchen()
 ENVS['living_room'] = _living_room()
 ENVS['dad_garage'] = _garage()
 ENVS['mailbox_street'] = _street()
+
+
+# ============================================================== contact sheet: references/envs-A.jpg
+NAMES = ['lawn_ring_day', 'lawn_ring_dusk', 'lawn_ring_night', 'kitchen', 'living_room', 'dad_garage', 'mailbox_street']
+
+
+def sheet(path=None):
+    """named 3-column grid of every env in this file, each with HERO_18 + LILY_9 for scale."""
+    from engine.extra.cast import put
+    cam = Cam(1.0, W / 2, H / 2); tiles = []
+    for n in NAMES:
+        begin_frame()
+        img = background(cam, n, 0, 0, 0, 1.0, 1.0)
+        for x, who in ((250, 'HERO_18'), (520, 'LILY_9')):
+            shadow(img, cam, x, GY, 26, 5); put(img, cam, who, x, GY)
+        t = cv2.resize(finish(img, new_fx(), 0.0), (640, 360), interpolation=cv2.INTER_AREA)
+        cv2.rectangle(t, (0, 0), (640, 32), (22, 20, 26), -1)
+        cv2.putText(t, n, (12, 23), cv2.FONT_HERSHEY_SIMPLEX, 0.72, (255, 255, 255), 2, cv2.LINE_AA)
+        cv2.rectangle(t, (0, 0), (639, 359), (22, 20, 26), 2)
+        tiles.append(t)
+    while len(tiles) % 3: tiles.append(np.full((360, 640, 3), 22, np.uint8))
+    rows = [np.concatenate(tiles[i:i + 3], axis=1) for i in range(0, len(tiles), 3)]
+    path = path or os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'references', 'envs-A.jpg'))
+    cv2.imwrite(path, np.concatenate(rows, axis=0), [cv2.IMWRITE_JPEG_QUALITY, 88])
+    return path
+
+
+if __name__ == '__main__':
+    print(sheet())
