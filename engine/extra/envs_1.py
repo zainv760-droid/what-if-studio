@@ -360,8 +360,107 @@ def _kitchen():
     return mk_env(wall, mid, floor, lights)
 
 
+
+# ============================================================== LIVING ROOM  (evening, sage wallpaper, lamp glow, family photos, stairs)
+def _photo(d, x, y, w, h, kind):
+    d.rect(x, y, x + w, y + h, (60, 100, 150), _INK, 3); d.rect(x + 7, y + 7, x + w - 7, y + h - 7, (236, 226, 206), _INK, 2)
+    cx, by = x + w // 2, y + h - 12
+    if kind == 0:    # two figures + sun
+        d.circ(x + w - 20, y + 22, 8, (70, 200, 250)); d.circ(cx - 12, by - 40, 7, (240, 240, 244), _INK, 2); d.ln((cx - 12, by - 33), (cx - 12, by - 8), _INK, 3)
+        d.circ(cx + 8, by - 28, 6, (240, 240, 244), _INK, 2); d.ln((cx + 8, by - 22), (cx + 8, by - 8), (160, 140, 240), 4)
+    elif kind == 1:  # a house
+        d.rect(cx - 18, by - 26, cx + 18, by, (100, 130, 220), _INK, 2); d.poly([(cx - 24, by - 26), (cx, by - 48), (cx + 24, by - 26)], (80, 90, 170), _INK, 2)
+    else:            # a heart
+        d.circ(cx - 8, by - 28, 10, (90, 90, 230)); d.circ(cx + 8, by - 28, 10, (90, 90, 230)); d.poly([(cx - 17, by - 24), (cx + 17, by - 24), (cx, by - 4)], (90, 90, 230))
+
+
+def _living_room():
+    wall = np.zeros((HZ, TW, 3), np.uint8); wall[:] = (140, 176, 150)
+    d = _D(wall, (0.92, 0.9, 0.96))
+    for x in range(0, TW, 70): d.rect(x, 40, x + 22, 360, (150, 188, 160))        # soft wallpaper stripes
+    for x in range(35, TW, 70):
+        for y in range(70, 340, 80): d.circ(x, y, 4, (170, 204, 178))
+    d.rect(0, 0, TW, 34, (226, 232, 236)); d.rect(0, 30, TW, 42, (120, 150, 126), _INK, 2)
+    d.rect(0, 352, TW, HZ, (230, 236, 238))                                          # white wainscot panels
+    for x in range(0, TW, 128): d.rect(x + 14, 376, x + 114, 450, (240, 244, 246), (170, 184, 188), 3)
+    d.rect(0, 344, TW, 358, (200, 212, 216), _INK, 2); d.rect(0, 452, TW, 472, (190, 202, 208), _INK, 2)
+    # family-photo collage over the sofa
+    for i, (x, y, w, h, k) in enumerate(((318, 92, 86, 106, 0), (418, 70, 112, 84, 1), (546, 96, 92, 112, 2), (432, 170, 86, 100, 2), (326, 214, 80, 96, 1), (552, 226, 90, 92, 0))):
+        _photo(d, x, y, w, h, k)
+    # the window: night, moon, the black silhouette of the oak (painted on its own patch, then framed)
+    glass_win = np.zeros((208, 192, 3), np.uint8)
+    for y in range(208): glass_win[y, :] = (int(52 - 22 * y / 208.0), int(26 - 10 * y / 208.0), 18)
+    for _ in range(24): cv2.circle(glass_win, (int(_R.integers(4, 188)), int(_R.integers(4, 130))), 1, (236, 226, 206), -1)
+    cv2.circle(glass_win, (146, 44), 34, (110, 76, 60), -1, cv2.LINE_AA); cv2.circle(glass_win, (146, 44), 20, (224, 236, 242), -1, cv2.LINE_AA)
+    cv2.rectangle(glass_win, (0, 154), (192, 208), (34, 54, 40), -1); cv2.rectangle(glass_win, (76, 124), (92, 160), (30, 36, 56), -1)
+    for cx_, cy_, r_ in ((84, 104, 38), (60, 118, 26), (110, 118, 26)): cv2.circle(glass_win, (cx_, cy_), r_, (36, 62, 44), -1, cv2.LINE_AA)
+    d.rect(874, 86, 1086, 314, (246, 246, 248), _INK, 4)
+    wall[96:304, 884:1076] = glass_win
+    d.ln((980, 96), (980, 304), (246, 246, 248), 7); d.ln((884, 200), (1076, 200), (246, 246, 248), 6)
+    d.rect(860, 312, 1100, 330, (230, 232, 236), _INK, 3); d.rect(850, 72, 1110, 86, (70, 96, 150), _INK, 3)
+    for x0, sg in ((872, 1), (1088, -1)):
+        d.poly([(x0, 80), (x0 + sg * 74, 80), (x0 + sg * 54, 200), (x0 + sg * 80, 330), (x0, 330)], (70, 84, 176), (40, 46, 108), 3)
+        for k in range(1, 5): d.ln((x0 + sg * (k * 15), 84), (x0 + sg * (k * 13), 326), (56, 66, 148), 2)
+    # right half: wall shelves with books/trophy and a stair opening
+    for y in (130, 220):
+        d.rect(1740, y, 1960, y + 12, (70, 112, 170), _INK, 3)
+        x = 1750
+        while x < 1940:
+            w = int(_R.integers(14, 28)); h = int(_R.integers(40, 80)); d.rect(x, y - h, x + w, y, [(70, 80, 210), (200, 140, 80), (80, 190, 220), (120, 170, 100), (170, 110, 190)][int(_R.integers(5))], _INK, 2); x += w + 3
+    # ---- mid
+    mid = np.zeros((HZ + 10, TW, 3), np.uint8); d = _D(mid, (0.92, 0.9, 0.96))
+    SOFA, SOFA_D = (60, 140, 220), (44, 112, 188)
+    # sofa
+    d.rect(296, 320, 780, 440, SOFA, _INK, 4)
+    for x in (306, 460, 614): d.rect(x, 326, x + 154, 400, SOFA_D, _INK, 3)
+    d.rect(296, 396, 780, 456, SOFA, _INK, 4); d.rect(268, 352, 316, 460, SOFA_D, _INK, 4); d.rect(760, 352, 808, 460, SOFA_D, _INK, 4)
+    d.rect(300, 456, 776, 466, (40, 56, 90)); d.rect(284, 462, 304, 478, (50, 70, 110), _INK, 2); d.rect(764, 462, 784, 478, (50, 70, 110), _INK, 2)
+    d.poly([(330, 352), (404, 346), (410, 410), (336, 416)], (160, 150, 236), _INK, 3); d.poly([(660, 350), (736, 354), (730, 416), (654, 410)], (90, 200, 245), _INK, 3)
+    d.poly([(548, 440), (780, 430), (780, 456), (548, 456)], (110, 140, 90), _INK, 2)   # folded blanket
+    # armchair (left)
+    d.rect(40, 330, 214, 450, (80, 110, 160), _INK, 4); d.rect(26, 372, 66, 462, (64, 92, 138), _INK, 3); d.rect(190, 372, 232, 462, (64, 92, 138), _INK, 3)
+    d.rect(60, 396, 200, 456, (90, 124, 176), _INK, 3); d.rect(50, 462, 64, 478, (40, 56, 90)); d.rect(196, 462, 210, 478, (40, 56, 90))
+    # standing lamp by the window (its glow is added in the lights layer)
+    d.rect(826, 292, 836, 462, (60, 70, 90), _INK, 2); d.ell(831, 468, 34, 8, (60, 70, 90)); _D(mid).poly([(790, 288), (872, 288), (858, 224), (804, 224)], (110, 214, 255), _INK, 3)
+    # side table, plant, phone-less lamp
+    d.rect(1130, 402, 1250, 416, (70, 112, 170), _INK, 3); d.rect(1140, 416, 1150, 478, (70, 112, 170), _INK, 2); d.rect(1230, 416, 1240, 478, (70, 112, 170), _INK, 2)
+    d.rect(1160, 358, 1220, 402, (60, 90, 190), _INK, 3); _bush(d, 1190, 330, 34, ((46, 120, 60), (62, 150, 76), (86, 180, 100)))
+    d.rect(1128, 380, 1158, 402, (236, 226, 206), _INK, 2)
+    # TV on a low cabinet
+    d.rect(1330, 412, 1700, 478, (70, 112, 170), _INK, 4); d.ln((1514, 412), (1514, 478), (40, 66, 104), 3)
+    d.rect(1390, 250, 1640, 410, (36, 34, 40), _INK, 5); d.rect(1402, 262, 1628, 398, (130, 110, 90), _INK, 2); d.rect(1500, 410, 1530, 418, (60, 60, 70))
+    # bookshelf cabinet + stairs (right)
+    d.rect(1726, 300, 1974, 478, (70, 112, 170), _INK, 4)
+    for y in (360, 420): d.ln((1726, y), (1974, y), (40, 66, 104), 3)
+    for i in range(8):
+        x0 = 2070 + i * 46; y0 = 478 - 36 * (i + 1)
+        d.rect(x0, y0, x0 + 46, 478, (84, 130, 188), _INK, 3); d.ln((x0, y0), (x0 + 46, y0), (190, 220, 238), 3)
+    d.ln((2064, 430), (2440, 128), (50, 76, 116), 7)
+    for k in range(9): d.ln((2070 + k * 44, 428 - k * 33), (2070 + k * 44, 400 - k * 33 + 60), (50, 76, 116), 4)
+    d.rect(2430, 128, 2446, 478 - 36 * 8 + 20, (50, 76, 116), _INK, 2)
+    # ---- floor: wood planks + a round braided rug
+    ctx = _D(np.zeros((1, 1, 3), np.uint8), (0.92, 0.9, 0.96))
+    floor = grad_img(FH, TW, ctx.c((70, 108, 160)), ctx.c((44, 70, 112)), 0.85)
+    for y in (46, 108, 184): cv2.line(floor, (0, y), (TW, y), ctx.c((34, 56, 92)), 3)
+    for i, y in enumerate((0, 46, 108, 184)):
+        for x in range((i % 2) * 150, TW, 300): cv2.line(floor, (x, y), (x - 20 - i * 22, (46, 108, 184, 250)[i]), ctx.c((34, 56, 92)), 2)
+    cv2.rectangle(floor, (0, 0), (TW, 10), ctx.c((190, 202, 208)), -1)
+    for rx, ry, col in ((340, 74, (60, 56, 148)), (300, 64, (222, 232, 240)), (260, 54, (72, 70, 170)), (200, 40, (210, 150, 90)), (130, 26, (60, 56, 148))):
+        cv2.ellipse(floor, (700, 112), (rx, ry), 0, 0, 360, ctx.c(col), -1, cv2.LINE_AA)
+    cv2.ellipse(floor, (700, 112), (340, 74), 0, 0, 360, ctx.c(_INK), 3, cv2.LINE_AA)
+    # ---- lights: lamp pool, moon through the window, TV flicker
+    lights = np.zeros((H, W, 3), np.uint8)
+    lights = _bloom(lights, [(831, 256, 120), (831, 300, 70)], (22, 70, 112), 56)
+    pool = np.zeros_like(lights); cv2.ellipse(pool, (820, 590), (300, 60), 0, 0, 360, (12, 40, 66), -1)
+    lights = cv2.add(lights, cv2.GaussianBlur(pool, (0, 0), 40))
+    beam = np.zeros_like(lights); cv2.fillPoly(beam, [np.array([(884, 310), (1076, 310), (1230, 720), (800, 720)], np.int32)], (14, 10, 6), cv2.LINE_AA)
+    lights = cv2.add(lights, cv2.GaussianBlur(beam, (0, 0), 30))
+    return mk_env(wall, mid, floor, lights)
+
+
 # >>> ENVS (each one is pushed on its own)
 ENVS['lawn_ring_day'] = _lawn_ring('day')
 ENVS['lawn_ring_dusk'] = _lawn_ring('dusk')
 ENVS['lawn_ring_night'] = _lawn_ring('night')
 ENVS['kitchen'] = _kitchen()
+ENVS['living_room'] = _living_room()
