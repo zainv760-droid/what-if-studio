@@ -120,6 +120,133 @@ def s10(c):                                   # 14.0-15.7 ten years earlier: Lil
     return img
 
 
+# ---------------- 11-22: ten years earlier, the fever, the doctors, the old woman
+def pose(**kw):
+    p = pose_stand(0); p.update(kw); return p
+
+
+SHRUG = lambda t: pose(lean=-.02, aa=[2.3 + .1 * math.sin(t * 5), 2.3], ab=[1.2, 1.2])
+
+
+def s11(c):                                   # 15.7-17.0 spoon to mouth, close
+    cam = c.cam(z=(2.0, 2.3), cx=(640, 650), cy=(GY - 120, GY - 130))
+    img = bg(c, 'yard', cam)
+    p = pose_stand(c.t); k = .5 + .5 * math.sin(c.lt * 7)
+    p['ab'] = [1.2 + 1.2 * k, 1.8 + 1.0 * k]
+    put(img, cam, LILY_6, 660, GY, p, 'happy', flip=True, t=c.t)
+    return img
+
+
+def s12(c):                                   # 17.0-18.0 hero (18) watches from the side
+    cam = c.cam(z=(1.1, 1.2), cx=(600, 620), cy=(470, 470))
+    img = bg(c, 'porch_side', cam)
+    put(img, cam, LILY_6, 820, GY, pose_stand(c.t), 'happy', flip=True, t=c.t)
+    shadow(img, cam, 460, GY + 2, 52, 8)
+    put(img, cam, HERO_18, 460, GY, pose_stand(c.t, .04), 'calm', t=c.t)
+    return img
+
+
+def s13(c):                                   # 18.0-19.6 You are eighteen
+    cam = c.cam(z=(1.5, 1.75), cx=(640, 640), cy=(430, 430))
+    img = bg(c, 'street_am', cam)
+    shadow(img, cam, 640, GY + 2, 52, 8)
+    put(img, cam, HERO_18, 640, GY, pose_stand(c.t), 'calm', t=c.t)
+    chip(c, '18', anim='pop', t0=0.3, size=96)
+    return img
+
+
+def s14(c):                                   # 19.6-20.9 Lily in bed, red pulse
+    cam = c.cam(z=(1.7, 1.9), cx=(640, 650), cy=(500, 500))
+    img = bg(c, 'bedroom', cam)
+    put(img, cam, LILY_6, 640, GY - 40, DOWN_L(c.t), 'worry', deg=-84, t=c.t)
+    c.fx['red'] = .10 + .12 * (.5 + .5 * math.sin(c.lt * 7))
+    return img
+
+
+def DOWN_L(t):
+    return pose(lean=.02, la=[.05, -.05], lb=[-.02, -.1], aa=[.3, .4], ab=[.4, .5])
+
+
+def s15(c):                                   # 20.9-22.2 hero at the bedside
+    cam = c.cam(z=(1.2, 1.35), cx=(600, 620), cy=(470, 470))
+    img = bg(c, 'bed_window', cam)
+    shadow(img, cam, 520, GY + 2, 52, 8)
+    p = pose_stand(c.t, .06)
+    put(img, cam, HERO_18, 520, GY, p, 'worry', t=c.t)
+    c.fx['red'] = .08
+    return img
+
+
+def s16(c):                                   # 22.2-23.9 three doctors shrug
+    cam = c.cam(z=(1.0, 1.1), cx=(640, 640), cy=(470, 460))
+    img = bg(c, 'corridor', cam)
+    for i, x in enumerate((420, 640, 860)):
+        k = sm(.25 + .35 * i, .55 + .35 * i, c.lt)
+        p = SHRUG(c.t) if k > .5 else pose_stand(c.t)
+        shadow(img, cam, x, GY + 2, 52, 8)
+        put(img, cam, DOCTORS[i], x, GY, p, 'calm', t=c.t)
+    chip(c, 'THREE DOCTORS', anim='pop', t0=0.15)
+    return img
+
+
+def s17(c):                                   # 23.9-25.2 the fourth doctor, chin down
+    cam = c.cam(z=(1.5, 1.7), cx=(660, 680), cy=(470, 470))
+    img = bg(c, 'exam_room', cam)
+    shadow(img, cam, 760, GY + 2, 52, 8)
+    put(img, cam, DOCTORS[3], 760, GY, stand('DOCTOR_4', c.t), 'worry', t=c.t)
+    put(img, cam, HERO_18, 480, GY, pose_stand(c.t), 'worry', t=c.t)
+    return img
+
+
+def s18(c):                                   # 25.2-26.3 he turns away
+    cam = c.cam(z=(1.7, 1.9), cx=(640, 650), cy=(455, 455))
+    img = bg(c, 'office', cam)
+    shadow(img, cam, 760, GY + 2, 52, 8)
+    put(img, cam, DOCTORS[3], 760, GY, stand('DOCTOR_4', c.t), 'worry', flip=False, t=c.t)
+    put(img, cam, HERO_18, 480, GY, pose_stand(c.t), 'scared', t=c.t)
+    return img
+
+
+def s19(c):                                   # 26.3-28.3 that night, bus stop, old woman waits
+    cam = c.cam(z=(1.1, 1.25), cx=(640, 700), cy=(470, 470))
+    img = bg(c, 'bus_stop', cam)
+    shadow(img, cam, 800, GY + 2, 52, 8)
+    put(img, cam, 'OLD_WOMAN', 800, GY, stand('OLD_WOMAN', c.t), 'calm', flip=True, t=c.t)
+    hx = 160 + 330 * sm(0, 1.8, c.lt)
+    shadow(img, cam, hx, GY + 2, 52, 8)
+    put(img, cam, HERO_18, hx, GY, walk_steady(c.t, rate=1.4), 'worry', t=c.t)
+    chip(c, 'THAT NIGHT', anim='pop', t0=0.15)
+    return img
+
+
+def s20(c):                                   # 28.3-29.6 she holds out her hand
+    cam = c.cam(z=(1.5, 1.7), cx=(640, 650), cy=(475, 475))
+    img = bg(c, 'night_street', cam)
+    p = stand('OLD_WOMAN', c.t)
+    arm_to(p, 1, 760, GY, .92, (760 - 70 * sm(0, .8, c.lt), GY - 150))
+    shadow(img, cam, 760, GY + 2, 52, 8)
+    put(img, cam, 'OLD_WOMAN', 760, GY, p, 'calm', flip=True, t=c.t)
+    put(img, cam, HERO_18, 480, GY, pose_stand(c.t), 'worry', t=c.t)
+    return img
+
+
+def s21(c):                                   # 29.6-30.7 the iron anklet in her palm
+    cam = c.cam(z=(1.0, 1.1), cx=(640, 640), cy=(400, 400))
+    img = bg(c, 'lamp_alley', cam)
+    anklet(img, cam, (640, 400), 90 + 6 * math.sin(c.t * 3), c.t)
+    return img
+
+
+def s22(c):                                   # 30.7-32.8 "Ten years on your feet"
+    cam = c.cam(z=(1.5, 1.7), cx=(660, 680), cy=(475, 475))
+    img = bg(c, 'bus_stop', cam, off=100)
+    shadow(img, cam, 780, GY + 2, 52, 8)
+    put(img, cam, 'OLD_WOMAN', 780, GY, stand('OLD_WOMAN', c.t), 'calm', flip=True, t=c.t)
+    put(img, cam, HERO_18, 480, GY, pose_stand(c.t), 'worry', t=c.t)
+    chip(c, '10 YEARS', anim='pop', t0=0.35)
+    return img
+
+
 SHOTS = [            # (start, end, fn, opts)
     (0.0, 1.7, s01, dict(amb='wind', sfx=[(0.25, 'ping', -17), (0.5, 'heavy_step', -15), (1.1, 'heavy_step', -15)])),
     (1.7, 4.0, s02, dict(trans='whip', amb='wind', sfx=[(0.3, 'heavy_step', -15), (1.0, 'heavy_step', -15), (1.7, 'heavy_step', -15)])),
@@ -131,6 +258,18 @@ SHOTS = [            # (start, end, fn, opts)
     (10.6, 12.2, s08, dict(trans='cut', amb='wind', sfx=[(0.3, 'heavy_step', -13), (0.9, 'clank', -14), (1.3, 'heavy_step', -13)])),
     (12.2, 14.0, s09, dict(trans='dissolve', amb='wind', sfx=[(0.2, 'heavy_step', -16), (1.0, 'heavy_step', -16)])),
     (14.0, 15.7, s10, dict(trans='dissolve', amb='birds', sfx=[(0.15, 'ping', -17), (0.4, 'bell', -18), (0.8, 'ping', -17)])),
-    (15.7, TOTAL, s10, dict(trans='cut', amb='birds')),    # PLACEHOLDER until chunk 2
+    (15.7, 17.0, s11, dict(trans='cut', amb='birds', sfx=[(0.2, 'spoon', -16), (0.6, 'spoon', -16), (1.0, 'spoon', -16)])),
+    (17.0, 18.0, s12, dict(trans='whip', amb='birds', sfx=[(0.3, 'swell', -22)])),
+    (18.0, 19.6, s13, dict(trans='zoom', amb='traffic', sfx=[(0.3, 'ping', -17)])),
+    (19.6, 20.9, s14, dict(trans='dip', amb='room', sfx=[(0.1, 'heartbeat', -12), (0.7, 'heartbeat', -12)])),
+    (20.9, 22.2, s15, dict(trans='cut', amb='monitor', sfx=[(0.2, 'tick', -16), (0.7, 'tick', -16), (1.1, 'tick', -16)])),
+    (22.2, 23.9, s16, dict(trans='whip', amb='hum', sfx=[(0.15, 'ping', -17), (0.5, 'ping', -17), (0.85, 'ping', -17), (1.2, 'ping', -17)])),
+    (23.9, 25.2, s17, dict(trans='zoom', amb='hum', sfx=[(0.1, 'sting', -20)])),
+    (25.2, 26.3, s18, dict(trans='cut', amb='hum', sfx=[(0.4, 'sting', -14)])),
+    (26.3, 28.3, s19, dict(trans='dip', amb='crickets', sfx=[(0.15, 'ping', -17), (0.5, 'step', -16), (0.9, 'step', -16), (1.3, 'step', -16)])),
+    (28.3, 29.6, s20, dict(trans='zoom', amb='crickets', sfx=[(0.3, 'bell', -18)])),
+    (29.6, 30.7, s21, dict(trans='cut', amb='crickets', sfx=[(0.2, 'bell', -17), (0.5, 'clank', -18), (0.8, 'bell', -17)])),
+    (30.7, 32.8, s22, dict(trans='whip', amb='crickets', sfx=[(0.35, 'ping', -17), (0.8, 'swell', -22)])),
+    (32.8, TOTAL, s22, dict(trans='cut', amb='crickets')),    # PLACEHOLDER until chunk 3
 ]
 render = make_render(SHOTS, TOTAL, words=WORDS, hot={'fever', 'scream', 'anklet', 'falling', 'walking'})
