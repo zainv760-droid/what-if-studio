@@ -156,9 +156,120 @@ def _desert(night):
     return _finish(wall, mid, floor, lights)
 
 
+# ============================================================== CITY STREET (day / night)
+def _building(d, x, w, h, col, win_lit, win_dark, lit_every=2, base=HZ, roof=None, seed=0, wcol=None):
+    d.rect(x, base - h, x + w, base, col, _INK, 3)
+    d.rect(x - 6, base - h - 10, x + w + 6, base - h, roof or tuple(int(c * .8) for c in col), _INK, 3)
+    cols_n = max(2, int(w // 46)); rows_n = max(2, int((h - 70) // 52))
+    for r in range(rows_n):
+        for c in range(cols_n):
+            wx = x + 16 + c * ((w - 32) / cols_n); wy = base - h + 22 + r * 52
+            lit = ((r * 7 + c * 3 + seed) % lit_every == 0)
+            d.rect(wx, wy, wx + 22, wy + 32, win_lit if lit else win_dark, _INK, 2)
+            if wcol is not None: d.ln((wx + 11, wy), (wx + 11, wy + 32), wcol, 2)
+
+
+def _street_lamp(d, x, top, lamp=(190, 240, 255)):
+    d.rect(x - 5, top, x + 5, HZ + 10, (52, 46, 56), _INK, 2)
+    d.rect(x - 5, top, x + 48, top + 8, (52, 46, 56), _INK, 2)
+    d.poly([(x + 30, top + 8), (x + 62, top + 8), (x + 70, top + 24), (x + 24, top + 24)], (58, 52, 62), _INK, 2)
+    d.ell(x + 47, top + 25, 20, 6, lamp)
+
+
+def _car(d, x, base, col, s=1.0, flip=False):
+    sg = -1 if flip else 1
+    pts = [(0, 0), (0, -34), (30, -40), (52, -66), (130, -66), (160, -40), (205, -34), (205, 0)]
+    d.poly([(x + (p[0] * s if not flip else 205 * s - p[0] * s), base + p[1] * s) for p in pts], col, _INK, 3)
+    d.poly([(x + (p[0] * s if not flip else 205 * s - p[0] * s), base + p[1] * s) for p in [(60, -40), (70, -60), (122, -60), (140, -40)]], (210, 224, 236), _INK, 2)
+    for wx in (42, 160):
+        d.circ(x + wx * s, base, 18 * s, (44, 40, 48), _INK, 3); d.circ(x + wx * s, base, 8 * s, (150, 150, 160))
+
+
+def _city(night):
+    if night:
+        V = dict(mul=(0.40, 0.36, 0.52), add=(30, 14, 26), sky=[(0, (60, 22, 18)), (.6, (96, 44, 52)), (1, (130, 80, 104))])
+    else:
+        V = dict(mul=(1, 1, 1), add=(0, 0, 0), sky=[(0, (236, 176, 96)), (.6, (248, 220, 170)), (1, (252, 244, 224))])
+    wall = _sky(V['sky']); d = _D(wall, V['mul'], V['add']); raw = _D(wall)
+    if night:
+        _stars(wall, 90, 200)
+        raw.circ(1120, 100, 46, (140, 110, 130)); raw.circ(1120, 100, 30, (220, 232, 240))
+    else:
+        for cx, cy, a, b in ((300, 120, 140, 18), (960, 80, 120, 16), (1700, 150, 160, 18), (2280, 100, 120, 14)):
+            raw.ell(cx, cy, a, b, (254, 252, 250)); raw.ell(cx + 40, cy - 10, a * .5, b, (254, 252, 250))
+    # far skyline
+    far = (176, 150, 150) if not night else (80, 56, 70)
+    x = 0
+    k = 0
+    while x < TW:
+        w = int(_R.integers(90, 170)); h = int(_R.integers(150, 300))
+        d.rect(x, HZ - h, x + w, HZ, far)
+        if night:
+            for r in range(h // 40):
+                for c in range(w // 30):
+                    if _R.random() < .35: raw.rect(x + 10 + c * 30, HZ - h + 12 + r * 40, x + 22 + c * 30, HZ - h + 26 + r * 40, (110, 210, 250))
+        x += w + int(_R.integers(0, 24)); k += 1
+    d.rect(1300, HZ - 372, 1316, HZ - 300, far); d.ln((1308, HZ - 372), (1308, HZ - 410), far, 4)   # antenna tower
+    # near buildings
+    pal = [(90, 80, 220), (96, 176, 238), (170, 190, 96), (178, 120, 120), (92, 120, 210), (210, 184, 100), (120, 140, 230), (100, 170, 120)]
+    wl = (110, 226, 255) if night else (240, 236, 210)
+    wd = (90, 60, 50) if night else (186, 150, 100)
+    x = -20; i = 0
+    while x < TW:
+        w = int(_R.integers(150, 230)); h = int(_R.integers(200, 330)); col = pal[i % len(pal)]
+        _building(d, x, w, h, col, wl if not night else wl, wd, 2 + (i % 2), HZ, seed=i)
+        # raw lit glass at night
+        i += 1; x += w + 6
+    # raw glowing windows (night): redraw lit windows untinted
+    if night:
+        x = -20; i = 0
+        _R2 = np.random.default_rng(3)
+    # ---- mid layer: shop fronts, awning, lamps, traffic light, cars, hydrant, bin
+    mid = np.zeros((HZ + 10, TW, 3), np.uint8); m = _D(mid, V['mul'], V['add']); mr = _D(mid)
+    for sx, awn, sign in ((60, (60, 60, 220), 'CAFE'), (700, (80, 190, 240), 'SHOP'), (1500, (190, 150, 70), 'DINER'), (2060, (110, 190, 110), 'BAKERY')):
+        m.rect(sx, HZ - 150, sx + 300, HZ + 8, (150, 140, 160), _INK, 3)
+        m.rect(sx + 16, HZ - 100, sx + 190, HZ - 6, (230, 232, 200) if not night else (110, 200, 250), _INK, 3)
+        m.rect(sx + 214, HZ - 100, sx + 276, HZ + 8, (96, 70, 60), _INK, 3); m.circ(sx + 266, HZ - 40, 4, (150, 210, 240))
+        for k in range(6):
+            col = awn if k % 2 == 0 else (250, 250, 250)
+            m.poly([(sx - 10 + k * 53, HZ - 150), (sx + 43 + k * 53, HZ - 150), (sx + 49 + k * 53, HZ - 118), (sx - 16 + k * 53, HZ - 118)], col, _INK, 2)
+        m.rect(sx + 60, HZ - 186, sx + 240, HZ - 154, (40, 36, 52), _INK, 3)
+        cv2.putText(mid, sign, (sx + 78, HZ - 162), cv2.FONT_HERSHEY_SIMPLEX, 0.85, (60, 200, 255) if night else (200, 230, 255), 3, cv2.LINE_AA)
+    for lx in (420, 1340, 1960): _street_lamp(m, lx, HZ - 210, (120, 230, 255) if night else (200, 240, 255))
+    # traffic light
+    tx = 1100
+    m.rect(tx - 5, HZ - 150, tx + 5, HZ + 8, (52, 46, 56), _INK, 2); m.rect(tx - 20, HZ - 214, tx + 20, HZ - 146, (46, 42, 54), _INK, 3)
+    for j, c in enumerate(((60, 60, 220), (70, 200, 240), (80, 210, 90))):
+        dim = j != (0 if night else 2)
+        mr.circ(tx, HZ - 196 + j * 20, 7, tuple(int(v * (.35 if dim else 1)) + 6 for v in c))
+    _car(m, 860, HZ - 6, (60, 110, 230), 0.9)
+    _car(m, 2300, HZ - 6, (200, 180, 70), 0.85, True)
+    m.rect(1700, HZ - 60, 1730, HZ + 8, (60, 60, 214), _INK, 3); m.rect(1694, HZ - 68, 1736, HZ - 56, (74, 74, 228), _INK, 3)   # hydrant
+    m.rect(1780, HZ - 54, 1850, HZ + 8, (110, 150, 80), _INK, 3); m.rect(1774, HZ - 62, 1856, HZ - 50, (96, 134, 68), _INK, 3)   # bin
+    # ---- floor: pavement, curb, asphalt, crosswalk
+    ctx = _D(np.zeros((1, 1, 3), np.uint8), V['mul'], V['add'])
+    floor = grad_img(FH, TW, ctx.c((112, 108, 120)), ctx.c((66, 62, 74)), 0.9)
+    cv2.rectangle(floor, (0, 0), (TW, 66), ctx.c((190, 190, 204)), -1)
+    for x in range(0, TW, 150): cv2.line(floor, (x, 0), (x - 40, 66), ctx.c((140, 140, 156)), 3)
+    cv2.rectangle(floor, (0, 66), (TW, 80), ctx.c((216, 216, 226)), -1); cv2.line(floor, (0, 80), (TW, 80), ctx.c((56, 54, 66)), 3)
+    for x in range(0, TW, 240): cv2.rectangle(floor, (x, 196), (x + 120, 206), (70, 210, 246), -1)
+    for x in range(1180, 1420, 36): cv2.rectangle(floor, (x, 80), (x + 22, 236), ctx.c((236, 236, 242)), -1)  # crosswalk
+    _specks(floor, 800, [(90, 86, 100), (130, 126, 140), (60, 58, 70)], (1, 3), 90, ctx)
+    if night:
+        cv2.ellipse(floor, (520, 150), (120, 14), 0, 0, 360, (96, 64, 84), -1, cv2.LINE_AA); cv2.ellipse(floor, (500, 146), (50, 4), 0, 0, 360, (130, 190, 230), -1, cv2.LINE_AA)
+    lights = np.zeros((H, W, 3), np.uint8)
+    if night:
+        lights = _bloom(lights, [(420 + 47, 260 + 25, 60), (1340 + 47, 260 + 25, 60), (640, 360, 120), (300, 300, 160)], (24, 62, 96), 46)
+    else:
+        lights = _bloom(lights, [(1120, 100, 140)], (16, 50, 80), 80)
+    return _finish(wall, mid, floor, lights)
+
+
 # >>> ENVS (each one is pushed on its own)
 ENVS['desert_day'] = _desert(False)
 ENVS['desert_night'] = _desert(True)
+ENVS['city_street_day'] = _city(False)
+ENVS['city_street_night'] = _city(True)
 
 # ============================================================== contact sheet: references/envs-B.jpg
 NAMES = ['desert_day', 'desert_night', 'city_street_day', 'city_street_night', 'bridge_day', 'highway', 'mountain_pass', 'snow_road', 'rain_road']
