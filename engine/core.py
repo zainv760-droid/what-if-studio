@@ -420,10 +420,10 @@ def landscape(lt, tod, sf, v):
 
 # ---------------------------------------------------------------- props
 TEXTS = []
-def add_text(text, pos, size, col=(255, 255, 255), stroke=0, alpha=1.0, box=False, parts=None):
+def add_text(text, pos, size, col=(255, 255, 255), stroke=0, alpha=1.0, box=False, parts=None, gapk=1.0):
     """Text chip (screen coords, centred, colours RGB). alpha 0..1; box=True adds a dark rounded pill;
     parts=[(word, (R,G,B)), ...] draws a multi-colour line (used by captions)."""
-    TEXTS.append(dict(text=text, pos=pos, size=size, col=col, stroke=stroke, alpha=alpha, box=box, parts=parts))
+    TEXTS.append(dict(text=text, pos=pos, size=size, col=col, stroke=stroke, alpha=alpha, box=box, parts=parts, gapk=gapk))
 
 def shadow(img, cam, x, y, rx, ry):
     c = cam.p(x, y)
@@ -766,7 +766,7 @@ def finish(img, fx, t):
             if al <= 0.01: continue
             a8 = int(255 * al); f = font(tx['size']); sk = (12, 12, 16, a8)
             if tx.get('parts'):
-                gap = f.getlength(' ')
+                gap = f.getlength(' ') * tx.get('gapk', 1.0)
                 ws = [f.getlength(w) for w, _ in tx['parts']]; tot = sum(ws) + gap * (len(ws) - 1)
                 x0 = tx['pos'][0] - tot / 2; y = tx['pos'][1]
                 if tx.get('box'):

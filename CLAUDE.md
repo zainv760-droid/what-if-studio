@@ -24,7 +24,7 @@ HANDOFF.md: edit only your own part's row + append lines to the log at the botto
 4. LOOK at pictures: `python3 tools/render_part.py pNN --sheet` then **view `out/sheets/pNN.jpg`**; `--stills t1,t2,...` for single frames at full size. Check: hero hoodie+shorts+hair+small shoes correct, lifter is a human, nothing cut off, text readable, every shot has a visible subject, environment changes. Fix and re-check.
 5. Render: `python3 tools/render_part.py pNN` in the FOREGROUND (~3 min per minute of video; a tool call stops at 300 s, so parts are ≤ 75 s and you must not start the render with <60 s left of your own budget). Output `out/pNN.mp4` (voice muxed).
 6. `python3 tools/check_part.py pNN` AND `python3 tools/mixcheck.py pNN` must both print `FLAGS: none`. Commit `out/pNN.mp4` (≤ 90 MB) with push.sh. Mark the row `done`.
-SOUND + TRANSITIONS + TEXT ARE MANDATORY: read `docs/SOUND.md`. Put `trans/amb/sfx` opts on every shot, chips for script numbers/names, captions on (`words=`). Then `python3 tools/mix_audio.py pNN && python3 tools/mixcheck.py pNN` must say `FLAGS: none` (render_part runs the mix automatically).
+SOUND + MUSIC + TRANSITIONS + TEXT ARE MANDATORY: read `docs/SOUND.md` and study `references/demo2-approved/` (owner-approved quality bar). Put `trans/amb/sfx` opts on every shot, chips for script numbers/names, captions on (`words=`). Then `python3 tools/mix_audio.py pNN && python3 tools/mixcheck.py pNN` must say `FLAGS: none` (render_part runs the mix automatically).
 
 ## Manager only
 `python3 tools/concat.py` joins all `out/pNN.mp4` in `parts/index.json` into `out/final.mp4` (not committed, >100 MB). Manager delivers it to the owner with `present_files` in the chat, after viewing contact sheets of all parts for consistency.

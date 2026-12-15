@@ -11,7 +11,7 @@ import numpy as np
 from scipy.io import wavfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from engine import sfx
+from engine import sfx, music as mus
 SR = sfx.SR
 DEFAULT_GAIN = dict(whoosh=-17, whoosh_hi=-18, whoosh_down=-18, impact=-10, slam=-8, thud=-12, fall=-11, step=-19, heavy_step=-15, clank=-15, chain=-16,
                     heartbeat=-15, riser=-19, swell=-23, sting=-13, tick=-24, ping=-19, spoon=-24, glitch=-19, gasp=-19)
@@ -75,6 +75,9 @@ def build(part, out_wav=None, quiet=False):
         x = x.copy(); f = min(len(x) // 2, int(0.3 * SR)); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f)
         i = int(t0 * SR); seg = np.zeros(n, np.float32); seg[i:i + len(x)] = x[:n - i] * db(b.get('gain', BED_GAIN.get(b['sfx'], -33)))
         seg *= duck(b.get('duck', 5)); bed_mix[:, 0] += seg; bed_mix[:, 1] += seg
+    score = None
+    if os.path.exists(sj) and 'score' in json.load(open(sj)):
+        score = mus.render_score(json.load(open(sj))['score'], n / SR); music = False   # story score replaces the drone
     if music:
         g = music.get('drone', BED_GAIN['drone']) if isinstance(music, dict) else None
         if g is not None:
@@ -82,6 +85,10 @@ def build(part, out_wav=None, quiet=False):
         for s_ in (music.get('swells', []) if isinstance(music, dict) else []):
             x = sfx.make('swell', dur=s_['dur']); i = int(s_['t'] * SR); seg = np.zeros(n, np.float32); xx = x[:n - i]; seg[i:i + len(xx)] = xx * db(s_.get('gain', -24)); seg *= duck(5)
             bed_mix[:, 0] += seg; bed_mix[:, 1] += seg
+    if score is not None:   # approved levels: music rms ~ -10 dB under the speech level in pauses, ~ -15 dB while speaking, fade out at the end
+        sc_rms = np.sqrt(np.mean(score ** 2) + 1e-12); sp_r = np.sqrt(np.mean(voice[sm_ > .5] ** 2) + 1e-12) if (sm_ > .5).any() else 0.1
+        score = score * (sp_r * 0.32 / sc_rms) * (1 - 0.45 * sm_); fo = int(SR * .35); score[-fo:] *= np.linspace(1, 0, fo)
+        bed_mix[:, 0] += score.astype(np.float32); bed_mix[:, 1] += score.astype(np.float32)
     cue_mix = np.zeros((n, 2), np.float32)
     for c in cues:
         pr = dict(c.get('params', {})); nm = c['sfx']
@@ -96,7 +103,7 @@ def build(part, out_wav=None, quiet=False):
     out_wav = out_wav or os.path.join(ROOT, 'out', part + '.mix.wav'); os.makedirs(os.path.dirname(out_wav), exist_ok=True)
     tmp = out_wav + '.tmp.wav'; wavfile.write(tmp, SR, mix.astype(np.float32))
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', tmp, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100', '-ac', '2', '-c:a', 'pcm_s16le', out_wav], check=True); os.remove(tmp)
-    rep = dict(part=part, duration=round(n / SR, 2), cues=len(cues), cue_list=sorted([(round(c['t'], 2), c['sfx']) for c in cues]), beds=[(round(b['t0'], 2), round(b['t1'], 2), b['sfx']) for b in beds],
+    rep = dict(part=part, duration=round(n / SR, 2), has_score=score is not None, cues=len(cues), cue_list=sorted([(round(c['t'], 2), c['sfx']) for c in cues]), beds=[(round(b['t0'], 2), round(b['t1'], 2), b['sfx']) for b in beds],
                voice_over_effects_db=round(20 * np.log10(v_rms / (o_rms + 1e-9)), 1))
     json.dump(rep, open(os.path.join(ROOT, 'out', part + '.mix.json'), 'w'), indent=1)
     if not quiet: print(f'{part}: mix -> {out_wav}  cues={len(cues)} beds={len(beds)} voice is {rep["voice_over_effects_db"]} dB above effects')

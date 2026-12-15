@@ -53,24 +53,38 @@ def chip(c, text, pos=(640, 92), size=64, col=(255, 255, 255), stroke=5, anim='p
     add_text(txt, (x, y), sz, col, stroke, alpha=alpha, box=box)
 
 
+STOP_PUNCT = ('.', '!', '?', ',', ';', ':')
+RED, YEL_C = (255, 80, 70), (255, 218, 50)
+
+
 def _caption_groups(words):
+    """Phrases cut on sentence punctuation and real pauses (>0.35 s); max 9 words."""
     groups, cur = [], []
     for w in words:
-        if cur and (len(cur) >= 4 or w['s'] - cur[-1]['e'] > 0.45 or cur[-1]['w'].endswith(('.', '!', '?', ',', ';', ':'))):
+        if cur and (len(cur) >= 9 or w['s'] - cur[-1]['e'] > 0.35 or cur[-1]['w'].endswith(STOP_PUNCT)):
             groups.append(cur); cur = []
         cur.append(w)
     if cur: groups.append(cur)
     return groups
 
 
-def _captions(groups, t, size=50, y=664):
+def _captions(groups, t, hot=(), size=46, y=662):
+    """APPROVED STYLE (demo2): ALL CAPS, one phrase at a time at the bottom, white + thick dark outline, the word being
+    spoken is YELLOW, words listed in `hot` are RED when spoken (key emotional words)."""
     for k, g in enumerate(groups):
         t_in = g[0]['s'] - 0.04
-        t_out = min(groups[k + 1][0]['s'] - 0.04 if k + 1 < len(groups) else 1e9, g[-1]['e'] + 0.30)
+        t_out = min(groups[k + 1][0]['s'] - 0.04 if k + 1 < len(groups) else 1e9, g[-1]['e'] + 0.35)
         if t_in <= t < t_out:
-            a = min(sm(0, 1, (t - t_in) / 0.10), sm(0, 1, (t_out - t) / 0.08))
-            parts = [(w['w'], YELLOW if w['s'] - 0.02 <= t < w['e'] + 0.06 else (255, 255, 255)) for w in g]
-            add_text(' '.join(w['w'] for w in g), (640, y), size, (255, 255, 255), 5, alpha=a, box=True, parts=parts)
+            pop = 1 + 0.10 * max(0.0, 1 - (t - t_in) / 0.14)
+            txt = ' '.join(w['w'] for w in g).upper(); f_sz = size
+            while font(f_sz).getlength(txt) * 1.1 > 1140 and f_sz > 24: f_sz -= 2
+            parts = []
+            for w in g:
+                cur = w['s'] - 0.02 <= t < w['e'] + 0.08
+                key = w['w'].lower().strip('.,;:!?"\'')
+                col = (RED if key in hot else YEL_C) if cur else (255, 255, 255)
+                parts.append((w['w'].upper(), col))
+            add_text(txt, (640, y), f_sz * pop, (255, 255, 255), 6, parts=parts, gapk=1.25)
             return
 
 
@@ -123,7 +137,9 @@ def blend_transition(kind, a, b, p, dirn=1, seed=0):
     return b
 
 
-def make_render(shots, total, words=None, captions=True):
+def make_render(shots, total, words=None, captions=True, hot=()):
+    """words = parts/pNN/words.json (captions on). hot = set of lowercase words shown RED when spoken, e.g. {'fever','scream'}."""
+    hot = {h.lower() for h in hot}
     shots = sorted(shots, key=lambda s: s[0])
     groups = _caption_groups(words) if (words and captions) else []
 
@@ -149,7 +165,7 @@ def make_render(shots, total, words=None, captions=True):
         elif lt < 0.12 and i > 0:                 # plain cut: tiny white pop
             c.fx['flash'] = max(c.fx['flash'], 0.15 * (1 - lt / 0.12))
         if groups:
-            _captions(groups, t)
+            _captions(groups, t, hot)
         return finish(img, c.fx, t)
     return render
 

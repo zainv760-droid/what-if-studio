@@ -38,4 +38,4 @@ SHOTS = [            # (start, end, fn, opts) seconds inside THIS part, contiguo
     (2.0, 3.5, s_hero_closeup, dict(trans='zoom', amb='room', sfx=[(0.1, 'heartbeat', -14), (0.9, 'heartbeat', -14)])),
     (3.5, TOTAL, s_run, dict(trans='whip', amb='crickets', sfx=[(0.3, 'heavy_step', -15)])),
 ]
-render = make_render(SHOTS, TOTAL, words=WORDS)
+render = make_render(SHOTS, TOTAL, words=WORDS, hot={'fever'})   # hot = key words shown RED in the captions

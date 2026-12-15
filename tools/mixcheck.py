@@ -15,6 +15,7 @@ if rep['voice_over_effects_db'] > 30: flags.append('almost no effects/beds under
 per10 = rep['cues'] / max(rep['duration'], 1) * 10
 if per10 < 3: flags.append(f"only {rep['cues']} cues ({per10:.1f} per 10 s; want >= 3): add impacts/steps/whooshes on the action")
 if not rep['beds']: flags.append('no ambience beds (set amb=... on shots)')
+if not rep.get('has_score'): flags.append('no story music: add "score" to parts/<p>/sound.json (see references/demo2-approved/sound.example.json)')
 print(f"{p}: {I} LUFS, true peak {TP} dBFS, voice {rep['voice_over_effects_db']} dB above effects, {rep['cues']} cues, {len(rep['beds'])} beds")
 print('FLAGS:', 'none' if not flags else ''); [print(' -', f) for f in flags]
 sys.exit(1 if flags else 0)

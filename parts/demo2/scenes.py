@@ -5,6 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(HERE)))
 sys.path.insert(0, HERE)
 from engine.shots import *
 from props import anklet, fig
+from captions import caption
 
 TOTAL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'meta.json')))['duration']
 LS, L6 = 0.92, 0.62
@@ -72,7 +73,7 @@ def s01(c):
     img = landscape(c.lt + .3, .66, 2.3, .55)
     cam = c.cam(z=(1.55, 1.75), cx=(620, 610), cy=(520, 522))
     man(c, img, cam, 600, 1.0, walk(c.t), 'strain')
-    chip(c, "DAY 3,652", (640, 96), 76, (255, 255, 255), 6, anim='pop', t0=0.2); c.fx['fade'] = sm(0, .25, c.lt)
+    day_chip(); c.fx['fade'] = sm(0, .25, c.lt)
     return img
 
 
@@ -83,7 +84,7 @@ def s02(c):
     man(c, img, cam, 600, 1.0, walk(c.t), 'strain', label=True)
     one_label()
     puff(img, cam, 614, GY, k / 1.7)
-    chip(c, "DAY 3,652", (640, 96), 76, (255, 255, 255), 6, anim='slide')
+    day_chip()
     return img
 
 
@@ -204,7 +205,7 @@ def s10(c):
     cam = c.cam(z=(1.35, 1.7), cx=(640, 655), cy=(480, 505))
     img = bg(c, 'porch', cam)
     eating(c, img, cam, 660)
-    chip(c, "10 YEARS EARLIER", (640, 92), 62, (255, 255, 255), 6, anim='type', t0=0.1, t1=1.3)
+    add_text("10 YEARS EARLIER", (640, 92), 62, (255, 255, 255), 6)
     c.fx['flash'] = .8 * max(0, 1 - c.lt / .3)
     return img
 
@@ -378,48 +379,9 @@ def s22(c):
 CUTS = [0.0, 1.4, 2.86, 4.0, 4.89, 7.28, 8.7, 10.12, 11.45, 13.28, 14.69, 16.0, 17.6, 19.0, 20.21, 21.5,
         22.82, 24.25, 25.45, 27.08, 28.6, 29.7, TOTAL]
 FNS = [s01, s02, s03, s04, s05, s06, s07, s08, s09, s10, s11, s12, s13, s14, s15, s16, s17, s18, s19, s20, s21, s22]
-WORDS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'words.json')))
-
-# extra text overlays (only words from the script): shot index -> (text, pos, size, colour, anim, t0)
-EXTRA = {14: ("LILY", (640, 92), 62, (255, 190, 220), 'pop', 0.25), 16: ("THREE DOCTORS", (640, 92), 58, (255, 255, 255), 'slide', 0.1),
-         17: ("THE FOURTH", (640, 92), 58, (255, 224, 90), 'pop', 0.2), 21: ("A THIN IRON ANKLET", (640, 92), 56, (255, 255, 255), 'type', 0.15)}
+SHOTS = [(CUTS[i], CUTS[i + 1], f) for i, f in enumerate(FNS)]
+_frames = make_render(SHOTS, TOTAL)
 
 
-def _wrap(fn, ex):
-    def f(c):
-        img = fn(c)
-        chip(c, ex[0], ex[1], ex[2], ex[3], 6, anim=ex[4], t0=ex[5])
-        return img
-    return f
-
-
-# per-shot transition INTO the shot + ambience + sound effects (dt = seconds after shot start)
-O = {
-    0: dict(amb='crickets', sfx=[(0.2, 'ping', -17), (0.15, 'heavy_step', -16), (0.6, 'heavy_step', -16), (1.05, 'heavy_step', -16)]),
-    1: dict(trans='zoom', amb='wind', sfx=[(0.15, 'heavy_step', -12), (0.2, 'clank', -17), (0.75, 'heavy_step', -12), (0.8, 'chain', -20), (1.3, 'heavy_step', -12)]),
-    2: dict(amb='crickets', sfx=[(0.1, 'gasp', -17), (0.75, 'fall', -10)]),
-    3: dict(trans='cut', sfx=[(0.04, 'impact', -9), (0.04, 'thud', -12)]),
-    4: dict(trans='whip', amb='wind', sfx=[(0.3, 'heavy_step', -15), (0.75, 'heavy_step', -15), (1.2, 'heavy_step', -15), (1.65, 'heavy_step', -15), (2.1, 'heavy_step', -15), (0.5, 'tick', -22), (0.9, 'tick', -22), (1.3, 'tick', -22)]),
-    5: dict(amb='wind', sfx=[(0.0, 'riser', -21, dict(dur=1.4)), (0.3, 'gasp', -19)]),
-    6: dict(trans='zoom', sfx=[(0.1, 'heartbeat', -13), (0.9, 'heartbeat', -13)]),
-    7: dict(trans='cut', amb='hum', sfx=[(0.2, 'heavy_step', -13), (0.25, 'clank', -17), (0.65, 'heavy_step', -13), (0.7, 'clank', -17), (1.1, 'heavy_step', -13)]),
-    8: dict(amb='wind', sfx=[(0.3, 'heavy_step', -15), (0.85, 'heavy_step', -15), (1.4, 'heavy_step', -15), (0.0, 'swell', -23, dict(dur=1.8))]),
-    9: dict(trans='flashwhite', d=0.35, amb='birds', sfx=[(0.05, 'ping', -17), (0.0, 'whoosh_down', -20)]),
-    10: dict(amb='birds', sfx=[(0.35, 'spoon', -22), (0.95, 'spoon', -22)]),
-    11: dict(amb='birds', sfx=[(0.5, 'spoon', -22), (1.1, 'spoon', -23)]),
-    12: dict(trans='dissolve', amb='traffic', sfx=[(0.28, 'ping', -17)]),
-    13: dict(amb='birds', sfx=[(0.3, 'step', -22)]),
-    14: dict(trans='dissolve', amb='room', sfx=[(0.2, 'heartbeat', -17), (1.0, 'heartbeat', -17), (0.25, 'ping', -22)]),
-    15: dict(amb='monitor', sfx=[(0.4, 'tick', -20)]),
-    16: dict(trans='whip', amb='hum', sfx=[(0.3, 'whoosh', -26, dict(dur=0.3)), (0.75, 'whoosh', -26, dict(dur=0.3)), (1.2, 'whoosh', -26, dict(dur=0.3)), (0.1, 'ping', -22)]),
-    17: dict(amb='hum', sfx=[(0.2, 'ping', -22)]),
-    18: dict(amb='hum', sfx=[(0.5, 'whoosh_down', -22, dict(dur=0.35)), (0.9, 'heartbeat', -15)]),
-    19: dict(trans='dip', d=0.45, amb='traffic', sfx=[(0.3, 'step', -20), (0.75, 'step', -20), (1.15, 'step', -20)]),
-    20: dict(amb='crickets', sfx=[(0.3, 'sting', -15)]),
-    21: dict(trans='zoom', sfx=[(0.12, 'clank', -11), (0.1, 'chain', -17), (0.3, 'riser', -22, dict(dur=0.6))]),
-}
-SHOTS = []
-for i, f in enumerate(FNS):
-    if i in EXTRA: f = _wrap(f, EXTRA[i])
-    SHOTS.append((CUTS[i], CUTS[i + 1], f, O.get(i, {})))
-render = make_render(SHOTS, TOTAL, words=WORDS)
+def render(t):
+    return caption(_frames(t), t)
