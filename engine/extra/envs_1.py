@@ -458,9 +458,111 @@ def _living_room():
     return mk_env(wall, mid, floor, lights)
 
 
+
+# ============================================================== DAD'S GARAGE  (cinder blocks, pegboard, bare bulb, coiled ROPE, open door to the night)
+def _tool_hammer(d, x, y):
+    d.ln((x, y), (x, y + 64), (70, 120, 176), 8); d.rect(x - 20, y - 12, x + 20, y + 6, (150, 154, 164), _INK, 3)
+
+
+def _tool_wrench(d, x, y):
+    d.ln((x, y + 6), (x, y + 70), (180, 184, 194), 9); d.circ(x, y, 14, (180, 184, 194), _INK, 3); d.circ(x, y, 6, (140, 146, 156))
+
+
+def _tool_cutters(d, x, y):
+    d.ln((x - 8, y + 90), (x - 2, y + 20), (60, 60, 200), 8); d.ln((x + 8, y + 90), (x + 2, y + 20), (60, 60, 200), 8)
+    d.poly([(x - 14, y + 20), (x + 14, y + 20), (x + 8, y - 8), (x - 8, y - 8)], (176, 180, 190), _INK, 3)
+
+
+def _tool_saw(d, x, y):
+    d.poly([(x, y), (x + 70, y + 30), (x, y + 44)], (190, 194, 204), _INK, 3); d.rect(x - 18, y + 8, x, y + 38, (70, 120, 176), _INK, 3)
+
+
+def _tool_pliers(d, x, y):
+    d.ln((x - 6, y + 56), (x, y + 14), (60, 150, 230), 8); d.ln((x + 6, y + 56), (x, y + 14), (60, 150, 230), 8); d.poly([(x - 8, y + 14), (x + 8, y + 14), (x, y - 8)], (176, 180, 190), _INK, 2)
+
+
+def _garage():
+    wall = np.zeros((HZ, TW, 3), np.uint8); wall[:] = (150, 154, 160)
+    d = _D(wall, (0.9, 0.9, 0.94))
+    for i, y in enumerate(range(40, HZ, 38)):            # cinder blocks
+        d.ln((0, y), (TW, y), (116, 120, 128), 3)
+        for x in range((i % 2) * 60, TW, 120): d.ln((x, y), (x, y + 38), (116, 120, 128), 3)
+    d.rect(0, 0, TW, 44, (60, 76, 104)); d.ln((0, 44), (TW, 44), _INK, 4)                     # rafters
+    for x in range(0, TW, 170): d.rect(x, 0, x + 22, 44, (74, 94, 128))
+    # pegboard with tool outlines
+    d.rect(80, 84, 548, 322, (96, 134, 170), _INK, 5)
+    for x in range(98, 540, 20):
+        for y in range(100, 314, 20): d.circ(x, y, 2, (70, 104, 138))
+    _tool_hammer(d, 130, 150); _tool_wrench(d, 210, 140); _tool_cutters(d, 300, 126); _tool_saw(d, 360, 150); _tool_pliers(d, 470, 150)
+    d.rect(118, 250, 520, 262, (70, 120, 176), _INK, 3)
+    for x in (150, 230, 310, 390, 470): d.rect(x - 14, 230, x + 14, 250, (190, 196, 206), _INK, 2)
+    # the coil of ROPE on a hook
+    d.ln((760, 150), (760, 176), (70, 70, 80), 6); d.circ(760, 150, 8, (150, 154, 164), _INK, 2)
+    for k in range(5):  # coiled rope: separate loops with dark gaps
+        d.ell(760, 252, 50 - k * 8, 78 - k * 11, _INK, 0, 0, 360, 9); d.ell(760, 252, 50 - k * 8, 78 - k * 11, (150, 196, 228) if k % 2 == 0 else (122, 170, 208), 0, 0, 360, 6)
+    d.ell(760, 252, 12, 26, (140, 144, 152), 0, 0, 360, -1)
+    d.ln((760, 332), (790, 380), (150, 196, 228), 8); d.ln((790, 380), (770, 430), (150, 196, 228), 8)
+    # shelf with paint cans
+    for y in (200, 330): d.rect(850, y, 1090, y + 12, (70, 112, 170), _INK, 3)
+    for i, x in enumerate((862, 912, 962, 1012)):
+        d.rect(x, 150, x + 40, 200, [(60, 60, 210), (200, 140, 70), (70, 190, 220), (100, 170, 90)][i], _INK, 3); d.rect(x - 2, 144, x + 42, 154, (190, 196, 206), _INK, 2)
+    d.rect(870, 262, 940, 330, (110, 160, 205), _INK, 3); d.rect(950, 276, 1000, 330, (90, 130, 190), _INK, 3); d.circ(1050, 300, 24, (200, 150, 90), _INK, 3); d.rect(1030, 270, 1070, 280, (190, 196, 206), _INK, 2)
+    # the open garage door: roll-up housing, night outside, street lamp
+    d.rect(1150, 60, 1560, 472, (60, 76, 104), _INK, 6)
+    for y in range(66, 466):
+        t_ = (y - 66) / 400.0
+        cv2.line(wall, (1158, y), (1552, y), (int(54 + 70 * t_), int(24 + 40 * t_), int(14 + 26 * t_)), 1)
+    for _ in range(70): cv2.circle(wall, (int(_R.integers(1160, 1550)), int(_R.integers(70, 240))), 1, (236, 226, 206), -1)
+    d.circ(1470, 120, 22, (224, 236, 242)); d.rect(1158, 380, 1552, 470, (66, 58, 66))
+    for x, w in ((1170, 80), (1290, 110), (1420, 90)): d.rect(x, 300, x + w, 392, (44, 34, 44)); d.poly([(x - 8, 302), (x + w // 2, 262), (x + w + 8, 302)], (36, 26, 40))
+    d.rect(1380, 190, 1388, 400, (40, 36, 44)); d.rect(1360, 184, 1388, 194, (40, 36, 44)); d.ell(1362, 196, 14, 5, (170, 235, 255))
+    d.rect(1136, 36, 1576, 104, (176, 182, 192), _INK, 5)
+    for x in range(1146, 1570, 24): d.ln((x, 38), (x, 102), (120, 126, 138), 3)
+    d.rect(1140, 460, 1570, 474, (104, 108, 116), _INK, 3)
+    # ---- mid
+    mid = np.zeros((HZ + 10, TW, 3), np.uint8); d = _D(mid, (0.9, 0.9, 0.94))
+    d.rect(40, 392, 580, 410, (86, 130, 176), _INK, 4); d.rect(52, 410, 568, 478, (70, 110, 156), _INK, 4)
+    for x0, x1 in ((64, 304), (316, 556)):
+        d.rect(x0, 420, x1, 466, (84, 124, 168), _INK, 3); d.rect((x0 + x1) // 2 - 22, 438, (x0 + x1) // 2 + 22, 446, (190, 196, 206), _INK, 2)
+    d.rect(84, 360, 124, 392, (60, 60, 190), _INK, 3); d.rect(96, 372, 112, 392, (150, 154, 164), _INK, 2); d.ln((124, 372), (150, 372), (150, 154, 164), 5)   # vice
+    d.rect(250, 366, 282, 392, (190, 160, 130), _INK, 3); d.circ(236, 378, 10, (150, 154, 164), _INK, 2)                                               # mug + bolt
+    d.rect(380, 372, 500, 392, (50, 50, 200), _INK, 3); d.rect(380, 360, 500, 374, (62, 62, 214), _INK, 3); d.rect(428, 352, 452, 362, (150, 154, 164), _INK, 2)  # open toolbox
+    d.ln((520, 392), (520, 330), (70, 70, 80), 5); d.ln((520, 330), (568, 316), (70, 70, 80), 5); d.poly([(556, 310), (592, 316), (582, 336), (550, 326)], (120, 210, 250), _INK, 3)   # work lamp
+    # red rolling tool cabinet
+    d.rect(604, 330, 724, 468, (52, 52, 206), _INK, 4)
+    for y in (350, 384, 418): d.rect(612, y, 716, y + 28, (64, 64, 222), _INK, 3); d.rect(648, y + 10, 680, y + 16, (200, 206, 214), _INK, 2)
+    d.circ(620, 474, 6, (50, 50, 60), _INK, 2); d.circ(708, 474, 6, (50, 50, 60), _INK, 2)
+    # hanging bulb
+    d.ln((900, 44), (900, 118), (50, 50, 60), 4); d.rect(892, 118, 908, 134, (60, 56, 64), _INK, 2); _D(mid).circ(900, 146, 14, (150, 240, 255), _INK, 2)
+    # right half: lawn mower, ladder, crates, bike
+    d.rect(1700, 400, 1800, 440, (60, 60, 200), _INK, 3); d.circ(1716, 456, 18, (46, 44, 52), _INK, 3); d.circ(1790, 456, 18, (46, 44, 52), _INK, 3); d.ln((1790, 400), (1850, 330), (70, 70, 80), 6); d.ln((1830, 330), (1880, 330), (70, 70, 80), 7)
+    for x in (1950, 2200): d.ln((x, 150), (x - 40, 478), (90, 150, 200), 8); d.ln((x + 60, 150), (x + 20, 478), (90, 150, 200), 8)
+    for y in range(190, 470, 52):
+        for x in (1950, 2200): d.ln((x - 6 - (y - 150) * .12, y), (x + 54 - (y - 150) * .12, y), (90, 150, 200), 6)
+    d.rect(2290, 400, 2380, 478, (90, 140, 190), _INK, 3); d.rect(2300, 340, 2370, 400, (70, 120, 170), _INK, 3)
+    d.circ(2480, 440, 36, (46, 44, 52), _INK, 4); d.circ(2480, 440, 20, (60, 60, 70)); d.circ(2400, 440, 36, (46, 44, 52), _INK, 4)
+    # ---- floor: concrete, joints, oil stains, yellow safety line
+    ctx = _D(np.zeros((1, 1, 3), np.uint8), (0.9, 0.9, 0.94))
+    floor = grad_img(FH, TW, ctx.c((124, 126, 134)), ctx.c((72, 74, 82)), 0.85)
+    for x in range(0, TW, 420): cv2.line(floor, (x, 0), (x - 120, FH), ctx.c((52, 54, 62)), 3)
+    for y in (96, 190): cv2.line(floor, (0, y), (TW, y), ctx.c((52, 54, 62)), 3)
+    for x, y, a, b in ((420, 130, 80, 22), (1200, 70, 110, 24), (1800, 170, 70, 18)): cv2.ellipse(floor, (x, y), (a, b), 0, 0, 360, ctx.c((52, 54, 62)), -1, cv2.LINE_AA)
+    _specks(floor, 900, [(98, 100, 108), (66, 68, 76), (140, 142, 148)], (1, 3), 0, ctx)
+    cv2.rectangle(floor, (0, 0), (TW, 8), ctx.c((176, 180, 190)), -1)
+    for x in range(1140, 1580, 80): cv2.rectangle(floor, (x, 14), (x + 46, 26), (50, 200, 245), -1)
+    lights = np.zeros((H, W, 3), np.uint8)
+    lights = _bloom(lights, [(900, 146, 90)], (40, 120, 170), 60)
+    lights = _bloom(lights, [(900, 250, 220)], (16, 46, 76), 90)
+    pool = np.zeros_like(lights); cv2.ellipse(pool, (900, 600), (360, 64), 0, 0, 360, (18, 54, 90), -1)
+    lights = cv2.add(lights, cv2.GaussianBlur(pool, (0, 0), 44))
+    lights = _bloom(lights, [(1330, 380, 120)], (30, 18, 8), 50)
+    return mk_env(wall, mid, floor, lights)
+
+
 # >>> ENVS (each one is pushed on its own)
 ENVS['lawn_ring_day'] = _lawn_ring('day')
 ENVS['lawn_ring_dusk'] = _lawn_ring('dusk')
 ENVS['lawn_ring_night'] = _lawn_ring('night')
 ENVS['kitchen'] = _kitchen()
 ENVS['living_room'] = _living_room()
+ENVS['dad_garage'] = _garage()
