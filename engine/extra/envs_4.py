@@ -195,6 +195,56 @@ def _party_road():
 ENVS['party_road'] = _party_road()
 
 
+# ============================================================== STAGE FRONT (evening, in front of the 30-foot stage; the stage prop is drawn on top)
+def _stage_front():
+    wall = _grad(HZ, _HW, (96, 40, 70), (80, 120, 245), 1.3)
+    mid = np.zeros((HZ + 10, _HW, 3), np.uint8)
+    floor = np.zeros((FH, _HW, 3), np.uint8)
+    lights = np.zeros((H, W, 3), np.uint8)
+    d = _D(wall)
+    for x, y in ((120, 60), (340, 120), (560, 40), (880, 90), (1120, 50), (1230, 140)): d.circ(x, y, 2, (230, 230, 245))
+    d.circ(1090, 400, 52, (150, 215, 255)); d.circ(1090, 400, 36, (190, 235, 255))
+    for cx, cy, a in ((260, 150, 140), (760, 210, 190), (1130, 130, 120)):
+        d.ell(cx, cy, a, 16, (130, 90, 170)); d.ell(cx + 30, cy - 10, a // 2, 14, (150, 110, 200))
+    _hills(d, 392, 20, 2, 6, (70, 44, 70), 0.3)
+    for x, w, h, col, rf in ((90, 120, 120, (110, 100, 150), (50, 40, 90)), (260, 130, 150, (120, 130, 150), (60, 50, 100)),
+                             (480, 110, 110, (110, 120, 160), (50, 50, 90)), (800, 130, 140, (120, 110, 150), (60, 50, 90)),
+                             (980, 120, 120, (110, 130, 150), (50, 50, 100)), (1160, 120, 150, (120, 110, 160), (60, 50, 90))):
+        _house(d, x, HZ - 6, w, h, col, rf, lit=True)
+    for x, s_ in ((30, 1.0), (390, .9), (690, 1.0), (1240, 1.0)): _tree(d, x, HZ - 6, s_, (50, 96, 70), (40, 80, 60))
+    # big floodlight towers on both sides + string lights across the square
+    for tx in (60, 1220):
+        d.rect(tx - 7, 150, tx + 7, HZ, (84, 80, 92), _INK, 3)
+        d.rect(tx - 36, 100, tx + 36, 150, (60, 58, 66), _INK, 4)
+        for i in range(-1, 2):
+            d.circ(tx + i * 20, 124, 8, (200, 245, 255), _INK, 2); _cone(lights, tx + i * 20, 128, tx + i * 20 - 200, tx + i * 20 + 140, 600, (28, 24, 18))
+    cv2.polylines(wall, [np.array([(70 + i * 29, 166 + 56 * math.sin(math.pi * i / 40)) for i in range(41)], np.int32)], False, (90, 90, 100), 2, cv2.LINE_AA)
+    for i in range(0, 41, 2):
+        x = 70 + i * 29; y = 166 + 56 * math.sin(math.pi * i / 40); d.circ(x, y + 6, 5, (110, 220, 255))
+    lights = _bloom(lights, [(70 + i * 29, 172 + 56 * math.sin(math.pi * i / 40), 7) for i in range(0, 41, 2)], (30, 70, 90), 12)
+    m = _D(mid)
+    # long barrier + speaker stacks, then the crowd silhouettes (they all face the stage)
+    for sx in (150, 1130):
+        for k in range(3): m.rect(sx - 44, HZ - 90 - k * 62, sx + 44, HZ - 30 - k * 62, (50, 46, 58), _INK, 3); m.circ(sx, HZ - 60 - k * 62, 20, (78, 74, 88), _INK, 2)
+    _crowd(m, 0, _HW, HZ - 18, rows=2, sc=1.05, col=(80, 62, 88), seed=11, dense=30)
+    for i in range(0, _HW, 36):                         # raised hands / phones
+        if _R.random() < .3: m.rect(i, HZ - 128, i + 9, HZ - 112, (210, 235, 245), None)
+    m.rect(0, HZ - 14, _HW, HZ + 8, (140, 140, 150), _INK, 3)
+    for x in range(0, _HW, 64): m.ln((x, HZ - 14), (x, HZ + 8), (90, 90, 100), 3)
+    _bunting(m, 0, _HW, 96, 46, 18)
+    # floor: road in front of the barrier, dust, chalk heart for Lily
+    f = _asphalt(floor, dashes=True, top=(70, 66, 92), bot=(36, 34, 52))
+    f.rect(0, 0, _HW, 4, (60, 215, 250))
+    for x in range(30, _HW, 210): f.ell(x, 92, 58, 10, (96, 90, 118))
+    _confetti(f, 110, 4)
+    lights = _bloom(lights, [(1090, 400, 130)], (30, 60, 120), 70)
+    lights = _bloom(lights, [(640, 640, 280)], (26, 20, 14), 80)
+    return _finish(wall, mid, floor, lights)
+
+
+ENVS['stage_front'] = _stage_front()
+
+
 # >>> TRAILER (stills + sheet; new envs are inserted above this line)
 NAMES = ['party_road', 'stage_front', 'sunset_hill_road', 'sunset_hill_close', 'stage_ruins_road', 'cake_stage']
 _WHO = ((250, 'HERO_18W'), (470, 'LILY_16'))
