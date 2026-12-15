@@ -1,0 +1,186 @@
+{
+ "name": "p01",
+ "duration": 53.33,
+ "start_in_full": 0.0,
+ "end_in_full": 53.33,
+ "sentences": [
+  {
+   "text": "Day three thousand, six hundred and fifty-two.",
+   "start": 0.08
+  },
+  {
+   "text": "Your little sister is falling.",
+   "start": 4.09
+  },
+  {
+   "text": "She is ten steps behind you.",
+   "start": 6.06
+  },
+  {
+   "text": "You can hear her scream your name.",
+   "start": 14.03
+  },
+  {
+   "text": "And your legs keep walking away.",
+   "start": 14.18
+  },
+  {
+   "text": "Ten years earlier, she is six, and she is eating cereal on the porch.",
+   "start": 14.33
+  },
+  {
+   "text": "You are eighteen.",
+   "start": 14.48
+  },
+  {
+   "text": "Lily has a fever nobody can explain.",
+   "start": 14.63
+  },
+  {
+   "text": "Three doctors have shrugged.",
+   "start": 18.01
+  },
+  {
+   "text": "The fourth will not look you in the eye.",
+   "start": 19.6
+  },
+  {
+   "text": "That night, an old woman at the bus stop holds out a thin iron anklet.",
+   "start": 22.16
+  },
+  {
+   "text": "\"Ten years on your feet,\" she says.",
+   "start": 23.9
+  },
+  {
+   "text": "\"She lives as long as you walk.",
+   "start": 26.34
+  },
+  {
+   "text": "Stop once, and the fever comes back to finish.",
+   "start": 30.73
+  },
+  {
+   "text": "You think she is crazy.",
+   "start": 32.83
+  },
+  {
+   "text": "Then you hear Lily coughing through the window.",
+   "start": 34.94
+  },
+  {
+   "text": "Click.",
+   "start": 38.06
+  },
+  {
+   "text": "Your right foot moves.",
+   "start": 39.74
+  },
+  {
+   "text": "Then your left.",
+   "start": 42.26
+  },
+  {
+   "text": "You did not tell them to.",
+   "start": 43.08
+  },
+  {
+   "text": "By morning, Lily's fever is gone.",
+   "start": 44.6
+  },
+  {
+   "text": "She runs outside in her socks and opens her arms for a hug.",
+   "start": 45.78
+  },
+  {
+   "text": "You walk past her.",
+   "start": 47.55
+  },
+  {
+   "text": "You can turn, but only slowly, in a wide, lazy curve.",
+   "start": 49.94
+  }
+ ],
+ "speech_segments": [
+  [
+   0.08,
+   3.44
+  ],
+  [
+   4.09,
+   5.77
+  ],
+  [
+   6.06,
+   13.27
+  ],
+  [
+   14.03,
+   17.62
+  ],
+  [
+   18.01,
+   19.21
+  ],
+  [
+   19.6,
+   21.78
+  ],
+  [
+   22.16,
+   23.57
+  ],
+  [
+   23.9,
+   25.73
+  ],
+  [
+   26.34,
+   30.24
+  ],
+  [
+   30.73,
+   32.57
+  ],
+  [
+   32.83,
+   34.6
+  ],
+  [
+   34.94,
+   37.54
+  ],
+  [
+   38.06,
+   39.29
+  ],
+  [
+   39.74,
+   41.73
+  ],
+  [
+   42.26,
+   42.61
+  ],
+  [
+   43.08,
+   44.24
+  ],
+  [
+   44.6,
+   45.32
+  ],
+  [
+   45.78,
+   47.05
+  ],
+  [
+   47.55,
+   49.69
+  ],
+  [
+   49.94,
+   53.11
+  ]
+ ]
+}

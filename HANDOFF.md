@@ -5,18 +5,25 @@ Owner gives voice-over mp3 + script -> manager puts them in `inbox/` and runs `p
 One worker Claude per part (see CLAUDE.md pipeline) -> `out/pNN.mp4` pushed. Manager checks every part (`check_part.py` + contact sheet), concatenates, delivers `out/final.mp4` to the owner.
 
 ## Status
-Look: LOCKED. Cast added (hero, Lily, doctors, old woman). Owner sent a NEW story (Lily / iron anklet): first a ~30 s demo text (`demo2`), then the full 10+ min script (will become p01...).
+Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivron_.mp3 = 455 s; script inbox/full_script.txt) and split into 8 parts. Each part has a worker task file `prompts/pNN.md`. Workers run in parallel (one worker per part). Manager: pull + check every part, then `python3 tools/concat.py` -> out/final.mp4 -> owner.
 
-| part | seconds | shotlist | coded | sheet checked | render | check_part | who |
+| part | seconds | shotlist | coded | sheet checked | render | check_part + mixcheck | who |
 |---|---|---|---|---|---|---|---|
-| demo | 24.0 | done | done | done | done | no flags | manager (old rail demo, reference only) |
-| demo2 | 30.6 | done | done | done | v2 done: sound+transitions+captions+chips | check_part none, mixcheck none | worker1 built v1; manager upgraded to v2 (owner feedback: no sfx/transitions/text) |
+| demo2 | 30.6 | done | done | done | done (OWNER APPROVED = quality bar) | done | worker1 |
+| p01 | 53.3 | todo | todo | todo | todo | todo | (free) — prompts/p01.md |
+| p02 | 61.0 | todo | todo | todo | todo | todo | (free) — prompts/p02.md |
+| p03 | 65.0 | todo | todo | todo | todo | todo | (free) — prompts/p03.md |
+| p04 | 53.2 | todo | todo | todo | todo | todo | (free) — prompts/p04.md |
+| p05 | 63.0 | todo | todo | todo | todo | todo | (free) — prompts/p05.md |
+| p06 | 58.1 | todo | todo | todo | todo | todo | (free) — prompts/p06.md |
+| p07 | 54.9 | todo | todo | todo | todo | todo | (free) — prompts/p07.md |
+| p08 | 46.3 | todo | todo | todo | todo | todo | (free) — prompts/p08.md |
 
 ## Owner feedback 2026-12-14 (applies to ALL parts)
 OWNER APPROVED `references/demo2-approved/demo2-sound.mp4` (worker1's version) as the quality bar: story-scored music, hand-timed SFX, ALL-CAPS phrase captions with yellow/red words, big chips. Earlier note: demo2 v1 had no sound effects, no transitions, too few text overlays. Fixed in engine (engine/sfx.py, transitions, chips, captions, tools/mix_audio.py, tools/mixcheck.py). Every part must follow docs/SOUND.md.
 
 ## Next action
-1) A worker builds `demo2` (new envs: porch, bedroom, hospital corridor, bus stop night + anklet prop, run landscape at night). 2) Owner approves demo2 -> sends full voice+script -> manager runs split_voice (parts p01..), one worker per part.
+Owner starts 8 workers (one chat each) with the paste in docs/PROMPTS.md (part name only changes). Manager then: git pull every 10-15 min of owner activity, check HANDOFF rows, view out/sheets/pNN.jpg, run check_part + mixcheck, send fixes back, then concat + deliver.
 
 ## Log (append only)
 - 2026-12-14 [claude-manager] rail-studio branch created: engine, tools, LOOK, demo part, docs.
@@ -26,3 +33,4 @@ OWNER APPROVED `references/demo2-approved/demo2-sound.mp4` (worker1's version) a
 - 2026-12-14 [claude-manager] demo2 v2: added SFX/ambience/drone mix, 6 transition types, animated chips, auto captions; tools/mixcheck.py; docs/SOUND.md. mixcheck: -16.6 LUFS, 67 cues, 19 beds.
 - 2026-12-14 [claude-manager] merged with worker1's demo2 sfx/captions commit: the generic engine solution (engine/sfx.py + tools/mix_audio.py + engine captions/chips/transitions) is now the STANDARD for every part; worker1's parts/demo2/audio.py + captions.py were removed as superseded (render_part now mixes the sound itself, no post step).
 - 2026-12-14 [claude-manager] owner approved worker1's demo2-sound.mp4: restored as parts/demo2 + references/demo2-approved/ (video, code, README). Engine now matches it: captions in approved style (caps, yellow/red), engine/music.py + `score` in sound.json (same levels), mixcheck requires a score. My transitions/chips variant kept in references/demo2-manager-v2/ (optional).
+- 2026-12-15 [claude-manager] FULL STORY loaded: inbox/full_voice.mp3 + full_script.txt, split into p01-p08 (46-65 s each), docs/STORY.md, cast additions (dad, mom, Vance), engine/extra/story_props.py shared, chunked rendering (--plan/--span/--finish), prompts/pNN.md for each worker.

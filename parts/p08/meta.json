@@ -1,0 +1,182 @@
+{
+ "name": "p08",
+ "duration": 46.33,
+ "start_in_full": 408.671,
+ "end_in_full": 455.001,
+ "sentences": [
+  {
+   "text": "The stage hits the road behind you.",
+   "start": 0.65
+  },
+  {
+   "text": "Vance is standing on nothing, and then he is sitting in the birthday cake, on live television, while the man with the bolt points straight at him.",
+   "start": 0.8
+  },
+  {
+   "text": "The sun touches the hill.",
+   "start": 9.51
+  },
+  {
+   "text": "Click.",
+   "start": 11.31
+  },
+  {
+   "text": "The anklet falls off.",
+   "start": 12.15
+  },
+  {
+   "text": "You take one more step.",
+   "start": 13.78
+  },
+  {
+   "text": "Then you try not to take another.",
+   "start": 15.46
+  },
+  {
+   "text": "Your legs do not understand.",
+   "start": 17.29
+  },
+  {
+   "text": "Your knees shake.",
+   "start": 24.8
+  },
+  {
+   "text": "The ground seems to keep moving.",
+   "start": 26.17
+  },
+  {
+   "text": "You have forgotten how to stand still.",
+   "start": 28.25
+  },
+  {
+   "text": "You start to fall.",
+   "start": 31.9
+  },
+  {
+   "text": "A hand slides into yours.",
+   "start": 33.26
+  },
+  {
+   "text": "\"Feet together,\" Lily says.",
+   "start": 33.41
+  },
+  {
+   "text": "\"Like this.",
+   "start": 33.56
+  },
+  {
+   "text": "I'll hold you.",
+   "start": 33.71
+  },
+  {
+   "text": "You put your feet together.",
+   "start": 33.86
+  },
+  {
+   "text": "You wobble.",
+   "start": 34.01
+  },
+  {
+   "text": "She wraps both arms around you and does not let go.",
+   "start": 34.16
+  },
+  {
+   "text": "She was six when she asked.",
+   "start": 34.31
+  },
+  {
+   "text": "\"See?",
+   "start": 37.4
+  },
+  {
+   "text": "she says into your shoulder.",
+   "start": 39.17
+  },
+  {
+   "text": "\"That wasn't so hard.",
+   "start": 41.17
+  },
+  {
+   "text": "Who would you walk ten years for?",
+   "start": 42.67
+  },
+  {
+   "text": "Tell me their name in the comments.",
+   "start": 44.77
+  }
+ ],
+ "speech_segments": [
+  [
+   -0.36,
+   9.13
+  ],
+  [
+   9.51,
+   10.87
+  ],
+  [
+   11.31,
+   11.76
+  ],
+  [
+   12.15,
+   13.4
+  ],
+  [
+   13.78,
+   15.07
+  ],
+  [
+   15.46,
+   16.91
+  ],
+  [
+   17.29,
+   24.4
+  ],
+  [
+   24.8,
+   25.8
+  ],
+  [
+   26.17,
+   27.86
+  ],
+  [
+   28.25,
+   31.46
+  ],
+  [
+   31.9,
+   32.98
+  ],
+  [
+   33.26,
+   33.88
+  ],
+  [
+   34.22,
+   37.02
+  ],
+  [
+   37.4,
+   38.8
+  ],
+  [
+   39.17,
+   40.84
+  ],
+  [
+   41.17,
+   42.05
+  ],
+  [
+   42.67,
+   44.4
+  ],
+  [
+   44.77,
+   46.15
+  ]
+ ]
+}

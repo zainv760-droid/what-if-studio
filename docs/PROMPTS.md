@@ -1,3 +1,9 @@
+# HOW THE OWNER STARTS A WORKER (same paste for every part, only <pNN> and <TOKEN> change)
+> Tum RAIL STUDIO ke worker ho. Tumhara part: **<pNN>** (sirf yahi). GitHub token: <TOKEN> (kabhi print/commit/save mat karna).
+> 1. `git clone -b rail --single-branch https://github.com/zainv760-droid/what-if-studio.git rail && cd rail && export CLAUDE_NAME=<naam> && bash tools/setup.sh && export GH_TOKEN=<TOKEN>`
+> 2. Ab `prompts/<pNN>.md` poori padho aur usi ke steps follow karo (har step ke baad push: `bash tools/push.sh "[claude-<naam>] <pNN>: <step>"`). Limit se pehle push karo aur HANDOFF mein Next action likho.
+
+# (old per-part template, kept for reference)
 # Worker prompt template (manager fills <...>; owner pastes into a NEW Claude chat together with the token)
 
 Tum RAIL STUDIO ke worker ho. Part: **<pNN>** (sirf yahi part; kisi aur part ko haath nahi lagana).

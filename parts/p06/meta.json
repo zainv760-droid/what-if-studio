@@ -1,0 +1,186 @@
+{
+ "name": "p06",
+ "duration": 58.105,
+ "start_in_full": 295.65,
+ "end_in_full": 353.755,
+ "sentences": [
+  {
+   "text": "Then she comes down and takes your hand.",
+   "start": 0.22
+  },
+  {
+   "text": "Year nine.",
+   "start": 2.55
+  },
+  {
+   "text": "You have passed two hundred thousand miles.",
+   "start": 3.65
+  },
+  {
+   "text": "The Moon is about two hundred and thirty-nine thousand miles away.",
+   "start": 6.39
+  },
+  {
+   "text": "Vance has a countdown clock, and his ratings have never been higher.",
+   "start": 9.78
+  },
+  {
+   "text": "Which is a problem.",
+   "start": 13.5
+  },
+  {
+   "text": "Because in one year, you stop, and his show is over.",
+   "start": 16.95
+  },
+  {
+   "text": "\"What if he stopped early?",
+   "start": 18.59
+  },
+  {
+   "text": "someone asks in a meeting.",
+   "start": 21.38
+  },
+  {
+   "text": "\"Then the girl gets sick,\" says Vance, \"and he has to start again.",
+   "start": 23.65
+  },
+  {
+   "text": "He smiles for a long time.",
+   "start": 25.31
+  },
+  {
+   "text": "First, a wall across your road.",
+   "start": 27.6
+  },
+  {
+   "text": "You curve around it.",
+   "start": 29.83
+  },
+  {
+   "text": "Then a locked gate.",
+   "start": 31.16
+  },
+  {
+   "text": "You walk in circles until your dad cuts the chain.",
+   "start": 32.72
+  },
+  {
+   "text": "Then Vance stops trying to block you.",
+   "start": 35.66
+  },
+  {
+   "text": "He reads page nine.",
+   "start": 38.03
+  },
+  {
+   "text": "Day three thousand, six hundred and fifty-two.",
+   "start": 39.7
+  },
+  {
+   "text": "It is also Lily's sixteenth birthday.",
+   "start": 42.42
+  },
+  {
+   "text": "You cannot stop for a party, so the party comes to the road.",
+   "start": 44.8
+  },
+  {
+   "text": "Long tables down both sides.",
+   "start": 48.14
+  },
+  {
+   "text": "Balloons.",
+   "start": 50.22
+  }
+ ],
+ "speech_segments": [
+  [
+   0.22,
+   1.96
+  ],
+  [
+   2.55,
+   3.32
+  ],
+  [
+   3.65,
+   6.03
+  ],
+  [
+   6.39,
+   9.37
+  ],
+  [
+   9.78,
+   13.14
+  ],
+  [
+   13.5,
+   16.69
+  ],
+  [
+   16.95,
+   17.98
+  ],
+  [
+   18.59,
+   20.91
+  ],
+  [
+   21.38,
+   23.36
+  ],
+  [
+   23.65,
+   24.78
+  ],
+  [
+   25.31,
+   27.08
+  ],
+  [
+   27.6,
+   29.55
+  ],
+  [
+   29.83,
+   30.78
+  ],
+  [
+   31.16,
+   32.37
+  ],
+  [
+   32.72,
+   35.2
+  ],
+  [
+   35.66,
+   37.71
+  ],
+  [
+   38.03,
+   39.16
+  ],
+  [
+   39.7,
+   41.97
+  ],
+  [
+   42.42,
+   44.44
+  ],
+  [
+   44.8,
+   47.74
+  ],
+  [
+   48.14,
+   49.97
+  ],
+  [
+   50.22,
+   57.88
+  ]
+ ]
+}

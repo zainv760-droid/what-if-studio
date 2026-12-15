@@ -1,0 +1,170 @@
+{
+ "name": "p04",
+ "duration": 53.195,
+ "start_in_full": 179.405,
+ "end_in_full": 232.6,
+ "sentences": [
+  {
+   "text": "Year one.",
+   "start": 0.24
+  },
+  {
+   "text": "Deserts.",
+   "start": 2.33
+  },
+  {
+   "text": "Bridges.",
+   "start": 5.23
+  },
+  {
+   "text": "City streets.",
+   "start": 7.07
+  },
+  {
+   "text": "At three miles an hour, day and night, you cover about twenty-six thousand miles.",
+   "start": 8.0
+  },
+  {
+   "text": "That is once around the Earth.",
+   "start": 10.9
+  },
+  {
+   "text": "Every month, the show brings you home for one week.",
+   "start": 17.73
+  },
+  {
+   "text": "Every evening of that week, one lap, one small hand.",
+   "start": 17.88
+  },
+  {
+   "text": "Year three.",
+   "start": 18.03
+  },
+  {
+   "text": "She is nine.",
+   "start": 20.49
+  },
+  {
+   "text": "The hand is bigger.",
+   "start": 24.65
+  },
+  {
+   "text": "She walks two steps for every one of yours, and then one and a half.",
+   "start": 25.65
+  },
+  {
+   "text": "She has a game now.",
+   "start": 26.76
+  },
+  {
+   "text": "On the last step of the lap, she jumps, and you catch her without breaking stride and swing her onto your back.",
+   "start": 28.12
+  },
+  {
+   "text": "The first time, you drop her.",
+   "start": 31.82
+  },
+  {
+   "text": "The hundredth time, you don't even look.",
+   "start": 33.05
+  },
+  {
+   "text": "You also learn something she teaches you by accident.",
+   "start": 38.87
+  },
+  {
+   "text": "If you plant your left toe and march your right foot around it, you can spin on the spot.",
+   "start": 40.52
+  },
+  {
+   "text": "Your legs never stop.",
+   "start": 42.8
+  },
+  {
+   "text": "Your body never leaves.",
+   "start": 45.33
+  },
+  {
+   "text": "Lily calls it the washing machine.",
+   "start": 50.07
+  }
+ ],
+ "speech_segments": [
+  [
+   0.24,
+   1.94
+  ],
+  [
+   2.33,
+   4.78
+  ],
+  [
+   5.23,
+   6.38
+  ],
+  [
+   7.07,
+   7.75
+  ],
+  [
+   8.0,
+   10.54
+  ],
+  [
+   10.9,
+   17.27
+  ],
+  [
+   17.73,
+   20.08
+  ],
+  [
+   20.49,
+   24.06
+  ],
+  [
+   24.65,
+   25.37
+  ],
+  [
+   25.65,
+   26.47
+  ],
+  [
+   26.76,
+   27.77
+  ],
+  [
+   28.12,
+   31.45
+  ],
+  [
+   31.82,
+   32.74
+  ],
+  [
+   33.05,
+   38.42
+  ],
+  [
+   38.87,
+   40.16
+  ],
+  [
+   40.52,
+   42.32
+  ],
+  [
+   42.8,
+   44.98
+  ],
+  [
+   45.33,
+   49.7
+  ],
+  [
+   50.07,
+   53.01
+  ]
+ ]
+}

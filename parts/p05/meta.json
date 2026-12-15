@@ -1,0 +1,226 @@
+{
+ "name": "p05",
+ "duration": 63.05,
+ "start_in_full": 232.6,
+ "end_in_full": 295.65,
+ "sentences": [
+  {
+   "text": "Year five.",
+   "start": 0.19
+  },
+  {
+   "text": "Your legs are not the legs you started with.",
+   "start": 2.52
+  },
+  {
+   "text": "Bone is alive.",
+   "start": 3.66
+  },
+  {
+   "text": "It grows stronger where it is loaded, and yours have not had a day off in eighteen hundred days.",
+   "start": 6.13
+  },
+  {
+   "text": "Vance notices.",
+   "start": 7.69
+  },
+  {
+   "text": "So do the sponsors.",
+   "start": 13.23
+  },
+  {
+   "text": "So, honestly, do you.",
+   "start": 15.7
+  },
+  {
+   "text": "Somewhere along the way, you stopped walking for her and started walking for the crowd.",
+   "start": 17.84
+  },
+  {
+   "text": "It is a Tuesday in your home week.",
+   "start": 22.34
+  },
+  {
+   "text": "There are cameras at the end of the street.",
+   "start": 24.23
+  },
+  {
+   "text": "Lily holds up her hand.",
+   "start": 26.15
+  },
+  {
+   "text": "\"Not tonight, Lil.",
+   "start": 27.68
+  },
+  {
+   "text": "Her hand stays there for a second.",
+   "start": 28.94
+  },
+  {
+   "text": "Then it goes into her pocket.",
+   "start": 30.68
+  },
+  {
+   "text": "The next evening, she doesn't come out.",
+   "start": 32.3
+  },
+  {
+   "text": "Or the next.",
+   "start": 34.34
+  },
+  {
+   "text": "You walk the ring alone.",
+   "start": 35.46
+  },
+  {
+   "text": "The porch light is on.",
+   "start": 37.24
+  },
+  {
+   "text": "You can see her shadow behind the curtain.",
+   "start": 38.56
+  },
+  {
+   "text": "You have crossed two deserts on broken feet.",
+   "start": 40.67
+  },
+  {
+   "text": "This is the longest lap of your life.",
+   "start": 43.36
+  },
+  {
+   "text": "Say you're sorry, and you need to keep your face near the window.",
+   "start": 45.67
+  },
+  {
+   "text": "Your legs give you four seconds each time you pass.",
+   "start": 48.76
+  },
+  {
+   "text": "So you do the washing machine, right under her window, spinning like an idiot, for three hours.",
+   "start": 51.6
+  },
+  {
+   "text": "The curtain moves.",
+   "start": 57.44
+  },
+  {
+   "text": "She is trying very hard not to laugh.",
+   "start": 58.64
+  },
+  {
+   "text": "\"You're so dumb,\" she says.",
+   "start": 61.1
+  }
+ ],
+ "speech_segments": [
+  [
+   0.19,
+   1.92
+  ],
+  [
+   2.52,
+   3.31
+  ],
+  [
+   3.66,
+   5.82
+  ],
+  [
+   6.13,
+   7.41
+  ],
+  [
+   7.69,
+   12.82
+  ],
+  [
+   13.23,
+   15.41
+  ],
+  [
+   15.7,
+   17.38
+  ],
+  [
+   17.84,
+   21.92
+  ],
+  [
+   22.34,
+   23.89
+  ],
+  [
+   24.23,
+   25.73
+  ],
+  [
+   26.15,
+   27.27
+  ],
+  [
+   27.68,
+   28.53
+  ],
+  [
+   28.94,
+   30.36
+  ],
+  [
+   30.68,
+   31.8
+  ],
+  [
+   32.3,
+   33.96
+  ],
+  [
+   34.34,
+   35.05
+  ],
+  [
+   35.46,
+   36.87
+  ],
+  [
+   37.24,
+   38.25
+  ],
+  [
+   38.56,
+   40.27
+  ],
+  [
+   40.67,
+   42.97
+  ],
+  [
+   43.36,
+   45.24
+  ],
+  [
+   45.67,
+   48.36
+  ],
+  [
+   48.76,
+   51.27
+  ],
+  [
+   51.6,
+   57.06
+  ],
+  [
+   57.44,
+   58.37
+  ],
+  [
+   58.64,
+   60.71
+  ],
+  [
+   61.1,
+   62.83
+  ]
+ ]
+}

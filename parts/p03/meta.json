@@ -1,0 +1,222 @@
+{
+ "name": "p03",
+ "duration": 65.05,
+ "start_in_full": 114.355,
+ "end_in_full": 179.405,
+ "sentences": [
+  {
+   "text": "You get six seconds, the time it takes to scream, and then the next step lands on it.",
+   "start": 0.23
+  },
+  {
+   "text": "The anklet will not let you quit.",
+   "start": 2.49
+  },
+  {
+   "text": "But it does not stop anything from hurting.",
+   "start": 4.29
+  },
+  {
+   "text": "That evening, something small and sticky slides into your hand.",
+   "start": 8.07
+  },
+  {
+   "text": "It's Lily.",
+   "start": 10.25
+  },
+  {
+   "text": "She walks one full lap of the ring beside you, telling you about a frog.",
+   "start": 12.82
+  },
+  {
+   "text": "Then she lets go and goes to bed.",
+   "start": 16.58
+  },
+  {
+   "text": "She does it again the next night.",
+   "start": 17.49
+  },
+  {
+   "text": "And the next.",
+   "start": 21.77
+  },
+  {
+   "text": "That one lap is the only thing you look forward to.",
+   "start": 23.93
+  },
+  {
+   "text": "Month two.",
+   "start": 25.62
+  },
+  {
+   "text": "Somebody posts a video.",
+   "start": 26.75
+  },
+  {
+   "text": "THE MAN WHO CAN'T STOP.",
+   "start": 30.12
+  },
+  {
+   "text": "By Friday, forty million people have watched you eat soup while walking.",
+   "start": 31.28
+  },
+  {
+   "text": "By Monday, there is a black truck in your driveway.",
+   "start": 32.87
+  },
+  {
+   "text": "Mr.",
+   "start": 34.89
+  },
+  {
+   "text": "Vance owns a television show.",
+   "start": 39.06
+  },
+  {
+   "text": "He has very white teeth and a very thick contract.",
+   "start": 42.09
+  },
+  {
+   "text": "\"Walk for me,\" he says.",
+   "start": 43.17
+  },
+  {
+   "text": "\"A new road every week.",
+   "start": 43.32
+  },
+  {
+   "text": "I pay for her doctors, her school, everything.",
+   "start": 43.47
+  },
+  {
+   "text": "Your parents are broke.",
+   "start": 49.53
+  },
+  {
+   "text": "Your shoes are held together with tape.",
+   "start": 51.39
+  },
+  {
+   "text": "A pair only lasts a few hundred miles.",
+   "start": 54.71
+  },
+  {
+   "text": "You sign.",
+   "start": 56.2
+  },
+  {
+   "text": "You have to sign while walking, so it looks like a lie detector test.",
+   "start": 58.34
+  },
+  {
+   "text": "On page nine, one line: the walker appears wherever the show requires.",
+   "start": 60.78
+  },
+  {
+   "text": "You don't read page nine.",
+   "start": 61.83
+  }
+ ],
+ "speech_segments": [
+  [
+   0.23,
+   2.17
+  ],
+  [
+   2.49,
+   4.01
+  ],
+  [
+   4.29,
+   7.61
+  ],
+  [
+   8.07,
+   9.86
+  ],
+  [
+   10.25,
+   12.35
+  ],
+  [
+   12.82,
+   16.21
+  ],
+  [
+   16.58,
+   17.16
+  ],
+  [
+   17.49,
+   21.39
+  ],
+  [
+   21.77,
+   23.52
+  ],
+  [
+   23.93,
+   25.31
+  ],
+  [
+   25.62,
+   26.34
+  ],
+  [
+   26.75,
+   29.67
+  ],
+  [
+   30.12,
+   30.92
+  ],
+  [
+   31.28,
+   32.53
+  ],
+  [
+   32.87,
+   34.43
+  ],
+  [
+   34.89,
+   38.76
+  ],
+  [
+   39.06,
+   41.72
+  ],
+  [
+   42.09,
+   49.17
+  ],
+  [
+   49.53,
+   51.06
+  ],
+  [
+   51.39,
+   54.09
+  ],
+  [
+   54.71,
+   55.88
+  ],
+  [
+   56.2,
+   58.0
+  ],
+  [
+   58.34,
+   60.34
+  ],
+  [
+   60.78,
+   61.36
+  ],
+  [
+   61.83,
+   64.81
+  ]
+ ]
+}

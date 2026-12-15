@@ -7,6 +7,9 @@ Owner writes Roman Urdu/Hindi + English. Talk to him in Roman Urdu, short. He gi
 A long (10+ min) YouTube video, 1280x720, 30 fps, **100% code-rendered** (Python/OpenCV, no Muse, no AI images, no PC): locked look = `LOOK.md` (owner approved the 24 s `demo`; see `references/demo-stills/` and `out/demo.mp4`).
 Owner rules: never change script words; every part is rendered fully (picture + voice) to mp4; the LOOK is locked (hero stickman yellow hoodie/black shorts/hair/small shoes, lifter human rival, a DIFFERENT environment per scene).
 
+## Shared assets (reuse, don't duplicate)
+Environments/props that already exist: `from engine.extra.story_props import anklet, fig` (importing registers ~20 environments in ENVS, see docs/STORY.md). If you create a reusable env/prop, put it in `engine/extra/<name>.py`, `import` it from your scenes, and PUSH IMMEDIATELY so other workers can reuse it (never edit another worker's file; add a new one).
+
 ## Setup (once per sandbox)
 ```
 git clone -b rail --single-branch https://github.com/zainv760-droid/what-if-studio.git rail && cd rail
@@ -22,7 +25,7 @@ HANDOFF.md: edit only your own part's row + append lines to the log at the botto
 2. Write `parts/pNN/SHOTLIST.md` (template in `parts/_template/`): cut every 1-2 s on the words, new environment per beat, camera move per shot, impact flashes, a text chip only where the script says a number/label. ~30-40 shots per minute.
 3. Code it: copy `parts/_template/scenes.py` to `parts/pNN/scenes.py`, use `engine/` (see `docs/ENGINE.md`). New location/prop? add in `parts/pNN/props.py` (register `ENVS['name']=...`). Do not edit `engine/core.py` character functions (LOOK is locked) — only additive changes, and pull first.
 4. LOOK at pictures: `python3 tools/render_part.py pNN --sheet` then **view `out/sheets/pNN.jpg`**; `--stills t1,t2,...` for single frames at full size. Check: hero hoodie+shorts+hair+small shoes correct, lifter is a human, nothing cut off, text readable, every shot has a visible subject, environment changes. Fix and re-check.
-5. Render: `python3 tools/render_part.py pNN` in the FOREGROUND (~3 min per minute of video; a tool call stops at 300 s, so parts are ≤ 75 s and you must not start the render with <60 s left of your own budget). Output `out/pNN.mp4` (voice muxed).
+5. Render IN CHUNKS (a tool call dies at 300 s and rendering costs ~5 s per video second): `python3 tools/render_part.py pNN --plan` prints the commands; run each `--span A B` line as its OWN tool call (each takes ~2.5 min, push after each is not needed), then `python3 tools/render_part.py pNN --finish` (joins chunks + mixes the sound, writes `out/pNN.mp4`). If a chunk fails, only redo that chunk.
 6. `python3 tools/check_part.py pNN` AND `python3 tools/mixcheck.py pNN` must both print `FLAGS: none`. Commit `out/pNN.mp4` (≤ 90 MB) with push.sh. Mark the row `done`.
 SOUND + MUSIC + TRANSITIONS + TEXT ARE MANDATORY: read `docs/SOUND.md` and study `references/demo2-approved/` (owner-approved quality bar). Put `trans/amb/sfx` opts on every shot, chips for script numbers/names, captions on (`words=`). Then `python3 tools/mix_audio.py pNN && python3 tools/mixcheck.py pNN` must say `FLAGS: none` (render_part runs the mix automatically).
 

@@ -1,0 +1,194 @@
+{
+ "name": "p02",
+ "duration": 61.025,
+ "start_in_full": 53.33,
+ "end_in_full": 114.355,
+ "sentences": [
+  {
+   "text": "By the time you come back around, her arms are still open.",
+   "start": 0.22
+  },
+  {
+   "text": "\"When are you going to stop and hug me?",
+   "start": 1.52
+  },
+  {
+   "text": "\"Ten years, Lil.",
+   "start": 6.0
+  },
+  {
+   "text": "She counts on her fingers.",
+   "start": 9.42
+  },
+  {
+   "text": "She runs out of fingers.",
+   "start": 11.63
+  },
+  {
+   "text": "Hour ten.",
+   "start": 13.16
+  },
+  {
+   "text": "Your socks are wet, and it is not water.",
+   "start": 14.68
+  },
+  {
+   "text": "Blisters have opened on both heels.",
+   "start": 16.52
+  },
+  {
+   "text": "Hour thirty.",
+   "start": 17.72
+  },
+  {
+   "text": "You try to sleep.",
+   "start": 20.4
+  },
+  {
+   "text": "Your eyes close, your chin drops, and your legs carry on without you, straight into a mailbox.",
+   "start": 22.82
+  },
+  {
+   "text": "So your dad ties a long rope from your waist to the old oak tree.",
+   "start": 23.97
+  },
+  {
+   "text": "You sleep while you walk in circles.",
+   "start": 25.27
+  },
+  {
+   "text": "The grass dies in a perfect ring.",
+   "start": 31.67
+  },
+  {
+   "text": "Day three.",
+   "start": 35.59
+  },
+  {
+   "text": "You are burning around six thousand calories a day, about three times what most people eat.",
+   "start": 37.86
+  },
+  {
+   "text": "Lily's job is to hold up sandwiches.",
+   "start": 40.66
+  },
+  {
+   "text": "She takes her job very seriously.",
+   "start": 41.83
+  },
+  {
+   "text": "Week two.",
+   "start": 46.85
+  },
+  {
+   "text": "A sharp pain in your foot.",
+   "start": 49.07
+  },
+  {
+   "text": "Soldiers know it well.",
+   "start": 51.5
+  },
+  {
+   "text": "It's called a march fracture, a tiny crack from step after step with no time to heal.",
+   "start": 52.55
+  },
+  {
+   "text": "Normal people rest for six weeks.",
+   "start": 54.39
+  }
+ ],
+ "speech_segments": [
+  [
+   0.22,
+   1.09
+  ],
+  [
+   1.52,
+   5.6
+  ],
+  [
+   6.0,
+   8.91
+  ],
+  [
+   9.42,
+   11.06
+  ],
+  [
+   11.63,
+   12.65
+  ],
+  [
+   13.16,
+   14.36
+  ],
+  [
+   14.68,
+   16.02
+  ],
+  [
+   16.52,
+   17.3
+  ],
+  [
+   17.72,
+   20.02
+  ],
+  [
+   20.4,
+   22.35
+  ],
+  [
+   22.82,
+   23.61
+  ],
+  [
+   23.97,
+   24.89
+  ],
+  [
+   25.27,
+   31.21
+  ],
+  [
+   31.67,
+   35.15
+  ],
+  [
+   35.59,
+   37.51
+  ],
+  [
+   37.86,
+   40.16
+  ],
+  [
+   40.66,
+   41.45
+  ],
+  [
+   41.83,
+   46.42
+  ],
+  [
+   46.85,
+   48.77
+  ],
+  [
+   49.07,
+   51.02
+  ],
+  [
+   51.5,
+   52.23
+  ],
+  [
+   52.55,
+   54.0
+  ],
+  [
+   54.39,
+   60.8
+  ]
+ ]
+}

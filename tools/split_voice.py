@@ -66,7 +66,7 @@ def main():
     def real(sp):  # speech-axis -> real time
         sp = min(max(sp, 0), sp_total)
         for k, (s, e) in enumerate(segs):
-            if sp <= cum[k + 1] + 1e-9: return s + (sp - cum[k])
+            if sp < cum[k + 1] - 1e-9: return s + (sp - cum[k])   # strict: a boundary belongs to the NEXT segment's onset
         return segs[-1][1]
 
     def speech_pos(t):  # real time -> speech axis
@@ -134,7 +134,11 @@ def main():
             lo, hi, want = bounds[-1] + a.target * 0.7, bounds[-1] + a.target * 1.3, bounds[-1] + a.target
             cands = [k for k in range(1, len(sents)) if lo <= cut_before(k) <= hi]
             if not cands: break
-            k = min(cands, key=lambda k: abs(cut_before(k) - want)); bounds.append(cut_before(k))
+            def score(k):   # prefer cuts near the target, before a new story section, and on longer pauses
+                bonus = 8.0 if re.match(r'(Year|Day|Month|Week|Hour|First|Then|Ten years earlier|That night|By )', sents[k]) else 0.0
+                pause = max(0.0, snapped[k] - max([e for s_, e in segs if e <= snapped[k] + 0.01] or [snapped[k]]))
+                return abs(cut_before(k) - want) - bonus - 4.0 * min(pause, 1.0)
+            k = min(cands, key=score); bounds.append(cut_before(k))
     bounds.append(total)
     names = [a.single] if a.single else [f'{a.prefix}{i + 1:02d}' for i in range(len(bounds) - 1)]
     idx = []
@@ -143,9 +147,10 @@ def main():
         pd = os.path.join(ROOT, 'parts', name); os.makedirs(pd, exist_ok=True)
         assert os.path.abspath(a.voice) != os.path.abspath(os.path.join(pd, 'voice.mp3')), 'source voice must live in inbox/, not inside parts/'
         subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', f'{t0:.3f}', '-to', f'{t1:.3f}', '-i', a.voice, '-c:a', 'libmp3lame', '-q:a', '2', os.path.join(pd, 'voice.mp3')], check=True)
-        ks = sorted({w['sent'] for w in W_ if t0 - 1e-6 <= w['s'] < t1})
+        ks = [k for k in range(len(sents)) if t0 - 1e-6 <= snapped[k] < t1 + (1e-6 if i == len(names) - 1 else 0)]
+        if i == len(names) - 1: ks = [k for k in range(len(sents)) if snapped[k] >= t0 - 1e-6]
         open(os.path.join(pd, 'script.txt'), 'w', encoding='utf-8').write('\n'.join(sents[k] for k in ks) + '\n')
-        pw = [dict(w=w['w'], s=round(w['s'] - t0, 3), e=round(w['e'] - t0, 3)) for w in W_ if t0 - 1e-6 <= w['s'] < t1]
+        pw = [dict(w=w['w'], s=round(max(0.0, w['s'] - t0), 3), e=round(min(t1 - t0, w['e'] - t0), 3)) for w in W_ if w['sent'] in ks]
         json.dump(pw, open(os.path.join(pd, 'words.json'), 'w'), indent=0)
         ps = [(round(s - t0, 2), round(e - t0, 2)) for s, e in segs if e > t0 and s < t1]
         meta = dict(name=name, duration=round(t1 - t0, 3), start_in_full=round(t0, 3), end_in_full=round(t1, 3),

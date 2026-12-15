@@ -475,17 +475,20 @@ OUTFITS = {   # body colour, shade, hem extension (x leg length), sleeves
     'dress':  dict(col=(190, 150, 250), shade=(140, 100, 205), ext=0.0),      # Lily: pink dress
     'coat':   dict(col=(240, 238, 240), shade=(190, 186, 196), ext=0.55),     # doctor: white coat
     'shawl':  dict(col=(120, 96, 140), shade=(84, 64, 100), ext=0.95),        # old woman: purple-grey robe/shawl
+    'suit':   dict(col=(78, 52, 40), shade=(52, 34, 26), ext=0.5),            # Mr Vance: dark navy suit (+ red tie)
+    'shirt':  dict(col=(60, 80, 170), shade=(40, 54, 120), ext=0.12),         # dad: red-brown flannel shirt
 }
 HAIRS = {  # style -> colour (BGR)
     'spiky': HAIR, 'pigtails': (50, 90, 150), 'bun': (206, 204, 208), 'short': (40, 34, 38),
+    'slick': (30, 26, 30), 'cap': (50, 110, 60), 'long': (50, 90, 150),
 }
 
 def stick(img, cam, x, gy, s, pose, face='worry', lift=0.0, bsz=0.9, weighted=True, label=False, t=0.0,
-          outfit='hoodie', hair='spiky', glasses=False):
+          outfit='hoodie', hair='spiky', glasses=False, col=None, hair_col=None):
     """outfit: hoodie (HERO, default) | dress (Lily) | coat (doctor) | shawl (old woman).
     hair: spiky (hero) | pigtails (Lily) | bun (old woman) | short (doctor). faces: worry scared strain happy calm.
     Only the hero (outfit='hoodie') has black shorts + 500 LB ankle weights."""
-    OF = OUTFITS[outfit]; BODY, SHADE = OF['col'], OF['shade']
+    OF = OUTFITS[outfit]; BODY, SHADE = (col or OF['col']), (tuple(int(v * .7) for v in col) if col else OF['shade'])
     if outfit != 'hoodie': weighted = False
     L = 42 * s; T = 58 * s; UA = 30 * s; HR = 20 * s
     lean = pose.get('lean', 0.05); tilt = pose.get('tilt', 0.0)
@@ -580,14 +583,17 @@ def stick(img, cam, x, gy, s, pose, face='worry', lift=0.0, bsz=0.9, weighted=Tr
         polyl(img, [cam.p(my[0] - 5 * s, my[1] + 1.5 * s), cam.p(my[0], my[1] - 1.5 * s), cam.p(my[0] + 5 * s, my[1] + 1.5 * s)], INK, 1.9 * s * cam.z, closed=False)
     at = lean + tilt; ca, sa = math.cos(at), math.sin(at)
     def hl(px, py): return cam.p(hc[0] + (px * ca - py * sa) * HR, hc[1] + (px * sa + py * ca) * HR)
-    HC = HAIRS[hair]
+    HC = hair_col or HAIRS[hair]
     if hair == 'bun':
         circ(img, hl(-0.6, -1.25), 0.55 * HR * cam.z + 2.5 * cam.z * s, INK); circ(img, hl(-0.6, -1.25), 0.55 * HR * cam.z, HC)
+    if hair == 'long':
+        lp = [hl(-0.9, -0.4), hl(-1.35, 0.2), hl(-1.25, 1.9), hl(-0.6, 1.6)]
+        poly(img, lp, HC); polyl(img, lp, INK, 2.2 * cam.z * s)
     if hair == 'pigtails':
         for px, py in ((-1.25, 0.1), (-1.05, 0.85)):
             circ(img, hl(px, py), 0.5 * HR * cam.z + 2.5 * cam.z * s, INK); circ(img, hl(px, py), 0.5 * HR * cam.z, HC)
     hair_pts = []
-    spk = {'spiky': 0.42, 'pigtails': 0.06, 'bun': 0.04, 'short': 0.08}[hair]
+    spk = {'spiky': 0.42, 'pigtails': 0.06, 'bun': 0.04, 'short': 0.08, 'slick': 0.02, 'cap': 0.04, 'long': 0.05}[hair]
     for i in range(9):
         a_ = math.radians(180 + i * 17.5); sp_ = spk if i % 2 else 0.04
         hair_pts.append(hl(math.cos(a_) * (1.04 + sp_), math.sin(a_) * (1.04 + sp_)))
@@ -595,6 +601,12 @@ def stick(img, cam, x, gy, s, pose, face='worry', lift=0.0, bsz=0.9, weighted=Tr
     poly(img, hair_pts, HC); polyl(img, hair_pts, INK, 2.2 * cam.z * s)
     if hair == 'pigtails':
         circ(img, hl(-1.1, 0.05), 0.16 * HR * cam.z, (60, 60, 230))
+    if hair == 'cap':   # dad's cap: brim toward the facing side
+        cp = [hl(-1.0, -0.35), hl(1.25, -0.35), hl(1.7, -0.2), hl(1.25, -0.08), hl(-1.0, -0.12)]
+        poly(img, cp, (50, 110, 60)); polyl(img, cp, INK, 2.2 * cam.z * s)
+    if outfit == 'suit':   # red tie
+        tp = [cam.p(sh[0] - ux * 1 * s, sh[1] - uy * 1 * s), cam.p(sh[0] + nx * 4 * s - ux * 12 * s, sh[1] + ny * 4 * s - uy * 12 * s), cam.p(sh[0] - ux * 26 * s, sh[1] - uy * 26 * s), cam.p(sh[0] - nx * 4 * s - ux * 12 * s, sh[1] - ny * 4 * s - uy * 12 * s)]
+        poly(img, tp, (40, 40, 210)); polyl(img, tp, INK, 1.4 * cam.z * s)
     if glasses:
         for e in ex:
             circ(img, cam.p(*e), 5.6 * s * cam.z, INK, 1.6 * s * cam.z)

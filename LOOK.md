@@ -15,3 +15,12 @@ All are `stick(..., outfit=, hair=)` stickmen so the whole film stays one look. 
 | DOCTORS | `outfit='coat', hair='short', glasses=True/False` | white coats. Four of them; the fourth turns his head away (tilt) and never looks at the hero |
 | OLD WOMAN | `outfit='shawl', hair='bun'`, s=0.92, stooped (lean 0.25) | purple-grey shawl/robe, grey bun. Holds out a thin iron anklet (prop: dark iron ring with a small tag, draw it in parts/<part>/props.py and reuse) |
 Faces: worry scared strain happy calm. Lily happy before the illness, worry/scared after.
+
+## CAST ADDITIONS (full story, 2026-12-15) — `stick(..., outfit=, hair=, col=, hair_col=)`
+| who | call | notes |
+|---|---|---|
+| DAD | `outfit='shirt', hair='cap'`, s=1.02 | red-brown flannel, green cap |
+| MOM | `outfit='dress', hair='long', col=(150,120,60), hair_col=(40,30,60)`, s=0.97 | teal dress, long dark hair |
+| MR. VANCE | `outfit='suit', hair='slick'`, s=1.0, face='happy' (the grin), draw HUGE white teeth in close-ups | dark navy suit, red tie |
+| VANCE'S MAN / EXTRAS | `outfit='shirt', hair='short', col=(110,110,110)` or any plain colour | small, background |
+Test image: references/cast2-test.png. Colours (BGR) can be overridden with `col=` for any extra.
