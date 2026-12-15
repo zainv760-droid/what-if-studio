@@ -102,7 +102,7 @@ def _desert(night):
     wall = _sky(V['sky']); d = _D(wall, V['mul'], V['add']); raw = _D(wall)
     if night:
         _stars(wall, 300, 320)
-        raw.circ(1700, 120, 74, (150, 104, 86)); raw.circ(1700, 120, 50, (224, 238, 244)); raw.circ(1684, 108, 9, (196, 212, 220)); raw.circ(1716, 134, 12, (196, 212, 220))
+        raw.circ(1010, 120, 74, (150, 104, 86)); raw.circ(1010, 120, 50, (224, 238, 244)); raw.circ(994, 108, 9, (196, 212, 220)); raw.circ(1026, 134, 12, (196, 212, 220))
         # milky haze
         hz = np.zeros_like(wall); cv2.ellipse(hz, (700, 150), (520, 46), -12, 0, 360, (46, 30, 20), -1)
         wall[:] = cv2.add(wall, cv2.GaussianBlur(hz, (0, 0), 30))
@@ -150,7 +150,7 @@ def _desert(night):
         cv2.ellipse(floor, (x, y), (30, 8), 0, 0, 360, ctx.c((96, 130, 160)), -1, cv2.LINE_AA)
     lights = np.zeros((H, W, 3), np.uint8)
     if night:
-        lights = _bloom(lights, [(940, 70, 240)], (36, 20, 14), 90)
+        lights = _bloom(lights, [(1010, 120, 200)], (36, 20, 14), 90)
     else:
         lights = _bloom(lights, [(1030, 110, 200), (900, 400, 220)], (20, 70, 110), 90)
     return _finish(wall, mid, floor, lights)
@@ -158,6 +158,7 @@ def _desert(night):
 
 # >>> ENVS (each one is pushed on its own)
 ENVS['desert_day'] = _desert(False)
+ENVS['desert_night'] = _desert(True)
 
 # ============================================================== contact sheet: references/envs-B.jpg
 NAMES = ['desert_day', 'desert_night', 'city_street_day', 'city_street_night', 'bridge_day', 'highway', 'mountain_pass', 'snow_road', 'rain_road']
