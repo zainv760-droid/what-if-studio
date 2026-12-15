@@ -31,3 +31,35 @@ Notes for scenes.py:
 - Part-only one-off prop for parts/p02/props.py: `fingers(n)` (close-up hands, 1..10 pop). The footprint arc (shots 3-4) is a ground decal. Nothing is requested from ASSETS.
 - Hero never stands still after the Click (shot 16 lies down, legs still walking).
 - Shot 19 hands over to part B shot 20 ("So your dad ties a long rope...", lawn_ring_day, daylight).
+
+## PART B: shots 20-37, 31.2-61.0 s ("So your dad ties..." to the march fracture)
+Appended to parts/p02/SHOTLIST.md under part A. Same ages: hero 18 = HERO_18W, Lily 6 = LILY_6. Dad = DAD.
+
+| # | time | voice | environment | camera | what happens | chip / sfx |
+|---|------|-------|-------------|--------|--------------|-----------|
+| 20 | 31.2-32.5 | So your dad ties | dad_garage | push | DAD (red flannel) kneels with the rolled rope, HERO_18W keeps marching beside him, the dazed hero's head still dipping | rope slap, garage clatter, steps |
+| 21 | 32.5-34.1 | a long rope from your waist | yard | close on waist | rope loops round the hero's waist, Dad's hands pull the knot tight, legs still walking | knot cinch, creak, steps |
+| 22 | 34.1-35.6 | to the old oak tree. | lawn_ring_day | wide, tilt up | rope runs from the hero (walking) to the oak, grass still green, only a faint ring | rope twang, bird, steps |
+| 23 | 35.6-37.8 | You sleep while you walk in circles. | lawn_ring_night | orbit, then high pull-up | sleep_walk hero circles the oak, rope taut, Lily's lit window with her shadow, pull up to show the circle he walks | crickets, snore, looping steps, rope creak |
+| 24 | 37.8-39.3 | The grass dies in a | garden | low close dolly | each footfall browns the grass behind him, oak(dead 0 to .5) | dry crunch, fizz |
+| 25 | 39.3-40.65 | perfect ring. | lawn_ring_dusk | high wide, pull up | ring fully dead (dead=1), tiny hero still circling inside it | sting + ping |
+| 26 | 40.65-41.5 | Day three. | living_room | push | wall calendar, a red circle slaps day 3, hero's shadow walks past the window | chip DAY 3 + thud |
+| 27 | 41.5-43.4 | You are burning around six thousand | street_am | close, slight shake | HERO_18W walks with an orange heat glow and shimmer off his body | chip 6,000 + rising whoosh |
+| 28 | 43.4-44.5 | calories a day, | porch | side track | hero walks past eating (walk_steady arms='eat'), crumbs fly | chip CALORIES / DAY stays, munch |
+| 29 | 44.5-46.8 | about three times what most people eat. | kitchen | static wide | EXTRA_7 sits with one small plate, hero marches at the counter with three huge plates | chip 3X + 3 pings, plate clatter |
+| 30 | 46.8-49.0 | Lily's job is to hold up sandwiches. | porch_side | push | LILY_6 on tiptoe, sandwich_tray held high over her head, hero circling behind | tray rattle, tiny grunt |
+| 31 | 49.0-51.0 | She takes her job very seriously. | lawn_ring_day | low close | Lily frowns hard, tray rock-steady, hero passes and grabs a sandwich without looking | whoosh, munch, sting |
+| 32 | 51.0-52.6 | Week two. | walk_land (tod cycling fast) | wide | day-night flicker, hero keeps walking, the dead ring grows | chip WEEK 2 + day-night ticks |
+| 33 | 52.6-54.4 | A sharp pain in your foot. | rain_road | close | hero steps, foot flashes white, red crack lines shoot up the leg, limp begins | crack + sting, sudden silence dip |
+| 34 | 54.4-55.7 | Soldiers know it well. | mountain_pass | pan | a column of soldier silhouettes marches in unison, hero limps beside them | boots in unison |
+| 35 | 55.7-57.1 | It's called a march fracture, | exam_room | push | lit X-ray panel of a foot bone, a doctor's finger points to a spot | chip MARCH FRACTURE + click, light-box buzz |
+| 36 | 57.1-58.9 | a tiny crack from step | corridor (dimmed) | extreme close | hairline crack on the bone grows a little each beat | tick per step, hairline creak |
+| 37 | 58.9-61.0 | after step with no time to heal. | night_road | low close, then pull back | foot slams down again and again, crack widens, pull back to HERO_18W limping alone, hold | rapid steps, last heavy step, low drone |
+
+Notes for scenes.py:
+- Cuts on words: 32.5, 34.1, 35.6, 37.8, 39.3, 40.65, 41.5, 43.4, 44.5, 46.8, 49.0, 51.0, 52.6, 54.4, 55.7, 57.1, 58.9, 61.0. Longest cut is 2.3 s (shots 23 and 29).
+- Time of day: shot 23 is night (lawn_ring_night, Lily's window lit), shot 25 is dusk, the rest stay daytime. Shots 33-37 are gloomy (rain_road, mountain_pass, dimmed corridor, night_road).
+- Part-only props for parts/p02/props.py (with fingers from part A): `xray_foot(crack=0..1)`, `soldiers_column(t)`, `wall_calendar(day)`, and a heat-glow overlay for shot 27.
+- Rope uses `rope(info['hip'], oak)`, oak uses `dead=` and the ring decal; shot 24 should animate `dead` so it's already about half dead by the end of the shot.
+- Hero never stands still: shot 36 is only the bone close-up, but his steps are still heard on every tick. Limp starts at shot 33 (`limp(c.t)` from there on).
+- Hand-over to p03 ("Normal people rest for six weeks"): shot 37's last frame is HERO_18W limping alone on night_road, no fade.
