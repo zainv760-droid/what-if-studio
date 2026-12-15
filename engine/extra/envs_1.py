@@ -239,7 +239,129 @@ def _lawn_ring(var):
     return mk_env(wall, mid, floor, lights)
 
 
+
+# ============================================================== KITCHEN  (morning, butter-yellow, gingham, checker floor)
+def _checker(h, ca, cb, rows, ns):
+    f = np.zeros((h, TW, 3), np.uint8)
+    for i, ((y0, y1), n) in enumerate(zip(rows, ns)):
+        w = TW / n
+        for k in range(n):
+            cv2.rectangle(f, (int(k * w), y0), (int((k + 1) * w) + 1, y1), ca if (k + i) % 2 == 0 else cb, -1)
+    return f
+
+
+def _gingham(img, pts, col=(110, 116, 232), base=(244, 244, 250), step=14):
+    x0, y0 = int(min(p[0] for p in pts)), int(min(p[1] for p in pts)); x1, y1 = int(max(p[0] for p in pts)), int(max(p[1] for p in pts))
+    patch = np.zeros((y1 - y0, x1 - x0, 3), np.float32); patch[:] = base
+    for x in range(0, x1 - x0, step * 2): patch[:, x:x + step] = patch[:, x:x + step] * 0.5 + np.array(col, np.float32) * 0.5
+    for y in range(0, y1 - y0, step * 2): patch[y:y + step, :] = patch[y:y + step, :] * 0.5 + np.array(col, np.float32) * 0.5
+    m = np.zeros((y1 - y0, x1 - x0), np.uint8)
+    cv2.fillPoly(m, [np.array([(int(a - x0), int(b - y0)) for a, b in pts], np.int32)], 255, cv2.LINE_AA)
+    reg = img[y0:y1, x0:x1]; mm = (m > 127)[..., None]
+    reg[:] = np.where(mm, patch.astype(np.uint8), reg)
+    cv2.polylines(img, [np.array(pts, np.int32)], True, _INK, 3, cv2.LINE_AA)
+
+
+def _cabinet_doors(d, x0, x1, y0, y1, col, ol=(30, 44, 70), w=118, knob_y=None):
+    d.rect(x0, y0, x1, y1, col, ol, 4)
+    for x in range(int(x0), int(x1) - 20, w):
+        d.rect(x + 8, y0 + 8, min(x + w - 8, x1 - 8), y1 - 8, tuple(max(0, c - 14) for c in col), ol, 2)
+        ky = knob_y if knob_y is not None else (y0 + (y1 - y0) // 2)
+        d.circ(min(x + w - 22, x1 - 22), ky, 5, (180, 210, 230), ol, 2)
+
+
+def _kitchen():
+    wall = np.zeros((HZ, TW, 3), np.uint8); wall[:] = (172, 226, 246)
+    d = _D(wall)
+    for x in range(0, TW, 96): d.rect(x, 40, x + 8, 332, (164, 218, 240))          # faint wallpaper stripes
+    d.rect(0, 0, TW, 36, (216, 238, 248)); d.rect(0, 30, TW, 40, (150, 188, 214))
+    d.rect(0, 340, TW, HZ, (246, 244, 236))                                          # white tiled backsplash
+    for x in range(0, TW, 56): d.ln((x, 340), (x, HZ), (214, 210, 196), 2)
+    for y in range(340, HZ, 48): d.ln((0, y), (TW, y), (214, 210, 196), 2)
+    d.rect(0, 330, TW, 342, (140, 172, 200), _INK, 2)
+    # the window over the table: morning sky, sun, gingham curtains
+    for y in range(110, 296):
+        t_ = (y - 110) / 186.0
+        cv2.line(wall, (808, y), (1052, y), (int(246 - 30 * t_), int(214 - 10 * t_), int(150 + 90 * t_)), 1)
+    d.circ(960, 250, 34, (150, 240, 255)); d.circ(960, 250, 52, (190, 246, 255)); d.rect(808, 262, 1052, 296, (96, 170, 112))
+    for tx, th in ((840, 52), (900, 74), (1010, 60)): d.circ(tx, 266, th * .45, (64, 140, 80)); d.rect(tx - 4, 266, tx + 4, 290, (40, 80, 110))
+    d.rect(794, 96, 1066, 308, (248, 248, 250), _INK, 4); d.rect(802, 104, 1058, 300, (240, 224, 200), None)
+    for y in range(110, 296):
+        t_ = (y - 110) / 186.0
+        cv2.line(wall, (808, y), (1052, y), (int(246 - 30 * t_), int(214 - 10 * t_), int(150 + 90 * t_)), 1)
+    d.circ(960, 232, 30, (150, 240, 255)); d.circ(960, 232, 46, (200, 248, 255), None); d.circ(960, 232, 30, (140, 236, 255))
+    d.rect(808, 262, 1052, 296, (96, 170, 112)); d.ln((930, 104), (930, 300), (248, 248, 250), 7); d.ln((802, 196), (1058, 196), (248, 248, 250), 6)
+    d.rect(780, 304, 1080, 322, (150, 186, 212), _INK, 3)
+    d.rect(770, 84, 1090, 96, (70, 110, 160), _INK, 3)
+    _gingham(wall, [(776, 98), (850, 98), (836, 210), (852, 306), (776, 306)]); _gingham(wall, [(1010, 98), (1084, 98), (1084, 306), (1000, 306), (1016, 210)])
+    # round wall clock + calendar + shelf with jars
+    d.circ(1170, 150, 44, (250, 250, 252), _INK, 4)
+    for k in range(12):
+        a = k * math.tau / 12; d.ln((1170 + 33 * math.cos(a), 150 + 33 * math.sin(a)), (1170 + 39 * math.cos(a), 150 + 39 * math.sin(a)), _INK, 3)
+    d.ln((1170, 150), (1170, 122), _INK, 4); d.ln((1170, 150), (1192, 160), _INK, 4); d.circ(1170, 150, 4, _INK)
+    d.rect(1200, 214, 1520, 226, (70, 110, 160), _INK, 3)
+    for i, x in enumerate(range(1214, 1500, 52)):
+        d.rect(x, 168, x + 38, 214, [(90, 90, 230), (80, 190, 240), (120, 180, 100), (220, 160, 90)][i % 4], _INK, 3); d.rect(x + 6, 156, x + 32, 168, (200, 210, 220), _INK, 2)
+    d.rect(1580, 96, 1680, 216, (252, 252, 250), _INK, 3); d.rect(1580, 96, 1680, 124, (70, 70, 220), _INK, 3)
+    for r in range(4):
+        for c in range(5): d.rect(1590 + c * 18, 134 + r * 20, 1602 + c * 18, 148 + r * 20, (220, 220, 224))
+    # hanging pots on a rail (right half)
+    d.ln((1760, 110), (2200, 110), (150, 156, 166), 6)
+    for i, x in enumerate(range(1790, 2180, 78)):
+        d.ln((x, 110), (x, 142), (150, 156, 166), 3)
+        if i % 2: d.circ(x, 190, 38, (92, 96, 108), _INK, 3); d.circ(x, 190, 22, (60, 62, 72))
+        else: d.rect(x - 26, 142, x + 26, 214, (150, 156, 168), _INK, 3); d.rect(x - 30, 138, x + 30, 148, (96, 100, 112), _INK, 2)
+    # ---- mid
+    mid = np.zeros((HZ + 10, TW, 3), np.uint8); d = _D(mid)
+    WOOD, WOOD_D = (92, 156, 210), (70, 126, 184)
+    # fridge (left) with the kid's drawing and magnets
+    d.rect(40, 130, 212, 478, (238, 238, 242), _INK, 4); d.ln((40, 262), (212, 262), (150, 150, 160), 4)
+    d.rect(186, 150, 196, 236, (160, 160, 170), _INK, 2); d.rect(186, 284, 196, 380, (160, 160, 170), _INK, 2)
+    d.rect(76, 306, 156, 392, (252, 252, 250), _INK, 2)
+    d.rect(96, 346, 136, 380, (90, 120, 220), _INK, 2); d.poly([(90, 346), (116, 322), (142, 346)], (80, 90, 200), _INK, 2); d.circ(142, 326, 8, (60, 210, 250))
+    for x, y, c in ((92, 290, (70, 70, 230)), (168, 300, (80, 200, 240)), (60, 160, (200, 130, 90))): d.circ(x, y, 7, c, _INK, 2)
+    d.rect(100, 74, 164, 130, (60, 60, 214), _INK, 3); d.circ(132, 102, 14, (70, 210, 250), _INK, 2)   # cereal box on top
+    # upper cabinets + steel hood over the stove
+    _cabinet_doors(d, 240, 462, 90, 262, WOOD, knob_y=240); _cabinet_doors(d, 634, 724, 90, 262, WOOD, w=90, knob_y=240)
+    d.poly([(468, 166), (628, 166), (606, 100), (490, 100)], (172, 176, 186), _INK, 3); d.rect(526, 0, 570, 102, (150, 154, 166), _INK, 3)
+    # base cabinets, counter, sink, stove, toaster
+    _cabinet_doors(d, 230, 724, 384, 478, WOOD_D, knob_y=420)
+    d.rect(216, 366, 738, 386, (204, 210, 218), _INK, 3)
+    d.rect(250, 354, 372, 368, (150, 158, 170), _INK, 2); d.ln((312, 366), (312, 296), (172, 178, 190), 7); d.ln((312, 296), (344, 296), (172, 178, 190), 7)
+    d.rect(466, 372, 632, 478, (240, 240, 244), _INK, 4); d.rect(482, 400, 616, 462, (46, 48, 58), _INK, 3); d.ln((482, 392), (616, 392), (150, 150, 160), 5)
+    for x in (490, 530, 570, 608): d.circ(x, 380, 4, (60, 60, 70))
+    d.rect(488, 316, 600, 366, (96, 100, 112), _INK, 3); d.rect(480, 306, 608, 320, (130, 134, 146), _INK, 3); d.circ(544, 300, 7, (50, 50, 60))
+    for k, x in enumerate((520, 552, 580)): cv2.ellipse(mid, (x, 274 - k * 6), (12, 26), 0, 200, 340, _D(mid).c((250, 250, 252)), 3, cv2.LINE_AA)
+    d.rect(660, 330, 716, 366, (190, 196, 206), _INK, 3); d.rect(668, 320, 684, 332, (60, 60, 70)); d.rect(690, 320, 706, 332, (60, 60, 70))
+    d.rect(300, 334, 330, 366, (230, 220, 255), _INK, 3)   # mug by the sink
+    # the table (gingham cloth), chairs, bowl of cereal, juice, fruit
+    d.rect(790, 404, 800, 478, WOOD, _INK, 2); d.rect(1100, 404, 1110, 478, WOOD, _INK, 2)
+    _gingham(mid, [(760, 384), (1140, 384), (1140, 416), (760, 416)])
+    for cx in (736, 1166):
+        sg = -1 if cx < 900 else 1
+        d.rect(cx - 6, 340, cx + 6, 478, WOOD_D, _INK, 2); d.rect(cx - 6 + sg * 4, 346, cx + 6 + sg * 4, 366, WOOD_D)
+        d.rect(cx - 30, 430, cx + 30, 444, WOOD, _INK, 3); d.rect(cx - 24, 444, cx - 18, 478, WOOD_D); d.rect(cx + 18, 444, cx + 24, 478, WOOD_D)
+    d.poly([(830, 372), (890, 372), (880, 384), (840, 384)], (214, 150, 70), _INK, 3); d.ell(860, 372, 30, 6, (240, 250, 252))
+    for k in range(5): d.circ(844 + k * 9, 370, 5, (60, 200, 240))
+    d.rect(960, 332, 992, 384, (60, 150, 240), _INK, 3); d.rect(966, 322, 986, 334, (230, 230, 236), _INK, 2)
+    d.ell(1050, 380, 38, 10, (90, 90, 220)); d.circ(1034, 366, 12, (60, 70, 230), _INK, 2); d.circ(1056, 364, 12, (60, 200, 250), _INK, 2); d.circ(1074, 368, 11, (80, 200, 110), _INK, 2)
+    # right half: cabinets, pantry door
+    _cabinet_doors(d, 1560, 1980, 96, 262, WOOD, w=140, knob_y=240); _cabinet_doors(d, 1500, 2060, 384, 478, WOOD_D, w=140, knob_y=420)
+    d.rect(1490, 366, 2072, 386, (204, 210, 218), _INK, 3)
+    d.rect(1700, 322, 1780, 366, (230, 130, 70), _INK, 3); d.rect(1706, 306, 1774, 322, (70, 150, 90), _INK, 2)   # bread bin + plant
+    d.rect(2250, 120, 2420, 478, (70, 120, 170), _INK, 4); d.rect(2270, 140, 2400, 300, (90, 142, 190), _INK, 3); d.rect(2270, 320, 2400, 460, (90, 142, 190), _INK, 3); d.circ(2268, 300, 8, (60, 200, 240))
+    # ---- floor + lights
+    floor = _checker(FH, (214, 232, 242), (150, 184, 220), ((0, 30), (30, 70), (70, 120), (120, 182), (182, 250)), (32, 32, 32, 32, 32))
+    cv2.rectangle(floor, (0, 0), (TW, 10), (140, 172, 200), -1); cv2.line(floor, (0, 10), (TW, 10), (50, 60, 80), 3)
+    lights = np.zeros((H, W, 3), np.uint8)
+    beam = np.zeros_like(lights); cv2.fillPoly(beam, [np.array([(794, 308), (1066, 308), (1190, 720), (560, 720)], np.int32)], (16, 46, 80), cv2.LINE_AA)
+    lights = cv2.add(lights, cv2.GaussianBlur(beam, (0, 0), 28))
+    lights = _bloom(lights, [(640, 0, 150)], (18, 40, 60), 60)
+    return mk_env(wall, mid, floor, lights)
+
+
 # >>> ENVS (each one is pushed on its own)
 ENVS['lawn_ring_day'] = _lawn_ring('day')
 ENVS['lawn_ring_dusk'] = _lawn_ring('dusk')
 ENVS['lawn_ring_night'] = _lawn_ring('night')
+ENVS['kitchen'] = _kitchen()
