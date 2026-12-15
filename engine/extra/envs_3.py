@@ -426,6 +426,24 @@ ENVS['road_wall'] = _road_wall()
 ENVS['road_gate'] = _road_gate()
 
 
+# ============================================================== walk_land: time-passing montage helper
+_SEASONS = {'spring': 0, 'summer': 1, 'autumn': 2, 'fall': 2, 'winter': 3}
+_TODS = {'dawn': 0.03, 'morning': 0.12, 'day': 0.25, 'noon': 0.25, 'afternoon': 0.36, 'dusk': 0.5, 'evening': 0.55,
+         'night': 0.75, 'midnight': 0.8}
+
+
+def walk_land(t, season=1.0, tod=0.25, v=0.55):
+    """Walking-montage background (reuses engine landscape(): live day/night + 4 seasons). Returns a full BGR frame (H, W, 3).
+    t      scene-local seconds (scrolls hills/trees/path; use c.lt or c.t)
+    season 0 spring, 1 summer, 2 autumn, 3 winter (float blends into the next one; 3.65+ -> spring) or a name
+    tod    time of day 0..1: 0 dawn, .25 midday, .5 dusk, .75 night (float or 'dawn'/'day'/'dusk'/'night')
+    v      walking speed (scroll speed), default .55
+    Pass season/tod as functions of u (e.g. season=u*4, tod=(u*3)%1) to make time fly by; the hero is drawn on top by the part."""
+    if isinstance(season, str): season = _SEASONS[season.lower()]
+    if isinstance(tod, str): tod = _TODS[tod.lower()]
+    return landscape(float(t), float(tod) % 1.0, float(season) % 4.0, float(v))
+
+
 # ============================================================== contact sheet: references/envs-C.jpg
 NAMES = ['tv_studio', 'driveway_truck', 'meeting_room', 'vance_office', 'road_wall', 'road_gate']
 _WHO = ((250, 'HERO_18'), (520, 'VANCE_GRIN'))
@@ -459,6 +477,15 @@ def sheet(path=None):
         tiles.append(t)
     while len(tiles) % 3: tiles.append(np.full((360, 640, 3), 22, np.uint8))
     rows = [np.concatenate(tiles[i:i + 3], axis=1) for i in range(0, len(tiles), 3)]
+    wl = []   # walk_land: 4 seasons (different time of day each) in one row
+    for lab, se, td in (('walk_land spring / dawn', 0, .05), ('walk_land summer / day', 1, .25),
+                        ('walk_land autumn / dusk', 2, .48), ('walk_land winter / night', 3, .75)):
+        t = cv2.resize(walk_land(1.3, se + .1, td), (480, 270), interpolation=cv2.INTER_AREA)
+        cv2.rectangle(t, (0, 0), (480, 28), (22, 20, 26), -1)
+        cv2.putText(t, lab, (10, 20), cv2.FONT_HERSHEY_SIMPLEX, 0.58, (255, 255, 255), 2, cv2.LINE_AA)
+        cv2.rectangle(t, (0, 0), (479, 269), (22, 20, 26), 2)
+        wl.append(t)
+    rows.append(np.concatenate(wl, axis=1))
     path = path or os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'references', 'envs-C.jpg'))
     cv2.imwrite(path, np.concatenate(rows, axis=0), [cv2.IMWRITE_JPEG_QUALITY, 88])
     return path
