@@ -105,7 +105,7 @@ def _oak(d, x, base=478, s=1.0):
 VAR = {
     'day': dict(mul=(1.0, 1.0, 1.0), add=(0, 0, 0), sky=[(0, (232, 158, 66)), (.55, (246, 206, 150)), (1, (250, 236, 206))],
                 glass=(196, 238, 252), lamp=(170, 220, 240), hill1=(152, 206, 152), hill2=(104, 170, 108)),
-    'dusk': dict(mul=(0.80, 0.60, 0.90), add=(14, 8, 10), sky=[(0, (122, 52, 88)), (.42, (112, 98, 214)), (.78, (72, 152, 250)), (1, (132, 206, 255))],
+    'dusk': dict(mul=(0.60, 0.60, 0.92), add=(16, 8, 4), sky=[(0, (122, 52, 88)), (.42, (112, 98, 214)), (.78, (72, 152, 250)), (1, (132, 206, 255))],
                  glass=(110, 200, 255), lamp=(90, 220, 255), hill1=(152, 206, 152), hill2=(104, 170, 108)),
     'night': dict(mul=(0.42, 0.34, 0.30), add=(30, 18, 10), sky=[(0, (46, 20, 12)), (.6, (88, 46, 30)), (1, (122, 74, 54))],
                   glass=(96, 214, 255), lamp=(90, 230, 255), hill1=(152, 206, 152), hill2=(104, 170, 108)),
@@ -182,11 +182,10 @@ def _lawn_ring(var):
     # side windows
     for wx in (108, 560):
         _win(d, wx, 196, 112, 130, (232, 214, 168))
-        _win(d, wx, 352, 112, 100, (232, 214, 168))
+        dim = var != 'day' and wx == 560  # family is home: that one window is dimly lit
+        _win(d, wx, 352, 112, 100, V['glass'] if dim else (232, 214, 168), glass_d=_D(mid, (.66, .66, .66)) if dim else None)
         d.rect(wx - 8, 448, wx + 120, 464, (60, 100, 152), _INK, 3)
         for k in range(5): d.circ(wx + 6 + k * 25, 442, 9, [(90, 90, 230), (70, 200, 250), (210, 140, 230), (80, 200, 120)][k % 4])
-    if var != 'day':  # other windows faintly lit (family at home) at dusk/night
-        for wx in (560,): raw.rect(wx + 9, 361, wx + 103, 443, tuple(int(v * .62) for v in V['glass']))
     # porch roof, posts, door, steps, rail
     d.poly([(236, 316), (524, 316), (556, 350), (204, 350)], (74, 88, 172), (36, 42, 90), 4)
     d.rect(246, 350, 262, 456, (244, 244, 248), _INK, 2); d.rect(498, 350, 514, 456, (244, 244, 248), _INK, 2)
@@ -228,7 +227,7 @@ def _lawn_ring(var):
     if var == 'day':
         lights = _bloom(lights, [(1180, 96, 90)], (20, 60, 70), 50)
     elif var == 'dusk':
-        lights = _bloom(lights, [(1010, 410, 240)], (16, 52, 112), 70)
+        lights = _bloom(lights, [(1010, 410, 230)], (12, 40, 88), 70)
         lights = _bloom(lights, [(380, 262, 70), (304, 384, 18)], (10, 52, 92), 40)
     else:
         lights = _bloom(lights, [(380, 262, 100), (304, 384, 20)], (20, 96, 150), 44)
@@ -240,3 +239,4 @@ def _lawn_ring(var):
 
 # >>> ENVS (each one is pushed on its own)
 ENVS['lawn_ring_day'] = _lawn_ring('day')
+ENVS['lawn_ring_dusk'] = _lawn_ring('dusk')
