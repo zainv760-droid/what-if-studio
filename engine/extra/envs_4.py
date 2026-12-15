@@ -245,6 +245,51 @@ def _stage_front():
 ENVS['stage_front'] = _stage_front()
 
 
+# ============================================================== SUNSET HILL ROAD (wide: low sun, road climbing a hill, layered mountains)
+def _sunset_hill_road():
+    wall = _grad(HZ, _HW, (110, 40, 96), (40, 120, 255), 1.7)
+    mid = np.zeros((HZ + 10, _HW, 3), np.uint8)
+    floor = np.zeros((FH, _HW, 3), np.uint8)
+    lights = np.zeros((H, W, 3), np.uint8)
+    d = _D(wall)
+    for x, y in ((160, 50), (420, 110), (760, 40), (1010, 90)): d.circ(x, y, 2, (220, 200, 240))
+    _sun(d, 900, 360, 78, [(80, 180, 255), (120, 210, 255), (170, 235, 255)])      # low sun, still above the hill
+    for cx, cy, a, b in ((250, 200, 220, 16), (640, 270, 260, 14), (1090, 180, 200, 15)):
+        d.ell(cx, cy, a, b, (110, 70, 180)); d.ell(cx + 40, cy - 12, a // 2, b - 2, (100, 130, 250))
+    _hills(d, 410, 26, 2, 5, (130, 70, 130), 0.2)                                  # far mountains
+    _hills(d, 432, 22, 3, 7, (96, 52, 104), 1.4)
+    pts = _hills(d, 450, 14, 1, 4, (64, 38, 74), 2.2)
+    m = _D(mid)
+    # the big hill on the left with the road climbing over it, fence posts, tiny lone tree
+    hill = [(x, 470 - 150 * math.exp(-((x - 260) / 300.0) ** 2) - 40 * math.exp(-((x - 1020) / 200.0) ** 2)) for x in range(0, _HW + 8, 8)]
+    m.poly(hill + [(_HW, HZ + 8), (0, HZ + 8)], (60, 108, 90), None)
+    m.poly(hill + [(_HW, HZ + 8), (0, HZ + 8)], None, _INK, 3)
+    cv2.polylines(mid, [np.array([(x, y + 2) for x, y in hill if 40 < x < 520], np.int32)], False, (70, 150, 200), 3, cv2.LINE_AA)   # rim light on the crest
+    road = [(x, 472 - 150 * math.exp(-((x - 260) / 300.0) ** 2) + 4) for x in range(0, 560, 8)]
+    wd = lambda x: 5 + 30 * (1 - x / 560.0) ** 1.5
+    m.poly([(x, y - wd(x) * .25) for x, y in road] + [(x, y + wd(x)) for x, y in reversed(road)], (104, 112, 138), _INK, 2)
+    m.poly([(x, y + wd(x) * .35) for x, y in road if x < 480] + [(x, y + wd(x) * .45) for x, y in reversed(road) if x < 480], (230, 224, 150) if False else (70, 200, 245), None)
+    _tree(m, 150, 398, .8, (40, 90, 60), (32, 70, 50), (40, 52, 80))
+    for x in range(700, 1260, 80):
+        m.rect(x - 3, 420, x + 3, HZ + 6, (50, 58, 84), None); 
+    for x in range(700, 1180, 80): m.ln((x, 428), (x + 80, 428), (60, 70, 96), 3); m.ln((x, 442), (x + 80, 442), (60, 70, 96), 3)
+    for x, base, s_ in ((860, 420, .7), (1120, 424, .85), (1220, 418, .6)): _tree(m, x, base, s_, (40, 86, 62), (30, 66, 50), (40, 50, 76))
+    for i, x in enumerate(range(20, 1280, 7)):                                        # tall grass silhouettes along the bottom edge
+        hh = 14 + int(_R.integers(0, 14)); m.ln((x, HZ + 8), (x + int(_R.integers(-5, 6)), HZ + 8 - hh), (40, 80, 60), 2)
+    # floor: warm asphalt, long shadows, sun-streak, dashed line, grass verge
+    f = _asphalt(floor, dashes=True, top=(94, 88, 126), bot=(46, 42, 66))
+    f.rect(0, 0, _HW, 16, (60, 110, 88), _INK, 2)
+    for x in range(0, _HW, 120): cv2.line(floor, (x, 17), (x - 12, 40), (44, 90, 70), 2)
+    for x in range(40, _HW, 300): f.ell(x + 90, 118, 110, 8, (62, 56, 86))
+    f.ell(900, 90, 160, 16, (96, 130, 210)); f.ell(900, 90, 90, 8, (130, 170, 245))
+    lights = _bloom(lights, [(900, 360, 200)], (30, 90, 160), 90)
+    lights = _bloom(lights, [(900, 560, 260)], (14, 40, 70), 80)
+    return _finish(wall, mid, floor, lights)
+
+
+ENVS['sunset_hill_road'] = _sunset_hill_road()
+
+
 # >>> TRAILER (stills + sheet; new envs are inserted above this line)
 NAMES = ['party_road', 'stage_front', 'sunset_hill_road', 'sunset_hill_close', 'stage_ruins_road', 'cake_stage']
 _WHO = ((250, 'HERO_18W'), (470, 'LILY_16'))
