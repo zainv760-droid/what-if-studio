@@ -273,7 +273,99 @@ def s18(c):                    # 27.4-29.4 legs march alone; the mailboxes come 
     hero(c, img, cam, 640, p=p, face='calm')
     return img
 
-# ---------------------------------------------------------------- 19-37: placeholders (coded in steps 5-9)
+# ---------------------------------------------------------------- 19-24 (step 7)
+ROPE_C = (96, 158, 204)      # BGR rope colour (same as props.rope)
+OAK_X = 930                  # trunk of the lawn_ring_* oak (world x)
+
+def coil(img, cam, x, y, s=1.0):
+    """a coiled rope lying on the floor (concentric flat ellipses)."""
+    for k in range(5):
+        r = (74 - 11 * k) * s
+        q = cam.p(x, y)
+        cv2.ellipse(img, (int(q[0]), int(q[1])), (int(r * cam.z), int(r * .26 * cam.z)), 0, 0, 360, INK, max(3, int(8 * cam.z * s)), cv2.LINE_AA)
+        cv2.ellipse(img, (int(q[0]), int(q[1])), (int(r * cam.z), int(r * .26 * cam.z)), 0, 0, 360, ROPE_C, max(2, int(5 * cam.z * s)), cv2.LINE_AA)
+
+def s19(c):                    # 29.4-31.2 straight into a mailbox (hit on the word "mailbox", lt ~1.05)
+    HIT = 1.05
+    cam = c.cam(z=(1.0, 1.2), cx=(620, 700), cy=(470, 450), shake=16 * max(0, 1 - max(0, c.lt - HIT) / .3) * (c.lt > HIT))
+    img = bg(c, 'mailbox_street', cam, dark=.6)
+    mailbox(img, cam, 760, GY, hit=c.lt - HIT)
+    x = 300 + 410 * min(c.lt, HIT) / HIT + 22 * max(0, c.lt - HIT)
+    p = sleep_walk(c.t) if c.lt < HIT else walk_steady(c.t, lean=.22, arms='hang')
+    hero(c, img, cam, x, p=p, face='calm' if c.lt < HIT else 'scared')
+    if c.lt > HIT:
+        c.fx['flash'] = .35 * max(0, 1 - (c.lt - HIT) / .1)
+    return img
+
+def s20(c):                    # 31.2-32.5 So your dad ties... Dad bends over the rope coil, hero marches beside him
+    cam = c.cam(z=(1.0, 1.2), cx=(640, 700), cy=(470, 450))
+    img = bg(c, 'dad_garage', cam, off=c.lt * 14)
+    coil(img, cam, 640, GY + 8)
+    shadow(img, cam, 520, GY + 2, 54, 8)
+    p = pose_stand(c.t, .38); p['tilt'] = .12
+    arm_to(p, 1, 520, GY, 1.02, (610, GY - 8)); arm_to(p, 0, 520, GY, 1.02, (650, GY - 8))
+    put(img, cam, 'DAD', 520, GY, p, 'calm', t=c.t)
+    hero(c, img, cam, 880, p=sleep_walk(c.t, droop=.35), face='calm')
+    return img
+
+def s21(c):                    # 32.5-34.1 the rope goes round his waist, Dad pulls the knot tight
+    cam = c.cam(z=(2.4, 2.6), cx=(650, 660), cy=(GY - 110, GY - 110))
+    img = bg(c, 'yard', cam, off=c.lt * 20)
+    info = hero(c, img, cam, 700, p=walk_steady(c.t, lean=.06), face='calm')
+    hx, hy = info['hip']
+    pull = sm(.6, 1.0, c.lt)
+    for k in range(3):          # three turns round the waist
+        q = cam.p(hx + 4, hy + 6 - 6 * k)
+        cv2.ellipse(img, (int(q[0]), int(q[1])), (int(28 * cam.z), int(9 * cam.z)), 0, 0, 360, INK, max(3, int(9 * cam.z)), cv2.LINE_AA)
+        cv2.ellipse(img, (int(q[0]), int(q[1])), (int(28 * cam.z), int(9 * cam.z)), 0, 0, 360, ROPE_C, max(2, int(5.5 * cam.z)), cv2.LINE_AA)
+    rope(img, cam, (hx - 26, hy + 2), (hx - 560, GY - 40), sag=26, t=c.t)
+    dp = pose_stand(c.t, .12 + .06 * pull)
+    arm_to(dp, 1, 590, GY, 1.02, (hx - 28 - 8 * pull, hy + 2)); arm_to(dp, 0, 590, GY, 1.02, (hx - 20, hy + 8))
+    shadow(img, cam, 590, GY + 2, 54, 8)
+    put(img, cam, 'DAD', 590, GY, dp, 'strain', t=c.t)
+    q = cam.p(hx - 26, hy + 2); k = 1 + .5 * math.sin(math.pi * clamp((c.lt - .75) / .3))
+    cv2.circle(img, (int(q[0]), int(q[1])), int(9 * cam.z * k), INK, -1, cv2.LINE_AA)
+    cv2.circle(img, (int(q[0]), int(q[1])), int(6.5 * cam.z * k), ROPE_C, -1, cv2.LINE_AA)
+    return img
+
+def s22(c):                    # 34.1-35.6 rope runs from his waist to the old oak, camera tilts up the tree
+    cam = c.cam(z=(1.0, 1.12), cx=(700, 760), cy=(520, 400))
+    img = bg(c, 'lawn_ring_day', cam)
+    x = 480 + 60 * c.u
+    info = hero(c, img, cam, x, p=walk_steady(c.t, lean=.06), face='calm')
+    rope(img, cam, info['hip'], (OAK_X - 40, GY - 105), sag=14, t=c.t)
+    return img
+
+def s23(c):                    # 35.6-37.8 asleep, he walks circles round the oak under Lily's lit window
+    cam = c.cam(z=(1.35, .9), cx=(760, 700), cy=(480, 400))
+    img = bg(c, 'lawn_ring_night', cam)
+    ang = c.t * 1.3
+    x = OAK_X + 340 * math.cos(ang); d = math.sin(ang)   # d>0 = passing in front, moving left
+    gy = GY + 14 * d; sc = 1 + .05 * d
+    who = spec(HERO_18W, s=sc)
+    shadow(img, cam, x, gy + 2, 52 * sc, 8 * sc)
+    info = put(img, cam, who, x, gy, sleep_walk(c.t), 'calm', flip=(d > 0), t=c.t)
+    rope(img, cam, info['hip'], (OAK_X, GY - 105), sag=6, t=c.t)
+    return img
+
+def s24(c):                    # 37.8-39.3 the grass browns under every step; the oak's ring creeps in
+    cam = c.cam(z=(2.2, 2.4), cx=(640, 700), cy=(GY - 70, GY - 70))
+    img = bg(c, 'garden', cam, off=c.lt * 40)
+    dk = lerp(0, .5, c.u)
+    oak(img, cam, 960, GY, dead=dk, ring=True, t=c.t)
+    for k in range(7):          # a dead patch left behind each footfall
+        tk = .05 + .2 * k
+        if c.lt < tk: continue
+        q = cam.p(640 - 40 * (c.lt - tk) - 40 * k + 130 * (k % 2), GY + 12 + 8 * (k % 2))
+        a = sm(0, .25, c.lt - tk)
+        ov = img.copy()
+        cv2.ellipse(ov, (int(q[0]), int(q[1])), (int(55 * cam.z), int(12 * cam.z)), 0, 0, 360, (92, 140, 176), -1, cv2.LINE_AA)
+        img[:] = cv2.addWeighted(ov, .8 * a, img, 1 - .8 * a, 0)
+    info = hero(c, img, cam, 640, p=sleep_walk(c.t, droop=.5), face='calm')
+    rope(img, cam, info['hip'], (960, GY - 105), sag=10, t=c.t)
+    return img
+
+# ---------------------------------------------------------------- 25-37: placeholders (coded in steps 5-9)
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -297,7 +389,7 @@ CUTS = [
     (57.1, 58.9, 'corridor'), (58.9, TOTAL, 'night_road'),
 ]
 assert len(CUTS) == 37 and abs(CUTS[-1][1] - TOTAL) < 1e-6
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24}
 
 # per-shot opts (trans / ambience / hand-timed sfx). Shots 1-6 here; later shots filled in with their code.
 OPTS = {
@@ -319,6 +411,12 @@ OPTS = {
     16: dict(trans='dip', amb='crickets', sfx=[(0.3, 'thud', -15), (0.9, 'step', -17), (1.1, 'step', -17), (1.3, 'step', -17)]),
     17: dict(trans='zoom', amb='crickets', sfx=[(0.3, 'heartbeat', -16), (1.1, 'heartbeat', -17), (1.9, 'heartbeat', -18)]),
     18: dict(trans='cut', amb='crickets', sfx=[(0.2, 'clank', -13), (0.65, 'clank', -13), (1.1, 'clank', -12), (1.55, 'clank', -12), (1.8, 'riser', -20)]),
+    19: dict(trans='cut', amb='crickets', sfx=[(0.2, 'heavy_step', -14), (0.65, 'heavy_step', -14), (1.05, 'impact', -8), (1.08, 'clank', -10), (1.2, 'sting', -14)]),
+    20: dict(trans='cut', amb='room', sfx=[(0.05, 'thud', -16), (0.35, 'heavy_step', -16), (0.9, 'heavy_step', -16)]),
+    21: dict(trans='push', amb='birds', sfx=[(0.2, 'step', -17), (0.65, 'whoosh', -16), (0.95, 'thud', -13), (1.05, 'step', -17)]),
+    22: dict(trans='cut', amb='birds', sfx=[(0.1, 'step', -17), (0.55, 'step', -17), (1.0, 'step', -17), (0.35, 'swell', -22)]),
+    23: dict(trans='dip', amb='crickets', sfx=[(0.2, 'step', -17), (0.65, 'step', -17), (1.1, 'step', -17), (1.55, 'step', -17), (2.0, 'step', -17), (0.5, 'swell', -24)]),
+    24: dict(trans='cut', amb='crickets', sfx=[(0.05, 'tick', -15), (0.25, 'tick', -15), (0.45, 'tick', -15), (0.65, 'tick', -15), (0.85, 'tick', -15), (1.05, 'tick', -15), (1.25, 'tick', -15)]),
 }
 
 SHOTS = []
