@@ -185,7 +185,95 @@ def s12(c):   # 17.3-18.9 socks wet: a dark stain creeps up from both ankles
         img[:] = cv2.addWeighted(ov, .7, img, .3, 0)
     return img
 
-# ---------------------------------------------------------------- 13-37: placeholders (coded in steps 5-9)
+# ---------------------------------------------------------------- 13-18 (step 6)
+RED = (45, 40, 175)          # BGR blood-red
+
+def s13(c):                    # 18.9-20.4 "and it is not water." red drops + red footprints on the asphalt
+    cam = c.cam(z=(2.8, 3.0), cx=(640, 640), cy=(GY - 45, GY - 45))
+    img = bg(c, 'highway', cam, off=c.lt * 120)
+    SP = 120.0                                        # ground speed (world px/s) = floor scroll
+    for k in range(8):                                # a red print every step, sliding left with the road
+        tk = .10 + .27 * k
+        if c.lt < tk: continue
+        x = 640 - SP * (c.lt - tk) + (30 if k % 2 else -30)
+        q = cam.p(x, GY + 8 + (6 if k % 2 else -4))
+        a = sm(0, .12, c.lt - tk)
+        ov = img.copy()
+        cv2.ellipse(ov, (int(q[0]), int(q[1])), (int(34 * cam.z), int(8 * cam.z)), 0, 0, 360, RED, -1, cv2.LINE_AA)
+        img[:] = cv2.addWeighted(ov, .85 * a, img, 1 - .85 * a, 0)
+    info = hero(c, img, cam, 640, p=walk_steady(c.t), face='strain')
+    for j in range(4):                                # drops falling off the ankles
+        ph = (c.lt * 2.2 + j / 4) % 1
+        for a in info['ankles']:
+            x = a[0] + 6 + 22 * ph * (1 if j % 2 else -1) * .3
+            y = lerp(a[1] - 4, GY + 4, ph * ph)
+            q = cam.p(x, y)
+            cv2.circle(img, (int(q[0]), int(q[1])), max(2, int((5 - 2 * ph) * cam.z)), RED, -1, cv2.LINE_AA)
+    c.fx['red'] = .06 + .05 * math.sin(c.lt * 9) ** 2
+    return img
+
+def s14(c):                    # 20.4-22.35 blisters burst on both heels, close + shake
+    cam = c.cam(z=(1.0, 1.06), cx=(640, 640), cy=(400, 400), shake=5)
+    img = bg(c, 'desert_day', cam, off=c.lt * 50)
+    cv2.GaussianBlur(img, (0, 0), 9, dst=img)
+    heels(img, cam, 640, 420 + 6 * math.sin(c.lt * 7), s=2.3, state='wet', t=c.t)
+    for tb, bx, by in ((.45, 738, 440), (.95, 390, 495)):   # the two bursts: white pop ring + red spray
+        d = c.lt - tb
+        if 0 <= d < .45:
+            q = (bx, by); r = int(14 + 90 * d)
+            ov = img.copy()
+            cv2.circle(ov, (int(q[0]), int(q[1])), r, (240, 240, 250), 5, cv2.LINE_AA)
+            for a in range(0, 360, 45):
+                dx, dy = math.cos(math.radians(a)), math.sin(math.radians(a))
+                cv2.circle(ov, (int(q[0] + dx * r * 1.4), int(q[1] + dy * r * 1.4)),
+                           max(2, int(7 * (1 - d / .45))), RED, -1, cv2.LINE_AA)
+            al = 1 - d / .45
+            img[:] = cv2.addWeighted(ov, al, img, 1 - al, 0)
+    dust(img, c.t, 1.0, (150, 175, 205))
+    return img
+
+def s15(c):                    # 22.35-23.9 Hour thirty: he shrinks toward the low sun
+    cam = c.cam(z=(1.0, .92), cx=(640, 640), cy=(470, 450))
+    img = bg(c, 'sunset_hill_road', cam, off=c.lt * 25)
+    sc = lerp(1.0, .5, eo(c.u)); x = 470 + 330 * c.u; gy = GY - 30 * c.u
+    who = spec(HERO_18W, s=sc)
+    shadow(img, cam, x, gy + 2, 52 * sc, 8 * sc)
+    put(img, cam, who, x, gy, walk_steady(c.t), 'strain', t=c.t)
+    chip(c, 'HOUR 30', pos=(640, 100), size=96, anim='pop', t0=0.12)
+    return img
+
+def s16(c):                    # 23.9-25.3 he lies down to sleep; his legs keep walking
+    cam = c.cam(z=(1.0, 1.25), cx=(640, 700), cy=(400, 450))
+    img = bg(c, 'night_field', cam, dark=.7)
+    u = sm(0, 1.0, c.lt)
+    fall_forward(img, cam, 560, GY, u, c.t, who=HERO_18W, face='calm')
+    return img
+
+def s17(c):                    # 25.3-27.4 eyes close, chin drops: head sinks onto his chest
+    cam = c.cam(z=(3.0, 3.3), cx=(640, 650), cy=(GY - 150, GY - 140))
+    img = bg(c, 'night_town', cam, dark=.75, off=c.lt * 6)
+    d = .10 + .60 * sm(.3, 1.9, c.lt)
+    info = hero(c, img, cam, 640, p=sleep_walk(c.t, droop=d), face='calm', sh=False)
+    if c.lt > .55:             # lids slide shut: cover the eye dots, draw closed arcs
+        hc = info['hc']; HR = 20.0
+        for ex in ((hc[0] + HR * .22, hc[1] - HR * .08), (hc[0] + HR * .68, hc[1] - HR * .08)):
+            q = cam.p(*ex)
+            cv2.circle(img, (int(q[0]), int(q[1])), int(5.5 * cam.z), (238, 238, 242), -1, cv2.LINE_AA)
+            cv2.ellipse(img, (int(q[0]), int(q[1]) - int(1.5 * cam.z)),
+                        (int(4.5 * cam.z), int(2.6 * cam.z)), 0, 20, 160, INK,
+                        max(2, int(1.9 * cam.z)), cv2.LINE_AA)
+    return img
+
+def s18(c):                    # 27.4-29.4 legs march alone; the mailboxes come closer
+    cam = c.cam(z=(2.4, 2.6), cx=(640, 640), cy=(GY - 70, GY - 70))
+    img = bg(c, 'night_street', cam, dark=.8, off=c.lt * 150)
+    for mx in (1010, 1520):
+        mailbox(img, cam, mx - 150 * c.lt, GY)
+    p = sleep_walk(c.t, droop=.7)
+    hero(c, img, cam, 640, p=p, face='calm')
+    return img
+
+# ---------------------------------------------------------------- 19-37: placeholders (coded in steps 5-9)
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -209,7 +297,7 @@ CUTS = [
     (57.1, 58.9, 'corridor'), (58.9, TOTAL, 'night_road'),
 ]
 assert len(CUTS) == 37 and abs(CUTS[-1][1] - TOTAL) < 1e-6
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18}
 
 # per-shot opts (trans / ambience / hand-timed sfx). Shots 1-6 here; later shots filled in with their code.
 OPTS = {
@@ -225,6 +313,12 @@ OPTS = {
     10: dict(trans='cut', amb='birds', sfx=[(0.05, 'gasp', -17), (0.8, 'swell', -22)]),
     11: dict(trans='whip', amb='traffic', sfx=[(0.12, 'ping', -16), (0.3, 'heavy_step', -15), (0.8, 'heavy_step', -15), (1.2, 'tick', -17)]),
     12: dict(trans='cut', amb='wind', sfx=[(0.2, 'heavy_step', -14), (0.7, 'heavy_step', -14), (1.2, 'heavy_step', -14)]),
+    13: dict(trans='cut', amb='traffic', sfx=[(0.10, 'heavy_step', -14), (0.14, 'drip', -17), (0.37, 'heavy_step', -14), (0.64, 'heavy_step', -14), (0.91, 'heavy_step', -14), (1.18, 'sting', -17)]),
+    14: dict(trans='cut', amb='wind', sfx=[(0.45, 'pop', -9), (0.95, 'pop', -9), (1.3, 'heavy_step', -15)]),
+    15: dict(trans='dissolve', amb='wind', sfx=[(0.12, 'ping', -16), (0.2, 'swell', -22), (0.5, 'heavy_step', -16), (1.1, 'heavy_step', -16)]),
+    16: dict(trans='dip', amb='crickets', sfx=[(0.3, 'thud', -15), (0.9, 'step', -17), (1.1, 'step', -17), (1.3, 'step', -17)]),
+    17: dict(trans='zoom', amb='crickets', sfx=[(0.3, 'heartbeat', -16), (1.1, 'heartbeat', -17), (1.9, 'heartbeat', -18)]),
+    18: dict(trans='cut', amb='crickets', sfx=[(0.2, 'clank', -13), (0.65, 'clank', -13), (1.1, 'clank', -12), (1.55, 'clank', -12), (1.8, 'riser', -20)]),
 }
 
 SHOTS = []
