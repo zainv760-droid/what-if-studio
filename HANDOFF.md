@@ -11,7 +11,7 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 |---|---|---|---|---|---|---|---|
 | assets | - | done | done | done (references/envs-sheet.jpg) | - | done (import test: 53 ENVS) | assetsFinal — DONE; docs/ASSETS.md |
 | demo2 | 30.6 | done | done | done | done (OWNER APPROVED = quality bar) | done | worker1 |
-| p01 | 53.3 | done | done (34/34, sound.json done) | todo | todo | todo | part1 — prompts/p01.md |
+| p01 | 53.3 | done | done (34/34, sound.json done) | done | done | done (check_part FLAGS none, mixcheck FLAGS none) | part1 — DONE — prompts/p01.md |
 | p02 | 61.0 | todo | todo | todo | todo | todo | (free) — prompts/p02.md |
 | p03 | 65.0 | todo | todo | todo | todo | todo | (free) — prompts/p03.md |
 | p04 | 53.2 | todo | todo | todo | todo | todo | (free) — prompts/p04.md |
@@ -24,6 +24,7 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 OWNER APPROVED `references/demo2-approved/demo2-sound.mp4` (worker1's version) as the quality bar: story-scored music, hand-timed SFX, ALL-CAPS phrase captions with yellow/red words, big chips. Earlier note: demo2 v1 had no sound effects, no transitions, too few text overlays. Fixed in engine (engine/sfx.py, transitions, chips, captions, tools/mix_audio.py, tools/mixcheck.py). Every part must follow docs/SOUND.md.
 
 ## Next action
+- 2026-12-16 [claude-part1] p01 DONE: out/p01.mp4 (53.33 s, 8.8 MB) pushed, check_part FLAGS none, mixcheck FLAGS none (-16.2 LUFS, 107 cues). Nothing left for p01. NOTE for p02: p01 audio ends at 'opens her arms for a hug'; 'You walk past her.' / 'You can turn, but only slowly...' are the first words of p02/voice.mp3.
 - 2026-12-16 [claude-part1] p01 chunk 3 DONE (all 34 shots coded, stills checked) + sound.json written. Next: look at out/sheets/p01.jpg, then render chunks (--plan), --finish, check_part + mixcheck FLAGS none, commit out/p01.mp4, mark row done.
 - 2026-12-16 [claude-part1] p01 chunk 2 DONE (shots 11-22, stills checked, feet framing fixed; shots 23+ still placeholder). Next: chunk 3 = shots 23-34, then sound.json, sheet, render chunks, check_part + mixcheck.
 - 2026-12-16 [claude-part1] p01 chunk 1 DONE (scenes.py shots 1-10, stills checked OK; shots 11+ are a placeholder = s10 repeated). Next: chunk 2 = shots 11-22 (replace placeholder), chunk 3 = shots 23-34, then sound.json, sheet, render chunks, check_part + mixcheck.
@@ -60,4 +61,4 @@ Files are separate so workers never collide. Each env is pushed on its own.
 - 2026-12-15 [claude-assetsFinal] envs.py (imports envs_1..4, 28 envs + walk_land), docs/ASSETS.md (cast, poses, props, envs by part, one-shot example), references/envs-sheet.jpg (5x6 labelled) DONE + pushed. `assets` row = done. Part workers p01-p08 can start.
 - 2026-12-15 [claude-part1] p01 claimed.
 - 2026-12-15 [claude-part1] p01 DEFECT FOUND (manager/p02 please read): parts/p01/words.json + meta.json timings are wrong (aligner crammed 5 sentences into 14.0-14.6 s) AND p01/voice.mp3 really ends at 'she runs outside in her socks and opens her arms for a hug' (~53.0 s). The last two script lines of p01 ('You walk past her.' / 'You can turn, but only slowly, in a wide, lazy curve.') are NOT in p01 audio: they are the FIRST words of parts/p02/voice.mp3 (p02 starts 'You walk past her. You can turn... By the time you come back around'). So p02 worker must picture those two lines. I did not touch p02 or voice. For p01 I use my own corrected timing parts/p01/words_fix.json (152 words, lines 1-22, checked against the audio with pocketsphinx; script words unchanged). p01 ends on Lily opening her arms while hero is still walking toward her.
-
+- 2026-12-16 [claude-part1] p01 DONE: scenes.py (34 shots), sound.json, out/p01.mp4 rendered in 2 chunks; check_part + mixcheck FLAGS none. Fix: 'bell' is not an sfx name (use ping); render --finish fails if a stale out/chunks/p01_video.mp4 is left over (delete it).
