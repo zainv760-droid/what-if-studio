@@ -398,11 +398,11 @@ def _road_gate():
     m.rect(GX0 + 16, HZ - 150, GX1 - 8, HZ - 136, (60, 70, 90), _INK, 3); m.rect(GX0 + 16, HZ - 60, GX1 - 8, HZ - 46, (60, 70, 90), _INK, 3)
     m.ln((780, HZ - 292), (780, HZ - 4), (30, 26, 36), 6)                       # centre seam where the two leaves meet
     # chain + big padlock at the seam
-    for i in range(8):
-        cx = 748 + i * 9; cy = HZ - 160 + 6 * math.sin(i)
-        m.ell(cx, cy, 8, 5, (90, 200, 240), 0, 0, 360, 2)
-    m.rect(766, HZ - 150, 796, HZ - 118, (40, 190, 240), _INK, 3); m.ell(781, HZ - 152, 9, 11, (40, 190, 240), 0, 180, 360, 4)
-    m.circ(781, HZ - 134, 3, (30, 26, 36))
+    for i in range(11):
+        cx = 712 + i * 14; cy = HZ - 146 + 5 * math.sin(i * .9)
+        m.ell(cx, cy, 10, 6, (90, 200, 240), 0, 0, 360, 3)
+    m.rect(764, HZ - 142, 798, HZ - 106, (40, 190, 240), _INK, 3); m.ell(781, HZ - 144, 10, 13, (40, 190, 240), 0, 180, 360, 5)
+    m.circ(781, HZ - 126, 3, (30, 26, 36))
     m.rect(1030, HZ - 250, 1124, HZ - 190, (40, 40, 220), _INK, 4); m.rect(1044, HZ - 226, 1110, HZ - 214, (240, 240, 244), None)   # NO ENTRY plate
     m.rect(1074, HZ - 190, 1080, HZ - 4, (100, 100, 110), _INK, 2)
     # floodlight on a pole (left)
