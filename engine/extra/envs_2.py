@@ -325,12 +325,86 @@ def _bridge_day():
     return _finish(wall, mid, floor, lights)
 
 
+# ============================================================== HIGHWAY: flat farmland, pink sunrise, sign gantry, pylons, truck
+def _pylon(d, x, base, h, col=(70, 60, 80)):
+    d.poly([(x - 26, base), (x - 5, base - h), (x + 5, base - h), (x + 26, base)], None if False else col, _INK, 2)
+    d.poly([(x - 16, base - h * .38), (x + 16, base - h * .38), (x + 10, base - h * .5), (x - 10, base - h * .5)], (110, 96, 120))
+    for yy, ww in ((h * .98, 54), (h * .8, 40)):
+        d.ln((x - ww, base - yy), (x + ww, base - yy), col, 5)
+        d.ln((x, base - h), (x - ww, base - yy), col, 3); d.ln((x, base - h), (x + ww, base - yy), col, 3)
+
+
+def _truck(d, x, base, col, s=1.0):
+    d.rect(x, base - 84 * s, x + 190 * s, base - 14 * s, (236, 236, 242), _INK, 3)                  # trailer
+    d.rect(x + 8 * s, base - 62 * s, x + 182 * s, base - 54 * s, col)
+    d.poly([(x + 196 * s, base - 14 * s), (x + 196 * s, base - 70 * s), (x + 236 * s, base - 70 * s), (x + 262 * s, base - 40 * s), (x + 262 * s, base - 14 * s)], col, _INK, 3)
+    d.poly([(x + 204 * s, base - 64 * s), (x + 232 * s, base - 64 * s), (x + 250 * s, base - 42 * s), (x + 204 * s, base - 42 * s)], (220, 232, 242), _INK, 2)
+    for wx in (30, 64, 96, 150, 226):
+        d.circ(x + wx * s, base - 8 * s, 15 * s, (44, 40, 48), _INK, 3); d.circ(x + wx * s, base - 8 * s, 6 * s, (150, 150, 160))
+
+
+def _highway():
+    wall = _sky([(0, (120, 54, 84)), (.4, (160, 110, 226)), (.75, (150, 170, 254)), (1, (170, 220, 255))]); d = _D(wall); raw = _D(wall)
+    raw.circ(1000, 392, 140, (150, 150, 250)); raw.circ(1000, 392, 88, (110, 190, 255)); raw.circ(1000, 392, 60, (170, 240, 255))
+    for cx, cy, a, b in ((300, 130, 230, 12), (820, 210, 250, 14), (1500, 120, 190, 12), (1950, 220, 260, 14), (2400, 150, 180, 12)):
+        raw.ell(cx, cy, a, b, (170, 130, 244)); raw.ell(cx + 40, cy + 12, a * .6, b * .8, (140, 110, 226))
+    # farmland strips (green / gold) in perspective-ish bands
+    wall[392:HZ] = grad_img(HZ - 392, TW, (120, 170, 120), (70, 130, 80), 1.0)
+    for i, (y0, y1) in enumerate(((396, 410), (410, 428), (428, 450), (450, HZ))):
+        col = (96, 190, 214) if i % 2 == 0 else (86, 160, 100)
+        for x in range(0, TW, 260):
+            d.poly([(x + i * 40, y0), (x + 180 + i * 40, y0), (x + 200 + i * 60, y1), (x + i * 60 - 10, y1)], col)
+    _band(d, 390, 6, 6, (130, 110, 150), 1.0, bottom=402)
+    for x in range(60, TW, 170):  # tree line
+        r = int(_R.integers(10, 18)); d.circ(x, 396, r, (70, 120, 80))
+    for x in (160, 620, 1560, 2060): _pylon(d, x, 404, 150)
+    for x0, x1 in zip((160, 620, 1560, 2060, 160 + TW), (620, 1560, 2060, 160 + TW, 160 + TW)):
+        pass
+    for xa, xb in ((160, 620), (1560, 2060)):
+        for yy, off in ((256, 0), (230, 0)):
+            pts = [(xa + (xb - xa) * u / 20, yy + 30 * math.sin(math.pi * u / 20)) for u in range(21)]
+            cv2.polylines(wall, [np.array(pts, np.int32)], False, d.c((70, 60, 80)), 2, cv2.LINE_AA)
+    # ---- mid layer: overhead sign gantry, guardrail, billboard, truck, cones
+    mid = np.zeros((HZ + 10, TW, 3), np.uint8); m = _D(mid)
+    GREEN = (96, 140, 30)
+    gx0, gx1 = 720, 1260
+    for gx in (gx0, gx1): m.rect(gx - 10, 60, gx + 10, HZ + 8, (150, 150, 164), _INK, 3)
+    m.rect(gx0, 70, gx1, 88, (150, 150, 164), _INK, 3)
+    for bx, bw, t1, t2 in ((gx0 + 50, 300, 'EXIT 41', 'NORTH'), (gx0 + 380, 140, '', 'WEST')):
+        m.rect(bx, 96, bx + bw, 216, GREEN, (250, 250, 252), 4)
+        cv2.putText(mid, t1, (bx + 22, 150), cv2.FONT_HERSHEY_SIMPLEX, 1.0, (252, 252, 252), 3, cv2.LINE_AA)
+        cv2.putText(mid, t2, (bx + 22, 196 if t1 else 170), cv2.FONT_HERSHEY_SIMPLEX, 0.9 if t1 else 0.8, (252, 252, 252), 3, cv2.LINE_AA)
+        m.ln((bx + 40, 92), (bx + 40, 70), (150, 150, 164), 4); m.ln((bx + bw - 40, 92), (bx + bw - 40, 70), (150, 150, 164), 4)
+    _truck(m, 300, HZ + 8, (60, 90, 220), 1.1)
+    _truck(m, 2250, HZ + 8, (200, 150, 70), 0.9)
+    # billboard
+    m.rect(1500, 140, 1810, 262, (240, 214, 120), _INK, 4); m.rect(1646, 262, 1662, HZ + 8, (110, 100, 120), _INK, 3)
+    m.rect(1518, 158, 1792, 244, (96, 170, 250), _INK, 3)
+    m.circ(1590, 202, 22, (80, 220, 250)); m.poly([(1650, 244), (1692, 176), (1730, 244)], (110, 190, 110)); m.poly([(1700, 244), (1740, 198), (1780, 244)], (84, 160, 90))
+    # guardrail (back of the road)
+    m.rect(0, HZ - 22, TW, HZ - 12, (200, 200, 214), _INK, 2)
+    for x in range(0, TW, 90): m.rect(x, HZ - 22, x + 8, HZ + 8, (160, 160, 176), _INK, 2)
+    # ---- floor: 3 lanes
+    ctx = _D(np.zeros((1, 1, 3), np.uint8))
+    floor = grad_img(FH, TW, (104, 100, 112), (62, 58, 70), 0.9)
+    cv2.rectangle(floor, (0, 0), (TW, 28), (150, 150, 164), -1); cv2.line(floor, (0, 28), (TW, 28), (50, 48, 60), 3)
+    cv2.rectangle(floor, (0, 36), (TW, 44), (80, 214, 248), -1)
+    for y in (104, 168):
+        for x in range(0, TW, 230): cv2.rectangle(floor, (x, y), (x + 120, y + 9), (240, 240, 246), -1)
+    cv2.rectangle(floor, (0, 230), (TW, 240), (240, 240, 246), -1)
+    _specks(floor, 900, [(84, 80, 94), (130, 126, 140), (58, 54, 68)], (1, 3), 48, ctx)
+    for x in (400, 1400, 2300): cv2.ellipse(floor, (x, 130), (90, 5), 0, 0, 360, (50, 48, 60), -1, cv2.LINE_AA)  # tire marks
+    lights = np.zeros((H, W, 3), np.uint8); lights = _bloom(lights, [(1000, 392, 220), (1000, 420, 120)], (26, 70, 120), 90)
+    return _finish(wall, mid, floor, lights)
+
+
 # >>> ENVS (each one is pushed on its own)
 ENVS['desert_day'] = _desert(False)
 ENVS['desert_night'] = _desert(True)
 ENVS['city_street_day'] = _city(False)
 ENVS['city_street_night'] = _city(True)
 ENVS['bridge_day'] = _bridge_day()
+ENVS['highway'] = _highway()
 
 # ============================================================== contact sheet: references/envs-B.jpg
 NAMES = ['desert_day', 'desert_night', 'city_street_day', 'city_street_night', 'bridge_day', 'highway', 'mountain_pass', 'snow_road', 'rain_road']
