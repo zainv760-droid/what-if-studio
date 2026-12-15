@@ -334,6 +334,66 @@ def _sunset_hill_close():
 ENVS['sunset_hill_close'] = _sunset_hill_close()
 
 
+# ============================================================== STAGE RUINS ROAD (stage already collapsed: debris on the road, dust, dusk; stage prop tilt=1 goes on top)
+def _stage_ruins_road():
+    wall = _grad(HZ, _HW, (104, 54, 90), (96, 150, 245), 1.4)
+    mid = np.zeros((HZ + 10, _HW, 3), np.uint8)
+    floor = np.zeros((FH, _HW, 3), np.uint8)
+    lights = np.zeros((H, W, 3), np.uint8)
+    d = _D(wall)
+    d.circ(1120, 410, 46, (130, 210, 255)); d.circ(1120, 410, 30, (180, 235, 255))
+    for cx, cy, a in ((240, 150, 170), (700, 100, 210), (1060, 190, 140)):
+        d.ell(cx, cy, a, 15, (140, 100, 170)); d.ell(cx + 30, cy - 10, a // 2, 13, (160, 120, 200))
+    for i in range(6):                                                              # dust haze drifting up
+        d.ell(300 + i * 150, 380 - (i % 3) * 30, 140, 40, (150, 130, 170))
+    _hills(d, 400, 18, 2, 6, (84, 56, 88), 0.7)
+    for x, w, h, col, rf in ((100, 120, 120, (120, 110, 150), (56, 48, 96)), (270, 120, 150, (130, 130, 156), (60, 54, 100)),
+                             (860, 130, 130, (120, 120, 156), (56, 52, 92)), (1040, 110, 120, (126, 116, 150), (60, 50, 96)),
+                             (1200, 120, 140, (120, 130, 152), (56, 52, 100))):
+        _house(d, x, HZ - 6, w, h, col, rf, lit=True)
+    for x, s_ in ((30, 1.0), (470, .9), (1260, 1.0)): _tree(d, x, HZ - 6, s_, (56, 104, 74), (44, 86, 64))
+    # broken bunting + tipped floodlight tower
+    for x0, x1, y in ((0, 300, 200), (900, 1280, 190)):
+        pts = [(x0 + (x1 - x0) * i / 30, y + 60 * math.sin(math.pi * i / 30) ** 2) for i in range(31)]
+        cv2.polylines(wall, [np.array(pts, np.int32)], False, (70, 70, 80), 2, cv2.LINE_AA)
+        for i in range(0, 30, 3): d.poly([(pts[i][0] - 9, pts[i][1]), (pts[i][0] + 9, pts[i][1]), (pts[i][0], pts[i][1] + 22)], _PC[i % 6], _INK, 2)
+    m = _D(mid)
+    _crowd(m, 0, _HW, HZ - 50, rows=1, sc=.9, col=(86, 70, 98), seed=21, dense=46)         # shocked onlookers far back, dark
+    # tipped floodlight tower lying across the left, wrecked backdrop panels, planks, pipes
+    m.poly([(40, HZ - 8), (60, HZ - 60), (480, HZ - 120), (470, HZ - 92)], (84, 80, 92), _INK, 3)
+    for i in range(7):
+        x = 90 + i * 55; m.ln((x, HZ - 54 - i * 8), (x + 40, HZ - 100 - i * 8), (60, 58, 66), 3)
+    for i in range(3): m.circ(470 + 10 * i, HZ - 100 - 3 * i, 13, (200, 240, 255), _INK, 3)
+    for x, y, w, h, a in ((560, HZ - 40, 150, 36, -12), (760, HZ - 56, 120, 30, 18), (980, HZ - 34, 170, 28, -6)):
+        c = (np.cos(np.radians(a)), np.sin(np.radians(a)))
+        m.poly([(x, y), (x + w * c[0], y + w * c[1]), (x + w * c[0] - h * c[1], y + w * c[1] + h * c[0]), (x - h * c[1], y + h * c[0])], (36, 30, 120), _INK, 3)
+        for k in range(1, 5): m.ln((x + w * k / 5 * c[0], y + w * k / 5 * c[1]), (x + w * k / 5 * c[0] - h * c[1], y + w * k / 5 * c[1] + h * c[0]), (54, 46, 160), 2)
+    for i in range(9):                                                                # planks + scaffold poles
+        x = 520 + i * 80 + int(_R.integers(-14, 14)); a = math.radians(int(_R.integers(-70, 70)))
+        m.ln((x, HZ + 2), (x + 70 * math.cos(a), HZ + 2 - 40 * abs(math.sin(a)) - 16), (70, 96, 140), 7)
+        m.ln((x, HZ + 2), (x + 70 * math.cos(a), HZ + 2 - 40 * abs(math.sin(a)) - 16), _INK, 2)
+    m.rect(1110, HZ - 160, 1130, HZ + 6, (100, 104, 120), _INK, 3); m.rect(1050, HZ - 170, 1200, HZ - 146, (110, 112, 126), _INK, 3)
+    for dx in (1070, 1110, 1150, 1190): m.ln((dx, HZ - 146), (dx - 14, HZ - 104), (64, 64, 76), 3)
+    for x, sd in ((1230, 2),): _bal(m, x, HZ, 4, sd, .8)                                # one stray balloon cluster
+    # floor: road with debris, skid + dust, fallen balloons, confetti, spilt cake smear
+    f = _asphalt(floor, dashes=True, top=(80, 76, 108), bot=(40, 38, 58))
+    f.rect(0, 0, _HW, 4, (60, 215, 250))
+    for x in range(40, _HW, 250): f.ell(x + 40, 100, 120, 12, (60, 56, 84))
+    f.ell(640, 70, 300, 22, (110, 100, 130)); f.ell(640, 70, 190, 12, (140, 128, 150))          # dust cloud on the road
+    for i in range(22):                                                                         # shards: wood + red cloth + metal
+        x = int(_R.integers(0, _HW)); y = int(_R.integers(40, FH - 20)); w = int(_R.integers(16, 54)); h = int(_R.integers(5, 11))
+        col = [(70, 96, 140), (36, 30, 120), (130, 130, 140), (200, 150, 70)][i % 4]
+        f.poly([(x, y), (x + w, y - int(_R.integers(-8, 8))), (x + w, y + h), (x, y + h)], col, _INK, 2)
+    for i in range(6): f.ell(int(_R.integers(60, _HW - 60)), int(_R.integers(60, FH - 30)), 18, 22, _PC[i]); f.ell(int(_R.integers(60, _HW - 60)), 0, 0, 0, _PC[i])
+    _confetti(f, 80, 14)
+    lights = _bloom(lights, [(1120, 410, 120)], (30, 60, 110), 70)
+    lights = _bloom(lights, [(640, 560, 300)], (22, 20, 30), 80)
+    return _finish(wall, mid, floor, lights)
+
+
+ENVS['stage_ruins_road'] = _stage_ruins_road()
+
+
 # >>> TRAILER (stills + sheet; new envs are inserted above this line)
 NAMES = ['party_road', 'stage_front', 'sunset_hill_road', 'sunset_hill_close', 'stage_ruins_road', 'cake_stage']
 _WHO = ((250, 'HERO_18W'), (470, 'LILY_16'))
