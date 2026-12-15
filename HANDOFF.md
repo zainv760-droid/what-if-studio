@@ -9,6 +9,7 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 
 | part | seconds | shotlist | coded | sheet checked | render | check_part + mixcheck | who |
 |---|---|---|---|---|---|---|---|
+| assets | - | build all shared cast/props/envs/poses | - | sheets | - | import test | (free) — prompts/assets.md (RUNS FIRST) |
 | demo2 | 30.6 | done | done | done | done (OWNER APPROVED = quality bar) | done | worker1 |
 | p01 | 53.3 | todo | todo | todo | todo | todo | (free) — prompts/p01.md |
 | p02 | 61.0 | todo | todo | todo | todo | todo | (free) — prompts/p02.md |
@@ -23,7 +24,8 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 OWNER APPROVED `references/demo2-approved/demo2-sound.mp4` (worker1's version) as the quality bar: story-scored music, hand-timed SFX, ALL-CAPS phrase captions with yellow/red words, big chips. Earlier note: demo2 v1 had no sound effects, no transitions, too few text overlays. Fixed in engine (engine/sfx.py, transitions, chips, captions, tools/mix_audio.py, tools/mixcheck.py). Every part must follow docs/SOUND.md.
 
 ## Next action
-Owner starts 8 workers (one chat each) with the paste in docs/PROMPTS.md (part name only changes). Manager then: git pull every 10-15 min of owner activity, check HANDOFF rows, view out/sheets/pNN.jpg, run check_part + mixcheck, send fixes back, then concat + deliver.
+STEP 0 (gate): ONE worker does `prompts/assets.md` (all cast, props, environments, poses -> engine/extra/, catalog docs/ASSETS.md). Part workers p01-p08 start ONLY after the `assets` row says done. Manager never builds assets itself.
+Then: Owner starts 8 workers (one chat each) with the paste in docs/PROMPTS.md (part name only changes). Manager then: git pull every 10-15 min of owner activity, check HANDOFF rows, view out/sheets/pNN.jpg, run check_part + mixcheck, send fixes back, then concat + deliver.
 
 ## Log (append only)
 - 2026-12-14 [claude-manager] rail-studio branch created: engine, tools, LOOK, demo part, docs.
@@ -34,3 +36,4 @@ Owner starts 8 workers (one chat each) with the paste in docs/PROMPTS.md (part n
 - 2026-12-14 [claude-manager] merged with worker1's demo2 sfx/captions commit: the generic engine solution (engine/sfx.py + tools/mix_audio.py + engine captions/chips/transitions) is now the STANDARD for every part; worker1's parts/demo2/audio.py + captions.py were removed as superseded (render_part now mixes the sound itself, no post step).
 - 2026-12-14 [claude-manager] owner approved worker1's demo2-sound.mp4: restored as parts/demo2 + references/demo2-approved/ (video, code, README). Engine now matches it: captions in approved style (caps, yellow/red), engine/music.py + `score` in sound.json (same levels), mixcheck requires a score. My transitions/chips variant kept in references/demo2-manager-v2/ (optional).
 - 2026-12-15 [claude-manager] FULL STORY loaded: inbox/full_voice.mp3 + full_script.txt, split into p01-p08 (46-65 s each), docs/STORY.md, cast additions (dad, mom, Vance), engine/extra/story_props.py shared, chunked rendering (--plan/--span/--finish), prompts/pNN.md for each worker.
+- 2026-12-15 [claude-manager2] Owner rule: manager only splits/plans/checks; ONE assets worker builds all cast+props+envs first (prompts/assets.md); then 8 part workers (prompts/pNN.md) reuse them via docs/ASSETS.md. Added the gate.

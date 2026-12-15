@@ -1,3 +1,4 @@
+# ORDER: 1) one worker with part name `assets`  2) when HANDOFF says assets done: 8 workers p01..p08 in parallel.
 # HOW THE OWNER STARTS A WORKER (same paste for every part, only <pNN> and <TOKEN> change)
 > Tum RAIL STUDIO ke worker ho. Tumhara part: **<pNN>** (sirf yahi). GitHub token: <TOKEN> (kabhi print/commit/save mat karna).
 > 1. `git clone -b rail --single-branch https://github.com/zainv760-droid/what-if-studio.git rail && cd rail && export CLAUDE_NAME=<naam> && bash tools/setup.sh && export GH_TOKEN=<TOKEN>`
