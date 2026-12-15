@@ -290,6 +290,50 @@ def _sunset_hill_road():
 ENVS['sunset_hill_road'] = _sunset_hill_road()
 
 
+# ============================================================== SUNSET HILL CLOSE (big sun just touching the crest, close-up scenery)
+def _sunset_hill_close():
+    wall = _grad(HZ, _HW, (120, 36, 90), (30, 90, 255), 1.5)
+    mid = np.zeros((HZ + 10, _HW, 3), np.uint8)
+    floor = np.zeros((FH, _HW, 3), np.uint8)
+    lights = np.zeros((H, W, 3), np.uint8)
+    d = _D(wall)
+    CX, CY, R = 900, 262, 128                                                        # sun: its bottom edge (CY+R) touches the hill crest
+    for i in range(14):                                                              # rays
+        a = math.radians(-170 + i * 12.6); d.poly([(CX, CY), (CX + 900 * math.cos(a - .025), CY + 900 * math.sin(a - .025)), (CX + 900 * math.cos(a + .025), CY + 900 * math.sin(a + .025))], (60, 110, 250))
+    _sun(d, CX, CY, R + 40, [(60, 120, 255)]); _sun(d, CX, CY, R, [(90, 175, 255), (130, 210, 255), (180, 240, 255)])
+    for cx, cy, a, b in ((200, 170, 230, 18), (560, 120, 200, 14), (1130, 90, 150, 12), (300, 300, 160, 12)):
+        d.ell(cx, cy, a, b, (110, 70, 190)); d.ell(cx + 40, cy - 12, a // 2, b - 2, (90, 130, 252))
+    _hills(d, 424, 14, 2, 5, (120, 64, 128), 0.9)
+    m = _D(mid)
+    crest = CY + R
+    hill = [(x, crest + 92 * (1 - math.exp(-((x - CX) / 330.0) ** 2)) + 8 * math.sin(x / 40.0) * (abs(x - CX) / 640.0)) for x in range(0, _HW + 8, 8)]
+    m.poly(hill + [(_HW, HZ + 8), (0, HZ + 8)], (54, 100, 94), None)
+    cv2.polylines(mid, [np.array(hill, np.int32)], False, (70, 170, 245), 4, cv2.LINE_AA)       # sunlit rim
+    m.poly(hill + [(_HW, HZ + 8), (0, HZ + 8)], None, _INK, 2)
+    for x, s_ in ((640, .5), (700, .42), (1130, .55), (1190, .45)):
+        yb = crest + 92 * (1 - math.exp(-((x - CX) / 330.0) ** 2)) + 10
+        _tree(m, x, yb, s_, (36, 76, 64), (30, 62, 54), (36, 46, 70))
+    m.rect(158, 280, 202, HZ + 8, (44, 60, 100), _INK, 4)                            # big foreground oak
+    for dx, dy, r in ((180, 230, 96), (110, 262, 70), (250, 266, 76), (180, 170, 70), (120, 190, 52), (240, 196, 56)):
+        m.circ(dx, dy, r, (44, 100, 84), _INK, 4)
+    m.circ(210, 150, 34, (60, 130, 110))
+    for i, x in enumerate(range(10, 1280, 6)):
+        hh = 16 + int(_R.integers(0, 20)); m.ln((x, HZ + 8), (x + int(_R.integers(-6, 7)), HZ + 8 - hh), (50, 96, 70), 2)
+    for x in range(30, 1280, 74):
+        y = HZ - int(_R.integers(6, 22)); m.ln((x, HZ + 6), (x, y), (50, 110, 70), 2); m.circ(x, y, 4, _PC[(x // 74) % 6], _INK, 1)
+    f = _asphalt(floor, dashes=False, top=(86, 80, 120), bot=(40, 36, 60))
+    f.rect(0, 0, _HW, 18, (60, 120, 92), _INK, 2)
+    f.ell(900, 70, 300, 18, (100, 150, 235)); f.ell(900, 70, 170, 9, (140, 190, 250))
+    for x in range(40, _HW, 260): f.ell(x + 60, 124, 120, 8, (58, 50, 80))
+    for x in range(0, _HW, 200): f.rect(x + 10, 176, x + 100, 184, (60, 200, 245))
+    lights = _bloom(lights, [(CX, CY, 190)], (40, 110, 200), 110)
+    lights = _bloom(lights, [(CX, 470, 300)], (20, 50, 90), 90)
+    return _finish(wall, mid, floor, lights)
+
+
+ENVS['sunset_hill_close'] = _sunset_hill_close()
+
+
 # >>> TRAILER (stills + sheet; new envs are inserted above this line)
 NAMES = ['party_road', 'stage_front', 'sunset_hill_road', 'sunset_hill_close', 'stage_ruins_road', 'cake_stage']
 _WHO = ((250, 'HERO_18W'), (470, 'LILY_16'))
