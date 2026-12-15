@@ -5,88 +5,92 @@
  "end_in_full": 232.6,
  "sentences": [
   {
-   "text": "Year one.",
-   "start": 0.24
+   "start": 0.21,
+   "text": "On page nine, one line: the walker appears wherever the show requires."
   },
   {
-   "text": "Deserts.",
-   "start": 2.33
+   "start": 4.78,
+   "text": "You don't read page nine."
   },
   {
-   "text": "Bridges.",
-   "start": 5.23
+   "start": 6.35,
+   "text": "Year one."
   },
   {
-   "text": "City streets.",
-   "start": 7.07
+   "start": 7.98,
+   "text": "Deserts."
   },
   {
-   "text": "At three miles an hour, day and night, you cover about twenty-six thousand miles.",
-   "start": 8.0
+   "start": 8.82,
+   "text": "Bridges."
   },
   {
-   "text": "That is once around the Earth.",
-   "start": 10.9
+   "start": 9.6,
+   "text": "City streets."
   },
   {
-   "text": "Every month, the show brings you home for one week.",
-   "start": 17.73
+   "start": 10.56,
+   "text": "At three miles an hour, day and night, you cover about twenty-six thousand miles."
   },
   {
-   "text": "Every evening of that week, one lap, one small hand.",
-   "start": 17.88
+   "start": 15.54,
+   "text": "That is once around the Earth."
   },
   {
-   "text": "Year three.",
-   "start": 18.03
+   "start": 17.7,
+   "text": "Every month, the show brings you home for one week."
   },
   {
-   "text": "She is nine.",
-   "start": 20.49
+   "start": 20.48,
+   "text": "Every evening of that week, one lap, one small hand."
   },
   {
-   "text": "The hand is bigger.",
-   "start": 24.65
+   "start": 24.265,
+   "text": "Year three."
   },
   {
-   "text": "She walks two steps for every one of yours, and then one and a half.",
-   "start": 25.65
+   "start": 25.6,
+   "text": "She is nine."
   },
   {
-   "text": "She has a game now.",
-   "start": 26.76
+   "start": 26.73,
+   "text": "The hand is bigger."
   },
   {
-   "text": "On the last step of the lap, she jumps, and you catch her without breaking stride and swing her onto your back.",
-   "start": 28.12
+   "start": 28.08,
+   "text": "She walks two steps for every one of yours, and then one and a half."
   },
   {
-   "text": "The first time, you drop her.",
-   "start": 31.82
+   "start": 31.78,
+   "text": "She has a game now."
   },
   {
-   "text": "The hundredth time, you don't even look.",
-   "start": 33.05
+   "start": 33.07,
+   "text": "On the last step of the lap, she jumps, and you catch her without breaking stride and swing her onto your back."
   },
   {
-   "text": "You also learn something she teaches you by accident.",
-   "start": 38.87
+   "start": 38.84,
+   "text": "The first time, you drop her."
   },
   {
-   "text": "If you plant your left toe and march your right foot around it, you can spin on the spot.",
-   "start": 40.52
+   "start": 40.46,
+   "text": "The hundredth time, you don't even look."
   },
   {
-   "text": "Your legs never stop.",
-   "start": 42.8
+   "start": 42.76,
+   "text": "You also learn something she teaches you by accident."
   },
   {
-   "text": "Your body never leaves.",
-   "start": 45.33
+   "start": 45.32,
+   "text": "If you plant your left toe and march your right foot around it, you can spin on the spot."
   },
   {
-   "text": "Lily calls it the washing machine.",
-   "start": 50.07
+   "start": 50.04,
+   "text": "Your legs never stop."
+  },
+  {
+   "start": 51.59,
+   "text": "Your body never leaves."
   }
  ],
  "speech_segments": [
