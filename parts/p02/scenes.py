@@ -365,7 +365,151 @@ def s24(c):                    # 37.8-39.3 the grass browns under every step; th
     rope(img, cam, info['hip'], (960, GY - 105), sag=10, t=c.t)
     return img
 
-# ---------------------------------------------------------------- 25-37: placeholders (coded in steps 5-9)
+# ---------------------------------------------------------------- 25-30 (step 8)
+PAPER = (232, 240, 246); GOLD_C = (60, 190, 245)
+RED_C = (45, 40, 190)
+
+def silhouette(img, draw, col=(34, 30, 40), a=.92):
+    """draw(img2) paints a figure on a copy; the figure becomes a flat dark shape (shadow passing a window)."""
+    fg = img.copy(); draw(fg)
+    m = (cv2.absdiff(fg, img).sum(axis=2) > 0)
+    img[m] = (img[m] * (1 - a) + np.array(col, np.float32) * a).astype(np.uint8)
+
+def wall_calendar(img, cam, cx, cy, w, marks=0, circle=0.0):
+    """paper wall calendar (no text): header band, 4x7 grid; marks = days crossed off with a red X; circle 0..1 = red ring slapped on the next day."""
+    o = X(cam, cx, cy, w / 300.0)
+    o.rect(img, -150, -120, 150, 120, PAPER, 3)
+    o.rect(img, -150, -120, 150, -88, (60, 60, 200), 3)
+    for r in range(4):
+        for k in range(7):
+            x0 = -136 + k * 39; y0 = -76 + r * 48
+            o.rect(img, x0, y0, x0 + 34, y0 + 42, (250, 252, 255), 1.6)
+    for d in range(marks):
+        x0 = -136 + d * 39; y0 = -76
+        o.line(img, (x0 + 4, y0 + 4), (x0 + 30, y0 + 38), 4, RED_C)
+        o.line(img, (x0 + 30, y0 + 4), (x0 + 4, y0 + 38), 4, RED_C)
+    if circle > 0:
+        x0 = -136 + marks * 39 + 17; y0 = -76 + 21
+        k = sm(0, 1, circle); r = lerp(70, 27, eo(k))
+        q = cam.p(cx + x0 * (w / 300.0), cy + y0 * (w / 300.0))
+        a = min(1, circle * 3)
+        ov = img.copy()
+        cv2.ellipse(ov, (int(q[0]), int(q[1])), (int(r * w / 300.0 * cam.z), int((r * .86) * w / 300.0 * cam.z)), -12, 0, int(360 * min(1, circle * 1.6)),
+                    (40, 36, 215), max(3, int(9 * w / 300.0 * cam.z)), cv2.LINE_AA)
+        img[:] = cv2.addWeighted(ov, a, img, 1 - a, 0)
+
+def heat_glow(img, cam, info, k=1.0, t=0.0):
+    """orange heat aura around the whole body + a wobbling shimmer of the air above it."""
+    hip = info['hip']; hc = info['hc']
+    cx, cy = cam.p((hip[0] + hc[0]) / 2, (hip[1] + hc[1]) / 2 + 20)
+    Hh, Ww = img.shape[:2]
+    yy, xx = np.mgrid[0:Hh, 0:Ww].astype(np.float32)
+    rx, ry = 150 * cam.z, 270 * cam.z
+    d = np.sqrt(((xx - cx) / rx) ** 2 + ((yy - cy) / ry) ** 2)
+    g = np.clip(1 - d, 0, 1) ** 1.6 * (.8 + .2 * math.sin(t * 9)) * k
+    add = np.zeros_like(img, np.float32)
+    add[..., 2] = 255 * g * .9; add[..., 1] = 140 * g * .8; add[..., 0] = 30 * g * .5
+    out = np.clip(img.astype(np.float32) + add * .75, 0, 255)
+    m = np.clip(1 - d / 1.5, 0, 1) * k
+    mapx = xx + 7 * m * np.sin(yy * .09 + t * 14)
+    out = cv2.remap(out.astype(np.uint8), mapx.astype(np.float32), yy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    img[:] = out
+
+def crumbs(img, cam, src, lt, t0, n=10, seed=3):
+    """little bread crumbs flying off the mouth and dropping."""
+    r = np.random.default_rng(seed)
+    for j in range(n):
+        tj = t0 + .09 * j
+        if lt < tj: continue
+        d = lt - tj
+        vx = r.uniform(-90, 140); vy = r.uniform(-150, -40)
+        x = src[0] + vx * d; y = src[1] + vy * d + 520 * d * d
+        if y > GY + 8: continue
+        q = cam.p(x, y)
+        cv2.circle(img, (int(q[0]), int(q[1])), max(3, int(6 * cam.z)), (150, 200, 235), -1, cv2.LINE_AA)
+
+def plate_stack(img, cam, cx, cy, n=3, s=1.0, t=0.0):
+    """tower of huge plates piled with food, held in front of the hero (cx, cy = bottom plate centre)."""
+    o = X(cam, cx, cy, s)
+    for k in range(n):
+        y = -k * 46
+        o.poly(img, ell(0, y, 92, 16), (236, 236, 232), 3)
+        o.poly(img, ell(0, y - 2, 70, 10), (210, 214, 222), 1.6)
+        o.poly(img, [(-58, y - 4), (-44, y - 36), (-16, y - 46), (14, y - 40), (46, y - 44), (58, y - 4)] + ell(0, y - 4, 58, 9, 0, 180)[::-1], (70, 130, 220) if k != 1 else (96, 160, 120), 2.4)
+        for dx in (-30, 6, 34): o.circ(img, (dx, y - 36), 9, (60, 190, 245) if k != 1 else (60, 60, 200), 1.6)
+
+def s25(c):                    # 39.3-40.65 perfect ring: high wide pull-up, tiny hero circles inside the dead ring
+    cam = c.cam(z=(1.15, .82), cx=(760, 700), cy=(470, 380))
+    img = bg(c, 'lawn_ring_dusk', cam)
+    ang = c.t * 1.3 + 1.0
+    x = OAK_X + 330 * math.cos(ang); d = math.sin(ang)
+    gy = GY + 14 * d; sc = .8 + .05 * d
+    who = spec(HERO_18W, s=sc)
+    shadow(img, cam, x, gy + 2, 52 * sc, 8 * sc)
+    info = put(img, cam, who, x, gy, sleep_walk(c.t, droop=.5), 'calm', flip=(d > 0), t=c.t)
+    rope(img, cam, info['hip'], (OAK_X, GY - 105), sag=6, t=c.t)
+    return img
+
+def s26(c):                    # 40.65-41.5 DAY 3: calendar, red circle slaps day 3, his shadow walks past the window
+    cam = c.cam(z=(1.0, 1.08), cx=(640, 640), cy=(380, 380))
+    img = bg(c, 'living_room', cam, dark=.9)
+    wall_calendar(img, cam, 600, 345, 300, marks=2, circle=clamp((c.lt - .22) / .35))
+    def fig(im):
+        hero(c, im, cam, 1500 - 1000 * c.u, p=walk_steady(c.t), face='strain', flip=True, sh=False)
+    silhouette(img, fig)
+    if .22 < c.lt < .30: c.fx['flash'] = .30 * (1 - (c.lt - .22) / .08)
+    chip(c, 'DAY 3', pos=(640, 108), size=104, anim='pop', t0=.10)
+    return img
+
+def s27(c):                    # 41.5-43.4 six thousand: he walks wrapped in a heat glow
+    cam = c.cam(z=(2.2, 2.35), cx=(640, 650), cy=(GY - 120, GY - 125), shake=3)
+    img = bg(c, 'street_am', cam, off=c.lt * 60)
+    info = hero(c, img, cam, 640, p=walk_steady(c.t), face='strain')
+    heat_glow(img, cam, info, k=sm(0, .8, c.lt), t=c.t)
+    chip(c, '6,000', pos=(640, 92), size=150, col=(255, 218, 50), anim='pop', t0=.95)
+    return img
+
+def s28(c):                    # 43.4-44.5 calories a day: he eats on the move, crumbs fly
+    hx = 260 + 620 * c.u
+    cam = c.cam(z=(1.5, 1.5), cx=(hx + 120, hx + 120), cy=(GY - 150, GY - 150))
+    img = bg(c, 'porch', cam)
+    info = hero(c, img, cam, hx, p=walk_steady(c.t, arms='eat'), face='strain')
+    crumbs(img, cam, info['hc'], c.lt, .1)
+    chip(c, 'CALORIES / DAY', pos=(640, 120), size=84, col=(255, 218, 50), anim='slide', t0=.1)
+    return img
+
+def s29(c):                    # 44.5-46.8 three times: one small plate vs three huge ones
+    cam = c.cam(z=(1.22, 1.3), cx=(640, 640), cy=(450, 450))
+    img = bg(c, 'kitchen', cam)
+    x = 1000 - 400 * c.u
+    shadow(img, cam, 300, GY + 2, 50, 8)
+    p = pose_stand(c.t); p['tilt'] = .05
+    put(img, cam, 'EXTRA_7', 300, GY, p, 'calm', t=c.t)
+    table(img, cam, 300, GY + 40, w=330, s=.9, style=1)
+    o = X(cam, 300, GY - 122)
+    o.poly(img, ell(0, 0, 40, 8), (236, 236, 232), 2.4); o.circ(img, (4, -5), 8, (60, 190, 245), 1.4)
+    info = hero(c, img, cam, x, p=walk_steady(c.t, lean=.06, arms='hang'), face='strain', flip=True)
+    hnd = info['hands'][1]
+    plate_stack(img, cam, hnd[0] - 62, hnd[1] + 16, 3, s=.62, t=c.t)
+    chip(c, '3X', pos=(640, 118), size=170, col=(255, 90, 70), anim='pop', t0=1.1)
+    return img
+
+def s30(c):                    # 46.8-49.0 Lily's job: on tiptoe, sandwiches held over her head, hero circles behind her
+    cam = c.cam(z=(1.5, 2.05), cx=(640, 640), cy=(470, 500))
+    img = bg(c, 'porch_side', cam)
+    hx = 1010 - 640 * c.u
+    hero(c, img, cam, hx, p=walk_steady(c.t, lean=.06), face='strain', flip=True, s=.8)
+    lx = 640; bob = 2.5 * abs(math.sin(c.lt * 3.2))
+    p = pose_stand(c.t)
+    arm_to(p, 0, lx, GY - bob, .62, (lx - 22, GY - 190)); arm_to(p, 1, lx, GY - bob, .62, (lx + 22, GY - 190))
+    p['tilt'] = -.05
+    shadow(img, cam, lx, GY + 2, 40, 7)
+    info = put(img, cam, spec(LILY_6), lx, GY - bob, p, 'worry', t=c.t)
+    hd = info['hands']
+    sandwich_tray(img, cam, (hd[0][0] + hd[1][0]) / 2, (hd[0][1] + hd[1][1]) / 2 - 2 + 2 * math.sin(c.t * 9) * (c.lt > 1.2), s=.36, t=c.t)
+    return img
+
+# ---------------------------------------------------------------- 31-37: placeholders (coded in steps 5-9)
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -389,7 +533,7 @@ CUTS = [
     (57.1, 58.9, 'corridor'), (58.9, TOTAL, 'night_road'),
 ]
 assert len(CUTS) == 37 and abs(CUTS[-1][1] - TOTAL) < 1e-6
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24, 25: s25, 26: s26, 27: s27, 28: s28, 29: s29, 30: s30}
 
 # per-shot opts (trans / ambience / hand-timed sfx). Shots 1-6 here; later shots filled in with their code.
 OPTS = {
@@ -417,6 +561,12 @@ OPTS = {
     22: dict(trans='cut', amb='birds', sfx=[(0.1, 'step', -17), (0.55, 'step', -17), (1.0, 'step', -17), (0.35, 'swell', -22)]),
     23: dict(trans='dip', amb='crickets', sfx=[(0.2, 'step', -17), (0.65, 'step', -17), (1.1, 'step', -17), (1.55, 'step', -17), (2.0, 'step', -17), (0.5, 'swell', -24)]),
     24: dict(trans='cut', amb='crickets', sfx=[(0.05, 'tick', -15), (0.25, 'tick', -15), (0.45, 'tick', -15), (0.65, 'tick', -15), (0.85, 'tick', -15), (1.05, 'tick', -15), (1.25, 'tick', -15)]),
+    25: dict(trans='dissolve', amb='crickets', sfx=[(0.05, 'sting', -16), (0.55, 'ping', -15), (0.2, 'swell', -24)]),
+    26: dict(trans='cut', amb='room', sfx=[(0.05, 'tick', -16), (0.22, 'whoosh', -17), (0.3, 'thud', -9), (0.5, 'heavy_step', -16), (0.75, 'heavy_step', -16)]),
+    27: dict(trans='cut', amb='traffic', sfx=[(0.15, 'heavy_step', -15), (0.6, 'heavy_step', -15), (0.9, 'riser', -20), (0.95, 'ping', -14), (1.3, 'heavy_step', -15), (1.75, 'heavy_step', -15)]),
+    28: dict(trans='whip', amb='birds', sfx=[(0.1, 'whoosh', -18), (0.25, 'tick', -14), (0.5, 'tick', -14), (0.75, 'tick', -14), (0.95, 'step', -18)]),
+    29: dict(trans='cut', amb='room', sfx=[(0.1, 'spoon', -17), (0.5, 'heavy_step', -16), (1.0, 'heavy_step', -16), (1.1, 'ping', -14), (1.3, 'ping', -14), (1.5, 'ping', -13), (1.55, 'clank', -14), (2.0, 'heavy_step', -16)]),
+    30: dict(trans='push', amb='birds', sfx=[(0.15, 'clank', -17), (0.6, 'clank', -18), (1.0, 'tick', -16), (1.4, 'clank', -18), (1.7, 'gasp', -22)]),
 }
 
 SHOTS = []
