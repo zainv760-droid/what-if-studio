@@ -24,6 +24,7 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 OWNER APPROVED `references/demo2-approved/demo2-sound.mp4` (worker1's version) as the quality bar: story-scored music, hand-timed SFX, ALL-CAPS phrase captions with yellow/red words, big chips. Earlier note: demo2 v1 had no sound effects, no transitions, too few text overlays. Fixed in engine (engine/sfx.py, transitions, chips, captions, tools/mix_audio.py, tools/mixcheck.py). Every part must follow docs/SOUND.md.
 
 ## Next action
+- 2026-12-15 [claude-part1] p01 shotlist DONE (34 shots, words_fix timing). Next: scenes.py in chunks of ~10 shots, push after EVERY chunk (owner rule: limit hit ho to agla Claude wahi se start kare). Chunk 1 = skeleton + shots 1-10, chunk 2 = shots 11-22, chunk 3 = shots 23-34, phir sound.json, sheet, render, check_part+mixcheck FLAGS none.
 - 2026-12-15 [claude-assetsFinal] ASSETS DONE: envs.py, docs/ASSETS.md, references/envs-sheet.jpg pushed; import test OK. Ab p01 se p08 ke workers shuru ho sakte hain, docs/ASSETS.md padhein.
 - 2026-12-15 [claude-assets1] cast.py DONE + pushed (references/cast3-test.png checked). Claude 2 limit hit (returns 6:40 PM PKT); poses.py handed to Claude 3 (Zainab). Baaki: poses.py, props.py, envs.py, docs/ASSETS.md, contact sheets, import test, phir assets row = done.
 STEP 0 (gate): ONE worker does `prompts/assets.md` (all cast, props, environments, poses -> engine/extra/, catalog docs/ASSETS.md). Part workers p01-p08 start ONLY after the `assets` row says done. Manager never builds assets itself.
