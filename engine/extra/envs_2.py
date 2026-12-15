@@ -457,6 +457,58 @@ def _mountain_pass():
     return _finish(wall, mid, floor, lights)
 
 
+# ============================================================== SNOW ROAD: overcast, falling flakes, snowy pines, fence, warm lamp
+def _snow_pine(d, x, base, h):
+    d.rect(x - 5, base - h * .16, x + 5, base, (50, 56, 84), _INK, 2)
+    for i in range(4):
+        yb = base - h * (.10 + i * .21); w = h * (.36 - i * .07)
+        d.poly([(x - w, yb), (x + w, yb), (x, yb - h * .36)], (86, 120, 70) if i % 2 == 0 else (66, 100, 56), _INK, 2)
+        d.poly([(x - w * .78, yb - h * .05), (x + w * .78, yb - h * .05), (x + w * .5, yb - h * .12), (x, yb - h * .34), (x - w * .5, yb - h * .12)], (252, 248, 244))
+
+
+def _snow_road():
+    wall = _sky([(0, (190, 160, 140)), (.5, (226, 208, 196)), (1, (248, 240, 234))]); d = _D(wall); raw = _D(wall)
+    for cx, cy, a, b in ((300, 90, 300, 40), (900, 140, 340, 44), (1560, 80, 320, 40), (2100, 150, 300, 40), (2500, 90, 260, 36)):
+        raw.ell(cx, cy, a, b, (218, 204, 196)); raw.ell(cx + 80, cy - 20, a * .6, b, (232, 220, 212))
+    raw.circ(1180, 170, 40, (244, 240, 236))                       # pale sun behind the cloud
+    _band(d, 330, 30, 3, (236, 226, 216), 0.6, ol=(200, 186, 176))
+    _band(d, 392, 22, 5, (248, 242, 236), 2.1, ol=(210, 196, 186))
+    for x in range(40, TW, 90):
+        _snow_pine(d, x, 436 + int(6 * math.sin(x / 50.0)), 74)
+    _band(d, 448, 10, 7, (252, 248, 244), 1.2)
+    # ---- mid layer
+    mid = np.zeros((HZ + 10, TW, 3), np.uint8); m = _D(mid)
+    for x, h in ((140, 300), (240, 230), (860, 280), (1500, 320), (1610, 240), (2260, 290)): _snow_pine(m, x, HZ + 4, h)
+    # fence with snow caps
+    for x in range(0, TW, 120):
+        m.rect(x, HZ - 70, x + 12, HZ + 6, (60, 80, 120), _INK, 2); m.rect(x - 2, HZ - 78, x + 14, HZ - 68, (252, 248, 244))
+    m.rect(0, HZ - 56, TW, HZ - 48, (70, 92, 132), _INK, 2); m.rect(0, HZ - 34, TW, HZ - 26, (70, 92, 132), _INK, 2)
+    m.rect(0, HZ - 60, TW, HZ - 56, (252, 248, 244))
+    # lamp post with warm glow + cap of snow
+    m.rect(1030, HZ - 230, 1040, HZ + 6, (56, 50, 62), _INK, 2); m.rect(1010, HZ - 262, 1060, HZ - 230, (56, 50, 62), _INK, 3)
+    m.rect(1016, HZ - 256, 1054, HZ - 236, (120, 220, 255), None); m.rect(1006, HZ - 272, 1064, HZ - 262, (252, 248, 244))
+    # snowman
+    m.circ(1760, HZ - 22, 34, (252, 248, 244), _INK, 3); m.circ(1760, HZ - 70, 26, (252, 248, 244), _INK, 3); m.circ(1760, HZ - 104, 19, (252, 248, 244), _INK, 3)
+    m.poly([(1760, HZ - 104), (1790, HZ - 100), (1760, HZ - 96)], (60, 140, 250), _INK, 2); m.circ(1753, HZ - 110, 3, (50, 44, 56)); m.circ(1767, HZ - 110, 3, (50, 44, 56))
+    m.rect(1744, HZ - 134, 1776, HZ - 120, (60, 60, 200), _INK, 2); m.rect(1736, HZ - 122, 1784, HZ - 118, (60, 60, 200), _INK, 2)
+    # ---- floor: slush road, snow banks, tire tracks
+    floor = grad_img(FH, TW, (246, 240, 236), (214, 204, 200), 0.9)
+    cv2.rectangle(floor, (0, 0), (TW, 26), (252, 248, 244), -1); cv2.line(floor, (0, 26), (TW, 26), (186, 176, 172), 3)
+    cv2.rectangle(floor, (0, 54), (TW, 232), (176, 166, 164), -1); cv2.rectangle(floor, (0, 54), (TW, 62), (212, 204, 200), -1)
+    for y in (96, 120, 168, 192):
+        for x in range(0, TW, 20): cv2.line(floor, (x, y), (x + 14, y + (x // 20) % 3 - 1), (140, 130, 130), 3)
+    for x in range(0, TW, 260): cv2.rectangle(floor, (x, 144), (x + 90, 150), (190, 200, 210), -1)
+    _specks(floor, 700, [(252, 248, 246), (204, 194, 192)], (1, 3), 60, None)
+    for x in range(40, TW, 150): cv2.ellipse(floor, (x, 238), (50, 9), 0, 0, 360, (252, 248, 244), -1, cv2.LINE_AA)
+    lights = np.zeros((H, W, 3), np.uint8)
+    lights = _bloom(lights, [(1050, 340, 120), (1050, 340, 50)], (22, 70, 100), 50)
+    # falling flakes (baked into the wall + mid so the still reads as snowfall)
+    for _ in range(420):
+        x = int(_R.integers(0, TW)); y = int(_R.integers(0, HZ)); r = int(_R.integers(2, 5))
+        cv2.circle(wall, (x, y), r, (255, 254, 252), -1, cv2.LINE_AA)
+    return _finish(wall, mid, floor, lights)
+
+
 # >>> ENVS (each one is pushed on its own)
 ENVS['desert_day'] = _desert(False)
 ENVS['desert_night'] = _desert(True)
@@ -465,6 +517,7 @@ ENVS['city_street_night'] = _city(True)
 ENVS['bridge_day'] = _bridge_day()
 ENVS['highway'] = _highway()
 ENVS['mountain_pass'] = _mountain_pass()
+ENVS['snow_road'] = _snow_road()
 
 # ============================================================== contact sheet: references/envs-B.jpg
 NAMES = ['desert_day', 'desert_night', 'city_street_day', 'city_street_night', 'bridge_day', 'highway', 'mountain_pass', 'snow_road', 'rain_road']
