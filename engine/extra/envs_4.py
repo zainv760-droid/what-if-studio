@@ -394,6 +394,64 @@ def _stage_ruins_road():
 ENVS['stage_ruins_road'] = _stage_ruins_road()
 
 
+# ============================================================== CAKE STAGE (live-TV look: studio-lit stage floor, LIVE bug, cameras, monitors; cake prop goes on top)
+def _cake_stage():
+    wall = _grad(HZ, _HW, (60, 20, 64), (130, 50, 130), 1.1)
+    mid = np.zeros((HZ + 10, _HW, 3), np.uint8)
+    floor = _grad(FH, _HW, (120, 84, 150), (66, 40, 86), 0.9)
+    lights = np.zeros((H, W, 3), np.uint8)
+    d = _D(wall)
+    for x in range(0, _HW, 128): d.rect(x, 0, x + 124, HZ, (84 + (x // 128 % 2) * 14, 34, 90 + (x // 128 % 2) * 14))
+    # giant red curtain backdrop with gold trim and a big "16" sign
+    d.rect(150, 60, 1130, HZ, (36, 30, 140), _INK, 5)
+    for x in range(150, 1130, 40): d.ln((x, 60), (x + 6, HZ), (54, 46, 176), 6)
+    d.rect(150, 60, 1130, 92, (60, 200, 245), _INK, 4)
+    for x in range(180, 1130, 90): d.circ(x, 76, 8, (200, 245, 255), _INK, 2)
+    d.circ(640, 250, 118, (60, 200, 245), _INK, 6); d.circ(640, 250, 96, (40, 40, 190), _INK, 4)
+    cv2.putText(wall, "16", (556, 292), cv2.FONT_HERSHEY_DUPLEX, 3.4, (250, 250, 252), 8, cv2.LINE_AA)
+    # truss + spotlights with cones
+    d.rect(0, 14, _HW, 36, (100, 96, 108), _INK, 3)
+    for x in range(0, _HW, 34): d.ln((x, 14), (x + 17, 36), (64, 60, 70), 2)
+    for i, x in enumerate(range(70, _HW, 130)):
+        d.rect(x - 16, 36, x + 16, 66, (60, 58, 68), _INK, 3); d.circ(x, 70, 11, (200, 245, 255), _INK, 2)
+        _cone(lights, x, 74, x - 80 + (i % 3) * 24, x + 80 + (i % 3) * 24, 580, (34, 26, 18) if i % 2 else (28, 20, 30))
+    # LIVE bug + REC dots
+    d.rect(1060, 22, 1236, 56, (40, 40, 210), _INK, 3)
+    cv2.putText(wall, "LIVE", (1090, 50), cv2.FONT_HERSHEY_DUPLEX, .95, (250, 250, 252), 2, cv2.LINE_AA)
+    lights = _bloom(lights, [(1148, 40, 60)], (14, 14, 80), 24)
+    m = _D(mid)
+    # two TV cameras on pedestals (left and right), monitor wall, cable run, stage edge
+    for cx, fl in ((150, 1), (1130, -1)):
+        for dx in (-34, 0, 34): m.ln((cx, HZ - 80), (cx + dx, HZ - 4), (70, 70, 84), 5)
+        m.rect(cx - 8, HZ - 110, cx + 8, HZ - 76, (80, 80, 94), _INK, 2)
+        m.rect(cx - 56, HZ - 180, cx + 40, HZ - 110, (60, 60, 74), _INK, 4)
+        m.rect(cx - 78 if fl > 0 else cx + 40, HZ - 168, cx - 56 if fl > 0 else cx + 62, HZ - 124, (40, 40, 54), _INK, 3)
+        m.circ(cx + 28 * (-fl), HZ - 160, 6, (40, 40, 240))
+    for k, x in enumerate((290, 400, 880, 990)):
+        m.rect(x - 44, HZ - 190, x + 44, HZ - 130, (50, 46, 60), _INK, 3)
+        col = [(200, 120, 40), (60, 200, 245), (150, 60, 200), (90, 190, 90)][k % 4]
+        m.rect(x - 38, HZ - 184, x + 38, HZ - 136, col, None)
+        m.circ(x, HZ - 160, 12, (250, 250, 252), _INK, 2)
+    m.rect(0, HZ - 22, _HW, HZ + 8, (96, 60, 110), _INK, 3)
+    m.rect(0, HZ - 30, _HW, HZ - 20, (60, 200, 245), None)
+    for x in range(0, _HW, 48): m.circ(x + 12, HZ - 25, 3, (200, 245, 255))
+    # floor: glossy stage planks, big light pools, reflections, tape cross for the cake mark
+    f = _D(floor)
+    for x in range(0, _HW, 90): cv2.line(floor, (x, 0), (x - 60, FH), (84, 56, 104), 2)
+    f.ell(640, 120, 360, 52, (150, 112, 176)); f.ell(640, 120, 250, 34, (176, 140, 200)); f.ell(640, 120, 140, 18, (200, 168, 218))
+    for x in range(120, _HW, 300): f.ell(x, 192, 70, 10, (100, 70, 120))
+    cv2.line(floor, (610, 108), (670, 108), (60, 215, 250), 4); cv2.line(floor, (640, 96), (640, 122), (60, 215, 250), 4)
+    cv2.rectangle(floor, (0, 2), (_HW, 8), (60, 200, 245), -1)
+    for i in range(70):
+        x = int(_R.integers(0, _HW)); y = int(_R.integers(10, FH - 10)); f.rect(x, y, x + int(_R.integers(3, 7)), y + 3, _PC[i % 6])
+    lights = _bloom(lights, [(640, 250, 260)], (30, 24, 34), 90)
+    lights = _bloom(lights, [(640, 600, 300)], (36, 26, 40), 80)
+    return _finish(wall, mid, floor, lights)
+
+
+ENVS['cake_stage'] = _cake_stage()
+
+
 # >>> TRAILER (stills + sheet; new envs are inserted above this line)
 NAMES = ['party_road', 'stage_front', 'sunset_hill_road', 'sunset_hill_close', 'stage_ruins_road', 'cake_stage']
 _WHO = ((250, 'HERO_18W'), (470, 'LILY_16'))
