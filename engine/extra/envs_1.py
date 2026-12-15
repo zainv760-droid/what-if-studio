@@ -234,9 +234,12 @@ def _lawn_ring(var):
         lights = _bloom(lights, [(1136, 108, 100)], (50, 34, 26), 60)
         pool = np.zeros_like(lights); cv2.ellipse(pool, (330, 620), (200, 44), 0, 0, 360, (10, 44, 74), -1)
         lights = cv2.add(lights, cv2.GaussianBlur(pool, (0, 0), 34))
+        moon = np.zeros_like(lights); cv2.ellipse(moon, (XO, 590), (330, 78), 0, 0, 360, (30, 22, 14), -1)  # moonlight on the ring
+        lights = cv2.add(lights, cv2.GaussianBlur(moon, (0, 0), 30))
     return mk_env(wall, mid, floor, lights)
 
 
 # >>> ENVS (each one is pushed on its own)
 ENVS['lawn_ring_day'] = _lawn_ring('day')
 ENVS['lawn_ring_dusk'] = _lawn_ring('dusk')
+ENVS['lawn_ring_night'] = _lawn_ring('night')
