@@ -479,7 +479,7 @@ def _prop_still(n, props, who):
     cx, cy = (900.0, 330.0) if 'stage' in props else (W / 2, H / 2)
     cam = Cam(z, cx, cy); begin_frame()
     img = background(cam, n, 0, 0, 0, 1.0, 1.0)
-    if 'stage' in props: P.stage(img, cam, 900, 0.0)
+    if 'stage' in props: P.stage(img, cam, 900, 1.0 if n == 'stage_ruins_road' else 0.0)
     if 'cake' in props: P.cake(img, cam, 620, GY, 1.0)
     if 'table' in props: P.table(img, cam, 640, GY - 0, 520, 1.0)
     for x, nm in who: shadow(img, cam, x, GY, 26, 5); put(img, cam, nm, x, GY)
@@ -494,7 +494,8 @@ def sheet(path=None):
     tiles = []
     for n in NAMES:
         if n not in ENVS: continue
-        for pr in ((), ('stage',) if n in ('stage_front', 'stage_ruins_road') else (('cake',) if n == 'cake_stage' else ())):
+        extra = ('stage',) if n in ('stage_front', 'stage_ruins_road') else (('cake',) if n == 'cake_stage' else None)
+        for pr in ((), extra) if extra else ((),):
             t = _tile(n, props=pr, path='/tmp/envD_%s%s.png' % (n, '_' + pr[0] if pr else ''))
             lab = n + (' + props.' + pr[0] if pr else '')
             cv2.rectangle(t, (0, 0), (640, 32), (22, 20, 26), -1)
