@@ -559,6 +559,88 @@ def _garage():
     return mk_env(wall, mid, floor, lights)
 
 
+
+# ============================================================== MAILBOX STREET  (dawn, pastel houses, a row of mailboxes, lamps still on)
+def _mailbox(d, x, top, col, s=1.0, flag=True, dent=False):
+    d.rect(x - 9 * s, top + 58 * s, x + 9 * s, 478, (70, 112, 152), _INK, 2); d.rect(x - 22 * s, 440, x + 22 * s, 478, (70, 112, 152), _INK, 2) if s > 1.2 else None
+    d.rect(x - 50 * s, top + 24 * s, x + 50 * s, top + 62 * s, col)
+    d.ell(x, top + 24 * s, 50 * s, 28 * s, col, 0, 180, 360)
+    d.ell(x, top + 24 * s, 50 * s, 28 * s, _INK, 0, 180, 360, 4)
+    d.ln((x - 50 * s, top + 24 * s), (x - 50 * s, top + 62 * s), _INK, 4); d.ln((x + 50 * s, top + 24 * s), (x + 50 * s, top + 62 * s), _INK, 4); d.ln((x - 50 * s, top + 62 * s), (x + 50 * s, top + 62 * s), _INK, 4)
+    d.ln((x + 38 * s, top + 8 * s), (x + 38 * s, top + 62 * s), tuple(max(0, c - 40) for c in col), 3)
+    d.circ(x + 44 * s, top + 46 * s, 4 * s, (200, 210, 220), _INK, 2)
+    d.rect(x - 24 * s, top + 40 * s, x + 14 * s, top + 54 * s, (240, 244, 246), _INK, 2)
+    if flag:
+        d.rect(x + 52 * s, top - 14 * s, x + 62 * s, top + 40 * s, (52, 52, 214), _INK, 3); d.rect(x + 52 * s, top - 14 * s, x + 80 * s, top + 4 * s, (52, 52, 214), _INK, 3)
+    if dent:
+        d.ln((x - 30 * s, top + 30 * s), (x - 12 * s, top + 46 * s), (140, 70, 20), 3); d.ln((x - 12 * s, top + 46 * s), (x - 24 * s, top + 54 * s), (140, 70, 20), 3)
+
+
+def _lamppost(d, x, top, lit):
+    d.rect(x - 6, top, x + 6, 478, (46, 44, 56), _INK, 2); d.rect(x - 6, top, x + 56, top + 9, (46, 44, 56)); d.poly([(x + 36, top + 9), (x + 68, top + 9), (x + 76, top + 28), (x + 28, top + 28)], (46, 44, 56), _INK, 2)
+    _D(d.a).ell(x + 52, top + 29, 22, 8, lit)
+
+
+def _street():
+    G = (0.95, 0.88, 0.98); A = (16, 8, 6)
+    wall = _sky([(0, (214, 142, 116)), (.45, (196, 156, 230)), (.8, (150, 190, 255)), (1, (170, 214, 255))])
+    d = _D(wall, G, A); raw = _D(wall)
+    raw.circ(520, 440, 150, (170, 204, 252)); raw.circ(520, 440, 90, (120, 196, 255)); raw.circ(520, 440, 58, (160, 226, 255))
+    for cx, cy, a, b in ((300, 100, 200, 12), (860, 170, 260, 14), (1400, 90, 190, 12), (1950, 180, 250, 14), (2400, 110, 160, 11)):
+        raw.ell(cx, cy, a, b, (190, 160, 240)); raw.ell(cx + 36, cy + 12, a * .55, b * .8, (160, 150, 238))
+    for _ in range(40): cv2.circle(wall, (int(_R.integers(0, TW)), int(_R.integers(6, 90))), 1, (240, 226, 220), -1)
+    _hillband(d, 404, 20, 3, (176, 168, 158), 1.0); _hillband(d, 430, 14, 5, (120, 150, 120), 2.0)
+    # pastel houses
+    HOUSES = [((196, 220, 250), (90, 100, 190)), ((200, 238, 206), (90, 130, 100)), ((240, 214, 200), (110, 84, 130)), ((190, 236, 250), (80, 120, 180)), ((220, 206, 244), (120, 90, 120))]
+    for i, (wc, rc) in enumerate(HOUSES):
+        x0 = 30 + i * 500; w = 400 if i % 2 == 0 else 360; top = 236 + (i % 3) * 18
+        d.rect(x0, top, x0 + w, 470, wc, (84, 80, 104), 4)
+        for y in range(top + 20, 470, 26): d.ln((x0, y), (x0 + w, y), tuple(max(0, c - 22) for c in wc), 2)
+        d.poly([(x0 - 24, top + 2), (x0 + w // 2, top - 96), (x0 + w + 24, top + 2)], rc, (46, 40, 64), 4)
+        if i % 2 == 0: d.rect(x0 + w - 30, top - 70, x0 + w - 4, top - 20, (90, 100, 170), _INK, 3)
+        d.rect(x0 + w // 2 - 30, top + 80, x0 + w // 2 + 30, 470, (74, 100, 150), _INK, 4); d.circ(x0 + w // 2 + 20, top + 150, 4, (60, 200, 240))
+        for wx in (x0 + 36, x0 + w - 110):
+            lit_ = (i in (1, 3))
+            _win(d, wx, top + 56, 74, 84, (236, 218, 176), glass_d=_D(wall) if lit_ else None) if not lit_ else _win(d, wx, top + 56, 74, 84, (110, 206, 255), glass_d=raw)
+    # telephone wires (periodic-safe: only between 1300 and 2300)
+    for k in range(3):
+        pts = [(1310 + (2300 - 1310) * t / 20.0, 262 + k * 14 + 36 * math.sin(math.pi * t / 20.0)) for t in range(21)]
+        cv2.polylines(wall, [np.array(pts, np.int32)], False, d.c((60, 56, 72)), 2, cv2.LINE_AA)
+    # ---- mid
+    mid = np.zeros((HZ + 10, TW, 3), np.uint8); d = _D(mid, G, A); raw = _D(mid)
+    for x, r in ((70, 40), (560, 36), (1180, 44), (1760, 38), (2330, 42)): _bush(d, x, 440, r)
+    for x0 in (250, 1000, 1900):
+        for x in range(x0, x0 + 300, 26): d.poly([(x, 478), (x, 428), (x + 11, 416), (x + 22, 428), (x + 22, 478)], (240, 244, 246))
+        d.rect(x0, 436, x0 + 300, 446, (214, 220, 226)); d.rect(x0, 462, x0 + 300, 470, (214, 220, 226))
+    _lamppost(d, 330, 220, (140, 226, 255)); _lamppost(d, 1760, 220, (140, 226, 255))
+    d.rect(1306, 130, 1322, 478, (60, 84, 112), _INK, 2); d.rect(1276, 148, 1352, 160, (60, 84, 112), _INK, 2); d.rect(1286, 176, 1342, 186, (60, 84, 112), _INK, 2)
+    d.rect(2292, 130, 2308, 478, (60, 84, 112), _INK, 2); d.rect(2262, 148, 2338, 160, (60, 84, 112), _INK, 2)
+    # THE mailbox (big, centre, dented) + neighbours' mailboxes
+    _mailbox(d, 700, 232, (210, 120, 46), 1.45, True, True)
+    for x, col, fl in ((130, (80, 160, 90), False), (1160, (60, 60, 210), True), (1560, (60, 190, 240), False), (2060, (200, 130, 60), True), (2440, (236, 236, 240), False)):
+        _mailbox(d, x, 330, col, 0.85, fl)
+    d.rect(960, 392, 1000, 478, (60, 60, 214), _INK, 3); d.rect(952, 384, 1008, 396, (74, 74, 228), _INK, 3); d.circ(980, 404, 7, (140, 140, 150), _INK, 2)   # fire hydrant
+    d.rect(1360, 360, 1450, 478, (110, 150, 80), _INK, 3); d.rect(1352, 352, 1458, 366, (96, 134, 68), _INK, 3); d.rect(1750, 400, 1830, 478, (130, 134, 144), _INK, 3)  # bins
+    # ---- floor: sidewalk, curb, road with dashed line, a puddle that holds the dawn
+    ctx = _D(np.zeros((1, 1, 3), np.uint8), G, A)
+    floor = np.zeros((FH, TW, 3), np.uint8)
+    floor[:] = ctx.c((92, 90, 100))
+    floor[:] = grad_img(FH, TW, ctx.c((100, 98, 108)), ctx.c((58, 56, 66)), 0.9)
+    cv2.rectangle(floor, (0, 0), (TW, 72), ctx.c((196, 196, 206)), -1)
+    for x in range(0, TW, 180): cv2.line(floor, (x, 0), (x - 50, 72), ctx.c((140, 140, 152)), 3)
+    cv2.rectangle(floor, (0, 72), (TW, 86), ctx.c((218, 218, 226)), -1); cv2.line(floor, (0, 86), (TW, 86), ctx.c((60, 58, 70)), 3)
+    for x in range(0, TW, 260): cv2.rectangle(floor, (x, 190), (x + 130, 200), (80, 210, 245), -1)
+    _specks(floor, 1100, [(78, 76, 86), (120, 118, 128), (52, 50, 60)], (1, 3), 90, ctx)
+    cv2.ellipse(floor, (1320, 158), (150, 20), 0, 0, 360, ctx.c((200, 176, 214)), -1, cv2.LINE_AA); cv2.ellipse(floor, (1300, 154), (80, 8), 0, 0, 360, (200, 226, 255), -1, cv2.LINE_AA)
+    cv2.ellipse(floor, (420, 220), (70, 14), 0, 0, 360, ctx.c((200, 176, 214)), -1, cv2.LINE_AA)
+    cv2.ellipse(floor, (900, 160), (46, 12), 0, 0, 360, ctx.c((50, 50, 60)), -1, cv2.LINE_AA)   # manhole
+    # ---- lights
+    lights = np.zeros((H, W, 3), np.uint8)
+    lights = _bloom(lights, [(520, 440, 190)], (20, 64, 118), 70)
+    lights = _bloom(lights, [(382, 250, 40), (1812, 250, 40)], (14, 56, 88), 30)
+    return mk_env(wall, mid, floor, lights)
+
+
 # >>> ENVS (each one is pushed on its own)
 ENVS['lawn_ring_day'] = _lawn_ring('day')
 ENVS['lawn_ring_dusk'] = _lawn_ring('dusk')
@@ -566,3 +648,4 @@ ENVS['lawn_ring_night'] = _lawn_ring('night')
 ENVS['kitchen'] = _kitchen()
 ENVS['living_room'] = _living_room()
 ENVS['dad_garage'] = _garage()
+ENVS['mailbox_street'] = _street()
