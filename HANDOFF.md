@@ -28,6 +28,14 @@ OWNER APPROVED `references/demo2-approved/demo2-sound.mp4` (worker1's version) a
 STEP 0 (gate): ONE worker does `prompts/assets.md` (all cast, props, environments, poses -> engine/extra/, catalog docs/ASSETS.md). Part workers p01-p08 start ONLY after the `assets` row says done. Manager never builds assets itself.
 Then: Owner starts 8 workers (one chat each) with the paste in docs/PROMPTS.md (part name only changes). Manager then: git pull every 10-15 min of owner activity, check HANDOFF rows, view out/sheets/pNN.jpg, run check_part + mixcheck, send fixes back, then concat + deliver.
 
+## ENV SPLIT (owner: never give one Claude too much; push after EVERY environment)
+Files are separate so workers never collide. Each env is pushed on its own.
+- envA -> engine/extra/envs_1.py : lawn_ring_day, lawn_ring_dusk, lawn_ring_night, kitchen, living_room, dad_garage, mailbox_street
+- envB -> engine/extra/envs_2.py : desert_day, desert_night, city_street_day, city_street_night, bridge_day, highway, mountain_pass, snow_road, rain_road
+- envC -> engine/extra/envs_3.py : tv_studio, driveway_truck, meeting_room, vance_office, road_wall, road_gate, walk_land(t, season, tod) helper
+- envD -> engine/extra/envs_4.py : party_road, stage_front, sunset_hill_road, sunset_hill_close, stage_ruins_road, cake_stage
+- final (after A-D) -> engine/extra/envs.py (imports envs_1..4), references/envs-sheet.jpg, docs/ASSETS.md (merge cast + poses/props + envs), import test, `assets` row = done.
+
 ## Log (append only)
 - 2026-12-14 [claude-manager] rail-studio branch created: engine, tools, LOOK, demo part, docs.
 - 2026-12-14 [claude-worker1] demo2 claimed.
