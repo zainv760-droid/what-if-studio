@@ -26,3 +26,31 @@ Hero HERO_18W anklet legs never stop / LILY_10. Continuity p04 ended spinning un
 | 20 | 30.38-32.26 | Then it goes into her pocket. | lawn_ring_night | hand_to_pocket head down hero legs away | step sting |
 
 Notes: chips script only, long chips size<=64. Sfx allowed only list as p03/p04. Trans never dip/glitch.
+
+## Part B = shots 21-42, 32.26-63.00 s
+Total **42 shots**. Scenes steps 6 each: 1-6,7-12,13-18,19-24,25-30,31-36,37-42.
+
+| # | time | voice | env | what happens | chip/sfx |
+|---|---|---|---|---|---|
+| 21 | 32.26-34.29 | The next evening, she doesn't come out. | lawn_ring_dusk | empty ring hero alone glances door gap beside | crickets hum |
+| 22 | 34.29-35.41 | Or the next. | lawn_ring_night | darker ring gap lamp grass | step tick |
+| 23 | 35.41-36.30 | You walk the ring alone. | lawn_ring_night | wide hero small ring long shadow | step drone |
+| 24 | 36.30-37.20 | (beat) | yard | close feet step on Lily footprint spot | step thud |
+| 25 | 37.20-38.53 | The porch light is on. | porch | porch light warm empty steps hero past | hum crickets |
+| 26 | 38.53-40.30 | You can see her shadow behind the curtain. | porch | curtain_window shadow hero below looking up | ping hum |
+| 27 | 40.30-41.60 | You have crossed two deserts | desert_day | flash hero blazing sun cracked road | wind step |
+| 28 | 41.60-43.33 | on broken feet. | desert_day | close taped shoes hot sand heavy | heavy_step thud |
+| 29 | 43.33-45.00 | This is the longest lap of your life. | lawn_ring_night | wide ring stretches empty hero tiny | chip THE LONGEST LAP, drone swell |
+| 30 | 45.00-45.66 | (beat) | lawn_ring_night | hero lifts eyes window legs marching | tick hum |
+| 31 | 45.66-47.20 | Say you're sorry, | garden | rehearses mouth hand chest marching | step hum |
+| 32 | 47.20-48.73 | and you need to keep your face near the window. | porch | path loop marker window face near stretch | tick ping |
+| 33 | 48.73-50.00 | Your legs give you four seconds each time you pass. | lawn_ring_night | past window 4s timer ticking | chip FOUR SECONDS, tick riser |
+| 34 | 50.00-51.29 | (beat) | night_road | timer zero carried past glancing back jaw set | whoosh step |
+| 35 | 51.29-52.80 | So you do the washing machine, | lawn_ring_night | spin_fig toe plant spin dust determined | whoosh_hi step |
+| 36 | 52.80-54.30 | right under her window, | lawn_ring_night | low cam spinning under lit window glow | hum crickets |
+| 37 | 54.30-55.80 | spinning like an idiot, | lawn_ring_night | close spin faster silly grin arms flap | whoosh crickets |
+| 38 | 55.80-57.41 | for three hours. | lawn_ring_night | moon arcs clock sweeps 3 hours spinning | chip THREE HOURS, tick drone |
+| 39 | 57.41-58.40 | The curtain moves. | porch | curtain_window peek twitch light spill | ping hum |
+| 40 | 58.40-60.72 | She is trying very hard not to laugh. | porch | curtain peek LILY_10 hand mouth shoulders shake hero below | hum birds |
+| 41 | 60.72-62.00 | "You're so dumb," she says. | porch | close Lily laughing window grin | chip YOU'RE SO DUMB, ping hum |
+| 42 | 62.00-63.00 | (beat) | lawn_ring_night | wide window Lily laughing hero spinning below clean cut p06 | hum crickets |
