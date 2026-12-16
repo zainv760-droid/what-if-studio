@@ -81,6 +81,129 @@ def big_hand(img, cam, cx, cy, s=1.0, curl=0.0, col=None):
     return o
 
 
+def s01(c):   # 0.00-1.80 lawn_ring_night, hero spins under lit window, Lily laugh hint
+    cam = c.cam(z=(1.0, 1.06), cx=(640, 650), cy=(476, 466))
+    img = bg(c, 'lawn_ring_night', cam, off=0)
+    peek = 0.35 + 0.15 * math.sin(c.t * 6)
+    curtain_window(img, cam, 640, 255, w=165, h=195, shadow_a=1, peek=peek, t=c.t)
+    wd = X(cam, 640, 255, 0.8)
+    wd.circ(img, (46, 30), 22, SKIN, 2.0)
+    wd.circ(img, (38, 24), 3, INK, 1.0)
+    wd.circ(img, (54, 24), 3, INK, 1.0)
+    wd.rect(img, 38, 36, 54, 42, (60, 60, 200), 1.5)
+    warm = np.full_like(img, (90, 170, 255))
+    img = cv2.addWeighted(img, 0.92, warm, 0.08, 0)
+    x = 640
+    shadow(img, cam, x, GY + 2, 60, 8)
+    dust_ring(img, cam, x, GY + 4, c.lt * 1.2)
+    spin_fig(img, cam, x, GY, c.t, rate=0.7, **HERO_18W)
+    chip(c, 'THE WASHING MACHINE', pos=(640, 72), size=56, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+
+def s02(c):   # 1.80-3.62 lawn_ring_day, hero + Lily walk ring, year board 3 -> 5
+    cam = c.cam(z=(1.05, 1.18), cx=(640, 650), cy=(GY - 150, GY - 140))
+    img = bg(c, 'lawn_ring_day', cam, off=c.lt * 70)
+    x = lerp(400, 700, c.u)
+    shadow(img, cam, x, GY + 2, 70, 8)
+    pair_walk(img, cam, x, GY, c.t, lily=LILY_10, ratio=1.5)
+    bx, by = 1060, 230
+    flip = sm(0.15, 0.55, c.u)
+    sq = max(0.15, abs(1 - 2 * flip))
+    yr = '3' if flip < 0.5 else '5'
+    cb = X(cam, bx, by, 1.0)
+    cb.rect(img, -110, -100 * sq, 110, 100 * sq, (40, 40, 60), 2.6)
+    cb.rect(img, -98, -88 * sq, 98, 88 * sq, (245, 245, 240), 2.0)
+    if sq > 0.5:
+        add_text(yr, (bx - 34, by + 46), 150, (40, 40, 60), 0)
+    chip(c, 'YEAR FIVE', pos=(640, 96), size=90, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+
+def s03(c):   # 3.62-5.00 yard, close marching legs, anklet
+    cam = c.cam(z=(1.4, 1.55), cx=(640, 640), cy=(GY - 110, GY - 105))
+    img = bg(c, 'yard', cam, off=c.lt * 100)
+    sw = math.sin(c.t * math.pi * 1.7)
+    for i, sgn in enumerate((1, -1)):
+        lx = 560 + i * 150 + sgn * 46 * sw
+        lift = 18 * max(0, sgn * sw)
+        lg = X(cam, lx, GY + 8 - lift, 1.0)
+        lg.poly(img, [(-30, -260), (30, -260), (46, -120), (30, -22), (-30, -22), (-46, -120)], (62, 54, 48), 2.6)
+        lg.poly(img, [(-30, -22), (-24, -90), (24, -90), (30, -22)], (110, 140, 190), 2.0)
+        lg.poly(img, [(-32, -24), (66, -24), (74, 8), (-32, 8)], (40, 40, 48), 2.6)
+        if i == 0:
+            lg.rect(img, -32, -46, 32, -34, (60, 210, 240), 2.6)
+            lg.circ(img, (0, -40), 6, (120, 240, 255), 1.5)
+    return img
+
+
+def s04(c):   # 5.00-6.09 garden, ghost thin legs vs thick legs
+    cam = c.cam(z=(1.25, 1.4), cx=(640, 640), cy=(GY - 110, GY - 105))
+    img = bg(c, 'garden', cam, off=c.lt * 80)
+    sw = math.sin(c.t * math.pi * 1.7)
+    fade = sm(0.1, 0.8, c.u)
+    layer = img.copy()
+    for i, sgn in enumerate((1, -1)):
+        lx = 380 + i * 100 + sgn * 34 * sw
+        lg = X(cam, lx, GY + 8, 1.0)
+        lg.rect(layer, -14, -260, 14, -22, (170, 170, 175), 2.0)
+        lg.poly(layer, [(-16, -24), (40, -24), (44, 6), (-16, 6)], (150, 150, 158), 2.0)
+    img = cv2.addWeighted(img, 1 - (0.75 - 0.35 * fade), layer, 0.75 - 0.35 * fade, 0)
+    for i, sgn in enumerate((1, -1)):
+        lx = 860 + i * 150 + sgn * 46 * sw
+        lift = 16 * max(0, sgn * sw)
+        lg = X(cam, lx, GY + 8 - lift, 1.0)
+        lg.poly(img, [(-30, -260), (30, -260), (46, -120), (30, -22), (-30, -22), (-46, -120)], (62, 54, 48), 2.6)
+        lg.poly(img, [(-32, -24), (66, -24), (74, 8), (-32, 8)], (40, 40, 48), 2.6)
+        if i == 0:
+            lg.rect(img, -32, -46, 32, -34, (60, 210, 240), 2.6)
+    add_text('YEAR 1', (300, GY + 70), 44, (230, 230, 235), 2)
+    add_text('NOW', (840, GY + 70), 44, (255, 218, 50), 2)
+    return img
+
+
+def s05(c):   # 6.09-7.40 tv_studio, bone glow inset
+    cam = c.cam(z=(1.0, 1.08), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'tv_studio', cam, off=c.lt * 60)
+    hx = 400
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    bx, by = 900, 330
+    pulse = 0.5 + 0.5 * math.sin(c.t * 9)
+    sc = X(cam, bx, by, 1.0)
+    sc.rect(img, -170, -200, 170, 200, (30, 26, 34), 2.6)
+    sc.rect(img, -156, -186, 156, 186, (36, 30, 20), 2.0)
+    gold = (int(60 + 50 * pulse), int(190 + 40 * pulse), int(240 + 15 * pulse))
+    sc.rect(img, -34, -130, 34, 130, gold, 2.6)
+    sc.circ(img, (-26, -140), 34, gold, 2.6)
+    sc.circ(img, (26, -140), 34, gold, 2.6)
+    sc.circ(img, (-26, 140), 34, gold, 2.6)
+    sc.circ(img, (26, 140), 34, gold, 2.6)
+    return img
+
+
+def s06(c):   # 7.40-8.80 night_road, bone thickens, load arrows
+    cam = c.cam(z=(1.0, 1.08), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'night_road', cam, off=c.lt * 100)
+    hx = lerp(330, 480, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    bx, by = 920, 330
+    th = 26 + 34 * sm(0.1, 0.95, c.u)
+    sc = X(cam, bx, by, 1.0)
+    sc.rect(img, -170, -200, 170, 200, (30, 26, 34), 2.6)
+    sc.rect(img, -156, -186, 156, 186, (36, 30, 20), 2.0)
+    sc.rect(img, -th, -130, th, 130, (70, 200, 245), 2.6)
+    sc.circ(img, (-th * 0.8, -140), 34, (70, 200, 245), 2.6)
+    sc.circ(img, (th * 0.8, -140), 34, (70, 200, 245), 2.6)
+    sc.circ(img, (-th * 0.8, 140), 34, (70, 200, 245), 2.6)
+    sc.circ(img, (th * 0.8, 140), 34, (70, 200, 245), 2.6)
+    ph = abs(math.sin(c.t * math.pi * 1.7))
+    for ax in (-70, 70):
+        ay = -190 + 40 * ph
+        sc.poly(img, [(ax - 16, ay), (ax + 16, ay), (ax + 16, ay + 26), (ax + 30, ay + 26), (ax, ay + 56), (ax - 30, ay + 26), (ax - 16, ay + 26)], (60, 60, 230), 2.0)
+    return img
+
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -92,9 +215,16 @@ def placeholder(i, env):
 
 CUTS = [(0, 1.8, 'lawn_ring_night'), (1.8, 3.62, 'lawn_ring_day'), (3.62, 5.0, 'yard'), (5.0, 6.09, 'garden'), (6.09, 7.4, 'tv_studio'), (7.4, 8.8, 'night_road'), (8.8, 10.2, 'snow_road'), (10.2, 11.6, 'desert_day'), (11.6, 12.87, 'mountain_pass'), (12.87, 14.41, 'vance_office'), (14.41, 15.68, 'tv_studio'), (15.68, 17.83, 'city_street_night'), (17.83, 19.9, 'lawn_ring_dusk'), (19.9, 21.95, 'highway'), (21.95, 23.92, 'porch'), (23.92, 25.76, 'city_street_night'), (25.76, 27.66, 'lawn_ring_night'), (27.66, 28.55, 'lawn_ring_night'), (28.55, 30.38, 'lawn_ring_night'), (30.38, 32.26, 'lawn_ring_night'), (32.26, 34.29, 'lawn_ring_dusk'), (34.29, 35.41, 'lawn_ring_night'), (35.41, 36.3, 'lawn_ring_night'), (36.3, 37.2, 'yard'), (37.2, 38.53, 'porch'), (38.53, 40.3, 'porch'), (40.3, 41.6, 'desert_day'), (41.6, 43.33, 'desert_day'), (43.33, 45.0, 'lawn_ring_night'), (45.0, 45.66, 'lawn_ring_night'), (45.66, 47.2, 'garden'), (47.2, 48.73, 'porch'), (48.73, 50.0, 'lawn_ring_night'), (50.0, 51.29, 'night_road'), (51.29, 52.8, 'lawn_ring_night'), (52.8, 54.3, 'lawn_ring_night'), (54.3, 55.8, 'lawn_ring_night'), (55.8, 57.41, 'lawn_ring_night'), (57.41, 58.4, 'porch'), (58.4, 60.72, 'porch'), (60.72, 62.0, 'porch'), (62.0, TOTAL, 'lawn_ring_night')]
 assert len(CUTS) == 42
-REAL = {}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06}
 
-OPTS = {}
+OPTS = {
+1: dict(trans='cut', amb='crickets', sfx=[(0.1,'hum',-19),(0.6,'step',-18),(0.9,'crickets',-20),(1.4,'step',-18)]),
+    2: dict(trans='cut', amb='birds', sfx=[(0.05,'swell',-16),(0.7,'step',-16),(1.2,'step',-16)]),
+    3: dict(trans='cut', amb='wind', sfx=[(0.1,'step',-16),(0.5,'step',-16),(0.8,'tick',-17)]),
+    4: dict(trans='cut', amb='birds', sfx=[(0.1,'whoosh_hi',-15),(0.6,'step',-16),(0.95,'step',-16)]),
+    5: dict(trans='cut', amb='hum', sfx=[(0.1,'heartbeat',-14),(0.6,'ping',-16),(1.0,'heartbeat',-15)]),
+    6: dict(trans='cut', amb='wind', sfx=[(0.1,'step',-16),(0.6,'step',-16),(0.9,'riser',-18)]),
+}
 
 SHOTS = []
 for _i, (_a, _b, _env) in enumerate(CUTS, 1):
