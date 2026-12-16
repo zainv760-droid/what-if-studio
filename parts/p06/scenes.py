@@ -416,6 +416,100 @@ def s18(c):   # 27.58-29.79 road_wall, wall blocks road
     hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
     return img
 
+def s19(c):   # 29.79-31.16 road_wall, curve around wall
+    cam = c.cam(z=(1.02, 1.08), cx=(520, 700), cy=(468, 468))
+    img = bg(c, 'road_wall', cam, off=c.lt * 80)
+    hx = lerp(330, 760, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    dust_ring(img, cam, hx - 40, GY + 4, (c.lt * 3) % 1)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
+
+def s20(c):   # 31.16-32.70 road_gate, locked gate
+    cam = c.cam(z=(1.06, 1.12), cx=(640, 650), cy=(466, 466))
+    img = bg(c, 'road_gate', cam, off=c.lt * 40)
+    gate(img, cam, 800, GY, cut=0)
+    hx = lerp(380, 560, eo(c.u))
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    if 0.55 < c.lt < 0.9:
+        dust_ring(img, cam, 800, GY + 4, sm(0.55, 0.9, c.lt))
+    return img
+
+
+def s21(c):   # 32.70-34.20 lawn_ring_dusk, walk in circles
+    cam = c.cam(z=(0.98, 1.0), cx=(640, 640), cy=(470, 470))
+    img = bg(c, 'lawn_ring_dusk', cam, off=0)
+    ang = c.lt * 5.2
+    for i in range(1, 6):
+        a = ang - i * 0.35
+        dust_ring(img, cam, 640 + 230 * math.cos(a), GY + 4, 0.35 + i * 0.12)
+    hx = 640 + 230 * math.cos(ang)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry', flip=math.sin(ang) < 0)
+    return img
+
+
+def s22(c):   # 34.20-35.65 road_gate, dad cuts chain
+    cam = c.cam(z=(1.04, 1.08), cx=(700, 720), cy=(466, 466))
+    img = bg(c, 'road_gate', cam, off=0)
+    k = sm(0.40, 0.75, c.lt)
+    gx = 860
+    gate(img, cam, gx, GY, cut=k)
+    shadow(img, cam, 640, GY + 2, 54, 8)
+    put(img, cam, 'DAD', 640, GY, pose_stand(c.t), 'calm', flip=False, t=c.t)
+    snap = 1 if c.lt > 0.55 else 0
+    bolt_cutters(img, cam, 700, GY - 125, 0.6, lerp(-12, 10, sm(0.2, 0.55, c.lt)), snap)
+    if 0.5 < c.lt < 0.9:
+        dust_ring(img, cam, gx - 70, GY + 4, sm(0.5, 0.9, c.lt))
+    hx = 420 + 90 * math.sin(c.lt * 5.0)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
+
+def s23(c):   # 35.65-37.00 vance_office, wall/gate crossed out
+    cam = c.cam(z=(1.03, 1.08), cx=(650, 640), cy=(468, 468))
+    img = bg(c, 'vance_office', cam, off=0)
+    k = X(cam, 380, 260, 1.0)
+    k.rect(img, -220, -130, 220, 130, (70, 90, 110), 2.6)
+    k.rect(img, -190, -80, -30, 80, (225, 225, 230), 2.6)
+    k.rect(img, 30, -80, 190, 80, (225, 225, 230), 2.6)
+    # brick hint on left photo, bars on right photo
+    for r in range(3):
+        k.line(img, (-190, -40 + r * 40), (-30, -40 + r * 40), 3, (90, 70, 160))
+    for bx in (60, 100, 140):
+        k.line(img, (bx, -80), (bx, 80), 4, (80, 80, 90))
+    if c.lt > 0.25:
+        d = sm(0.25, 0.7, c.lt)
+        for sx in (-110, 110):
+            k.line(img, (sx - 70 * d, -70 * d), (sx + 70 * d, 70 * d), 7, (40, 40, 220))
+            k.line(img, (sx - 70 * d, 70 * d), (sx + 70 * d, -70 * d), 7, (40, 40, 220))
+    vx = 880 + 10 * sm(0, 1, c.u)
+    shadow(img, cam, vx, GY + 2, 54, 8)
+    put(img, cam, 'VANCE_GRIN', vx, GY, pose_stand(c.t), 'happy', flip=True, t=c.t, teeth=.9)
+    return img
+
+
+def s24(c):   # 37.00-37.99 meeting_room, contract slides to Vance
+    cam = c.cam(z=(1.04, 1.06), cx=(640, 650), cy=(470, 470))
+    img = bg(c, 'meeting_room', cam, off=0)
+    vx = 1000
+    shadow(img, cam, vx, GY + 2, 54, 8)
+    put(img, cam, 'VANCE_GRIN', vx, GY, pose_stand(c.t), 'happy', flip=True, t=c.t, teeth=.9)
+    px = lerp(220, 700, eo(c.u))
+    py = GY - 150
+    for i in range(3):
+        k = X(cam, px - i * 6, py - i * 4, 1.0, -4)
+        k.rect(img, -65, -45, 65, 45, (235, 235, 240), 2.6)
+        k.line(img, (-50, -22), (50, -22), 4, (90, 90, 100))
+        k.line(img, (-50, 0), (50, 0), 4, (90, 90, 100))
+    sx = 640 + (px - 640) * 1.05
+    sy = 360 + (py - 470) * 1.05
+    add_text('9', (sx + 40, sy + 34), 26, (40, 40, 50), 0)
+    return img
+
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -427,7 +521,7 @@ def placeholder(i, env):
 
 CUTS = [(0, 1.97, 'lawn_ring_night'), (1.97, 3.28, 'lawn_ring_day'), (3.28, 4.8, 'highway'), (4.8, 6.36, 'desert_night'), (6.36, 8.0, 'night_road'), (8.0, 9.78, 'mountain_pass'), (9.78, 11.5, 'vance_office'), (11.5, 13.47, 'tv_studio'), (13.47, 14.63, 'city_street_night'), (14.63, 16.4, 'rain_road'), (16.4, 18.56, 'tv_studio'), (18.56, 19.75, 'meeting_room'), (19.75, 21.36, 'meeting_room'), (21.36, 22.9, 'vance_office'), (22.9, 25.28, 'vance_office'), (25.28, 26.4, 'vance_office'), (26.4, 27.58, 'porch'), (27.58, 29.79, 'road_wall'), (29.79, 31.16, 'road_wall'), (31.16, 32.7, 'road_gate'), (32.7, 34.2, 'lawn_ring_dusk'), (34.2, 35.65, 'road_gate'), (35.65, 37.0, 'vance_office'), (37.0, 37.99, 'meeting_room'), (37.99, 39.69, 'office'), (39.69, 40.8, 'city_street_day'), (40.8, 41.85, 'desert_day'), (41.85, 43.3, 'porch'), (43.3, 44.78, 'lawn_ring_day'), (44.78, 46.4, 'highway'), (46.4, 48.12, 'party_road'), (48.12, 49.2, 'party_road'), (49.2, 50.13, 'party_road'), (50.13, 50.99, 'party_road'), (50.99, 52.18, 'party_road'), (52.18, 54.0, 'stage_front'), (54.0, 56.2, 'stage_front'), (56.2, TOTAL, 'night_road')]
 assert len(CUTS) == 38
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24}
 
 OPTS = {
 1: dict(trans='cut', amb='crickets', sfx=[(0.1,'hum',-19),(0.8,'step',-18),(1.5,'step',-18)]),
@@ -448,6 +542,12 @@ OPTS = {
     16: dict(trans='cut', amb='hum', sfx=[(0.1,'drone',-20),(0.5,'hum',-20),(0.9,'heartbeat',-19)]),
     17: dict(trans='cut', amb='crickets', sfx=[(0.1,'hum',-20),(0.5,'crickets',-20),(0.9,'drone',-20)]),
     18: dict(trans='cut', amb='wind', sfx=[(0.1,'heavy_step',-17),(1.0,'step',-18),(1.9,'impact',-16)]),
+19: dict(trans='cut', amb='wind', sfx=[(0.08,'step',-18),(0.50,'whoosh',-17),(0.92,'step',-18)]),
+    20: dict(trans='cut', amb='wind', sfx=[(0.10,'whoosh',-20),(0.55,'clank',-16),(0.64,'impact',-17)]),
+    21: dict(trans='cut', amb='crickets', sfx=[(0.10,'step',-19),(0.52,'tick',-18),(0.92,'step',-19)]),
+    22: dict(trans='cut', amb='wind', sfx=[(0.40,'clank',-16),(0.56,'chain',-17),(1.00,'whoosh_hi',-20)]),
+    23: dict(trans='cut', amb='hum', sfx=[(0.20,'tick',-19),(0.45,'sting',-17),(0.90,'tick',-19)]),
+    24: dict(trans='cut', amb='room', sfx=[(0.05,'room',-20),(0.20,'whoosh',-18),(0.55,'riser',-17)]),
 }
 
 SHOTS = []
