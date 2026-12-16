@@ -342,6 +342,71 @@ def s18(c):   # 25.60-26.73 porch, LILY_9 tall and proud beside marching hero
     chip(c, 'SHE IS NINE', pos=(640, 96), size=80, col=(255, 218, 50), anim='pop', t0=.05, box=True)
     return img
 
+def s19(c):   # 26.73-28.08 lawn_ring_day, extreme close hand-hold
+    cam = c.cam(z=(1.1, 1.2), cx=(640, 640), cy=(430, 430))
+    img = bg(c, 'lawn_ring_day', cam, off=c.lt * 80)
+    sw = math.sin(c.t * math.pi * 1.7)
+    bob = 6 * abs(sw)
+    big_hand(img, cam, 560 + 18 * sw, 380 + bob, 1.0, curl=0.5)
+    big_hand(img, cam, 650 + 18 * sw, 345 + bob, 0.62, curl=0.7)
+    pair_walk(img, cam, 640, GY, c.t, lily=LILY_9, ratio=2.0)
+    big_hand(img, cam, 560 + 18 * sw, 380 + bob, 1.0, curl=0.5)
+    big_hand(img, cam, 650 + 18 * sw, 345 + bob, 0.62, curl=0.7)
+    return img
+
+def s20(c):   # 28.08-29.60 lawn_ring_dusk, pair_walk ratio 2.0, tick marks 1-2
+    cam = c.cam(z=(1.1, 1.25), cx=(640, 650), cy=(GY - 150, GY - 140))
+    img = bg(c, 'lawn_ring_dusk', cam, off=c.lt * 70)
+    x = lerp(470, 760, c.u)
+    pair_walk(img, cam, x, GY, c.t, lily=LILY_9, ratio=2.0)
+    k = int((c.t * 1.5) * 2) % 2
+    for i in range(2):
+        tm = X(cam, x + 120 + i * 60, GY + 40, 1.0)
+        on = (i == k)
+        tm.rect(img, -8, -22 if on else -14, 8, 0, (60, 210, 240) if on else (200, 200, 205), 2.0)
+    chip(c, 'TWO STEPS', pos=(640, 96), size=90, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+def s21(c):   # 29.60-31.78 yard, pair_walk ratio 2.0 -> 1.5, counter flicks
+    cam = c.cam(z=(1.05, 1.2), cx=(640, 650), cy=(GY - 150, GY - 140))
+    img = bg(c, 'yard', cam, off=c.lt * 70)
+    x = lerp(430, 800, c.u)
+    ratio = lerp(2.0, 1.5, sm(0.35, 0.6, c.u))
+    pair_walk(img, cam, x, GY, c.t, lily=LILY_9, ratio=ratio)
+    bx, by = 1060, 230
+    cb = X(cam, bx, by, 1.0)
+    cb.rect(img, -130, -62, 130, 62, (30, 26, 34), 2.6)
+    cb.rect(img, -118, -50, 118, 50, (20, 40, 30), 2.0)
+    txt = '2' if c.u < 0.4 else ('1.5' if c.u > 0.6 else '1.8')
+    add_text(txt, (bx - 70, by + 34), 90, (90, 255, 140), 0)
+    chip(c, 'ONE AND A HALF', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+def s22(c):   # 31.78-33.07 garden, Lily grins and bounces, hero marches
+    cam = c.cam(z=(1.05, 1.15), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'garden', cam, off=c.lt * 50)
+    hx = lerp(330, 480, c.u)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    lx = 800
+    bounce = 26 * abs(math.sin(c.t * math.pi * 3.2))
+    shadow(img, cam, lx, GY + 2, 46 - bounce * 0.3, 8)
+    put(img, cam, 'LILY_9', lx, GY - bounce, pose_stand(c.t), 'happy', flip=True, t=c.t)
+    return img
+
+def s23(c):   # 33.07-34.60 lawn_ring_dusk, Lily runs and leaps (jump_catch u 0 -> 0.45)
+    cam = c.cam(z=(1.0, 1.12), cx=(640, 650), cy=(476, 450))
+    img = bg(c, 'lawn_ring_dusk', cam, off=c.lt * 80)
+    x = lerp(430, 640, c.u)
+    jump_catch(img, cam, x, GY, 0.45 * c.u, c.t, hero=HERO_18W, lily=LILY_9)
+    return img
+
+def s24(c):   # 34.60-36.20 lawn_ring_dusk, catch (jump_catch u 0.45 -> 0.7)
+    cam = c.cam(z=(1.2, 1.35), cx=(640, 650), cy=(GY - 190, GY - 180))
+    img = bg(c, 'lawn_ring_dusk', cam, off=c.lt * 80)
+    x = lerp(600, 720, c.u)
+    jump_catch(img, cam, x, GY, lerp(0.45, 0.7, c.u), c.t, hero=HERO_18W, lily=LILY_9)
+    return img
+
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -353,7 +418,7 @@ def placeholder(i, env):
 
 CUTS = [(0.0, 1.5, 'office'), (1.5, 3.0, 'meeting_room'), (3.0, 4.78, 'vance_office'), (4.78, 6.35, 'office'), (6.35, 7.98, 'driveway_truck'), (7.98, 8.82, 'desert_day'), (8.82, 9.6, 'bridge_day'), (9.6, 10.56, 'city_street_night'), (10.56, 12.4, 'highway'), (12.4, 14.0, 'snow_road'), (14.0, 15.54, 'mountain_pass'), (15.54, 17.7, 'night_road'), (17.7, 19.5, 'rain_road'), (19.5, 20.48, 'porch'), (20.48, 22.5, 'lawn_ring_dusk'), (22.5, 24.27, 'lawn_ring_night'), (24.27, 25.6, 'lawn_ring_day'), (25.6, 26.73, 'porch'), (26.73, 28.08, 'lawn_ring_day'), (28.08, 29.6, 'lawn_ring_dusk'), (29.6, 31.78, 'yard'), (31.78, 33.07, 'garden'), (33.07, 34.6, 'lawn_ring_dusk'), (34.6, 36.2, 'lawn_ring_dusk'), (36.2, 37.5, 'lawn_ring_night'), (37.5, 38.84, 'lawn_ring_night'), (38.84, 40.46, 'lawn_ring_day'), (40.46, 41.6, 'yard'), (41.6, 42.76, 'garden'), (42.76, 44.1, 'lawn_ring_dusk'), (44.1, 45.32, 'porch'), (45.32, 46.9, 'lawn_ring_night'), (46.9, 48.4, 'lawn_ring_night'), (48.4, 50.04, 'lawn_ring_night'), (50.04, 51.59, 'night_road'), (51.59, 53.195, 'porch')]
 assert len(CUTS) == 36
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24}
 
 OPTS = {
 1: dict(trans='cut', amb='room', sfx=[(0.1, 'sting', -14), (0.5, 'tick', -17), (1.0, 'heartbeat', -17)]),
@@ -374,6 +439,12 @@ OPTS = {
     16: dict(trans='dissolve', amb='crickets', sfx=[(0.1, 'hum', -19), (0.8, 'step', -17), (1.3, 'heartbeat', -17)]),
     17: dict(trans='cut', amb='birds', sfx=[(0.05, 'swell', -16), (0.6, 'step', -16), (0.75, 'ping', -15)]),
     18: dict(trans='cut', amb='birds', sfx=[(0.1, 'ping', -16), (0.5, 'step', -17), (0.9, 'tick', -17)]),
+19: dict(trans='zoom', amb='birds', sfx=[(0.1, 'hum', -19), (0.5, 'step', -16), (1.0, 'heartbeat', -17)]),
+    20: dict(trans='cut', amb='crickets', sfx=[(0.1, 'step', -16), (0.45, 'tick', -16), (0.8, 'tick', -16), (1.2, 'step', -16)]),
+    21: dict(trans='cut', amb='birds', sfx=[(0.1, 'step', -16), (0.9, 'ping', -16), (1.6, 'step', -16)]),
+    22: dict(trans='cut', amb='birds', sfx=[(0.1, 'tick', -17), (0.6, 'thud', -17), (1.0, 'ping', -17)]),
+    23: dict(trans='cut', amb='crickets', sfx=[(0.1, 'whoosh_hi', -15), (0.7, 'step', -16), (1.25, 'whoosh', -16)]),
+    24: dict(trans='zoom', amb='crickets', sfx=[(0.35, 'impact', -13), (0.7, 'step', -16), (1.2, 'heartbeat', -16)]),
 }
 
 SHOTS = []
