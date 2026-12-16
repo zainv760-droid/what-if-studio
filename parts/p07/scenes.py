@@ -81,6 +81,96 @@ def big_hand(img, cam, cx, cy, s=1.0, curl=0.0, col=None):
     return o
 
 
+def s01(c):   # 0.00-1.40 night_road sunset glow march
+    cam = c.cam(z=(1.0, 1.04), cx=(600, 680), cy=(470, 470))
+    img = bg(c, 'night_road', cam, dark=1, off=c.lt * 80)
+    k = X(cam, 1000, 360, 1.0, 0)
+    for r, col in ((70, (40, 90, 150)), (46, (60, 140, 230)), (26, (110, 200, 255))):
+        k.circ(img, (0, 0), r, col, 0)
+    hx = lerp(260, 520, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
+
+def s02(c):   # 1.40-2.45 night_road ankle close AT SUNSET
+    cam = c.cam(z=(1.55, 1.65), cx=(560, 580), cy=(560, 560))
+    img = bg(c, 'night_road', cam, dark=1, off=c.lt * 120)
+    hx = 560
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    pulse = 0.5 + 0.5 * math.sin(c.t * 8)
+    k = X(cam, hx, GY - 40, 1.0, 0)
+    k.circ(img, (0, 0), 20 + 8 * pulse, (60, 140, 255), 2.0)
+    k.circ(img, (0, 0), 9, (140, 220, 255), 0)
+    chip(c, 'AT SUNSET', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+
+def s03(c):   # 2.45-3.77 night_road anklet countdown FOUR MINUTES
+    cam = c.cam(z=(1.6, 1.7), cx=(560, 560), cy=(560, 560))
+    img = bg(c, 'night_road', cam, dark=1, off=c.lt * 120)
+    hx = 560
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    beat = (c.lt * 2.2) % 1
+    k = X(cam, hx, GY - 40, 1.0, 0)
+    k.circ(img, (0, 0), 14 + 30 * beat, (60, 140, 255), 2.0)
+    k.circ(img, (0, 0), 10, (140, 220, 255), 0)
+    chip(c, 'FOUR MINUTES', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+
+def s04(c):   # 3.77-5.10 stage_front Vance walks Lily edge cameras
+    cam = c.cam(z=(0.46, 0.50), cx=(640, 700), cy=(300, 310))
+    img = bg(c, 'stage_front', cam, off=0)
+    stage(img, cam, 880, tilt=0, gy=GY)
+    vy = GY - 500
+    shadow(img, cam, 940, vy + 2, 54, 8)
+    put(img, cam, 'VANCE_GRIN', 940, vy, pose_stand(c.t), 'happy', flip=True, t=c.t, teeth=.9)
+    shadow(img, cam, 820, vy + 2, 50, 8)
+    put(img, cam, 'LILY_16', 820, vy, pose_stand(c.t), 'happy', flip=False, t=c.t)
+    camera_tripod(img, cam, 420, GY)
+    camera_tripod(img, cam, 540, GY)
+    hx = lerp(180, 300, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
+
+def s05(c):   # 5.10-6.40 stage_front Lily edge wave flashes
+    cam = c.cam(z=(0.95, 1.05), cx=(850, 870), cy=(GY - 560, GY - 560))
+    img = bg(c, 'stage_front', cam, off=0)
+    stage(img, cam, 880, tilt=0, gy=GY)
+    vy = GY - 500
+    shadow(img, cam, 960, vy + 2, 54, 8)
+    put(img, cam, 'VANCE_GRIN', 960, vy, pose_stand(c.t), 'happy', flip=True, t=c.t, teeth=.9)
+    shadow(img, cam, 830, vy + 2, 50, 8)
+    put(img, cam, 'LILY_16', 830, vy, hand_up(c.t), 'happy', flip=False, t=c.t)
+    if (c.t * 6) % 1 > 0.7:
+        for fx, fy in ((600, GY - 250), (700, GY - 300)):
+            k = X(cam, fx, fy, 1.0, 0)
+            k.circ(img, (0, 0), 14, (255, 255, 255), 0)
+    return img
+
+
+def s06(c):   # 6.40-7.90 stage_front under stage crew bolt
+    cam = c.cam(z=(0.85, 0.92), cx=(700, 720), cy=(GY - 120, GY - 120))
+    img = bg(c, 'stage_front', cam, dark=1, off=0)
+    stage(img, cam, 880, tilt=0, gy=GY)
+    ov = img.copy()
+    k = X(cam, 880, GY - 250, 1.0, 0)
+    k.rect(ov, -300, -250, 300, 250, (12, 10, 14), 0)
+    img = cv2.addWeighted(img, 0.45, ov, 0.55, 0)
+    cx_ = 700
+    shadow(img, cam, cx_, GY + 2, 54, 8)
+    put(img, cam, 'CREW', cx_, GY, pose_stand(c.t), 'worry', flip=False, t=c.t)
+    bolt_cutters(img, cam, cx_ + 60, GY - 150, 0.35, lerp(-10, 12, sm(0.3, 0.8, c.lt)), 0)
+    k2 = X(cam, 800, GY - 150, 1.0, 0)
+    k2.circ(img, (0, 0), 12, (200, 200, 210), 2.6)
+    return img
+
+
 def placeholder(i, env):
     def f(c):
         cam = c.cam(z=(1.0, 1.05), cx=(640, 640), cy=(470, 470))
@@ -91,9 +181,16 @@ def placeholder(i, env):
 
 CUTS = [(0, 1.4, 'night_road'), (1.4, 2.45, 'night_road'), (2.45, 3.77, 'night_road'), (3.77, 5.1, 'stage_front'), (5.1, 6.4, 'stage_front'), (6.4, 7.9, 'stage_front'), (7.9, 9.78, 'stage_front'), (9.78, 11.15, 'stage_front'), (11.15, 12.9, 'stage_front'), (12.9, 14.99, 'stage_front'), (14.99, 16.79, 'night_road'), (16.79, 18.42, 'stage_front'), (18.42, 20.06, 'night_road'), (20.06, 22.74, 'lawn_ring_dusk'), (22.74, 24.07, 'stage_front'), (24.07, 25.64, 'night_road'), (25.64, 27.27, 'night_road'), (27.27, 28.8, 'lawn_ring_dusk'), (28.8, 30.1, 'stage_front'), (30.1, 31.25, 'lawn_ring_dusk'), (31.25, 32.53, 'porch'), (32.53, 34.05, 'stage_front'), (34.05, 35.17, 'stage_front'), (35.17, 36.6, 'night_road'), (36.6, 38.09, 'night_road'), (38.09, 40.01, 'stage_front'), (40.01, 41.6, 'stage_front'), (41.6, 43.16, 'stage_front'), (43.16, 45.2, 'stage_front'), (45.2, 47.23, 'porch'), (47.23, 49.3, 'stage_front'), (49.3, 51.31, 'stage_front'), (51.31, 52.83, 'stage_front'), (52.83, TOTAL, 'night_road')]
 
-REAL = {}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06}
 
-OPTS = {}
+OPTS = {
+    1: dict(trans='cut', amb='crickets', sfx=[(0.10,'hum',-20),(0.50,'step',-19),(1.00,'step',-19)]),
+    2: dict(trans='cut', amb='crickets', sfx=[(0.10,'tick',-19),(0.45,'ping',-17),(0.85,'tick',-19)]),
+    3: dict(trans='cut', amb='crickets', sfx=[(0.10,'tick',-19),(0.55,'heartbeat',-17),(1.00,'tick',-19)]),
+    4: dict(trans='cut', amb='traffic', sfx=[(0.05,'swell',-18),(0.60,'whoosh_hi',-19),(1.10,'swell',-20)]),
+    5: dict(trans='cut', amb='hum', sfx=[(0.10,'hum',-20),(0.50,'tick',-19),(0.95,'tick',-19)]),
+    6: dict(trans='cut', amb='hum', sfx=[(0.05,'sting',-17),(0.70,'clank',-16),(1.20,'clank',-18)]),
+}
 
 SHOTS = []
 for _i, (_a, _b, _env) in enumerate(CUTS, 1):
