@@ -407,6 +407,71 @@ def s24(c):   # 34.60-36.20 lawn_ring_dusk, catch (jump_catch u 0.45 -> 0.7)
     jump_catch(img, cam, x, GY, lerp(0.45, 0.7, c.u), c.t, hero=HERO_18W, lily=LILY_9)
     return img
 
+def s25(c):   # 36.20-37.50 lawn_ring_night, held aloft, hero marching (jump_catch 0.7->0.85)
+    cam = c.cam(z=(1.0, 1.1), cx=(640, 650), cy=(476, 455))
+    img = bg(c, 'lawn_ring_night', cam, off=c.lt * 80)
+    x = lerp(520, 700, c.u)
+    jump_catch(img, cam, x, GY, lerp(0.7, 0.85, c.u), c.t, hero=HERO_18W, lily=LILY_9)
+    return img
+
+def s26(c):   # 37.50-38.84 lawn_ring_night, swing onto back (jump_catch 0.85->1.0)
+    cam = c.cam(z=(1.05, 1.18), cx=(640, 650), cy=(476, 455))
+    img = bg(c, 'lawn_ring_night', cam, off=c.lt * 80)
+    x = lerp(560, 740, c.u)
+    jump_catch(img, cam, x, GY, lerp(0.85, 1.0, c.u), c.t, hero=HERO_18W, lily=LILY_9)
+    return img
+
+def s27(c):   # 38.84-40.46 lawn_ring_day, the drop: Lily flat on grass with stars
+    cam = c.cam(z=(1.0, 1.1), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'lawn_ring_day', cam, off=c.lt * 80)
+    hx = lerp(330, 700, c.u)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    lx = 430
+    fall = sm(0.05, 0.35, c.u)
+    sq = 3 * math.sin((c.u - 0.3) * 18) * (1 - sm(0.3, 0.6, c.u)) if c.u > 0.3 else 0.0
+    shadow(img, cam, lx, GY + 2, 70, 8)
+    put(img, cam, 'LILY_9', lx, GY - 40 * (1 - fall) + 6 - sq, pose_stand(c.t), 'worry', flip=False, t=c.t, deg=80 * fall)
+    if c.u > 0.3:
+        for i in range(4):
+            a = c.t * 7 + i * math.pi / 2
+            st = X(cam, lx + 90 + 55 * math.cos(a), GY - 60 + 14 * math.sin(a), 1.0, deg=a * 40)
+            st.poly(img, [(0, -12), (4, -4), (12, -4), (6, 2), (8, 11), (0, 5), (-8, 11), (-6, 2), (-12, -4), (-4, -4)], (60, 220, 250), 2.0)
+    return img
+
+def s28(c):   # 40.46-41.60 yard, ghost montage hundred catches, counter
+    cam = c.cam(z=(1.0, 1.1), cx=(640, 650), cy=(476, 455))
+    img = bg(c, 'yard', cam, off=c.lt * 80)
+    base = lerp(520, 700, c.u)
+    for gx, gu in [(base - 300, 0.55), (base + 300, 0.3), (base - 140, 0.8)]:
+        layer = img.copy()
+        jump_catch(layer, cam, gx, GY - 4, (gu + c.u * 0.4) % 1.0, c.t + gx * 0.01, hero=HERO_18W, lily=LILY_9)
+        img = cv2.addWeighted(img, 0.45, layer, 0.55, 0)
+    jump_catch(img, cam, base, GY, (c.u * 2.2) % 1.0, c.t, hero=HERO_18W, lily=LILY_9)
+    n = max(1, int(100 * eo(c.u)))
+    add_text(f'x{n}', (1020, 250), 90, (90, 255, 140), 3)
+    chip(c, 'THE HUNDREDTH TIME', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+def s29(c):   # 41.60-42.76 garden, eyes forward, Lily lands piggyback (jump_catch 0.5->1.0)
+    cam = c.cam(z=(1.05, 1.18), cx=(640, 650), cy=(476, 455))
+    img = bg(c, 'garden', cam, off=c.lt * 80)
+    x = lerp(480, 700, c.u)
+    jump_catch(img, cam, x, GY, lerp(0.5, 1.0, c.u), c.t, hero=HERO_18W, lily=LILY_9)
+    return img
+
+def s30(c):   # 42.76-44.10 lawn_ring_dusk, Lily on back points at his feet
+    cam = c.cam(z=(1.15, 1.3), cx=(640, 650), cy=(GY - 170, GY - 160))
+    img = bg(c, 'lawn_ring_dusk', cam, off=c.lt * 70)
+    x = lerp(540, 680, c.u)
+    jump_catch(img, cam, x, GY, 1.0, c.t, hero=HERO_18W, lily=LILY_9)
+    sh = X(cam, x - 10, GY - 235, 1.0)
+    sh.line(img, (0, 0), (70, 150), 8, SKIN)
+    sh.circ(img, (70, 150), 10, SKIN, 2.0)
+    pk = 0.5 + 0.5 * math.sin(c.t * 10)
+    ft = X(cam, x + 70, GY - 20, 1.0)
+    ft.circ(img, (0, 0), 26 + 8 * pk, (60, 210, 240), 2.0)
+    return img
+
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -418,7 +483,7 @@ def placeholder(i, env):
 
 CUTS = [(0.0, 1.5, 'office'), (1.5, 3.0, 'meeting_room'), (3.0, 4.78, 'vance_office'), (4.78, 6.35, 'office'), (6.35, 7.98, 'driveway_truck'), (7.98, 8.82, 'desert_day'), (8.82, 9.6, 'bridge_day'), (9.6, 10.56, 'city_street_night'), (10.56, 12.4, 'highway'), (12.4, 14.0, 'snow_road'), (14.0, 15.54, 'mountain_pass'), (15.54, 17.7, 'night_road'), (17.7, 19.5, 'rain_road'), (19.5, 20.48, 'porch'), (20.48, 22.5, 'lawn_ring_dusk'), (22.5, 24.27, 'lawn_ring_night'), (24.27, 25.6, 'lawn_ring_day'), (25.6, 26.73, 'porch'), (26.73, 28.08, 'lawn_ring_day'), (28.08, 29.6, 'lawn_ring_dusk'), (29.6, 31.78, 'yard'), (31.78, 33.07, 'garden'), (33.07, 34.6, 'lawn_ring_dusk'), (34.6, 36.2, 'lawn_ring_dusk'), (36.2, 37.5, 'lawn_ring_night'), (37.5, 38.84, 'lawn_ring_night'), (38.84, 40.46, 'lawn_ring_day'), (40.46, 41.6, 'yard'), (41.6, 42.76, 'garden'), (42.76, 44.1, 'lawn_ring_dusk'), (44.1, 45.32, 'porch'), (45.32, 46.9, 'lawn_ring_night'), (46.9, 48.4, 'lawn_ring_night'), (48.4, 50.04, 'lawn_ring_night'), (50.04, 51.59, 'night_road'), (51.59, 53.195, 'porch')]
 assert len(CUTS) == 36
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24, 25: s25, 26: s26, 27: s27, 28: s28, 29: s29, 30: s30}
 
 OPTS = {
 1: dict(trans='cut', amb='room', sfx=[(0.1, 'sting', -14), (0.5, 'tick', -17), (1.0, 'heartbeat', -17)]),
@@ -445,6 +510,12 @@ OPTS = {
     22: dict(trans='cut', amb='birds', sfx=[(0.1, 'tick', -17), (0.6, 'thud', -17), (1.0, 'ping', -17)]),
     23: dict(trans='cut', amb='crickets', sfx=[(0.1, 'whoosh_hi', -15), (0.7, 'step', -16), (1.25, 'whoosh', -16)]),
     24: dict(trans='zoom', amb='crickets', sfx=[(0.35, 'impact', -13), (0.7, 'step', -16), (1.2, 'heartbeat', -16)]),
+25: dict(trans='cut', amb='crickets', sfx=[(0.1, 'step', -16), (0.6, 'hum', -19), (1.0, 'step', -16)]),
+    26: dict(trans='cut', amb='crickets', sfx=[(0.1, 'whoosh', -15), (0.8, 'thud', -14), (1.1, 'step', -16)]),
+    27: dict(trans='cut', amb='birds', sfx=[(0.35, 'thud', -13), (0.7, 'gasp', -16), (1.2, 'step', -17)]),
+    28: dict(trans='whip', amb='birds', sfx=[(0.1, 'tick', -17), (0.5, 'whoosh', -16), (0.9, 'ping', -15)]),
+    29: dict(trans='cut', amb='birds', sfx=[(0.1, 'whoosh', -15), (0.8, 'step', -16), (1.0, 'thud', -15)]),
+    30: dict(trans='dissolve', amb='crickets', sfx=[(0.1, 'hum', -19), (0.7, 'ping', -16), (1.1, 'step', -17)]),
 }
 
 SHOTS = []
