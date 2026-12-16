@@ -107,7 +107,7 @@ def s02(c):   # 1.80-3.62 lawn_ring_day, hero + Lily walk ring, year board 3 -> 
     x = lerp(400, 700, c.u)
     shadow(img, cam, x, GY + 2, 70, 8)
     pair_walk(img, cam, x, GY, c.t, lily=LILY_10, ratio=1.5)
-    bx, by = 1060, 230
+    bx, by = 1000, 230
     flip = sm(0.15, 0.55, c.u)
     sq = max(0.15, abs(1 - 2 * flip))
     yr = '3' if flip < 0.5 else '5'
@@ -115,7 +115,7 @@ def s02(c):   # 1.80-3.62 lawn_ring_day, hero + Lily walk ring, year board 3 -> 
     cb.rect(img, -110, -100 * sq, 110, 100 * sq, (40, 40, 60), 2.6)
     cb.rect(img, -98, -88 * sq, 98, 88 * sq, (245, 245, 240), 2.0)
     if sq > 0.5:
-        add_text(yr, (bx - 34, by - 80), 150, (40, 40, 60), 0)
+        add_text(yr, (bx, by - 80), 110, (40, 40, 60), 0)
     chip(c, 'YEAR FIVE', pos=(640, 96), size=90, col=(255, 218, 50), anim='pop', t0=.05, box=True)
     return img
 
@@ -128,7 +128,7 @@ def s03(c):   # 3.62-5.00 yard, close marching legs, anklet
         lx = 560 + i * 150 + sgn * 46 * sw
         lift = 18 * max(0, sgn * sw)
         lg = X(cam, lx, GY + 8 - lift, 1.0)
-        lg.poly(img, [(-30, -260), (30, -260), (46, -120), (30, -22), (-30, -22), (-46, -120)], (62, 54, 48), 2.6)
+        lg.poly(img, [(-30, -260), (30, -260), (46, -120), (30, -22), (-30, -22), (-46, -120)], (150, 95, 55), 2.6)
         lg.poly(img, [(-30, -22), (-24, -90), (24, -90), (30, -22)], (110, 140, 190), 2.0)
         lg.poly(img, [(-32, -24), (66, -24), (74, 8), (-32, 8)], (40, 40, 48), 2.6)
         if i == 0:
@@ -153,7 +153,7 @@ def s04(c):   # 5.00-6.09 garden, ghost thin legs vs thick legs
         lx = 860 + i * 150 + sgn * 46 * sw
         lift = 16 * max(0, sgn * sw)
         lg = X(cam, lx, GY + 8 - lift, 1.0)
-        lg.poly(img, [(-30, -260), (30, -260), (46, -120), (30, -22), (-30, -22), (-46, -120)], (62, 54, 48), 2.6)
+        lg.poly(img, [(-30, -260), (30, -260), (46, -120), (30, -22), (-30, -22), (-46, -120)], (150, 95, 55), 2.6)
         lg.poly(img, [(-32, -24), (66, -24), (74, 8), (-32, 8)], (40, 40, 48), 2.6)
         if i == 0:
             lg.rect(img, -32, -46, 32, -34, (60, 210, 240), 2.6)
@@ -246,7 +246,7 @@ def s08(c):   # 10.20-11.60 desert_day, counter races, tally wall
     cb = X(cam, bx, by, 1.0)
     cb.rect(img, -150, -50, 150, 50, (30, 26, 34), 2.6)
     cb.rect(img, -140, -40, 140, 40, (20, 40, 30), 2.0)
-    add_text(f'{n:,}', (bx - 115, by - 105), 72, (90, 255, 140), 0)
+    add_text(f'{n:,}', (bx - 98, by - 105), 72, (90, 255, 140), 0)
     chip(c, '1,800 DAYS', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
     return img
 
@@ -261,7 +261,7 @@ def s09(c):   # 11.60-12.87 mountain_pass, counter locked 1,800
     cb = X(cam, bx, by, 1.0)
     cb.rect(img, -170, -56, 170, 56, (30, 26, 34), 2.6)
     cb.rect(img, -158, -44, 158, 44, (20, 40, 30), 2.0)
-    add_text('1,800', (bx - 120, by - 72), 80, (90, 255, 140), 0)
+    add_text('1,800', (bx - 60, by - 72), 80, (90, 255, 140), 0)
     for i in range(8):
         wx = (i * 190 - c.lt * 900) % 1500 - 100
         wy = 120 + (i * 61) % 260
@@ -379,13 +379,13 @@ def s15(c):   # 21.95-23.92 porch, calendar TUESDAY
     hx = lerp(300, 520, c.u)
     shadow(img, cam, hx, GY + 2, 54, 8)
     hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
-    bx, by = 980, 250
+    bx, by = 920, 250
     cb = X(cam, bx, by, 1.0)
     cb.rect(img, -150, -110, 150, 110, (60, 60, 200), 2.6)
     cb.rect(img, -136, -80, 136, 96, (245, 245, 240), 2.0)
     sx = int(640 + (bx - 640) * 1.05)
     sy = int(360 + (by - 470) * 1.05)
-    add_text('TUESDAY', (sx - 120, sy + 22), 56, (40, 40, 60), 0)
+    add_text('TUESDAY', (sx - 150, sy + 22), 56, (40, 40, 60), 0)
     return img
 
 
@@ -629,11 +629,11 @@ def s31(c):   # 45.66-47.20 garden evening, rehearses sorry
     hx = lerp(430, 620, c.u)
     shadow(img, cam, hx, GY + 2, 54, 8)
     hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
-    ch = X(cam, hx + 6, GY - 215 + 3 * math.sin(c.t * 6), 1.0)
+    ch = X(cam, hx + 6, GY - 185 + 3 * math.sin(c.t * 6), 1.0)
     ch.circ(img, (0, 0), 14, SKIN, 2.6)
     for i in range(3):
         k = (c.t * 2.2 + i * 0.33) % 1.0
-        sp = X(cam, hx + 70 + 40 * k, GY - 330 - 30 * k, 1.0)
+        sp = X(cam, hx + 70 + 40 * k, GY - 295 - 30 * k, 1.0)
         sp.circ(img, (0, 0), 4 + 6 * k, (225, 225, 235), 1.0)
     return img
 
@@ -683,7 +683,7 @@ def s34(c):   # 50.00-51.29 night_road, timer zero carried past
     hx = lerp(420, 860, c.u)
     shadow(img, cam, hx, GY + 2, 54, 8)
     hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
-    bx, by = 230, 170
+    bx, by = 340, 200
     cb = X(cam, bx, by, 1.0)
     cb.rect(img, -90, -56, 90, 56, (30, 26, 34), 2.6)
     cb.rect(img, -78, -44, 78, 44, (20, 20, 50), 2.0)

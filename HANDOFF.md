@@ -15,7 +15,7 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 | p02 | 61.0 | done | done (37/37, sound.json done) | done | done | done (check_part FLAGS none, mixcheck FLAGS none) | part2 — DONE — prompts/p02.md |
 | p03 | 65.0 | done | done (41/41, sound.json done) | done (out/sheets/p03.jpg) | done | done (check_part FLAGS none, mixcheck FLAGS none) | part3 — DONE — prompts/p03.md |
 | p04 | 53.2 | done | done (36/36, sound.json done) | done (out/sheets/p04.jpg) | done | done (check_part FLAGS none, mixcheck FLAGS none) | part4 — DONE — prompts/p04.md |
-| p05 | 63.0 | claimed | todo | todo | todo | todo | part5 — sound done, step 13 next (sheet) — prompts/p05.md |
+| p05 | 63.0 | claimed | todo | todo | todo | todo | part5 — sheet checked, step 14 next (render chunks) — prompts/p05.md |
 | p06 | 58.1 | todo | todo | todo | todo | todo | (free) — prompts/p06.md |
 | p07 | 54.9 | todo | todo | todo | todo | todo | (free) — prompts/p07.md |
 | p08 | 46.3 | todo | todo | todo | todo | todo | (free) — prompts/p08.md |
