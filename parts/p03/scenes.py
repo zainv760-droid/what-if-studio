@@ -222,7 +222,103 @@ def s06(c):   # 8.05-10.18 night hill, low slow push on the ankle: red glow puls
     c.fx['red'] = .03 * n * pulse
     return img
 
-# ---------------------------------------------------------------- placeholders (7-41), coded in steps 5-10
+# ---------------------------------------------------------------- 7-12: the pain, then Lily's hand
+def warm(img, a=.16, col=(40, 120, 235)):
+    """dusk gold wash over the whole frame."""
+    ov = np.zeros_like(img); ov[:] = col
+    img[:] = cv2.addWeighted(ov, a, img, 1 - a, 0)
+
+def s07(c):
+    cam = c.cam(z=(1.55, 1.65), cx=(620, 640), cy=(455, 450))
+    img = bg(c, 'city_street_night', cam, dark=.85, off=c.lt * 150)
+    x = 600
+    p = limp(c.t)
+    arm_to(p, 1, x, GY, 1.0, (x + 14, GY - 112))
+    hero(c, img, cam, x, p=p, face='strain')
+    return img
+
+def s08(c):
+    HIT = .3
+    cam = c.cam(z=(2.3, 2.5), cx=(640, 650), cy=(GY - 110, GY - 110), shake=7 * (c.lt > HIT) * max(0, 1 - (c.lt - HIT) / 1.0))
+    img = bg(c, 'night_bridge', cam, dark=.8, off=c.lt * 60)
+    info = hero(c, img, cam, 640, p=limp(c.t), face='strain' if c.lt < HIT else 'scared')
+    if c.lt >= HIT:
+        d = c.lt - HIT; a = info['ankles'][1]
+        r = int((46 + 120 * sm(0, .25, d)) * cam.z); q = cam.p(a[0], a[1] - 14)
+        ov = img.copy(); cv2.circle(ov, (int(q[0]), int(q[1])), r, (255, 255, 255), -1, cv2.LINE_AA)
+        blend(img, ov, (1 - sm(0, .5, d)) * .85)
+        crack_lines(img, cam, info, grow=sm(.05, .8, d))
+        hc = info['hc']
+        for j in range(6):
+            ph = (d * 1.6 + j / 6) % 1; dr = 1 if j % 2 else -1
+            sx = hc[0] + dr * (20 + 70 * ph); sy = hc[1] - 14 - 40 * ph + 130 * ph * ph
+            q = cam.p(sx, sy)
+            cv2.circle(img, (int(q[0]), int(q[1])), max(2, int(5 * cam.z * (1 - .4 * ph))), (250, 220, 150), -1, cv2.LINE_AA)
+        c.fx['flash'] = .45 * max(0, 1 - d / .12)
+        c.fx['red'] = .08 * max(0, 1 - d / .6)
+    return img
+
+def hedge(img, cam, x, gy, w=260, h=120):
+    o = X(cam, x, gy, 1.0)
+    for k in range(5):
+        o.circ(img, (-w / 2 + k * w / 4, -h * .45 - 10 * (k % 2)), h * .5, (60, 130, 70), 2.6)
+
+def s09(c):
+    cam = c.cam(z=(1.0, 1.08), cx=(560, 760), cy=(470, 466))
+    img = bg(c, 'yard', cam, off=c.lt * 14)
+    warm(img, .2)
+    hedge(img, cam, 1010, GY - 6)
+    k = sm(.45, 1.0, c.lt)
+    if k > 0:
+        lx = lerp(960, 840, k) - 80 * max(0, c.lt - 1.0)
+        lily(c, img, cam, lx, p=lily_run(c.t), face='happy', flip=True, s=.4)
+    hero(c, img, cam, 200 + 520 * c.u, face='worry')
+    return img
+
+def big_hand(img, cam, cx, cy, s=1.0, curl=0.0, col=None):
+    """close-up hand, palm toward camera, fingers hang down; curl 0..1 closes the fingers."""
+    col = col or SKIN
+    o = X(cam, cx, cy, s)
+    for k in range(4):
+        fx = -36 + k * 24
+        o.ink(img, (fx, 20), (fx + 6 * curl, 120 - 70 * curl), 22, col)
+    o.ink(img, (-58, 6), (-96 + 30 * curl, 62 - 20 * curl), 24, col)
+    o.poly(img, ell(0, 0, 66, 56), col, 2.6)
+    return o
+
+def s10(c):
+    cam = Cam(1.0, W / 2, H / 2)
+    img = bg(c, 'porch', cam, dark=.9, off=c.lt * 10)
+    cv2.GaussianBlur(img, (0, 0), 16, dst=img)
+    warm(img, .2)
+    sw = 18 * math.sin(c.lt * 3.2) * (1 - sm(.9, 1.5, c.lt))
+    hx, hy = 520 + sw, 330 + 6 * math.sin(c.lt * 6.4)
+    big_hand(img, cam, hx, hy, 2.2, curl=sm(1.4, 1.9, c.lt))
+    k = sm(.5, 1.4, c.lt)
+    tx = lerp(1020, hx + 30, eo(k)); ty = lerp(560, hy + 60, eo(k))
+    big_hand(img, cam, tx, ty, 1.0, curl=sm(1.3, 1.8, c.lt), col=SKIN)
+    o = X(cam, tx, ty, 1.0)
+    o.circ(img, (-14, 12), 15, (70, 40, 160), 0); o.circ(img, (18, -6), 10, (70, 40, 160), 0)
+    return img
+
+def s11(c):
+    cam = c.cam(z=(3.0, 3.4), cx=(640, 640), cy=(GY - 68, GY - 72))
+    img = bg(c, 'porch_side', cam)
+    warm(img, .22)
+    p = pose_stand(c.t); p['tilt'] = .05 * math.sin(c.lt * 8)
+    lily(c, img, cam, 640, p=p, face='happy', flip=False)
+    spot(img, 640, 340, 360, 260, .22, col=(90, 200, 255))
+    chip(c, 'LILY', pos=(640, 96), size=110, col=(255, 218, 50), anim='pop', t0=.1)
+    return img
+
+def s12(c):
+    cam = c.cam(z=(1.15, 1.25), cx=(520, 700), cy=(480, 476))
+    img = bg(c, 'lawn_ring_dusk', cam)
+    x = 360 + 330 * c.u
+    pair_walk(img, cam, x, GY, c.t, hero=HERO_18W, lily=LILY_6, ratio=2.0, hface='strain', lface='happy')
+    return img
+
+# ---------------------------------------------------------------- placeholders (13-41), coded in steps 6-10
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -246,7 +342,7 @@ CUTS = [
     (63.72, TOTAL, 'office'),
 ]
 assert len(CUTS) == 41 and abs(CUTS[-1][1] - TOTAL) < 1e-6
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12}
 
 OPTS = {
     1: dict(trans='cut', amb='crickets', sfx=[(0.3, 'step', -17), (0.8, 'step', -17), (0.9, 'ping', -16), (1.3, 'tick', -16)]),
@@ -255,6 +351,12 @@ OPTS = {
     4: dict(trans='cut', amb='wind', sfx=[(0.05, 'gasp', -17), (0.25, 'swell', -20), (0.6, 'riser', -20)]),
     5: dict(trans='whip', amb='wind', sfx=[(0.2, 'step', -17), (HIT5, 'heavy_step', -10), (HIT5 + .02, 'impact', -8), (HIT5 + .1, 'glitch', -17), (HIT5 + .3, 'clank', -16)]),
     6: dict(trans='cut', amb='crickets', sfx=[(0.05, 'drone', -24), (0.25, 'clank', -15), (0.85, 'clank', -14), (1.45, 'clank', -13), (1.95, 'clank', -12), (0.4, 'heartbeat', -17), (1.2, 'heartbeat', -16)]),
+    7: dict(trans='cut', amb='traffic', sfx=[(0.15, 'step', -17), (0.6, 'step', -17), (0.05, 'hum', -24)]),
+    8: dict(trans='cut', amb='wind', sfx=[(0.3, 'impact', -9), (0.32, 'sting', -14), (0.4, 'glitch', -18), (0.9, 'step', -17)]),
+    9: dict(trans='dissolve', amb='birds', sfx=[(0.2, 'step', -17), (0.65, 'step', -17), (1.0, 'ping', -19), (1.15, 'step', -19)]),
+    10: dict(trans='dissolve', amb='birds', sfx=[(0.1, 'tick', -17), (0.9, 'thud', -16), (1.4, 'tick', -16), (1.6, 'swell', -24)]),
+    11: dict(trans='cut', amb='birds', sfx=[(0.08, 'ping', -16), (0.1, 'swell', -22)]),
+    12: dict(trans='cut', amb='crickets', sfx=[(0.2, 'step', -17), (0.5, 'step', -19), (0.7, 'heavy_step', -15), (1.2, 'heavy_step', -15), (0.95, 'clank', -18)]),
 }
 
 SHOTS = []
