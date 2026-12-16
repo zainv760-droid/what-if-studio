@@ -80,6 +80,110 @@ def big_hand(img, cam, cx, cy, s=1.0, curl=0.0, col=None):
     o.poly(img, ell(0, 0, 66, 56), col, 2.6)
     return o
 
+def s01(c):   # 0.00-1.63 night_road stage hits road behind
+    cam = c.cam(z=(1.0, 1.04), cx=(620, 700), cy=(470, 470))
+    img = bg(c, 'night_road', cam, dark=1, off=c.lt * 80)
+    k = X(cam, 1050, 340, 1.0, 0)
+    for r, col in ((90, (40, 90, 150)), (58, (60, 140, 230)), (30, (110, 200, 255))):
+        k.circ(img, (0, 0), r, col, 0)
+    stage(img, cam, 150, tilt=lerp(0.8, 1.0, sm(0.0, 0.6, c.lt)), gy=GY)
+    ov = img.copy()
+    for i in range(5):
+        d = X(cam, 150 + i * 40, GY - 60 - 30 * i - 20 * c.lt, 1.0, 0)
+        d.circ(ov, (0, 0), 50 + 12 * i, (150, 160, 175), 0)
+    img = cv2.addWeighted(img, 0.65, ov, 0.35, 0)
+    hx = lerp(380, 640, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    lx = hx + 50
+    shadow(img, cam, lx, GY + 2, 40, 6)
+    put(img, cam, 'LILY_16', lx, GY - 90, pose_stand(c.t), 'happy', flip=False, t=c.t)
+    return img
+
+
+def s02(c):   # 1.63-3.30 stage_front Vance standing on nothing
+    cam = c.cam(z=(0.52, 0.56), cx=(780, 800), cy=(330, 330))
+    img = bg(c, 'stage_front', cam, off=0)
+    stage(img, cam, 880, tilt=1.0, gy=GY)
+    ov = img.copy()
+    for i in range(4):
+        d = X(cam, 760 + i * 90, GY - 80 - 25 * i - 15 * c.lt, 1.0, 0)
+        d.circ(ov, (0, 0), 70 + 10 * i, (160, 165, 175), 0)
+    img = cv2.addWeighted(img, 0.7, ov, 0.3, 0)
+    shadow(img, cam, 880, GY - 118, 54, 8)
+    put(img, cam, 'VANCE_GRIN', 880, GY - 120, hand_up(c.t), 'worry', flip=True, t=c.t)
+    return img
+
+
+def _cake(img, cam, x, smash=1.0):
+    k = X(cam, x, GY, 1.0, 0)
+    k.rect(img, -150, -40, 150, 0, (200, 150, 240), 2.6)
+    k.rect(img, -110, -85, 110, -40, (250, 245, 250), 2.6)
+    k.rect(img, -70, -125, 70, -85, (200, 150, 240), 2.6)
+    k.circ(img, (-100, -10), 24, (250, 245, 250), 0)
+    k.circ(img, (110, -6), 20, (250, 245, 250), 0)
+
+
+def s03(c):   # 3.30-5.20 tv_studio sitting birthday cake live
+    cam = c.cam(z=(1.0, 1.06), cx=(640, 650), cy=(470, 470))
+    img = bg(c, 'tv_studio', cam, off=0)
+    _cake(img, cam, 640)
+    shadow(img, cam, 640, GY + 2, 90, 8)
+    put(img, cam, 'VANCE_GRIN', 640, GY - 75, pose_stand(c.t), 'worry', flip=True, t=c.t)
+    camera_tripod(img, cam, 240, GY)
+    k = X(cam, 1010, 150, 1.0, 0)
+    k.circ(img, (0, 0), 12, (40, 40, 230), 0)
+    add_text('LIVE', (1040, 118), 36, (255, 255, 255), 3)
+    return img
+
+
+def s04(c):   # 5.20-7.20 stage_front bolt man points
+    cam = c.cam(z=(0.62, 0.68), cx=(700, 720), cy=(380, 380))
+    img = bg(c, 'stage_front', cam, off=0)
+    stage(img, cam, 560, tilt=1.0, gy=GY)
+    _cake(img, cam, 900)
+    shadow(img, cam, 900, GY - 118, 54, 8)
+    put(img, cam, 'VANCE_GRIN', 900, GY - 140, pose_stand(c.t), 'worry', flip=True, t=c.t)
+    shadow(img, cam, 520, GY + 2, 54, 8)
+    put(img, cam, 'CREW', 520, GY, hand_up(c.t), 'happy', flip=False, t=c.t)
+    bolt_cutters(img, cam, 450, GY - 20, 0.35, 20, 0)
+    for i, ex in enumerate((240, 340, 420)):
+        shadow(img, cam, ex, GY + 2, 50, 8)
+        put(img, cam, 'EXTRA_%d' % (i + 3), ex, GY, pose_stand(c.t + i * 0.2), 'worry', flip=False, t=c.t)
+    return img
+
+
+def s05(c):   # 7.20-9.42 tv_studio Vance close cake cheek
+    cam = c.cam(z=(1.7, 1.8), cx=(640, 650), cy=(GY - 200, GY - 200))
+    img = bg(c, 'tv_studio', cam, off=0)
+    shadow(img, cam, 640, GY + 2, 54, 8)
+    put(img, cam, 'VANCE_GRIN', 640, GY - 75, pose_stand(c.t), 'worry', flip=True, t=c.t)
+    k = X(cam, 690, GY - 330, 1.0, 0)
+    k.circ(img, (0, 0), 22, (200, 150, 240), 0)
+    if (c.t * 6) % 1 > 0.7:
+        g = X(cam, 420, GY - 380, 1.0, 0)
+        g.circ(img, (0, 0), 20, (255, 255, 255), 0)
+    r = X(cam, 900, GY - 560, 1.0, 0)
+    r.circ(img, (0, 0), 12, (40, 40, 230), 0)
+    add_text('LIVE', (1060, 70), 36, (255, 255, 255), 3)
+    return img
+
+
+def s06(c):   # 9.42-11.27 desert_night sun touches hill
+    cam = c.cam(z=(1.0, 1.04), cx=(640, 650), cy=(470, 470))
+    img = bg(c, 'desert_night', cam, dark=1, off=c.lt * 40)
+    sy = lerp(GY - 180, GY - 100, c.u)
+    k = X(cam, 800, sy, 1.0, 0)
+    for r, col in ((85, (40, 80, 150)), (62, (50, 120, 225)), (42, (80, 170, 250))):
+        k.circ(img, (0, 0), r, col, 0)
+    hx = lerp(380, 520, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    lx = hx + 50
+    put(img, cam, 'LILY_16', lx, GY - 90, pose_stand(c.t), 'happy', flip=False, t=c.t)
+    return img
+
+
 def placeholder(i, env):
     def f(c):
         cam = c.cam(z=(1.0, 1.05), cx=(640, 640), cy=(470, 470))
@@ -90,9 +194,16 @@ def placeholder(i, env):
 
 CUTS = [(0, 1.63, 'night_road'), (1.63, 3.3, 'stage_front'), (3.3, 5.2, 'tv_studio'), (5.2, 7.2, 'stage_front'), (7.2, 9.42, 'tv_studio'), (9.42, 11.27, 'desert_night'), (11.27, 12.09, 'night_road'), (12.09, 13.75, 'night_road'), (13.75, 15.41, 'night_road'), (15.41, 17.27, 'lawn_ring_dusk'), (17.27, 19.15, 'lawn_ring_dusk'), (19.15, 20.51, 'lawn_ring_dusk'), (20.51, 22.62, 'highway'), (22.62, 24.76, 'lawn_ring_dusk'), (24.76, 25.84, 'lawn_ring_dusk'), (25.84, 27.2, 'lawn_ring_dusk'), (27.2, 28.21, 'lawn_ring_dusk'), (28.21, 30.02, 'lawn_ring_dusk'), (30.02, 30.61, 'lawn_ring_dusk'), (30.61, 31.86, 'lawn_ring_dusk'), (31.86, 33.22, 'lawn_ring_dusk'), (33.22, 34.19, 'lawn_ring_dusk'), (34.19, 35.8, 'lawn_ring_dusk'), (35.8, 37.36, 'lawn_ring_dusk'), (37.36, 39.14, 'porch'), (39.14, 41.14, 'lawn_ring_dusk'), (41.14, 42.65, 'desert_night'), (42.65, TOTAL, 'night_road')]
 
-REAL = {}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06}
 
-OPTS = {}
+OPTS = {
+    1: dict(trans='cut', amb='crickets', sfx=[(0.05,'slam',-17),(0.50,'whoosh_down',-18),(1.10,'thud',-18)]),
+    2: dict(trans='cut', amb='traffic', sfx=[(0.05,'impact',-16),(0.50,'fall',-18),(1.10,'fall',-20)]),
+    3: dict(trans='cut', amb='hum', sfx=[(0.10,'gasp',-18),(0.90,'tick',-19),(1.60,'tick',-19)]),
+    4: dict(trans='cut', amb='traffic', sfx=[(0.10,'sting',-17),(0.80,'whoosh',-19),(1.50,'sting',-20)]),
+    5: dict(trans='cut', amb='hum', sfx=[(0.10,'swell',-18),(0.90,'tick',-19),(1.70,'tick',-19)]),
+    6: dict(trans='cut', amb='wind', sfx=[(0.10,'hum',-20),(0.80,'riser',-18),(1.50,'hum',-20)]),
+}
 
 SHOTS = []
 for _i, (_a, _b, _env) in enumerate(CUTS, 1):
