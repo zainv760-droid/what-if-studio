@@ -658,6 +658,41 @@ def s36(c):   # 52.18-54.00 stage_front thirty feet high
     chip(c, 'THIRTY FEET HIGH', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
     return img
 
+def s37(c):   # 54.00-56.20 stage_front Vance on deck family wave
+    cam = c.cam(z=(0.50, 0.56), cx=(700, 760), cy=(330, 340))
+    img = bg(c, 'stage_front', cam, off=0)
+    stage(img, cam, 880, tilt=0, gy=GY)
+    vy = GY - 500
+    shadow(img, cam, 880, vy + 2, 54, 8)
+    put(img, cam, 'VANCE_GRIN', 880, vy, pose_stand(c.t), 'happy', flip=True, t=c.t, teeth=.9)
+    lx = 560
+    shadow(img, cam, lx, GY + 2, 50, 8)
+    put(img, cam, 'LILY_16', lx, GY, hand_up(c.t), 'happy', flip=False, t=c.t)
+    dx = 640
+    shadow(img, cam, dx, GY + 2, 54, 8)
+    put(img, cam, 'DAD', dx, GY, hand_up(c.t), 'happy', flip=False, t=c.t)
+    hx = lerp(260, 440, eo(c.u))
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
+
+def s38(c):   # 56.20-58.10 night_road sunset glow march end
+    cam = c.cam(z=(1.0, 1.04), cx=(640, 700), cy=(470, 470))
+    img = bg(c, 'night_road', cam, dark=1, off=c.lt * 80)
+    k = X(cam, 1120, 350, 1.0, 0)
+    for r, col in ((130, (40, 90, 150)), (98, (50, 130, 215)), (66, (70, 170, 245)), (38, (130, 215, 255))):
+        k.circ(img, (0, 0), r, col, 0)
+    for i, gxp in enumerate((820, 900, 980)):
+        g = X(cam, gxp, GY - 120 - 18 * i, 1.0, 0)
+        g.circ(img, (0, 0), 6 + 3 * ((c.t * 4 + i) % 1), (200, 240, 255), 0)
+    hx = lerp(260, 640, c.u)
+    sl = 200 + 60 * c.u
+    k2 = X(cam, hx, GY + 4, 1.0, 0)
+    k2.poly(img, [(-12, 0), (12, 0), (sl, 6), (sl - 10, 14)], (25, 20, 30), 0)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -669,7 +704,7 @@ def placeholder(i, env):
 
 CUTS = [(0, 1.97, 'lawn_ring_night'), (1.97, 3.28, 'lawn_ring_day'), (3.28, 4.8, 'highway'), (4.8, 6.36, 'desert_night'), (6.36, 8.0, 'night_road'), (8.0, 9.78, 'mountain_pass'), (9.78, 11.5, 'vance_office'), (11.5, 13.47, 'tv_studio'), (13.47, 14.63, 'city_street_night'), (14.63, 16.4, 'rain_road'), (16.4, 18.56, 'tv_studio'), (18.56, 19.75, 'meeting_room'), (19.75, 21.36, 'meeting_room'), (21.36, 22.9, 'vance_office'), (22.9, 25.28, 'vance_office'), (25.28, 26.4, 'vance_office'), (26.4, 27.58, 'porch'), (27.58, 29.79, 'road_wall'), (29.79, 31.16, 'road_wall'), (31.16, 32.7, 'road_gate'), (32.7, 34.2, 'lawn_ring_dusk'), (34.2, 35.65, 'road_gate'), (35.65, 37.0, 'vance_office'), (37.0, 37.99, 'meeting_room'), (37.99, 39.69, 'office'), (39.69, 40.8, 'city_street_day'), (40.8, 41.85, 'desert_day'), (41.85, 43.3, 'porch'), (43.3, 44.78, 'lawn_ring_day'), (44.78, 46.4, 'highway'), (46.4, 48.12, 'party_road'), (48.12, 49.2, 'party_road'), (49.2, 50.13, 'party_road'), (50.13, 50.99, 'party_road'), (50.99, 52.18, 'party_road'), (52.18, 54.0, 'stage_front'), (54.0, 56.2, 'stage_front'), (56.2, TOTAL, 'night_road')]
 assert len(CUTS) == 38
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24, 25: s25, 26: s26, 27: s27, 28: s28, 29: s29, 30: s30, 31: s31, 32: s32, 33: s33, 34: s34, 35: s35, 36: s36}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24, 25: s25, 26: s26, 27: s27, 28: s28, 29: s29, 30: s30, 31: s31, 32: s32, 33: s33, 34: s34, 35: s35, 36: s36, 37: s37, 38: s38}
 
 OPTS = {
 1: dict(trans='cut', amb='crickets', sfx=[(0.1,'hum',-19),(0.8,'step',-18),(1.5,'step',-18)]),
@@ -708,6 +743,8 @@ OPTS = {
     34: dict(trans='cut', amb='birds', sfx=[(0.05,'whoosh',-18),(0.30,'ping',-17),(0.60,'ping',-19)]),
     35: dict(trans='cut', amb='traffic', sfx=[(0.05,'swell',-17),(0.50,'traffic',-20),(0.95,'step',-20)]),
     36: dict(trans='cut', amb='hum', sfx=[(0.05,'riser',-17),(0.90,'heavy_step',-16),(1.50,'heavy_step',-18)]),
+37: dict(trans='cut', amb='hum', sfx=[(0.10,'sting',-17),(0.90,'heavy_step',-18),(1.60,'hum',-20)]),
+    38: dict(trans='cut', amb='crickets', sfx=[(0.10,'hum',-20),(0.50,'step',-19),(1.20,'whoosh_down',-18)]),
 }
 
 SHOTS = []
