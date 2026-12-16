@@ -82,6 +82,112 @@ def big_hand(img, cam, cx, cy, s=1.0, curl=0.0, col=None):
 
 
 
+def s01(c):   # 0.00-1.97 lawn_ring_night, Lily takes his hand, spin into walk
+    cam = c.cam(z=(1.05, 1.15), cx=(640, 650), cy=(GY - 150, GY - 140))
+    img = bg(c, 'lawn_ring_night', cam, off=0)
+    sp = img.copy()
+    ls = X(cam, 250, GY, 1.0)
+    ls.poly(sp, [(-60, -10), (60, -10), (260, 16), (-260, 16)], (140, 220, 255), 1.0)
+    img = cv2.addWeighted(img, 0.82, sp, 0.18, 0)
+    k = sm(0.0, 0.55, c.u)
+    lx = lerp(260, 640, eo(clamp(c.u / 0.6)))
+    if c.u < 0.55:
+        hx = 780
+        shadow(img, cam, hx, GY + 2, 60, 8)
+        spin_fig(img, cam, hx, GY, c.t, rate=0.7 * (1 - k) + 0.1, **HERO_28)
+        shadow(img, cam, lx, GY + 2, 46, 8)
+        put(img, cam, 'LILY_10', lx, GY, walk_steady(c.t, rate=3.2), 'happy', flip=False, t=c.t)
+    else:
+        x = lerp(640, 820, (c.u - 0.55) / 0.45)
+        shadow(img, cam, x, GY + 2, 70, 8)
+        pair_walk(img, cam, x, GY, c.t, hero=HERO_28, lily=LILY_10, ratio=1.5)
+    return img
+
+
+def s02(c):   # 1.97-3.28 lawn_ring_day, year board 5->9
+    cam = c.cam(z=(1.05, 1.18), cx=(640, 650), cy=(GY - 150, GY - 140))
+    img = bg(c, 'lawn_ring_day', cam, off=c.lt * 70)
+    x = lerp(420, 700, c.u)
+    shadow(img, cam, x, GY + 2, 70, 8)
+    pair_walk(img, cam, x, GY, c.t, hero=HERO_28, lily=LILY_10, ratio=1.5)
+    bx, by = 1000, 230
+    flip = sm(0.15, 0.55, c.u)
+    sq = max(0.15, abs(1 - 2 * flip))
+    yr = '5' if flip < 0.5 else '9'
+    cb = X(cam, bx, by, 1.0)
+    cb.rect(img, -110, -100 * sq, 110, 100 * sq, (40, 40, 60), 2.6)
+    cb.rect(img, -98, -88 * sq, 98, 88 * sq, (245, 245, 240), 2.0)
+    if sq > 0.5:
+        add_text(yr, (bx, by - 80), 110, (40, 40, 60), 0)
+    chip(c, 'YEAR NINE', pos=(640, 96), size=90, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+
+def s03(c):   # 3.28-4.80 highway, counter past 200,000
+    cam = c.cam(z=(1.0, 1.1), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'highway', cam, off=c.lt * 150)
+    hx = lerp(330, 600, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    bx, by = 960, 200
+    cb = X(cam, bx, by, 1.0)
+    cb.rect(img, -200, -62, 200, 62, (30, 26, 34), 2.6)
+    cb.rect(img, -188, -50, 188, 50, (20, 40, 30), 2.0)
+    miles = int(lerp(196000, 200000, eo(c.u)))
+    sx = int(640 + (bx - 650) * 1.0)
+    sy = int(360 + (by - 470) * 1.0)
+    add_text(f'{miles:,}', (sx - 150, sy + 28), 84, (90, 255, 140), 0)
+    return img
+
+
+def s04(c):   # 4.80-6.36 desert_night, dotted mile trail
+    cam = c.cam(z=(0.9, 0.95), cx=(640, 650), cy=(476, 466))
+    img = bg(c, 'desert_night', cam, off=c.lt * 60)
+    for i in range(18):
+        sx = (i * 71 + 30) % 1280
+        sy = 30 + (i * 47) % 200
+        r = 1 + int(1.5 * (0.5 + 0.5 * math.sin(c.t * 4 + i)))
+        cv2.circle(img, (sx, sy), r, (240, 240, 255), -1)
+    hx = lerp(520, 800, c.u)
+    for i in range(10):
+        tx = hx - 90 - i * 70
+        tm = X(cam, tx, GY + 12, 1.0)
+        tm.circ(img, (0, 0), 4, (120, 240, 255), 1.0)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
+
+def s05(c):   # 6.36-8.00 night_road, earth_moon diagram
+    cam = c.cam(z=(1.0, 1.03), cx=(640, 640), cy=(360, 360))
+    img = bg(c, 'night_road', cam, off=0)
+    dim = np.full_like(img, (20, 10, 6))
+    img = cv2.addWeighted(img, 0.2, dim, 0.8, 0)
+    earth_moon(img, cam, 640, 360, 1000, 200000, t=c.t)
+    chip(c, '239,000', pos=(640, 555), size=64, col=(255, 218, 50), anim='pop', t0=.3, box=True)
+    return img
+
+
+def s06(c):   # 8.00-9.78 mountain_pass, Moon rises
+    cam = c.cam(z=(1.0, 1.1), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'mountain_pass', cam, off=c.lt * 70)
+    my = lerp(300, 170, eo(c.u))
+    gl = img.copy()
+    mn = X(cam, 930, my, 1.0)
+    mn.circ(gl, (0, 0), 130, (190, 225, 245), 1.0)
+    img = cv2.addWeighted(img, 0.82, gl, 0.18, 0)
+    mn.circ(img, (0, 0), 64, (225, 240, 250), 2.0)
+    mn.circ(img, (-18, -10), 10, (190, 205, 215), 1.0)
+    mn.circ(img, (16, 14), 14, (190, 205, 215), 1.0)
+    hx = lerp(330, 560, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    ly = img.copy()
+    sh = X(cam, hx, GY + 4, 1.0)
+    sh.poly(ly, [(-26, 0), (26, 0), (380, 14), (330, 22), (-10, 10)], (14, 10, 18), 1.0)
+    img = cv2.addWeighted(img, 0.6, ly, 0.4, 0)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -93,9 +199,16 @@ def placeholder(i, env):
 
 CUTS = [(0, 1.97, 'lawn_ring_night'), (1.97, 3.28, 'lawn_ring_day'), (3.28, 4.8, 'highway'), (4.8, 6.36, 'desert_night'), (6.36, 8.0, 'night_road'), (8.0, 9.78, 'mountain_pass'), (9.78, 11.5, 'vance_office'), (11.5, 13.47, 'tv_studio'), (13.47, 14.63, 'city_street_night'), (14.63, 16.4, 'rain_road'), (16.4, 18.56, 'tv_studio'), (18.56, 19.75, 'meeting_room'), (19.75, 21.36, 'meeting_room'), (21.36, 22.9, 'vance_office'), (22.9, 25.28, 'vance_office'), (25.28, 26.4, 'vance_office'), (26.4, 27.58, 'porch'), (27.58, 29.79, 'road_wall'), (29.79, 31.16, 'road_wall'), (31.16, 32.7, 'road_gate'), (32.7, 34.2, 'lawn_ring_dusk'), (34.2, 35.65, 'road_gate'), (35.65, 37.0, 'vance_office'), (37.0, 37.99, 'meeting_room'), (37.99, 39.69, 'office'), (39.69, 40.8, 'city_street_day'), (40.8, 41.85, 'desert_day'), (41.85, 43.3, 'porch'), (43.3, 44.78, 'lawn_ring_day'), (44.78, 46.4, 'highway'), (46.4, 48.12, 'party_road'), (48.12, 49.2, 'party_road'), (49.2, 50.13, 'party_road'), (50.13, 50.99, 'party_road'), (50.99, 52.18, 'party_road'), (52.18, 54.0, 'stage_front'), (54.0, 56.2, 'stage_front'), (56.2, TOTAL, 'night_road')]
 assert len(CUTS) == 38
-REAL = {}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06}
 
-OPTS = {}
+OPTS = {
+1: dict(trans='cut', amb='crickets', sfx=[(0.1,'hum',-19),(0.8,'step',-18),(1.5,'step',-18)]),
+    2: dict(trans='cut', amb='birds', sfx=[(0.05,'swell',-18),(0.5,'step',-18),(1.0,'step',-18)]),
+    3: dict(trans='whip', amb='traffic', sfx=[(0.1,'tick',-19),(0.6,'whoosh',-18),(1.2,'tick',-18)]),
+    4: dict(trans='cut', amb='wind', sfx=[(0.1,'wind',-20),(0.6,'step',-18),(1.2,'step',-18)]),
+    5: dict(trans='cut', amb='hum', sfx=[(0.1,'hum',-20),(0.7,'riser',-19),(1.4,'ping',-18)]),
+    6: dict(trans='cut', amb='wind', sfx=[(0.1,'drone',-20),(0.7,'step',-18),(1.4,'step',-18)]),
+}
 
 SHOTS = []
 for _i, (_a, _b, _env) in enumerate(CUTS, 1):
