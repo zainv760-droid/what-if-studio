@@ -318,7 +318,119 @@ def s12(c):
     pair_walk(img, cam, x, GY, c.t, hero=HERO_18W, lily=LILY_6, ratio=2.0, hface='strain', lface='happy')
     return img
 
-# ---------------------------------------------------------------- placeholders (13-41), coded in steps 6-10
+# ---------------------------------------------------------------- 13-18: the nightly lap
+def footprints(img, cam, pts, col=(40, 52, 80), r=13):
+    for i, (x, y) in enumerate(pts):
+        q = cam.p(x, y + (5 if i % 2 else -5))
+        cv2.ellipse(img, (int(q[0]), int(q[1])), (max(3, int(r * cam.z)), max(2, int(r * .5 * cam.z))), 0, 0, 360, col, -1, cv2.LINE_AA)
+
+_GR = np.random.default_rng(7)
+_GRASS = [(_GR.uniform(0, 1280), _GR.uniform(0, 720), _GR.uniform(2, 5)) for _ in range(500)]
+
+def s13(c):
+    lay = np.zeros((720, 1280, 3), np.uint8); lay[:] = (62, 118, 74)
+    for gx, gy_, gr in _GRASS:
+        cv2.circle(lay, (int(gx), int(gy_)), int(gr), (74, 134, 86), -1, cv2.LINE_AA)
+    cx, cy, R = 640, 360, 250
+    cv2.circle(lay, (cx, cy), R + 38, INK, 6, cv2.LINE_AA)
+    cv2.circle(lay, (cx, cy), R, (92, 140, 176), 76, cv2.LINE_AA)
+    cv2.circle(lay, (cx, cy), 92, INK, -1, cv2.LINE_AA); cv2.circle(lay, (cx, cy), 86, (54, 104, 58), -1, cv2.LINE_AA)
+    for a in range(0, 360, 60):
+        cv2.circle(lay, (int(cx + 40 * math.cos(math.radians(a))), int(cy + 40 * math.sin(math.radians(a)))), 30, (64, 120, 68), -1, cv2.LINE_AA)
+    ang = -1.2 + 6.1 * eo(c.u)
+    for k in range(1, int(60 * c.u) + 1):
+        a = ang - k * .1
+        if a < -1.2: break
+        for rr, col in ((R + 8, (44, 62, 100)), (R - 14, (50, 70, 112))):
+            cv2.circle(lay, (int(cx + rr * math.cos(a)), int(cy + rr * math.sin(a))), 4, col, -1, cv2.LINE_AA)
+    for a, rr, body, hd, r1, r2 in ((ang, R + 8, (40, 214, 250), (60, 40, 30), 17, 10), (ang + .13, R - 14, (170, 150, 240), (60, 80, 120), 11, 7)):
+        px, py = int(cx + rr * math.cos(a)), int(cy + rr * math.sin(a))
+        cv2.ellipse(lay, (px + 4, py + 6), (r1 + 4, r1 - 4), 0, 0, 360, (30, 40, 36), -1, cv2.LINE_AA)
+        cv2.circle(lay, (px, py), r1 + 2, INK, -1, cv2.LINE_AA); cv2.circle(lay, (px, py), r1, body, -1, cv2.LINE_AA)
+        cv2.circle(lay, (px, py), r2 + 2, INK, -1, cv2.LINE_AA); cv2.circle(lay, (px, py), r2, hd, -1, cv2.LINE_AA)
+    M = cv2.getRotationMatrix2D((640, 360), -14 * c.u, 1.0 + .06 * c.u)
+    img = cv2.warpAffine(lay, M, (1280, 720), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    warm(img, .16)
+    vg = np.zeros_like(img); cv2.circle(vg, (640, 360), 620, (255, 255, 255), -1); vg = cv2.GaussianBlur(vg, (0, 0), 120)
+    img[:] = (img.astype(np.float32) * (.55 + .45 * vg / 255.0)).astype(np.uint8)
+    return img
+
+def s14(c):
+    cam = c.cam(z=(1.2, 1.28), cx=(560, 680), cy=(470, 466))
+    img = bg(c, 'garden', cam, off=c.lt * 20)
+    warm(img, .2)
+    x = 330 + 300 * c.u
+    frog(img, cam, x - 150 + 40 * c.u, GY + 18, 1.0, hop=(c.lt * 1.3) % 1, t=c.t)
+    pair_walk(img, cam, x, GY, c.t, hero=HERO_18W, lily=LILY_6, ratio=2.0, hface='worry', lface='happy')
+    return img
+
+def s15(c):
+    cam = Cam(1.0, W / 2, H / 2)
+    img = bg(c, 'lawn_ring_dusk', cam, dark=.9)
+    cv2.GaussianBlur(img, (0, 0), 16, dst=img); warm(img, .2)
+    hx, hy = 520 + 6 * math.sin(c.lt * 5), 330
+    big_hand(img, cam, hx, hy, 2.2, curl=.8)
+    k = sm(.15, .8, c.lt)
+    tx = lerp(hx + 30, 1020, eo(k)); ty = lerp(hy + 60, 600, eo(k) ** 1.6)
+    big_hand(img, cam, tx, ty, 1.0, curl=lerp(.8, 0, sm(.1, .5, c.lt)), col=SKIN)
+    o = X(cam, tx, ty, 1.0)
+    o.circ(img, (-14, 12), 15, (70, 40, 160), 0); o.circ(img, (18, -6), 10, (70, 40, 160), 0)
+    return img
+
+def lamp_out(img, a):
+    ov = np.zeros_like(img); ov[:] = (60, 30, 20)
+    img[:] = cv2.addWeighted(ov, a * .78, img, 1 - a * .78, 0)
+
+def s16(c):
+    cam = c.cam(z=(1.5, 1.0), cx=(640, 640), cy=(380, 360))
+    img = bg(c, 'bed_window', cam)
+    gl = (390, 45, 895, 375)
+    fg = img.copy()
+    hx = lerp(1060, 300, sm(.35, 1.2, c.lt))
+    put(fg, cam, spec(HERO_18W, s=.95), hx, 372, walk_steady(c.t), 'strain', t=c.t, flip=True)
+    m = (cv2.absdiff(fg, img).sum(axis=2) > 0)
+    q0 = cam.p(gl[0], gl[1]); q1 = cam.p(gl[2], gl[3])
+    box = np.zeros(m.shape, bool); box[max(0, int(q0[1])):int(q1[1]), max(0, int(q0[0])):int(q1[0])] = True
+    m &= box; img[m] = (22, 20, 32)
+    o = X(cam, 760, 650, 1.0)
+    o.rect(img, -190, -70, 190, -34, (80, 100, 160), 2.6)
+    o.rect(img, -200, -120, -176, -4, (70, 90, 150), 2.6); o.rect(img, 176, -96, 200, -4, (70, 90, 150), 2.6)
+    o.rect(img, -170, -90, 170, -70, (240, 240, 245), 2.6)
+    k = sm(.05, .65, c.lt)
+    if k < 1:
+        lx = lerp(480, 740, eo(k))
+        lily(c, img, cam, lx, p=lily_run(c.t), face='happy', flip=False, sh=False)
+    else:
+        o.circ(img, (-120, -106), 22, SKIN, 2.4); o.circ(img, (-136, -112), 12, (120, 80, 60), 2.0)
+        up = sm(.65, .95, c.lt)
+        o.poly(img, [(-110, -74 - 24 * up), (170, -74 - 24 * up), (170, -64), (-110, -64)], (110, 140, 230), 2.6)
+    lamp_out(img, sm(.9, 1.15, c.lt))
+    return img
+
+def s17(c):
+    cam = c.cam(z=(1.1, 1.22), cx=(560, 700), cy=(478, 474))
+    img = bg(c, 'lawn_ring_night', cam)
+    x = 330 + 360 * c.u
+    pts = [(x - 40 - 34 * k, GY + 30) for k in range(1, 9)]
+    footprints(img, cam, [(px, py) for px, py in pts if px > 150], col=(36, 56, 84), r=14)
+    footprints(img, cam, [(px + 8, py + 16) for px, py in pts if px > 150], col=(48, 70, 100), r=10)
+    pair_walk(img, cam, x, GY, c.t, hero=HERO_18W, lily=LILY_6, ratio=2.0, hface='strain', lface='happy')
+    return img
+
+def s18(c):
+    cam = Cam(1.0, W / 2, H / 2)
+    LAPS = 3.0
+    lap = int(c.u * LAPS); fr = (c.u * LAPS) % 1
+    tod = .5 if lap % 2 == 0 else .75
+    img = walk_land(c.lt, season=1.0 + 2.0 * c.u, tod=tod)
+    ov = img.copy()
+    cv2.ellipse(ov, (640, GY + 40), (560, 46), 0, 0, 360, (62, 92, 122), -1, cv2.LINE_AA)
+    blend(img, ov, .25 + .22 * (lap + fr))
+    x = 170 + 900 * fr
+    pair_walk(img, cam, x, GY + 6, c.t, hero=spec(HERO_18W, s=.5), lily=spec(LILY_6, s=.5), ratio=2.0, hface='strain', lface='happy')
+    return img
+
+# ---------------------------------------------------------------- placeholders (19-41), coded in steps 7-10
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -342,7 +454,7 @@ CUTS = [
     (63.72, TOTAL, 'office'),
 ]
 assert len(CUTS) == 41 and abs(CUTS[-1][1] - TOTAL) < 1e-6
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18}
 
 OPTS = {
     1: dict(trans='cut', amb='crickets', sfx=[(0.3, 'step', -17), (0.8, 'step', -17), (0.9, 'ping', -16), (1.3, 'tick', -16)]),
@@ -357,6 +469,12 @@ OPTS = {
     10: dict(trans='dissolve', amb='birds', sfx=[(0.1, 'tick', -17), (0.9, 'thud', -16), (1.4, 'tick', -16), (1.6, 'swell', -24)]),
     11: dict(trans='cut', amb='birds', sfx=[(0.08, 'ping', -16), (0.1, 'swell', -22)]),
     12: dict(trans='cut', amb='crickets', sfx=[(0.2, 'step', -17), (0.5, 'step', -19), (0.7, 'heavy_step', -15), (1.2, 'heavy_step', -15), (0.95, 'clank', -18)]),
+    13: dict(trans='dissolve', amb='crickets', sfx=[(0.05, 'whoosh', -19), (0.6, 'whoosh', -22)]),
+    14: dict(trans='cut', amb='birds', sfx=[(0.2, 'step', -17), (0.5, 'thud', -16), (0.9, 'thud', -16), (1.1, 'spoon', -19), (1.25, 'thud', -16)]),
+    15: dict(trans='cut', amb='crickets', sfx=[(0.1, 'tick', -16), (0.35, 'swell', -24), (0.6, 'step', -22)]),
+    16: dict(trans='dissolve', amb='room', sfx=[(0.5, 'tick', -17), (0.9, 'tick', -15), (0.4, 'swell', -24)]),
+    17: dict(trans='dissolve', amb='crickets', sfx=[(0.2, 'step', -17), (0.5, 'step', -19), (0.7, 'heavy_step', -15), (1.2, 'heavy_step', -15), (0.05, 'ping', -18)]),
+    18: dict(trans='cut', amb='crickets', sfx=[(0.02, 'tick', -15), (0.47, 'tick', -15), (0.94, 'tick', -15), (0.1, 'swell', -23)]),
 }
 
 SHOTS = []
