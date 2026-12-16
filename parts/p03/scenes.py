@@ -1,0 +1,264 @@
+"""p03: "Normal people rest for six weeks" -> Lily's nightly lap -> month two, the viral video -> Mr. Vance -> the signing. 41 shots cut on words.json.
+Hero 18 (HERO_18W, anklet on, legs never stop) / Lily 6 (LILY_6). Shots 1-6 coded; 7-41 are labelled placeholders (steps 5-10)."""
+import sys, os, json, math
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(os.path.dirname(HERE)))
+from engine.shots import *
+from engine.extra.cast import *
+from engine.extra.poses import *
+from engine.extra.props import *
+from engine.extra.envs import *
+from engine.extra.story_props import *
+
+HERE = os.path.dirname(os.path.abspath(__file__))   # engine star-imports overwrite HERE, set it again
+TOTAL = json.load(open(os.path.join(HERE, 'meta.json')))['duration']
+WORDS = json.load(open(os.path.join(HERE, 'words.json')))
+
+# ---------------------------------------------------------------- helpers
+def bg(c, env, cam, dark=1.0, off=0.0):
+    return background(cam, env, off * .2, off * .5, off, dark=dark, flick=c.flick)
+
+def hero(c, img, cam, x, p=None, face='strain', flip=False, s=None, sh=True):
+    """HERO_18W (anklet on); legs never stop. s = scale override for far shots."""
+    who = spec(HERO_18W, s=s) if s else HERO_18W
+    if sh:
+        shadow(img, cam, x, GY + 2, 52 * (s or 1), 8 * (s or 1))
+    return put(img, cam, who, x, GY, p or walk_steady(c.t), face, flip=flip, t=c.t)
+
+def lily(c, img, cam, x, p=None, face='happy', flip=True, s=None, sh=True):
+    who = spec(LILY_6, s=s) if s else LILY_6
+    if sh:
+        shadow(img, cam, x, GY + 2, 40 * (s or .62) / .62, 7)
+    return put(img, cam, who, x, GY, p or lily_run(c.t), face, flip=flip, t=c.t)
+
+def zig(p0, p1, n=6, amp=10, seed=1, grow=1.0):
+    """jagged crack polyline from p0 towards p1 (grow 0..1 = how far it has run)."""
+    r = np.random.default_rng(seed); pts = [p0]
+    for k in range(1, n + 1):
+        f = k / n * grow
+        pts.append((lerp(p0[0], p1[0], f) + r.uniform(-amp, amp), lerp(p0[1], p1[1], f) + r.uniform(-amp, amp)))
+    return pts
+
+def polyline_w(img, cam, pts, col, w, ink=None):
+    q = [tuple(int(v) for v in cam.p(*p)) for p in pts]
+    if ink is not None:
+        cv2.polylines(img, [np.array(q, np.int32)], False, ink, int(w * cam.z) + 4, cv2.LINE_AA)
+    cv2.polylines(img, [np.array(q, np.int32)], False, col, max(1, int(w * cam.z)), cv2.LINE_AA)
+
+def blend(img, ov, a):
+    """alpha-composite an overlay painted on a copy of img."""
+    a = clamp(a)
+    if a > 0: img[:] = cv2.addWeighted(ov, a, img, 1 - a, 0)
+
+RED_C = (40, 36, 215)        # BGR crack red
+GLOW_R = (60, 70, 255)
+
+def crack_lines(img, cam, info, grow=1.0, a=1.0, w=3.2):
+    """red crack lines running up the bad shin (same look as p02's march fracture)."""
+    if a <= 0: return
+    an = info['ankles'][1]; kn = info['knees'][1]
+    ov = img.copy()
+    for j, off in enumerate((-6, 4, 12)):
+        pts = zig((an[0] + off, an[1] - 20), (kn[0] + off * 2, kn[1] - 40), 7, 6, 3 + j, grow * (1 - .12 * j))
+        polyline_w(ov, cam, pts, RED_C, w, ink=INK)
+    blend(img, ov, a)
+
+def birds_v(img, cam, x, y, s=1.0, flap=0.0):
+    """tiny 'V' bird, wings flap with `flap` (radians)."""
+    d = 16 * s * math.sin(flap)
+    a = cam.p(x - 18 * s, y - 8 * s - d); b = cam.p(x, y); e = cam.p(x + 18 * s, y - 8 * s - d)
+    cv2.polylines(img, [np.array([a, b, e], np.int32)], False, INK, max(2, int(3.2 * cam.z * s)), cv2.LINE_AA)
+
+# ---------------------------------------------------------------- 1-6: six weeks, six seconds, the scream, the anklet
+def s01(c):   # 0.0-1.7 continues p02: night road, HERO_18W limps on, crack lines fade, a thought bubble of a bed pops
+    cam = c.cam(z=(1.0, 1.12), cx=(640, 650), cy=(470, 462))
+    img = bg(c, 'night_road', cam, dark=.8, off=c.lt * 110)
+    info = hero(c, img, cam, 640, p=limp(c.t), face='strain')
+    crack_lines(img, cam, info, grow=1.0, a=1 - sm(.1, 1.2, c.lt))
+    POP = 1.35
+    hc = info['hc']
+    if c.lt < POP:
+        k = sm(.25, .85, c.lt); bob = 5 * math.sin(c.lt * 4)
+        bx, by = hc[0] + 105, hc[1] - 118 + bob
+        for j, (dx, dy, r) in enumerate(((52, -22, 6), (78, -52, 10))):
+            if k > j * .25:
+                q = cam.p(hc[0] + dx - 10, hc[1] + dy - 20 + bob)
+                cv2.circle(img, (int(q[0]), int(q[1])), int(r * cam.z), INK, -1, cv2.LINE_AA)
+                cv2.circle(img, (int(q[0]), int(q[1])), max(1, int((r - 2.5) * cam.z)), (250, 250, 255), -1, cv2.LINE_AA)
+        o = X(cam, bx, by, .25 + .75 * eo(k))
+        o.poly(img, ell(0, 0, 92, 66), (250, 250, 255), 3)
+        o.rect(img, -54, 8, 54, 24, (150, 110, 70), 2.4)
+        o.rect(img, -54, -4, 40, 8, (230, 235, 245), 2.4)
+        o.rect(img, -54, -16, -30, -2, (250, 250, 250), 2.4)
+        o.circ(img, (-42, -26), 10, SKIN, 2.4)
+    else:
+        d = c.lt - POP
+        if d < .3:
+            bx, by = hc[0] + 105, hc[1] - 118
+            q = cam.p(bx, by); r = int((70 + 120 * d) * cam.z)
+            cv2.circle(img, (int(q[0]), int(q[1])), r, (255, 255, 255), max(1, int(4 * (1 - d / .3) * cam.z)), cv2.LINE_AA)
+            for a in range(0, 360, 40):
+                dx, dy = math.cos(math.radians(a)), math.sin(math.radians(a))
+                cv2.circle(img, (int(q[0] + dx * r * 1.25), int(q[1] + dy * r * 1.25)), max(2, int(5 * (1 - d / .3) * cam.z)), (255, 255, 255), -1, cv2.LINE_AA)
+    chip(c, '6 WEEKS', pos=(640, 100), size=96, anim='pop', t0=.9)
+    return img
+
+def s02(c):   # 1.7-3.4 morning, close low tilt: limping legs tight in frame, he glances for a stopwatch that is not there
+    cam = c.cam(z=(1.9, 2.1), cx=(640, 650), cy=(GY - 60, GY - 120))
+    img = bg(c, 'street_am', cam, off=c.lt * 40)
+    p = limp(c.t)
+    p['tilt'] = .02 + .16 * sm(.3, .8, c.lt) - .16 * sm(1.1, 1.5, c.lt)
+    hero(c, img, cam, 640, p=p, face='strain')
+    return img
+
+def stopwatch(img, cx, cy, r, ticks, rim=1.0, hot=False):
+    """screen-space stopwatch: rim draws itself (0..1), 6 tick marks, needle on tick `ticks` (0..6)."""
+    ink = (24, 20, 30)
+    cv2.rectangle(img, (cx - 12, cy - r - 30), (cx + 12, cy - r - 8), ink, -1, cv2.LINE_AA)
+    cv2.rectangle(img, (cx - 8, cy - r - 26), (cx + 8, cy - r - 10), (200, 200, 210), -1, cv2.LINE_AA)
+    cv2.ellipse(img, (cx, cy), (r, r), -90, 0, int(360 * rim), ink, 16, cv2.LINE_AA)
+    cv2.ellipse(img, (cx, cy), (r, r), -90, 0, int(360 * rim), (225, 225, 235), 9, cv2.LINE_AA)
+    if rim >= .98:
+        face = img.copy(); cv2.circle(face, (cx, cy), r - 8, (250, 250, 255), -1, cv2.LINE_AA)
+        blend(img, face, .9)
+        for k in range(6):
+            a = math.radians(-90 + 60 * k)
+            cv2.line(img, (int(cx + math.cos(a) * (r - 30)), int(cy + math.sin(a) * (r - 30))),
+                     (int(cx + math.cos(a) * (r - 14)), int(cy + math.sin(a) * (r - 14))), ink, 5, cv2.LINE_AA)
+        a = math.radians(-90 + 60 * ticks)
+        col = (40, 40, 215)
+        cv2.line(img, (cx, cy), (int(cx + math.cos(a) * (r - 22)), int(cy + math.sin(a) * (r - 22))), ink, 9, cv2.LINE_AA)
+        cv2.line(img, (cx, cy), (int(cx + math.cos(a) * (r - 22)), int(cy + math.sin(a) * (r - 22))), col, 5, cv2.LINE_AA)
+        cv2.circle(img, (cx, cy), 10, ink, -1, cv2.LINE_AA)
+
+TK3 = [.16 + .245 * k for k in range(6)]
+
+def s03(c):   # 3.4-5.0 medium, locked: he limps past the shop fronts, a stopwatch draws itself in the sky and ticks 1..6
+    cam = Cam(1.0, W / 2, H / 2)
+    img = bg(c, 'city_street_day', cam, off=c.lt * 90)
+    hero(c, img, cam, 560 + 40 * c.u, p=limp(c.t), face='strain')
+    n = sum(1 for tk in TK3 if c.lt >= tk)
+    stopwatch(img, 900, 215, 112, n, rim=sm(0, .45, c.lt))
+    chip(c, '6 SECONDS', pos=(420, 100), size=92, anim='pop', t0=.2)
+    return img
+
+def s04(c):   # 5.0-6.14 desert, wide + low: tiny hero stops mid-stride (legs still march), mouth wide, a ring of sound rolls out, birds scatter
+    cam = c.cam(z=(1.0, 1.08), cx=(640, 640), cy=(480, 472))
+    img = bg(c, 'desert_day', cam, off=0)
+    info = hero(c, img, cam, 500, p=walk_steady(c.t, amp=.36), face='scared', s=.7)
+    hc = info['hc']; t0 = .25
+    if c.lt > t0:
+        for j in range(3):
+            d = c.lt - t0 - j * .17
+            if d <= 0: continue
+            k = clamp(d / .8)
+            rx = (30 + 640 * eo(k)) * cam.z; ry = rx * .55
+            q = cam.p(hc[0] + 22, hc[1] + 6)
+            ov = img.copy()
+            cv2.ellipse(ov, (int(q[0]), int(q[1])), (int(rx), int(ry)), 0, -62, 62, (255, 255, 255), max(2, int(11 * (1 - k) * cam.z)), cv2.LINE_AA)
+            blend(img, ov, .9 * (1 - k))
+    for j in range(7):
+        d = c.lt - .3 - j * .035
+        if d <= 0: continue
+        bx = 900 + 40 * j + 330 * d * (1 + .15 * j) * .6; by = GY - 80 - 15 * j - 360 * d * (.5 + .08 * j)
+        birds_v(img, cam, bx, by, .9, flap=c.lt * 22 + j)
+    return img
+
+HIT5 = .73
+
+def s05(c):   # 6.14-8.05 extreme low close: his boot comes down on the scream wave and crushes it flat; dust ring, wave shatters
+    d = c.lt - HIT5
+    sh = 16 * max(0, 1 - max(0, d) / .35) if d >= 0 else 0
+    cam = c.cam(z=(3.0, 3.2), cx=(650, 650), cy=(GY - 55, GY - 55), shake=sh)
+    img = bg(c, 'highway', cam, off=c.lt * 120)
+    wx = 700.0
+    if d < 0:
+        k = 1 - .12 * sm(0, HIT5, c.lt) + .03 * math.sin(c.lt * 30)
+        q = cam.p(wx, GY - 20)
+        ov = img.copy()
+        cv2.ellipse(ov, (int(q[0]), int(q[1])), (int(110 * cam.z), int(90 * k * cam.z)), 0, 195, 345, (255, 255, 255), max(3, int(14 * cam.z)), cv2.LINE_AA)
+        cv2.ellipse(ov, (int(q[0]), int(q[1])), (int(80 * cam.z), int(60 * k * cam.z)), 0, 200, 340, (255, 235, 200), max(2, int(8 * cam.z)), cv2.LINE_AA)
+        blend(img, ov, .92)
+    else:
+        k = clamp(d / .5)
+        q = cam.p(wx, GY + 4)
+        ov = img.copy()
+        cv2.ellipse(ov, (int(q[0]), int(q[1])), (int((110 + 90 * k) * cam.z), max(2, int((8 * (1 - k)) * cam.z))), 0, 0, 360, (255, 255, 255), max(2, int(10 * (1 - k) * cam.z)), cv2.LINE_AA)
+        for a in range(0, 360, 30):
+            ang = math.radians(a); dist = (40 + 260 * eo(k)) * (1 if a % 60 else .7)
+            x1 = wx + math.cos(ang) * dist; y1 = GY - 4 - abs(math.sin(ang)) * dist * .7
+            p0 = cam.p(x1, y1); p1 = cam.p(x1 + math.cos(ang) * 22, y1 - abs(math.sin(ang)) * 16)
+            cv2.line(ov, (int(p0[0]), int(p0[1])), (int(p1[0]), int(p1[1])), (255, 255, 255), max(2, int(5 * cam.z)), cv2.LINE_AA)
+        blend(img, ov, .95 * (1 - k))
+        dust_ring(img, cam, wx, GY + 6, d)
+        c.fx['flash'] = .4 * max(0, 1 - d / .1)
+        c.fx['red'] = .1 * max(0, 1 - d / .3)
+    ph = (c.lt / (HIT5 + .0)) if d < 0 else 1.0
+    fx = 700 - 60 * (1 - eo(clamp(ph))) if d < 0 else 700
+    fy = lerp(GY - 230, GY - 6, eo(clamp(ph))) if d < 0 else GY - 6 + 6 * max(0, 1 - d / .12)
+    o = X(cam, fx, fy, 1.0)
+    o.rect(img, -34, -170, 34, -64, SKIN, 2.4)
+    o.rect(img, -34, -184, 34, -140, (34, 30, 40), 2.4)
+    o.rect(img, -33, -66, 33, -22, (245, 245, 248), 2.4)
+    o.poly(img, ell(26, -12, 88, 30), (168, 150, 196), 3)
+    o.poly(img, ell(30, 8, 94, 11), (250, 250, 252), 2.4)
+    anklet(img, cam, (fx, fy - 70), 38, c.t)
+    return img
+
+def s06(c):   # 8.05-10.18 night hill, low slow push on the ankle: red glow pulses, he tries to lean back but his legs yank him on
+    cam = c.cam(z=(2.4, 3.0), cx=(640, 645), cy=(GY - 120, GY - 85))
+    img = bg(c, 'night_hill', cam, dark=.7, off=c.lt * 40)
+    PUL = [.25, .85, 1.45, 1.95]
+    last = max([b for b in PUL if c.lt >= b] or [0])
+    n = sum(1 for b in PUL if c.lt >= b)
+    pulse = math.exp(-(c.lt - last) * 4) if n else 0
+    lean = .10 - .42 * pulse
+    p = walk_steady(c.t, lean=lean)
+    info = hero(c, img, cam, 640, p=p, face='strain')
+    an = info['ankles'][1]
+    q = cam.p(an[0], an[1] - 14)
+    anklet(img, cam, (an[0], an[1] - 12), 15, c.t)
+    spot(img, int(q[0]), int(q[1]), 150 * cam.z / 2.2, 110 * cam.z / 2.2, (.18 + .16 * n) * (.45 + .55 * pulse), col=(70, 70, 255))
+    c.fx['red'] = .03 * n * pulse
+    return img
+
+# ---------------------------------------------------------------- placeholders (7-41), coded in steps 5-10
+def placeholder(i, env):
+    def fn(c):
+        cam = Cam(1.0, W / 2, H / 2)
+        e = env if env in ENVS else 'lawn_ring_day'
+        img = bg(c, e, cam)
+        add_text('p03 shot %d  (%s)' % (i, env), (640, 360), 44, (255, 255, 255), 5)
+        return img
+    return fn
+
+CUTS = [
+    (0.0, 1.7, 'night_road'), (1.7, 3.4, 'street_am'), (3.4, 5.0, 'city_street_day'), (5.0, 6.14, 'desert_day'),
+    (6.14, 8.05, 'highway'), (8.05, 10.18, 'night_hill'), (10.18, 11.29, 'city_street_night'), (11.29, 12.78, 'night_bridge'),
+    (12.78, 14.41, 'yard'), (14.41, 16.54, 'porch'), (16.54, 17.54, 'porch_side'), (17.54, 19.01, 'lawn_ring_dusk'),
+    (19.01, 20.23, 'walk_land'), (20.23, 21.72, 'garden'), (21.72, 22.67, 'lawn_ring_dusk'), (22.67, 23.91, 'bed_window'),
+    (23.91, 25.31, 'lawn_ring_night'), (25.31, 26.72, 'walk_land'), (26.72, 28.12, 'sunset_hill_road'), (28.12, 29.53, 'night_town'),
+    (29.53, 31.27, 'snow_road'), (31.27, 32.77, 'bus_stop'), (32.77, 34.83, 'bedroom'), (34.83, 36.57, 'hall'),
+    (36.57, 38.27, 'kitchen'), (38.27, 40.15, 'lawn_ring_day'), (40.15, 42.09, 'driveway_truck'), (42.09, 43.61, 'tv_studio'),
+    (43.61, 45.27, 'vance_office'), (45.27, 47.64, 'vance_office'), (47.64, 49.20, 'yard'), (49.20, 51.38, 'bridge_day'),
+    (51.38, 53.48, 'exam_room'), (53.48, 54.68, 'mountain_pass'), (54.68, 56.16, 'living_room'), (56.16, 57.99, 'forest'),
+    (57.99, 59.57, 'night_road'), (59.57, 60.74, 'rain_road'), (60.74, 62.08, 'meeting_room'), (62.08, 63.72, 'driveway_truck'),
+    (63.72, TOTAL, 'office'),
+]
+assert len(CUTS) == 41 and abs(CUTS[-1][1] - TOTAL) < 1e-6
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06}
+
+OPTS = {
+    1: dict(trans='cut', amb='crickets', sfx=[(0.3, 'step', -17), (0.8, 'step', -17), (0.9, 'ping', -16), (1.3, 'tick', -16)]),
+    2: dict(trans='cut', amb='wind', sfx=[(0.3, 'step', -17), (0.85, 'step', -17), (1.4, 'step', -17)]),
+    3: dict(trans='whip', amb='traffic', sfx=[(0.2, 'ping', -16)] + [(tk, 'tick', -14 + k // 3) for k, tk in enumerate(TK3)]),
+    4: dict(trans='cut', amb='wind', sfx=[(0.05, 'gasp', -17), (0.25, 'swell', -20), (0.6, 'riser', -20)]),
+    5: dict(trans='whip', amb='wind', sfx=[(0.2, 'step', -17), (HIT5, 'heavy_step', -10), (HIT5 + .02, 'impact', -8), (HIT5 + .1, 'glitch', -17), (HIT5 + .3, 'clank', -16)]),
+    6: dict(trans='cut', amb='crickets', sfx=[(0.05, 'drone', -24), (0.25, 'clank', -15), (0.85, 'clank', -14), (1.45, 'clank', -13), (1.95, 'clank', -12), (0.4, 'heartbeat', -17), (1.2, 'heartbeat', -16)]),
+}
+
+SHOTS = []
+for _i, (_a, _b, _env) in enumerate(CUTS, 1):
+    SHOTS.append((_a, _b, REAL.get(_i) or placeholder(_i, _env), OPTS.get(_i, dict(trans='cut', amb='wind'))))
+
+render = make_render(SHOTS, TOTAL, words=WORDS, hot={'weeks', 'seconds', 'scream', 'anklet', 'hurting', 'lily', 'vance', 'million', 'tape', 'sign'})
