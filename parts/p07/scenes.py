@@ -336,6 +336,94 @@ def s18(c):   # 27.27-28.80 lawn_ring_dusk tight arc spin
     return img
 
 
+def s19(c):   # 28.80-30.10 stage_front hero sweeping to stage
+    cam = c.cam(z=(0.55, 0.60), cx=(640, 800), cy=(340, 340))
+    img = bg(c, 'stage_front', cam, off=0)
+    stage(img, cam, 1000, tilt=0.8, gy=GY)
+    ly = GY - 500 + 150
+    shadow(img, cam, 900, ly + 2, 50, 8)
+    put(img, cam, 'LILY_16', 900, ly, hand_up(c.t), 'worry', flip=False, t=c.t)
+    for i, ex in enumerate((420, 520, 620)):
+        shadow(img, cam, ex, GY + 2, 50, 8)
+        put(img, cam, 'EXTRA_%d' % (i + 3), ex, GY, hand_up(c.t + i * 0.2), 'worry', flip=False, t=c.t)
+    hx = lerp(200, 800, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
+
+def s20(c):   # 30.10-31.25 lawn_ring_dusk legs fast under window
+    cam = c.cam(z=(1.5, 1.6), cx=(620, 640), cy=(540, 540))
+    img = bg(c, 'lawn_ring_dusk', cam, dark=1, off=c.lt * 200)
+    hx = 620
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    dust_ring(img, cam, hx - 50, GY + 4, (c.lt * 4) % 1)
+    dust_ring(img, cam, hx - 90, GY + 4, (c.lt * 4 + 0.5) % 1)
+    hero(c, img, cam, hx, p=walk_steady(c.t * 1.5), face='worry')
+    k = X(cam, hx, GY - 40, 1.0, 0)
+    k.circ(img, (0, 0), 14 + 6 * (0.5 + 0.5 * math.sin(c.t * 12)), (60, 140, 255), 2.0)
+    return img
+
+
+def s21(c):   # 31.25-32.53 porch washing machine window
+    cam = c.cam(z=(1.0, 1.05), cx=(640, 660), cy=(470, 470))
+    img = bg(c, 'porch', cam, dark=.45, off=0)
+    k = X(cam, 560, GY - 260, 1.0, 0)
+    k.rect(img, -65, -60, 65, 60, (120, 200, 255), 2.6)
+    k.line(img, (0, -80), (0, 80), 4, (60, 90, 120))
+    k.line(img, (-90, 0), (90, 0), 4, (60, 90, 120))
+    peek = sm(0.2, 0.6, c.lt)
+    k.poly(img, [(-30, 80), (-30, 10 - 30 * peek), (0, -20 - 30 * peek), (30, 10 - 30 * peek), (30, 80)], (60, 50, 50), 0)
+    hx = lerp(300, 900, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    chip(c, 'WASHING MACHINE', pos=(640, 96), size=56, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+
+def s22(c):   # 32.53-34.05 stage_front facing her spin
+    cam = c.cam(z=(0.52, 0.56), cx=(780, 800), cy=(330, 330))
+    img = bg(c, 'stage_front', cam, off=0)
+    stage(img, cam, 880, tilt=0.7, gy=GY)
+    ly = GY - 500 + 130
+    shadow(img, cam, 760, ly + 2, 50, 8)
+    put(img, cam, 'LILY_16', 760, ly, hand_up(c.t), 'worry', flip=True, t=c.t)
+    hx = 520
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    spin_fig(img, cam, hx, GY, c.t, rate=1.2, **HERO_28)
+    return img
+
+
+def s23(c):   # 34.05-35.17 stage_front ten steps marks
+    cam = c.cam(z=(0.55, 0.6), cx=(680, 740), cy=(340, 340))
+    img = bg(c, 'stage_front', cam, off=0)
+    stage(img, cam, 1000, tilt=0.72, gy=GY)
+    put(img, cam, 'LILY_16', 880, GY - 500 + 150, hand_up(c.t), 'worry', flip=True, t=c.t)
+    hx = 380
+    for i in range(10):
+        mx = hx + 60 + i * 52
+        k = X(cam, mx, GY + 8, 1.0, 0)
+        k.rect(img, -3, -6, 3, 6, (255, 220, 80) if i < int(1 + 9 * c.u) else (120, 120, 130), 0)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    chip(c, 'TEN STEPS', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+
+def s24(c):   # 35.17-36.60 night_road ten years legs never rested
+    cam = c.cam(z=(1.5, 1.6), cx=(600, 620), cy=(540, 540))
+    img = bg(c, 'night_road', cam, dark=1, off=c.lt * 100)
+    k = X(cam, 1000, 130, 1.0, 0)
+    k.circ(img, (0, 0), 40, (210, 225, 235), 0)
+    k.circ(img, (14, -8), 36, (30, 25, 35), 0)
+    hx = 600
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    k2 = X(cam, hx, GY - 40, 1.0, 0)
+    k2.circ(img, (0, 0), 14 + 5 * (0.5 + 0.5 * math.sin(c.t * 8)), (60, 140, 255), 2.0)
+    return img
+
+
 def placeholder(i, env):
     def f(c):
         cam = c.cam(z=(1.0, 1.05), cx=(640, 640), cy=(470, 470))
@@ -346,7 +434,7 @@ def placeholder(i, env):
 
 CUTS = [(0, 1.4, 'night_road'), (1.4, 2.45, 'night_road'), (2.45, 3.77, 'night_road'), (3.77, 5.1, 'stage_front'), (5.1, 6.4, 'stage_front'), (6.4, 7.9, 'stage_front'), (7.9, 9.78, 'stage_front'), (9.78, 11.15, 'stage_front'), (11.15, 12.9, 'stage_front'), (12.9, 14.99, 'stage_front'), (14.99, 16.79, 'night_road'), (16.79, 18.42, 'stage_front'), (18.42, 20.06, 'night_road'), (20.06, 22.74, 'lawn_ring_dusk'), (22.74, 24.07, 'stage_front'), (24.07, 25.64, 'night_road'), (25.64, 27.27, 'night_road'), (27.27, 28.8, 'lawn_ring_dusk'), (28.8, 30.1, 'stage_front'), (30.1, 31.25, 'lawn_ring_dusk'), (31.25, 32.53, 'porch'), (32.53, 34.05, 'stage_front'), (34.05, 35.17, 'stage_front'), (35.17, 36.6, 'night_road'), (36.6, 38.09, 'night_road'), (38.09, 40.01, 'stage_front'), (40.01, 41.6, 'stage_front'), (41.6, 43.16, 'stage_front'), (43.16, 45.2, 'stage_front'), (45.2, 47.23, 'porch'), (47.23, 49.3, 'stage_front'), (49.3, 51.31, 'stage_front'), (51.31, 52.83, 'stage_front'), (52.83, TOTAL, 'night_road')]
 
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24}
 
 OPTS = {
     1: dict(trans='cut', amb='crickets', sfx=[(0.10,'hum',-20),(0.50,'step',-19),(1.00,'step',-19)]),
@@ -367,6 +455,12 @@ OPTS = {
     16: dict(trans='cut', amb='crickets', sfx=[(0.10,'thud',-17),(0.60,'tick',-19),(1.10,'tick',-19)]),
     17: dict(trans='cut', amb='crickets', sfx=[(0.10,'thud',-16),(0.60,'whoosh',-18),(1.10,'riser',-18)]),
     18: dict(trans='cut', amb='wind', sfx=[(0.05,'whoosh',-18),(0.50,'step',-19),(1.00,'whoosh',-19)]),
+    19: dict(trans='cut', amb='traffic', sfx=[(0.05,'whoosh_hi',-18),(0.50,'step',-19),(1.00,'step',-19)]),
+    20: dict(trans='cut', amb='wind', sfx=[(0.05,'step',-18),(0.50,'heartbeat',-17),(0.95,'step',-19)]),
+    21: dict(trans='cut', amb='crickets', sfx=[(0.10,'tick',-19),(0.60,'hum',-20),(1.10,'tick',-19)]),
+    22: dict(trans='cut', amb='hum', sfx=[(0.05,'whoosh',-18),(0.70,'thud',-17),(1.30,'whoosh',-20)]),
+    23: dict(trans='cut', amb='hum', sfx=[(0.10,'tick',-19),(0.50,'heartbeat',-17),(0.95,'tick',-19)]),
+    24: dict(trans='cut', amb='crickets', sfx=[(0.10,'step',-19),(0.60,'drone',-20),(1.10,'step',-19)]),
 }
 
 SHOTS = []
