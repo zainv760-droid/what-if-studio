@@ -472,6 +472,98 @@ def s30(c):   # 42.76-44.10 lawn_ring_dusk, Lily on back points at his feet
     ft.circ(img, (0, 0), 26 + 8 * pk, (60, 210, 240), 2.0)
     return img
 
+def s31(c):   # 44.10-45.32 porch, Lily skips and half-spins, hero marches watching
+    cam = c.cam(z=(1.05, 1.15), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'porch', cam, off=c.lt * 30)
+    hx = lerp(330, 430, c.u)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    lx = 800 + 40 * math.sin(c.u * math.pi)
+    skip = 22 * abs(math.sin(c.t * math.pi * 3.0))
+    spin = 25 * math.sin(c.u * math.pi * 2.0)
+    shadow(img, cam, lx, GY + 2, 46 - skip * 0.3, 8)
+    put(img, cam, 'LILY_9', lx, GY - skip, pose_stand(c.t), 'happy', flip=True, t=c.t, deg=spin)
+    for i in range(3):
+        a = c.t * 6 + i * 2.1
+        mk = X(cam, lx + 50 * math.cos(a), GY - 6 + 6 * math.sin(a), 1.0)
+        mk.circ(img, (0, 0), 4, (210, 210, 220), 1.5)
+    return img
+
+def s32(c):   # 45.32-46.90 lawn_ring_night, extreme close: left toe plants, grinds circle
+    cam = c.cam(z=(1.5, 1.65), cx=(640, 640), cy=(GY - 60, GY - 55))
+    img = bg(c, 'lawn_ring_night', cam, off=c.lt * 10)
+    px = 640
+    grind = sm(0.25, 0.9, c.u)
+    twist = 14 * math.sin(c.t * 9) * grind
+    lg = X(cam, px, GY + 6, 1.0, deg=twist * 0.3)
+    lg.rect(img, -20, -230, 20, -20, (60, 52, 46), 2.6)
+    lg.poly(img, [(-26, -22), (74, -22), (82, 8), (-26, 8)], (40, 40, 48), 2.6)
+    lg.rect(img, -26, 0, 80, 8, (210, 210, 215), 2.0)
+    rg = X(cam, px + 170, GY + 6, 1.0, deg=-10)
+    rg.rect(img, -20, -230, 20, -50, (60, 52, 46), 2.6)
+    rg.poly(img, [(-26, -52), (70, -52), (78, -26), (-26, -26)], (40, 40, 48), 2.6)
+    tr = X(cam, px + 70, GY + 10, 1.0)
+    rr = 20 + 50 * grind
+    pts = [(rr * math.cos(i / 24 * 2 * math.pi), 0.28 * rr * math.sin(i / 24 * 2 * math.pi)) for i in range(int(24 * grind) + 2)]
+    if len(pts) > 1:
+        tr.pl(img, pts, (90, 60, 40), 3)
+    dust_ring(img, cam, px + 70, GY + 10, grind * 0.6)
+    return img
+
+def s33(c):   # 46.90-48.40 lawn_ring_night, right foot circles planted toe
+    cam = c.cam(z=(1.4, 1.55), cx=(640, 640), cy=(GY - 70, GY - 65))
+    img = bg(c, 'lawn_ring_night', cam, off=c.lt * 10)
+    px = 600
+    ang = c.u * 2 * math.pi
+    lg = X(cam, px, GY + 6, 1.0)
+    lg.rect(img, -20, -230, 20, -20, (60, 52, 46), 2.6)
+    lg.poly(img, [(-26, -22), (74, -22), (82, 8), (-26, 8)], (40, 40, 48), 2.6)
+    cx0, cy0 = px + 40, GY + 12
+    R = 190
+    tr = X(cam, cx0, cy0, 1.0)
+    pts = [(R * math.cos(a), 0.22 * R * math.sin(a)) for a in [i * 0.2 for i in range(int(ang / 0.2) + 1)]]
+    if len(pts) > 1:
+        tr.pl(img, pts, (90, 60, 40), 3)
+    fx = cx0 + R * math.cos(ang)
+    fy = cy0 + 0.22 * R * math.sin(ang)
+    lift = 16 * abs(math.sin(c.t * math.pi * 3.4))
+    rg = X(cam, fx, fy - lift, 1.0)
+    rg.rect(img, -20, -200, 20, -22, (60, 52, 46), 2.6)
+    rg.poly(img, [(-24, -24), (60, -24), (68, 6), (-24, 6)], (40, 40, 48), 2.6)
+    return img
+
+def s34(c):   # 48.40-50.04 lawn_ring_night, hero spins on the spot
+    cam = c.cam(z=(1.05, 1.18), cx=(640, 650), cy=(476, 462))
+    img = bg(c, 'lawn_ring_night', cam, off=0)
+    x = 640
+    dust_ring(img, cam, x, GY + 4, c.lt * 1.2)
+    spin_fig(img, cam, x, GY, c.t, rate=0.7, **HERO_18W)
+    chip(c, 'SPIN ON THE SPOT', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+def s35(c):   # 50.04-51.59 night_road, wide hero marching empty road stars
+    cam = c.cam(z=(0.95, 1.02), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'night_road', cam, off=c.lt * 100)
+    hx = lerp(380, 760, c.u)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    g = 0.5 + 0.5 * math.sin(c.t * 11)
+    gl = X(cam, hx, GY - 14, 1.0)
+    gl.circ(img, (0, 0), 5 + 7 * g, (120, 240, 255), 1.5)
+    for i in range(14):
+        sx = (i * 97 + 40) % 1280
+        sy = 40 + (i * 53) % 190
+        r = 1 + int(1.5 * (0.5 + 0.5 * math.sin(c.t * 4 + i)))
+        cv2.circle(img, (sx, sy), r, (240, 240, 255), -1)
+    return img
+
+def s36(c):   # 51.59-53.20 lawn night, hero spins under lit home window
+    cam = c.cam(z=(1.0, 1.08), cx=(640, 650), cy=(476, 466))
+    img = bg(c, 'lawn_ring_night', cam, off=0)
+    x = 640
+    dust_ring(img, cam, x, GY + 4, c.lt * 1.2)
+    spin_fig(img, cam, x, GY, c.t, rate=0.7, **HERO_18W)
+    return img
+
+
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -483,7 +575,7 @@ def placeholder(i, env):
 
 CUTS = [(0.0, 1.5, 'office'), (1.5, 3.0, 'meeting_room'), (3.0, 4.78, 'vance_office'), (4.78, 6.35, 'office'), (6.35, 7.98, 'driveway_truck'), (7.98, 8.82, 'desert_day'), (8.82, 9.6, 'bridge_day'), (9.6, 10.56, 'city_street_night'), (10.56, 12.4, 'highway'), (12.4, 14.0, 'snow_road'), (14.0, 15.54, 'mountain_pass'), (15.54, 17.7, 'night_road'), (17.7, 19.5, 'rain_road'), (19.5, 20.48, 'porch'), (20.48, 22.5, 'lawn_ring_dusk'), (22.5, 24.27, 'lawn_ring_night'), (24.27, 25.6, 'lawn_ring_day'), (25.6, 26.73, 'porch'), (26.73, 28.08, 'lawn_ring_day'), (28.08, 29.6, 'lawn_ring_dusk'), (29.6, 31.78, 'yard'), (31.78, 33.07, 'garden'), (33.07, 34.6, 'lawn_ring_dusk'), (34.6, 36.2, 'lawn_ring_dusk'), (36.2, 37.5, 'lawn_ring_night'), (37.5, 38.84, 'lawn_ring_night'), (38.84, 40.46, 'lawn_ring_day'), (40.46, 41.6, 'yard'), (41.6, 42.76, 'garden'), (42.76, 44.1, 'lawn_ring_dusk'), (44.1, 45.32, 'porch'), (45.32, 46.9, 'lawn_ring_night'), (46.9, 48.4, 'lawn_ring_night'), (48.4, 50.04, 'lawn_ring_night'), (50.04, 51.59, 'night_road'), (51.59, 53.195, 'porch')]
 assert len(CUTS) == 36
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24, 25: s25, 26: s26, 27: s27, 28: s28, 29: s29, 30: s30}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24, 25: s25, 26: s26, 27: s27, 28: s28, 29: s29, 30: s30, 31: s31, 32: s32, 33: s33, 34: s34, 35: s35, 36: s36}
 
 OPTS = {
 1: dict(trans='cut', amb='room', sfx=[(0.1, 'sting', -14), (0.5, 'tick', -17), (1.0, 'heartbeat', -17)]),
@@ -516,6 +608,12 @@ OPTS = {
     28: dict(trans='whip', amb='birds', sfx=[(0.1, 'tick', -17), (0.5, 'whoosh', -16), (0.9, 'ping', -15)]),
     29: dict(trans='cut', amb='birds', sfx=[(0.1, 'whoosh', -15), (0.8, 'step', -16), (1.0, 'thud', -15)]),
     30: dict(trans='dissolve', amb='crickets', sfx=[(0.1, 'hum', -19), (0.7, 'ping', -16), (1.1, 'step', -17)]),
+31: dict(trans='cut', amb='birds', sfx=[(0.1, 'ping', -16), (0.6, 'tick', -17), (1.0, 'step', -17)]),
+    32: dict(trans='zoom', amb='crickets', sfx=[(0.1, 'tick', -17), (0.8, 'step', -16), (1.3, 'thud', -15)]),
+    33: dict(trans='cut', amb='crickets', sfx=[(0.1, 'step', -16), (0.7, 'whoosh', -16), (1.2, 'tick', -16)]),
+    34: dict(trans='zoom', amb='crickets', sfx=[(0.1, 'whoosh_hi', -15), (0.9, 'swell', -16), (1.4, 'ping', -15)]),
+    35: dict(trans='dissolve', amb='crickets', sfx=[(0.1, 'step', -16), (0.6, 'hum', -19), (1.1, 'heartbeat', -16)]),
+    36: dict(trans='dissolve', amb='crickets', sfx=[(0.1, 'hum', -19), (0.7, 'tick', -17), (1.3, 'heartbeat', -15)]),
 }
 
 SHOTS = []
