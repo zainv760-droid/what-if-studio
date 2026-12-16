@@ -184,6 +184,86 @@ def s06(c):   # 9.42-11.27 desert_night sun touches hill
     return img
 
 
+def s07(c):   # 11.27-12.09 night_road click anklet latch
+    cam = c.cam(z=(2.2, 2.4), cx=(600, 600), cy=(GY - 40, GY - 40))
+    img = bg(c, 'night_road', cam, dark=1, off=0)
+    hx = 600
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    k = X(cam, hx, GY - 40, 1.0, 0)
+    op = sm(0.4, 0.9, c.lt)
+    k.circ(img, (0, 0), 16 + 7 * op, (60, 140, 255), 2.6)
+    k.circ(img, (0, 0), 12, (140, 220, 255), 0)
+    k.rect(img, -4 - 14 * op, -34, 4 - 14 * op, -26, (190, 190, 200), 2.0)
+    chip(c, 'CLICK', pos=(300, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+
+def s08(c):   # 12.09-13.75 night_road anklet falls off bounce
+    cam = c.cam(z=(1.6, 1.7), cx=(600, 640), cy=(540, 540))
+    img = bg(c, 'night_road', cam, dark=1, off=0)
+    hx = lerp(540, 640, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    t = c.lt
+    ax = lerp(560, 480, c.u)
+    ay = GY - 30 - 80 * abs(math.sin(t * 4.0)) * (1 - 0.5 * t)
+    k = X(cam, ax, ay, 1.0, 0)
+    k.circ(img, (0, 0), 20, (150, 150, 160), 2.6)
+    k.circ(img, (0, 0), 11, (40, 30, 30), 0)
+    return img
+
+
+def s09(c):   # 13.75-15.41 night_road one more step
+    cam = c.cam(z=(1.0, 1.04), cx=(620, 680), cy=(470, 470))
+    img = bg(c, 'night_road', cam, dark=1, off=c.lt * 40)
+    k = X(cam, 1050, 340, 1.0, 0)
+    for r, col in ((90, (40, 90, 150)), (58, (60, 140, 230)), (30, (110, 200, 255))):
+        k.circ(img, (0, 0), r, col, 0)
+    hx = lerp(480, 580, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    lx = 400
+    shadow(img, cam, lx, GY + 2, 40, 6)
+    put(img, cam, 'LILY_16', lx, GY, pose_stand(c.t), 'worry', flip=False, t=c.t)
+    return img
+
+
+def s10(c):   # 15.41-17.27 lawn_ring_dusk try not another
+    cam = c.cam(z=(1.1, 1.16), cx=(620, 630), cy=(470, 470))
+    img = bg(c, 'lawn_ring_dusk', cam, dark=1, off=0)
+    jx = 5 * math.sin(c.t * 35)
+    hx = 620 + jx
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    put(img, cam, 'HERO_28', hx, GY, pose_stand(c.t), 'worry', flip=False, t=c.t)
+    lx = 440
+    shadow(img, cam, lx, GY + 2, 40, 6)
+    put(img, cam, 'LILY_16', lx, GY, pose_stand(c.t), 'worry', flip=False, t=c.t)
+    return img
+
+
+def s11(c):   # 17.27-19.15 lawn_ring_dusk legs do not understand
+    cam = c.cam(z=(1.5, 1.6), cx=(620, 620), cy=(540, 540))
+    img = bg(c, 'lawn_ring_dusk', cam, dark=1, off=0)
+    hx = 620
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    dust_ring(img, cam, hx - 40, GY + 4, (c.lt * 3) % 1)
+    dust_ring(img, cam, hx + 40, GY + 4, (c.lt * 3 + 0.5) % 1)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
+
+def s12(c):   # 19.15-20.51 lawn_ring_dusk knees shake
+    jx = 7 * math.sin(c.t * 38)
+    jy = 5 * math.sin(c.t * 31)
+    cam = c.cam(z=(1.6, 1.7), cx=(620 + jx, 620 + jx), cy=(540 + jy, 540 + jy))
+    img = bg(c, 'lawn_ring_dusk', cam, dark=1, off=0)
+    hx = 620
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx + 4 * math.sin(c.t * 30), p=walk_steady(c.t), face='worry')
+    return img
+
+
 def placeholder(i, env):
     def f(c):
         cam = c.cam(z=(1.0, 1.05), cx=(640, 640), cy=(470, 470))
@@ -194,7 +274,7 @@ def placeholder(i, env):
 
 CUTS = [(0, 1.63, 'night_road'), (1.63, 3.3, 'stage_front'), (3.3, 5.2, 'tv_studio'), (5.2, 7.2, 'stage_front'), (7.2, 9.42, 'tv_studio'), (9.42, 11.27, 'desert_night'), (11.27, 12.09, 'night_road'), (12.09, 13.75, 'night_road'), (13.75, 15.41, 'night_road'), (15.41, 17.27, 'lawn_ring_dusk'), (17.27, 19.15, 'lawn_ring_dusk'), (19.15, 20.51, 'lawn_ring_dusk'), (20.51, 22.62, 'highway'), (22.62, 24.76, 'lawn_ring_dusk'), (24.76, 25.84, 'lawn_ring_dusk'), (25.84, 27.2, 'lawn_ring_dusk'), (27.2, 28.21, 'lawn_ring_dusk'), (28.21, 30.02, 'lawn_ring_dusk'), (30.02, 30.61, 'lawn_ring_dusk'), (30.61, 31.86, 'lawn_ring_dusk'), (31.86, 33.22, 'lawn_ring_dusk'), (33.22, 34.19, 'lawn_ring_dusk'), (34.19, 35.8, 'lawn_ring_dusk'), (35.8, 37.36, 'lawn_ring_dusk'), (37.36, 39.14, 'porch'), (39.14, 41.14, 'lawn_ring_dusk'), (41.14, 42.65, 'desert_night'), (42.65, TOTAL, 'night_road')]
 
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12}
 
 OPTS = {
     1: dict(trans='cut', amb='crickets', sfx=[(0.05,'slam',-17),(0.50,'whoosh_down',-18),(1.10,'thud',-18)]),
@@ -203,6 +283,12 @@ OPTS = {
     4: dict(trans='cut', amb='traffic', sfx=[(0.10,'sting',-17),(0.80,'whoosh',-19),(1.50,'sting',-20)]),
     5: dict(trans='cut', amb='hum', sfx=[(0.10,'swell',-18),(0.90,'tick',-19),(1.70,'tick',-19)]),
     6: dict(trans='cut', amb='wind', sfx=[(0.10,'hum',-20),(0.80,'riser',-18),(1.50,'hum',-20)]),
+    7: dict(trans='cut', amb='crickets', sfx=[(0.05,'tick',-19),(0.30,'clank',-17),(0.60,'tick',-19)]),
+    8: dict(trans='cut', amb='crickets', sfx=[(0.05,'clank',-16),(0.50,'thud',-18),(1.10,'clank',-19)]),
+    9: dict(trans='cut', amb='crickets', sfx=[(0.10,'step',-19),(0.80,'heartbeat',-17),(1.40,'step',-20)]),
+    10: dict(trans='cut', amb='wind', sfx=[(0.10,'heartbeat',-17),(0.90,'drone',-20),(1.50,'heartbeat',-18)]),
+    11: dict(trans='cut', amb='wind', sfx=[(0.10,'step',-19),(0.60,'tick',-19),(1.20,'heartbeat',-17)]),
+    12: dict(trans='cut', amb='wind', sfx=[(0.10,'drone',-20),(0.60,'tick',-19),(1.10,'tick',-19)]),
 }
 
 SHOTS = []
