@@ -715,6 +715,104 @@ def s30(c):   # 45.27-47.64 office, wide: a stack of contract pages slams onto t
         c.fx['flash'] = .45 * max(0, 1 - d / .1)
     return img
 
+# ---------------------------------------------------------------- 31-36: "Walk for me", every week, her doctors + school, everything, broke parents, taped shoes
+def s31(c):   # 47.64-49.20 yard: Vance, open hand, "Walk for me"; the hero marches
+    cam = c.cam(z=(1.0, 1.12), cx=(640, 700), cy=(476, 472))
+    img = bg(c, 'yard', cam, off=c.lt * 40)
+    hero(c, img, cam, 300 + 160 * c.u, p=walk_steady(c.t), face='worry')
+    pv = pose_stand(c.t); pv['sweat'] = 0
+    arm_to(pv, 1, 930, GY, 1.0, (930 + 82 + 8 * math.sin(c.lt * 5), GY - 118), down=False)
+    shadow(img, cam, 930, GY + 2, 56, 8)
+    put(img, cam, 'VANCE_GRIN', 930, GY, pv, 'happy', flip=True, t=c.t, teeth=.5)
+    return img
+
+def s32(c):   # 49.20-51.38 four panels (bridge / desert / snow / city): he walks across every one; chip EVERY WEEK
+    cam = Cam(1.0, W / 2, H / 2)
+    out = np.zeros((H, W, 3), np.uint8)
+    envs = ('bridge_day', 'desert_day', 'snow_road', 'city_street_day')
+    for i, env in enumerate(envs):
+        t_in = i * .28
+        k = sm(t_in, t_in + .18, c.lt)
+        if k <= 0: continue
+        pimg = background(cam, env, 0, 0, c.lt * 160, 1.0, c.flick)
+        shadow(pimg, cam, 200 + 760 * c.u, GY + 2, 62, 9)
+        put(pimg, cam, spec(HERO_18W, s=1.25), 200 + 760 * c.u, GY, walk_steady(c.t + i * .13), 'worry', t=c.t)
+        sm_ = cv2.resize(pimg, (W // 2, H // 2), interpolation=cv2.INTER_AREA)
+        x0, y0 = (i % 2) * (W // 2), (i // 2) * (H // 2)
+        if k < 1: sm_ = (sm_.astype(np.float32) * k).astype(np.uint8)
+        out[y0:y0 + H // 2, x0:x0 + W // 2] = sm_
+    cv2.line(out, (W // 2, 0), (W // 2, H), (250, 250, 250), 6); cv2.line(out, (0, H // 2), (W, H // 2), (250, 250, 250), 6)
+    chip(c, 'EVERY WEEK', pos=(640, 360), size=104, col=(255, 218, 50), anim='pop', t0=1.1, box=True)
+    return out
+
+def coin(img, x, y, r, rot):
+    w = max(2, int(abs(math.cos(rot)) * r))
+    cv2.ellipse(img, (int(x), int(y)), (w + 3, r + 3), 0, 0, 360, INK, -1, cv2.LINE_AA)
+    cv2.ellipse(img, (int(x), int(y)), (w, r), 0, 0, 360, (60, 200, 250), -1, cv2.LINE_AA)
+    cv2.ellipse(img, (int(x), int(y)), (max(1, int(w * .62)), int(r * .62)), 0, 0, 360, (40, 160, 225), 2, cv2.LINE_AA)
+
+def s33(c):   # 51.38-53.48 split screen: Lily at the doctor (left) | Lily at school (right); Vance's hand drops coins across both
+    cam = Cam(1.0, W / 2, H / 2)
+    L = background(cam, 'exam_room', 0, 0, 0, 1.0, c.flick)
+    put(L, cam, 'DOCTOR_1', 190, GY, stand('DOCTOR_1', c.t), 'calm', t=c.t)
+    shadow(L, cam, 420, GY + 2, 40, 7); put(L, cam, LILY_6, 420, GY, pose_stand(c.t), 'happy', flip=True, t=c.t)
+    R = background(cam, 'hall', 0, 0, 0, 1.0, c.flick)
+    o = X(cam, 960, 190, 1.0); o.rect(R, -170, -38, 170, 38, (230, 236, 244), 3.4)
+    add_text('SCHOOL', (960, 190), 52, (40, 40, 60), 0)
+    sh_ = X(cam, 920, GY, 1.0); sh_.rect(R, -46, -150, -14, -70, (60, 60, 210), 2.4)
+    shadow(R, cam, 960, GY + 2, 40, 7); put(R, cam, LILY_6, 960, GY, pose_stand(c.t), 'happy', t=c.t)
+    img = np.zeros((H, W, 3), np.uint8)
+    img[:, :W // 2] = L[:, :W // 2]; img[:, W // 2:] = R[:, W // 2:]
+    cv2.line(img, (W // 2, 0), (W // 2, H), (250, 250, 250), 6)
+    hy = 40 + 20 * math.sin(c.lt * 3)
+    ox = X(cam, 640, 0, 1.0); ox.rect(img, -60, -200, 60, 52 + hy * 0, (40, 36, 54), 3)
+    big_hand(img, cam, 640, 70 + 10 * math.sin(c.lt * 4), 1.15, curl=0, col=SKIN)
+    for j in range(14):
+        ph = (c.lt * .95 - j * .13)
+        if ph < 0 or ph > 1.2: continue
+        side = -1 if j % 2 else 1
+        x = 640 + side * (40 + 230 * ph * (.5 + .5 * ((j * 7) % 5) / 4)); y = 130 + 560 * ph * ph
+        coin(img, x, min(y, GY + 40), 17, c.lt * 9 + j)
+    return img
+
+def s34(c):   # 53.48-54.68 mountain pass: Vance, arms wide, towers over the tiny hero
+    cam = c.cam(z=(1.0, 1.1), cx=(640, 660), cy=(480, 470))
+    img = bg(c, 'mountain_pass', cam, off=c.lt * 30)
+    hero(c, img, cam, 250 + 140 * c.u, p=walk_steady(c.t), face='worry', s=.34)
+    shadow(img, cam, 860, GY + 4, 130, 14)
+    put(img, cam, spec('VANCE_GRIN', s=1.9), 860, GY + 4, open_arms(c.t, run=False), 'happy', flip=False, t=c.t, teeth=.7)
+    return img
+
+def paper_bill(img, cam, x, y, deg=0.0, s=1.0):
+    o = X(cam, x, y, s, deg); o.rect(img, -26, -34, 26, 34, (245, 245, 250), 2.4)
+    o.rect(img, -18, -24, 14, -20, (60, 60, 210), 0); o.rect(img, -18, -14, 18, -11, (150, 150, 160), 0); o.rect(img, -18, -6, 18, -3, (150, 150, 160), 0)
+
+def wallet(img, cam, x, y, s=1.0, deg=0.0, open_=1.0):
+    o = X(cam, x, y, s, deg); o.rect(img, -34, -22, 34, 22, (60, 90, 150), 2.8)
+    o.poly(img, [(-34, -22), (34, -22), (34 - 10 * open_, -22 - 30 * open_), (-34 + 10 * open_, -22 - 30 * open_)], (80, 112, 170), 2.8)
+    o.rect(img, -24, -14, 24, 12, (40, 56, 98), 0)
+
+def s35(c):   # 54.68-56.16 living room: Dad with a pile of bills, Mom shows the empty wallet
+    cam = c.cam(z=(1.0, 1.12), cx=(640, 660), cy=(476, 470))
+    img = bg(c, 'living_room', cam)
+    xd, xm = 470, 760
+    pd = stand('DAD', c.t); pd['tilt'] = .12; arm_to(pd, 1, xd, GY, 1.0, (xd + 46, GY - 112))
+    inf = put(img, cam, 'DAD', xd, GY, pd, 'worry', t=c.t); shadow(img, cam, xd, GY + 2, 44, 7)
+    hx, hy = inf['hands'][1]
+    for j in range(4): paper_bill(img, cam, hx + 8 + 5 * j, hy - 6 - 3 * j, deg=-8 + 7 * j + 2 * math.sin(c.t * 3 + j), s=.9)
+    pm = stand('MOM', c.t); pm['tilt'] = .1; arm_to(pm, 1, xm, GY, 1.0, (xm - 42, GY - 118), down=False)
+    inf2 = put(img, cam, 'MOM', xm, GY, pm, 'worry', flip=True, t=c.t); shadow(img, cam, xm, GY + 2, 44, 7)
+    wx, wy = inf2['hands'][1]
+    wallet(img, cam, wx - 20, wy - 14, .9, deg=-10 + 6 * math.sin(c.t * 4), open_=1.0)
+    return img
+
+def s36(c):   # 56.16-57.99 autumn forest, low and close: duct-taped shoes, the sole flaps with every step
+    cam = c.cam(z=(1.25, 1.45), cx=(640, 640), cy=(GY - 70, GY - 62))
+    img = bg(c, 'forest', cam, off=c.lt * 120)
+    rock = 5 * math.sin(c.t * math.pi * 1.7)
+    taped_shoes(img, cam, 640, GY + 6 - 3 * abs(math.sin(c.t * math.pi * 1.7)), 1.0, deg=rock, t=c.t)
+    return img
+
 # ---------------------------------------------------------------- placeholders (19-41), coded in steps 7-10
 def placeholder(i, env):
     def fn(c):
@@ -739,7 +837,7 @@ CUTS = [
     (63.72, TOTAL, 'office'),
 ]
 assert len(CUTS) == 41 and abs(CUTS[-1][1] - TOTAL) < 1e-6
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24, 25: s25, 26: s26, 27: s27, 28: s28, 29: s29, 30: s30}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24, 25: s25, 26: s26, 27: s27, 28: s28, 29: s29, 30: s30, 31: s31, 32: s32, 33: s33, 34: s34, 35: s35, 36: s36}
 
 OPTS = {
     1: dict(trans='cut', amb='crickets', sfx=[(0.3, 'step', -17), (0.8, 'step', -17), (0.9, 'ping', -16), (1.3, 'tick', -16)]),
@@ -772,6 +870,12 @@ OPTS = {
     28: dict(trans='zoom', amb='hum', sfx=[(0.05, 'sting', -14), (0.08, 'ping', -16), (0.5, 'swell', -22), (1.0, 'tick', -20)]),
     29: dict(trans='cut', amb='room', sfx=[(0.1, 'swell', -22), (0.6, 'tick', -19), (1.0, 'ping', -15), (1.05, 'sting', -17)]),
     30: dict(trans='push', amb='room', sfx=[(0.1, 'tick', -19), (0.9, 'whoosh_down', -18), (1.53, 'slam', -9), (1.53, 'impact', -8), (1.6, 'whoosh', -22)]),
+    31: dict(trans='cut', amb='birds', sfx=[(0.05, 'sting', -15), (0.25, 'heavy_step', -12), (0.8, 'heavy_step', -12), (1.35, 'heavy_step', -12), (0.2, 'tick', -19)]),
+    32: dict(trans='whip', amb='traffic', sfx=[(0.0, 'whoosh', -19), (0.28, 'whoosh', -19), (0.56, 'whoosh', -19), (0.84, 'whoosh', -19), (1.1, 'ping', -15), (0.3, 'step', -18), (0.8, 'step', -18), (1.5, 'step', -18)]),
+    33: dict(trans='push', amb='room', sfx=[(0.1, 'swell', -23), (0.45, 'tick', -17), (0.5, 'ping', -17), (0.9, 'tick', -17), (1.3, 'ping', -16), (1.5, 'tick', -16), (1.8, 'tick', -16)]),
+    34: dict(trans='zoom', amb='wind', sfx=[(0.02, 'whoosh_hi', -19), (0.1, 'swell', -19), (0.6, 'step', -22), (1.0, 'step', -22)]),
+    35: dict(trans='cut', amb='room', sfx=[(0.0, 'drone', -23), (0.2, 'thud', -14), (0.8, 'tick', -18), (1.2, 'thud', -16)]),
+    36: dict(trans='whip', amb='wind', sfx=[(0.1, 'tick', -17), (0.3, 'step', -16), (0.6, 'thud', -14), (0.85, 'step', -16), (1.15, 'thud', -14), (1.4, 'step', -16), (1.7, 'thud', -14)]),
 }
 
 SHOTS = []
