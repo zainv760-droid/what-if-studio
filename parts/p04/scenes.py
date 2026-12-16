@@ -257,6 +257,91 @@ def s12(c):   # 15.54-17.70 night_road, earth, path wraps the globe and closes t
     chip(c, 'ONCE AROUND THE EARTH', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
     return img
 
+def s13(c):   # 17.70-19.50 rain_road, hero in the rain, black truck pulls up beside him, headlights flare
+    cam = c.cam(z=(1.0, 1.1), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'rain_road', cam, off=c.lt * 110)
+    tx = lerp(1650, 1010, eo(c.u))
+    black_truck(img, cam, tx, GY - 6, 0.85, flip=True, t=c.t, lights=True)
+    hx = lerp(260, 520, c.u)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    fl = 0.18 * sm(0.3, 0.9, c.u)
+    glow = np.full_like(img, (200, 240, 255))
+    img = cv2.addWeighted(img, 1 - fl, glow, fl, 0)
+    for i in range(26):
+        rx = (i * 53 + c.lt * 300) % 1280
+        ry = (i * 97 + c.lt * 1500) % 720
+        cv2.line(img, (int(rx), int(ry)), (int(rx - 8), int(ry + 26)), (210, 200, 190), 1)
+    chip(c, 'EVERY MONTH', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+def s14(c):   # 19.50-20.48 porch, warm door light, calendar week flips past
+    cam = c.cam(z=(1.05, 1.15), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'porch', cam, off=c.lt * 40)
+    warm = np.full_like(img, (90, 170, 255))
+    img = cv2.addWeighted(img, 0.88, warm, 0.12, 0)
+    hx = lerp(300, 560, c.u)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    bx, by = 960, 250
+    cb = X(cam, bx, by, 1.0)
+    cb.rect(img, -130, -110, 130, 110, (60, 60, 200), 2.6)
+    cb.rect(img, -116, -80, 116, 96, (245, 245, 240), 2.0)
+    pg = min(6, int(c.u * 7))
+    fr = (c.u * 7) % 1.0
+    cb.rect(img, -116, -80, 116, -80 + 176 * (1 - fr) * 0.35, (225, 225, 220), 2.0)
+    add_text(str(pg + 1), (bx - 36, by + 50), 110, (40, 40, 60), 0)
+    chip(c, 'ONE WEEK', pos=(640, 96), size=90, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+def s15(c):   # 20.48-22.50 lawn_ring_dusk, Lily runs out and takes his hand
+    cam = c.cam(z=(1.1, 1.22), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'lawn_ring_dusk', cam, off=c.lt * 70)
+    split = 0.5
+    if c.u < split:
+        hx = lerp(330, 520, c.u / split)
+        lx = lerp(1200, 700, eo(c.u / split))
+        hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+        shadow(img, cam, lx, GY + 2, 40, 7)
+        put(img, cam, 'LILY_6', lx, GY, lily_run(c.t), 'happy', flip=True, t=c.t)
+    else:
+        x = lerp(560, 760, (c.u - split) / (1 - split))
+        pair_walk(img, cam, x, GY, c.t, lily=LILY_6, ratio=2.0)
+    return img
+
+def s16(c):   # 22.50-24.27 lawn_ring_night, one lap hand in hand
+    cam = c.cam(z=(1.15, 1.35), cx=(640, 660), cy=(GY - 120, GY - 105))
+    img = bg(c, 'lawn_ring_night', cam, off=c.lt * 70)
+    x = lerp(480, 800, c.u)
+    pair_walk(img, cam, x, GY, c.t, lily=LILY_6, ratio=2.0)
+    return img
+
+def s17(c):   # 24.27-25.60 lawn_ring_day, hero marches the ring, year counter flips 1 -> 3
+    cam = c.cam(z=(1.0, 1.1), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'lawn_ring_day', cam, off=c.lt * 90)
+    hx = lerp(300, 700, c.u)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    bx, by = 1000, 250
+    yr = 1 if c.u < 0.3 else (2 if c.u < 0.55 else 3)
+    cb = X(cam, bx, by, 1.0)
+    cb.rect(img, -110, -100, 110, 100, (40, 40, 60), 2.6)
+    cb.rect(img, -98, -88, 98, 88, (245, 245, 240), 2.0)
+    add_text(str(yr), (bx - 34, by + 46), 150, (40, 40, 60), 0)
+    chip(c, 'YEAR THREE', pos=(640, 96), size=90, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+def s18(c):   # 25.60-26.73 porch, LILY_9 tall and proud beside marching hero
+    cam = c.cam(z=(1.05, 1.15), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'porch', cam, off=c.lt * 30)
+    hx = lerp(430, 520, c.u)
+    lx = hx + 230
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    shadow(img, cam, lx, GY + 2, 46, 8)
+    put(img, cam, 'LILY_9', lx, GY, walk_steady(c.t), 'happy', flip=True, t=c.t)
+    hm = X(cam, lx + 130, GY, 1.0)
+    hm.line(img, (-40, -190), (40, -190), 4, (60, 210, 240))
+    hm.line(img, (0, -190), (0, 0), 2, (150, 150, 160))
+    chip(c, 'SHE IS NINE', pos=(640, 96), size=80, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -268,7 +353,7 @@ def placeholder(i, env):
 
 CUTS = [(0.0, 1.5, 'office'), (1.5, 3.0, 'meeting_room'), (3.0, 4.78, 'vance_office'), (4.78, 6.35, 'office'), (6.35, 7.98, 'driveway_truck'), (7.98, 8.82, 'desert_day'), (8.82, 9.6, 'bridge_day'), (9.6, 10.56, 'city_street_night'), (10.56, 12.4, 'highway'), (12.4, 14.0, 'snow_road'), (14.0, 15.54, 'mountain_pass'), (15.54, 17.7, 'night_road'), (17.7, 19.5, 'rain_road'), (19.5, 20.48, 'porch'), (20.48, 22.5, 'lawn_ring_dusk'), (22.5, 24.27, 'lawn_ring_night'), (24.27, 25.6, 'lawn_ring_day'), (25.6, 26.73, 'porch'), (26.73, 28.08, 'lawn_ring_day'), (28.08, 29.6, 'lawn_ring_dusk'), (29.6, 31.78, 'yard'), (31.78, 33.07, 'garden'), (33.07, 34.6, 'lawn_ring_dusk'), (34.6, 36.2, 'lawn_ring_dusk'), (36.2, 37.5, 'lawn_ring_night'), (37.5, 38.84, 'lawn_ring_night'), (38.84, 40.46, 'lawn_ring_day'), (40.46, 41.6, 'yard'), (41.6, 42.76, 'garden'), (42.76, 44.1, 'lawn_ring_dusk'), (44.1, 45.32, 'porch'), (45.32, 46.9, 'lawn_ring_night'), (46.9, 48.4, 'lawn_ring_night'), (48.4, 50.04, 'lawn_ring_night'), (50.04, 51.59, 'night_road'), (51.59, 53.195, 'porch')]
 assert len(CUTS) == 36
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18}
 
 OPTS = {
 1: dict(trans='cut', amb='room', sfx=[(0.1, 'sting', -14), (0.5, 'tick', -17), (1.0, 'heartbeat', -17)]),
@@ -283,6 +368,12 @@ OPTS = {
     10: dict(trans='dissolve', amb='wind', sfx=[(0.1, 'tick', -17), (0.6, 'hum', -19), (1.1, 'tick', -16)]),
     11: dict(trans='cut', amb='wind', sfx=[(0.1, 'riser', -17), (0.65, 'impact', -13), (0.7, 'ping', -15)]),
     12: dict(trans='zoom', amb='hum', sfx=[(0.1, 'swell', -16), (1.0, 'tick', -17), (1.85, 'impact', -13)]),
+13: dict(trans='whip', amb='traffic', sfx=[(0.1, 'whoosh_down', -15), (0.9, 'step', -16), (1.4, 'thud', -14)]),
+    14: dict(trans='cut', amb='birds', sfx=[(0.1, 'ping', -16), (0.5, 'tick', -17), (0.8, 'tick', -16)]),
+    15: dict(trans='dissolve', amb='crickets', sfx=[(0.1, 'step', -18), (0.9, 'ping', -17), (1.5, 'step', -17)]),
+    16: dict(trans='dissolve', amb='crickets', sfx=[(0.1, 'hum', -19), (0.8, 'step', -17), (1.3, 'heartbeat', -17)]),
+    17: dict(trans='cut', amb='birds', sfx=[(0.05, 'swell', -16), (0.6, 'step', -16), (0.75, 'ping', -15)]),
+    18: dict(trans='cut', amb='birds', sfx=[(0.1, 'ping', -16), (0.5, 'step', -17), (0.9, 'tick', -17)]),
 }
 
 SHOTS = []
