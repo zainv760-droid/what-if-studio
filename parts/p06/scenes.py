@@ -510,6 +510,92 @@ def s24(c):   # 37.00-37.99 meeting_room, contract slides to Vance
     add_text('9', (sx + 40, sy + 34), 26, (40, 40, 50), 0)
     return img
 
+def s25(c):   # 37.99-39.69 office, contract page nine close
+    cam = c.cam(z=(1.30, 1.40), cx=(640, 650), cy=(470, 470))
+    img = bg(c, 'office', cam, off=0)
+    k = X(cam, 640, 440, 1.0, -1)
+    k.rect(img, -280, -190, 280, 190, (238, 238, 242), 2.6)
+    for i, ly in enumerate((-130, -95, -60, -25, 45, 80, 115)):
+        w = 440 if i % 3 else 400
+        k.line(img, (-w / 2, ly), (w / 2, ly), 6, (110, 110, 120))
+    hl = sm(0.15, 0.55, c.lt)
+    k.rect(img, -220, -2, -220 + 440 * max(hl, 0.02), 22, (80, 230, 255), 0)
+    k.line(img, (-210, 10), (-210 + 420 * hl, 10), 6, (110, 110, 120))
+    fx = -230 + 420 * hl
+    k.poly(img, [(fx, 30), (fx + 28, 110), (fx + 105, 180), (fx + 60, 185), (fx - 10, 120), (fx - 22, 40)], (170, 195, 235), 2.6)
+    add_text('9', (855, 150), 60, (40, 40, 50), 0)
+    return img
+
+
+def s26(c):   # 39.69-40.80 city_street_day, day counter 3,652
+    cam = c.cam(z=(1.04, 1.08), cx=(620, 660), cy=(470, 470))
+    img = bg(c, 'city_street_day', cam, off=c.lt * 80)
+    hx = lerp(300, 560, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    dust_ring(img, cam, hx - 40, GY + 4, (c.lt * 3) % 1)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    k = X(cam, 900, 250, 1.0)
+    k.rect(img, -10, 85, 10, 300, (80, 80, 90), 2.6)
+    k.rect(img, -180, -85, 180, 85, (50, 40, 35), 2.6)
+    k.rect(img, -165, -70, 165, 70, (235, 235, 240), 0)
+    lock = sm(0.45, 0.65, c.lt)
+    txt = '3,652' if lock >= 1 else str(int(lerp(1000, 3652, sm(0.0, 0.45, c.lt))))
+    bx = 640 + (900 - 640) * 1.04
+    by = 360 + (250 - 470) * 1.04
+    add_text(txt, (bx - 90, by + 20), 56, (200, 40, 40), 0)
+    chip(c, 'DAY 3,652', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+
+def s27(c):   # 40.80-41.85 desert_day, small hero counter sky
+    cam = c.cam(z=(0.96, 1.0), cx=(640, 640), cy=(470, 470))
+    img = bg(c, 'desert_day', cam, off=c.lt * 40)
+    hx = lerp(520, 640, c.u)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry', s=0.7)
+    add_text('3,652', (530, 110), 64, (255, 245, 220), 3)
+    return img
+
+
+def s28(c):   # 41.85-43.30 porch, Lily 16 cake
+    cam = c.cam(z=(1.06, 1.10), cx=(640, 650), cy=(468, 468))
+    img = bg(c, 'porch', cam, off=0)
+    lx = 560
+    shadow(img, cam, lx, GY + 2, 50, 8)
+    put(img, cam, 'LILY_16', lx, GY, pose_stand(c.t), 'calm', flip=False, t=c.t)
+    k = X(cam, 710, GY - 120, 1.0)
+    k.rect(img, -65, 20, 65, 45, (190, 150, 230), 2.6)
+    k.rect(img, -55, -18, 55, 20, (250, 235, 225), 2.6)
+    for dx in (-35, 0, 35):
+        k.rect(img, dx - 4, -46, dx + 4, -18, (230, 190, 90), 1.6)
+        fl = 1.0 + 0.2 * ((c.t * 9) % 1)
+        k.circ(img, (dx, -56), 8 * fl, (60, 200, 255), 1.6)
+    add_text('16', (735, 300), 54, (255, 120, 160), 2)
+    return img
+
+
+def s29(c):   # 43.30-44.78 lawn_ring_day, Lily hand reaching passing
+    cam = c.cam(z=(1.20, 1.26), cx=(640, 660), cy=(470, 470))
+    img = bg(c, 'lawn_ring_day', cam, off=0)
+    lx = 520
+    shadow(img, cam, lx, GY + 2, 50, 8)
+    put(img, cam, 'LILY_16', lx, GY, hand_up(c.t), 'happy', flip=False, t=c.t)
+    hx = lerp(300, 900, eo(c.u))
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
+
+def s30(c):   # 44.78-46.40 highway, balloons distance
+    cam = c.cam(z=(1.0, 1.04), cx=(640, 660), cy=(470, 470))
+    img = bg(c, 'highway', cam, off=c.lt * 80)
+    hx = lerp(380, 600, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    bx = lerp(900, 1050, c.u)
+    by = lerp(300, 240, c.u)
+    balloons(img, cam, bx, by, n=7, s=0.9, t=c.t)
+    return img
+
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -521,7 +607,7 @@ def placeholder(i, env):
 
 CUTS = [(0, 1.97, 'lawn_ring_night'), (1.97, 3.28, 'lawn_ring_day'), (3.28, 4.8, 'highway'), (4.8, 6.36, 'desert_night'), (6.36, 8.0, 'night_road'), (8.0, 9.78, 'mountain_pass'), (9.78, 11.5, 'vance_office'), (11.5, 13.47, 'tv_studio'), (13.47, 14.63, 'city_street_night'), (14.63, 16.4, 'rain_road'), (16.4, 18.56, 'tv_studio'), (18.56, 19.75, 'meeting_room'), (19.75, 21.36, 'meeting_room'), (21.36, 22.9, 'vance_office'), (22.9, 25.28, 'vance_office'), (25.28, 26.4, 'vance_office'), (26.4, 27.58, 'porch'), (27.58, 29.79, 'road_wall'), (29.79, 31.16, 'road_wall'), (31.16, 32.7, 'road_gate'), (32.7, 34.2, 'lawn_ring_dusk'), (34.2, 35.65, 'road_gate'), (35.65, 37.0, 'vance_office'), (37.0, 37.99, 'meeting_room'), (37.99, 39.69, 'office'), (39.69, 40.8, 'city_street_day'), (40.8, 41.85, 'desert_day'), (41.85, 43.3, 'porch'), (43.3, 44.78, 'lawn_ring_day'), (44.78, 46.4, 'highway'), (46.4, 48.12, 'party_road'), (48.12, 49.2, 'party_road'), (49.2, 50.13, 'party_road'), (50.13, 50.99, 'party_road'), (50.99, 52.18, 'party_road'), (52.18, 54.0, 'stage_front'), (54.0, 56.2, 'stage_front'), (56.2, TOTAL, 'night_road')]
 assert len(CUTS) == 38
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24, 25: s25, 26: s26, 27: s27, 28: s28, 29: s29, 30: s30}
 
 OPTS = {
 1: dict(trans='cut', amb='crickets', sfx=[(0.1,'hum',-19),(0.8,'step',-18),(1.5,'step',-18)]),
@@ -548,6 +634,12 @@ OPTS = {
     22: dict(trans='cut', amb='wind', sfx=[(0.40,'clank',-16),(0.56,'chain',-17),(1.00,'whoosh_hi',-20)]),
     23: dict(trans='cut', amb='hum', sfx=[(0.20,'tick',-19),(0.45,'sting',-17),(0.90,'tick',-19)]),
     24: dict(trans='cut', amb='room', sfx=[(0.05,'room',-20),(0.20,'whoosh',-18),(0.55,'riser',-17)]),
+25: dict(trans='cut', amb='room', sfx=[(0.10,'tick',-18),(0.60,'tick',-19),(1.20,'drone',-20)]),
+    26: dict(trans='cut', amb='traffic', sfx=[(0.10,'tick',-19),(0.40,'tick',-18),(0.50,'impact',-16)]),
+    27: dict(trans='cut', amb='wind', sfx=[(0.05,'wind',-20),(0.35,'step',-19),(0.80,'step',-19)]),
+    28: dict(trans='cut', amb='birds', sfx=[(0.10,'birds',-20),(0.60,'ping',-17),(1.10,'birds',-20)]),
+    29: dict(trans='cut', amb='birds', sfx=[(0.10,'hum',-20),(0.60,'step',-19),(1.10,'step',-19)]),
+    30: dict(trans='cut', amb='traffic', sfx=[(0.10,'traffic',-20),(0.50,'step',-19),(1.00,'step',-19)]),
 }
 
 SHOTS = []
