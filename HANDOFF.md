@@ -12,7 +12,7 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 | assets | - | done | done | done (references/envs-sheet.jpg) | - | done (import test: 53 ENVS) | assetsFinal — DONE; docs/ASSETS.md |
 | demo2 | 30.6 | done | done | done | done (OWNER APPROVED = quality bar) | done | worker1 |
 | p01 | 53.3 | done | done (34/34, sound.json done) | done | done | done (check_part FLAGS none, mixcheck FLAGS none) | part1 — DONE — prompts/p01.md |
-| p02 | 61.0 | claimed | todo | todo | todo | todo | part2 — sound done, step 12 sheet next — prompts/p02.md |
+| p02 | 61.0 | done | done (37/37, sound.json done) | done | done | done (check_part FLAGS none, mixcheck FLAGS none) | part2 — DONE — prompts/p02.md |
 | p03 | 65.0 | todo | todo | todo | todo | todo | (free) — prompts/p03.md |
 | p04 | 53.2 | todo | todo | todo | todo | todo | (free) — prompts/p04.md |
 | p05 | 63.0 | todo | todo | todo | todo | todo | (free) — prompts/p05.md |
@@ -24,6 +24,7 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 OWNER APPROVED `references/demo2-approved/demo2-sound.mp4` (worker1's version) as the quality bar: story-scored music, hand-timed SFX, ALL-CAPS phrase captions with yellow/red words, big chips. Earlier note: demo2 v1 had no sound effects, no transitions, too few text overlays. Fixed in engine (engine/sfx.py, transitions, chips, captions, tools/mix_audio.py, tools/mixcheck.py). Every part must follow docs/SOUND.md.
 
 ## Next action
+- 2026-12-16 [claude-part2] p02 DONE: out/p02.mp4 (61.03 s, 10.2 MB), check_part FLAGS none, mixcheck FLAGS none (-15.8 LUFS, 187 cues). Next part p03.
 - 2026-12-16 [claude-part1] p01 DONE: out/p01.mp4 (53.33 s, 8.8 MB) pushed, check_part FLAGS none, mixcheck FLAGS none (-16.2 LUFS, 107 cues). Nothing left for p01. NOTE for p02: p01 audio ends at 'opens her arms for a hug'; 'You walk past her.' / 'You can turn, but only slowly...' are the first words of p02/voice.mp3.
 - 2026-12-16 [claude-part1] p01 chunk 3 DONE (all 34 shots coded, stills checked) + sound.json written. Next: look at out/sheets/p01.jpg, then render chunks (--plan), --finish, check_part + mixcheck FLAGS none, commit out/p01.mp4, mark row done.
 - 2026-12-16 [claude-part1] p01 chunk 2 DONE (shots 11-22, stills checked, feet framing fixed; shots 23+ still placeholder). Next: chunk 3 = shots 23-34, then sound.json, sheet, render chunks, check_part + mixcheck.
