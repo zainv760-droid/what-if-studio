@@ -251,6 +251,91 @@ def s12(c):   # 16.79-18.42 stage_front Lily screams reaching
     return img
 
 
+def s13(c):   # 18.42-20.06 night_road legs keep walking away
+    cam = c.cam(z=(1.5, 1.6), cx=(600, 620), cy=(540, 540))
+    img = bg(c, 'night_road', cam, dark=1, off=c.lt * 140)
+    hx = 600
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    dust_ring(img, cam, hx - 50, GY + 4, (c.lt * 3) % 1)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    k = X(cam, hx, GY - 40, 1.0, 0)
+    k.circ(img, (0, 0), 14 + 6 * (0.5 + 0.5 * math.sin(c.t * 8)), (60, 140, 255), 2.0)
+    return img
+
+
+def s14(c):   # 20.06-22.74 lawn_ring_dusk wide curve EIGHT SECONDS
+    cam = c.cam(z=(0.62, 0.66), cx=(640, 650), cy=(420, 420))
+    img = bg(c, 'lawn_ring_dusk', cam, dark=1, off=0)
+    stage(img, cam, 1100, tilt=0.6, gy=GY)
+    pts = []
+    for i in range(21):
+        u = i / 20.0
+        pts.append((lerp(200, 1000, u), GY + 6 - 150 * math.sin(math.pi * u)))
+    k = X(cam, 0, 0, 1.0, 0)
+    n = int(2 + 19 * sm(0.0, 0.8, c.lt))
+    k.pl(img, pts[:n], (80, 220, 255), 6)
+    hx = 200
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    chip(c, 'EIGHT SECONDS', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+
+def s15(c):   # 22.74-24.07 stage_front tilt .8 ONE AND A HALF
+    cam = c.cam(z=(0.50, 0.56), cx=(780, 800), cy=(330, 330))
+    img = bg(c, 'stage_front', cam, off=0)
+    stage(img, cam, 880, tilt=lerp(0.6, 0.8, c.u), gy=GY)
+    slide = lerp(60, 200, eo(c.u))
+    ly = GY - 500 + slide * 0.8
+    shadow(img, cam, 830 - slide, ly + 2, 50, 8)
+    put(img, cam, 'LILY_16', 830 - slide, ly, hand_up(c.t), 'worry', flip=False, t=c.t)
+    chip(c, 'ONE AND A HALF', pos=(640, 96), size=56, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+
+def s16(c):   # 24.07-25.64 night_road don't curve cross arc
+    cam = c.cam(z=(1.0, 1.06), cx=(620, 660), cy=(470, 470))
+    img = bg(c, 'night_road', cam, dark=1, off=c.lt * 80)
+    hx = lerp(400, 640, c.u)
+    k = X(cam, 0, 0, 1.0, 0)
+    pts = [(lerp(300, 900, i / 12.0), GY + 6 - 110 * math.sin(math.pi * i / 12.0)) for i in range(13)]
+    if c.lt < 1.0:
+        k.pl(img, pts, (80, 220, 255), 5)
+    if c.lt > 0.3:
+        s = sm(0.3, 0.6, c.lt)
+        k.line(img, (560 - 70 * s, GY - 190), (560 + 70 * s, GY - 40), 10, (40, 40, 220))
+        k.line(img, (560 - 70 * s, GY - 40), (560 + 70 * s, GY - 190), 10, (40, 40, 220))
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
+
+def s17(c):   # 25.64-27.27 night_road plant left toe
+    cam = c.cam(z=(1.45, 1.6), cx=(600, 610), cy=(540, 540))
+    img = bg(c, 'night_road', cam, dark=1, off=0)
+    hx = 600
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    dust_ring(img, cam, hx - 20, GY + 4, sm(0.0, 0.8, c.lt))
+    k = X(cam, hx - 20, GY - 4, 1.0, 0)
+    k.circ(img, (0, 0), 16 + 10 * sm(0.2, 1.0, c.lt), (60, 140, 255), 2.0)
+    k.circ(img, (0, 0), 8, (140, 220, 255), 0)
+    return img
+
+
+def s18(c):   # 27.27-28.80 lawn_ring_dusk tight arc spin
+    cam = c.cam(z=(1.1, 1.16), cx=(640, 640), cy=(470, 470))
+    img = bg(c, 'lawn_ring_dusk', cam, dark=1, off=0)
+    hx = 640
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    dust_ring(img, cam, hx - 20, GY + 4, (c.lt * 2.5) % 1)
+    spin_fig(img, cam, hx, GY, c.t, rate=1.6, **HERO_28)
+    k = X(cam, hx, GY - 90, 1.0, 0)
+    a0 = c.lt * 8
+    k.pl(img, [(150 * math.cos(a0 - j * 0.15), 30 * math.sin(a0 - j * 0.15)) for j in range(8)], (255, 255, 255), 4)
+    return img
+
+
 def placeholder(i, env):
     def f(c):
         cam = c.cam(z=(1.0, 1.05), cx=(640, 640), cy=(470, 470))
@@ -261,7 +346,7 @@ def placeholder(i, env):
 
 CUTS = [(0, 1.4, 'night_road'), (1.4, 2.45, 'night_road'), (2.45, 3.77, 'night_road'), (3.77, 5.1, 'stage_front'), (5.1, 6.4, 'stage_front'), (6.4, 7.9, 'stage_front'), (7.9, 9.78, 'stage_front'), (9.78, 11.15, 'stage_front'), (11.15, 12.9, 'stage_front'), (12.9, 14.99, 'stage_front'), (14.99, 16.79, 'night_road'), (16.79, 18.42, 'stage_front'), (18.42, 20.06, 'night_road'), (20.06, 22.74, 'lawn_ring_dusk'), (22.74, 24.07, 'stage_front'), (24.07, 25.64, 'night_road'), (25.64, 27.27, 'night_road'), (27.27, 28.8, 'lawn_ring_dusk'), (28.8, 30.1, 'stage_front'), (30.1, 31.25, 'lawn_ring_dusk'), (31.25, 32.53, 'porch'), (32.53, 34.05, 'stage_front'), (34.05, 35.17, 'stage_front'), (35.17, 36.6, 'night_road'), (36.6, 38.09, 'night_road'), (38.09, 40.01, 'stage_front'), (40.01, 41.6, 'stage_front'), (41.6, 43.16, 'stage_front'), (43.16, 45.2, 'stage_front'), (45.2, 47.23, 'porch'), (47.23, 49.3, 'stage_front'), (49.3, 51.31, 'stage_front'), (51.31, 52.83, 'stage_front'), (52.83, TOTAL, 'night_road')]
 
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18}
 
 OPTS = {
     1: dict(trans='cut', amb='crickets', sfx=[(0.10,'hum',-20),(0.50,'step',-19),(1.00,'step',-19)]),
@@ -276,6 +361,12 @@ OPTS = {
     10: dict(trans='cut', amb='hum', sfx=[(0.10,'impact',-16),(0.60,'whoosh_down',-18),(1.40,'riser',-17)]),
     11: dict(trans='cut', amb='crickets', sfx=[(0.10,'step',-19),(0.80,'wind',-20),(1.40,'step',-19)]),
     12: dict(trans='cut', amb='hum', sfx=[(0.05,'gasp',-17),(0.60,'sting',-17),(1.20,'sting',-19)]),
+    13: dict(trans='cut', amb='crickets', sfx=[(0.10,'step',-19),(0.60,'tick',-19),(1.10,'heartbeat',-17)]),
+    14: dict(trans='cut', amb='wind', sfx=[(0.10,'tick',-19),(0.90,'tick',-19),(1.70,'drone',-20)]),
+    15: dict(trans='cut', amb='hum', sfx=[(0.10,'heartbeat',-17),(0.60,'heartbeat',-18),(1.00,'riser',-17)]),
+    16: dict(trans='cut', amb='crickets', sfx=[(0.10,'thud',-17),(0.60,'tick',-19),(1.10,'tick',-19)]),
+    17: dict(trans='cut', amb='crickets', sfx=[(0.10,'thud',-16),(0.60,'whoosh',-18),(1.10,'riser',-18)]),
+    18: dict(trans='cut', amb='wind', sfx=[(0.05,'whoosh',-18),(0.50,'step',-19),(1.00,'whoosh',-19)]),
 }
 
 SHOTS = []
