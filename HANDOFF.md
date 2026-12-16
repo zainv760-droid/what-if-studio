@@ -16,7 +16,7 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 | p03 | 65.0 | done | done (41/41, sound.json done) | done (out/sheets/p03.jpg) | done | done (check_part FLAGS none, mixcheck FLAGS none) | part3 — DONE — prompts/p03.md |
 | p04 | 53.2 | done | done (36/36, sound.json done) | done (out/sheets/p04.jpg) | done | done (check_part FLAGS none, mixcheck FLAGS none) | part4 — DONE — prompts/p04.md |
 | p05 | 63.0 | done | done (42/42, sound.json done) | done (out/sheets/p05.jpg) | done | done (check_part FLAGS none, mixcheck FLAGS none) | part5 — DONE — prompts/p05.md |
-| p06 | 58.1 | claimed | todo | todo | todo | todo | part6 — scenes 38/38, sound+sheet done, step 14 next (render) — prompts/p06.md |
+| p06 | 58.1 | done | done (38/38, sound.json done) | done (out/sheets/p06.jpg) | done | done (check_part FLAGS none, mixcheck FLAGS none) | part6 — DONE — prompts/p06.md |
 | p07 | 54.9 | todo | todo | todo | todo | todo | (free) — prompts/p07.md |
 | p08 | 46.3 | todo | todo | todo | todo | todo | (free) — prompts/p08.md |
 
@@ -24,6 +24,7 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 OWNER APPROVED `references/demo2-approved/demo2-sound.mp4` (worker1's version) as the quality bar: story-scored music, hand-timed SFX, ALL-CAPS phrase captions with yellow/red words, big chips. Earlier note: demo2 v1 had no sound effects, no transitions, too few text overlays. Fixed in engine (engine/sfx.py, transitions, chips, captions, tools/mix_audio.py, tools/mixcheck.py). Every part must follow docs/SOUND.md.
 
 ## Next action
+- 2026-12-16 [claude-part6] p06 DONE: out/p06.mp4 (58.10 s, 9.6 MB), check_part FLAGS none, mixcheck FLAGS none (-16.0 LUFS, 123 cues, voice 10.4 dB above effects). Local commits only — GH_TOKEN not available in resume run, owner to re-supply, then push.sh. Next part p07.
 - 2026-12-16 [claude-part5] p05 DONE: out/p05.mp4 (63.05 s, 10.4 MB), check_part FLAGS none, mixcheck FLAGS none (-16.0 LUFS, 133 cues, voice 9.8 dB above effects). Local commits only — GH_TOKEN not available in resume run, owner to re-supply, then push.sh. Next part p06.
 - 2026-12-16 [claude-part4] p04 DONE: out/p04.mp4 (53.20 s, 10.5 MB), check_part FLAGS none, mixcheck FLAGS none (-15.8 LUFS, 127 cues). Local commits only — GH_TOKEN not available in resume run, owner to re-supply, then push.sh. Next part p05.
 - 2026-12-16 [claude-part3] p03 DONE: out/p03.mp4 (65.05 s, 11.7 MB), check_part FLAGS none, mixcheck FLAGS none (-16.2 LUFS, 227 cues). Local commits only — GH_TOKEN not available in resume run, owner to re-supply, then push.sh. Next part p04.
