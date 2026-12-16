@@ -16,3 +16,17 @@
 | 12 | 19.15-20.51 | lawn_ring_dusk | Close knees shaking cam trembling | - | drone, tick |
 | 13 | 20.51-22.62 | highway | Low wide road lines sliding horizon sway | - | wind, whoosh_down |
 | 14 | 22.62-24.76 | lawn_ring_dusk | Hero wobbling arms balance legs twitch Lily watching | - | heartbeat, riser |
+| 15 | 24.76-25.84 | lawn_ring_dusk | Hero tips sideways mid-fall arms flailing Lily edge | - | whoosh_down, heartbeat |
+| 16 | 25.84-27.20 | lawn_ring_dusk | Close Lily hand slides into hero hand big_hand clasp glow | - | ping, hum |
+| 17 | 27.20-28.21 | lawn_ring_dusk | Hero wobbling Lily steady looking up calm | - | heartbeat, tick |
+| 18 | 28.21-30.02 | lawn_ring_dusk | Lily pointing own feet pressed together hero watching | FEET TOGETHER | ping, hum |
+| 19 | 30.02-30.61 | lawn_ring_dusk | Close Lily gentle face small nod | LIKE THIS | tick, hum |
+| 20 | 30.61-31.86 | lawn_ring_dusk | Lily takes hero arm steadies warm light | - | swell, hum |
+| 21 | 31.86-33.22 | lawn_ring_dusk | Close hero feet sliding together dust anklet gone | - | step, thud |
+| 22 | 33.22-34.19 | lawn_ring_dusk | Hero wobbles knees shaking arm out | - | heartbeat, drone |
+| 23 | 34.19-35.80 | lawn_ring_dusk | Lily wraps both arms hero holds tight stops sway | - | swell, hum |
+| 24 | 35.80-37.36 | lawn_ring_dusk | Wide two standing still sunset long shadows | - | hum, birds |
+| 25 | 37.36-39.14 | porch | Flashback dark=.45 small LILY_10 hugging tall man legs porch | SIX | hum, ping |
+| 26 | 39.14-41.14 | lawn_ring_dusk | Close Lily face hero shoulder smiling | - | ping, hum |
+| 27 | 41.14-42.65 | desert_night | Hero Lily standing close stars calm | - | swell, crickets |
+| 28 | 42.65-46.33 | night_road | Wide standing still road sunset glow push-in fade black | TEN YEARS | hum, wind, swell |
