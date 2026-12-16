@@ -188,6 +188,137 @@ def s06(c):   # 8.00-9.78 mountain_pass, Moon rises
     hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
     return img
 
+def s07(c):   # 9.78-11.50 vance_office, countdown clock
+    cam = c.cam(z=(1.0, 1.08), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'vance_office', cam, off=c.lt * 15)
+    bx, by = 330, 270
+    cb = X(cam, bx, by, 1.0)
+    cb.rect(img, -230, -110, 230, 110, (30, 26, 34), 2.6)
+    cb.rect(img, -216, -96, 216, 96, (12, 12, 20), 2.0)
+    days = 365 - int(c.u * 3)
+    sx = int(640 + (bx - 650) * 1.0)
+    sy = int(360 + (by - 470) * 1.0)
+    pu = 0.5 + 0.5 * math.sin(c.t * 8)
+    add_text(f'{days}', (sx - 60, sy + 10), 130, (255, int(60 + 40 * pu), int(60 + 40 * pu)), 0)
+    vx = 880
+    shadow(img, cam, vx, GY + 2, 60, 8)
+    put(img, cam, 'VANCE_GRIN', vx, GY, pose_stand(c.t), 'happy', flip=True, t=c.t, teeth=.9)
+    return img
+
+
+def s08(c):   # 11.50-13.47 tv_studio, ratings graph up
+    cam = c.cam(z=(1.0, 1.08), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'tv_studio', cam, off=c.lt * 20)
+    bx, by = 640, 250
+    cb = X(cam, bx, by, 1.0)
+    cb.rect(img, -260, -100, 260, 100, (30, 26, 34), 2.6)
+    cb.rect(img, -248, -88, 248, 88, (20, 36, 24), 2.0)
+    k = eo(clamp(c.u / 0.8))
+    pts = []
+    for i in range(13):
+        u = i / 12
+        if u > k:
+            break
+        pts.append((-230 + 460 * u, 70 - 140 * (u ** 2.2) + 6 * math.sin(i * 2.0)))
+    if len(pts) > 1:
+        cb.pl(img, pts, (90, 255, 140), 6)
+        cb.circ(img, pts[-1], 9, (255, 255, 255), 1.5)
+    cols = [(60, 60, 220), (220, 140, 40), (60, 190, 90), (60, 210, 240)]
+    for i in range(4):
+        px = 150 + i * 330
+        on = int(c.t * 7 + i) % 2 == 0
+        bd = X(cam, px, GY - 60, 1.0)
+        bd.rect(img, -60, -40, 60, 40, (40, 40, 50), 2.6)
+        bd.rect(img, -52, -32, 52, 32, cols[i] if on else (70, 70, 80), 2.0)
+        if on:
+            sx = int(640 + (px - 650) * 1.0)
+            sy = int(360 + (GY - 60 - 470) * 1.0)
+            add_text('$', (sx - 16, sy + 22), 64, (255, 255, 255), 2)
+    return img
+
+
+def s09(c):   # 13.47-14.63 city_street_night, billboard face countdown
+    cam = c.cam(z=(1.0, 1.08), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'city_street_night', cam, off=c.lt * 80)
+    bx, by = 950, 210
+    cb = X(cam, bx, by, 1.0)
+    cb.rect(img, -190, -110, 190, 110, (40, 36, 44), 2.6)
+    cb.rect(img, -178, -98, 178, 98, (60, 40, 30), 2.0)
+    cb.circ(img, (-80, -6), 52, SKIN, 2.6)
+    cb.circ(img, (-98, -16), 5, INK, 1.0)
+    cb.circ(img, (-62, -16), 5, INK, 1.0)
+    cb.line(img, (-98, 14), (-62, 14), 4, INK)
+    sx = int(640 + (bx - 650) * 1.0)
+    sy = int(360 + (by - 470) * 1.0)
+    add_text('365', (sx + 20, sy + 30), 90, (255, 60, 60), 0)
+    hx = lerp(330, 560, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    dk = 0.22 * sm(0.2, 0.9, c.u)
+    ov = np.full_like(img, (30, 14, 20))
+    img = cv2.addWeighted(img, 1 - dk, ov, dk, 0)
+    return img
+
+
+def s10(c):   # 14.63-16.40 rain_road, one-year marker
+    cam = c.cam(z=(1.0, 1.1), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'rain_road', cam, off=c.lt * 110)
+    sgx = lerp(1500, -200, c.u)
+    sg = X(cam, sgx, GY - 10, 1.0)
+    sg.rect(img, -5, -200, 5, 0, (70, 70, 80), 2.6)
+    sg.rect(img, -70, -260, 70, -190, (60, 190, 240), 2.6)
+    sx = int(640 + (sgx - 650) * 1.0)
+    sy = int(360 + (GY - 225 - 470) * 1.0)
+    if 80 < sx < 1200:
+        add_text('1 YEAR', (sx - 62, sy + 14), 44, (30, 30, 40), 0)
+    hx = lerp(330, 640, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    for i in range(26):
+        rx = (i * 53 + c.lt * 300) % 1280
+        ry = (i * 97 + c.lt * 1500) % 720
+        cv2.line(img, (int(rx), int(ry)), (int(rx - 8), int(ry + 26)), (210, 200, 190), 1)
+    return img
+
+
+def s11(c):   # 16.40-18.56 tv_studio, lights off flatline
+    cam = c.cam(z=(1.0, 1.08), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'tv_studio', cam, off=0)
+    bx, by = 640, 250
+    cb = X(cam, bx, by, 1.0)
+    cb.rect(img, -260, -100, 260, 100, (30, 26, 34), 2.6)
+    cb.rect(img, -248, -88, 248, 88, (20, 36, 24), 2.0)
+    fl = sm(0.1, 0.5, c.u)
+    pts = [(-230 + 460 * i / 12, lerp(70 - 140 * ((i / 12) ** 2.2), 40, fl)) for i in range(13)]
+    cb.pl(img, pts, (90, 255, 140) if fl < 0.9 else (60, 60, 255), 6)
+    steps = int(c.u * 5)
+    dark = min(0.8, 0.14 * steps + 0.1 * c.u)
+    ov = np.full_like(img, (14, 8, 6))
+    img = cv2.addWeighted(img, 1 - dark, ov, dark, 0)
+    for i in range(5):
+        on = c.u < 0.15 + i * 0.16
+        lt = X(cam, 200 + i * 220, 90, 1.0)
+        lt.circ(img, (0, 0), 20, (200, 240, 255) if on else (50, 50, 58), 2.0)
+    return img
+
+
+def s12(c):   # 18.56-19.75 meeting_room, exec hand up
+    cam = c.cam(z=(1.05, 1.15), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'meeting_room', cam, off=c.lt * 10)
+    for i, px in enumerate((260, 430)):
+        shadow(img, cam, px, GY + 2, 50, 8)
+        put(img, cam, 'EXTRA_%d' % (3 + i), px, GY, pose_stand(c.t), 'worry', flip=False, t=c.t)
+    ex = 860
+    shadow(img, cam, ex, GY + 2, 52, 8)
+    put(img, cam, 'EXTRA_7', ex, GY, pose_stand(c.t), 'happy', flip=True, t=c.t)
+    rise = sm(0.1, 0.6, c.u)
+    hd = X(cam, ex - 34, GY - 190 - 70 * rise, 1.0)
+    hd.line(img, (0, 80 * rise), (0, 0), 10, SKIN)
+    hd.circ(img, (0, 0), 16, SKIN, 2.6)
+    for k in range(4):
+        hd.line(img, (-9 + k * 6, -8), (-9 + k * 6, -26), 5, SKIN)
+    return img
+
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -199,7 +330,7 @@ def placeholder(i, env):
 
 CUTS = [(0, 1.97, 'lawn_ring_night'), (1.97, 3.28, 'lawn_ring_day'), (3.28, 4.8, 'highway'), (4.8, 6.36, 'desert_night'), (6.36, 8.0, 'night_road'), (8.0, 9.78, 'mountain_pass'), (9.78, 11.5, 'vance_office'), (11.5, 13.47, 'tv_studio'), (13.47, 14.63, 'city_street_night'), (14.63, 16.4, 'rain_road'), (16.4, 18.56, 'tv_studio'), (18.56, 19.75, 'meeting_room'), (19.75, 21.36, 'meeting_room'), (21.36, 22.9, 'vance_office'), (22.9, 25.28, 'vance_office'), (25.28, 26.4, 'vance_office'), (26.4, 27.58, 'porch'), (27.58, 29.79, 'road_wall'), (29.79, 31.16, 'road_wall'), (31.16, 32.7, 'road_gate'), (32.7, 34.2, 'lawn_ring_dusk'), (34.2, 35.65, 'road_gate'), (35.65, 37.0, 'vance_office'), (37.0, 37.99, 'meeting_room'), (37.99, 39.69, 'office'), (39.69, 40.8, 'city_street_day'), (40.8, 41.85, 'desert_day'), (41.85, 43.3, 'porch'), (43.3, 44.78, 'lawn_ring_day'), (44.78, 46.4, 'highway'), (46.4, 48.12, 'party_road'), (48.12, 49.2, 'party_road'), (49.2, 50.13, 'party_road'), (50.13, 50.99, 'party_road'), (50.99, 52.18, 'party_road'), (52.18, 54.0, 'stage_front'), (54.0, 56.2, 'stage_front'), (56.2, TOTAL, 'night_road')]
 assert len(CUTS) == 38
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12}
 
 OPTS = {
 1: dict(trans='cut', amb='crickets', sfx=[(0.1,'hum',-19),(0.8,'step',-18),(1.5,'step',-18)]),
@@ -208,6 +339,12 @@ OPTS = {
     4: dict(trans='cut', amb='wind', sfx=[(0.1,'wind',-20),(0.6,'step',-18),(1.2,'step',-18)]),
     5: dict(trans='cut', amb='hum', sfx=[(0.1,'hum',-20),(0.7,'riser',-19),(1.4,'ping',-18)]),
     6: dict(trans='cut', amb='wind', sfx=[(0.1,'drone',-20),(0.7,'step',-18),(1.4,'step',-18)]),
+7: dict(trans='cut', amb='room', sfx=[(0.1,'tick',-19),(0.8,'tick',-18),(1.4,'sting',-17)]),
+    8: dict(trans='cut', amb='hum', sfx=[(0.1,'ping',-19),(0.8,'riser',-19),(1.5,'ping',-18)]),
+    9: dict(trans='cut', amb='traffic', sfx=[(0.1,'drone',-20),(0.5,'thud',-17),(0.9,'step',-19)]),
+    10: dict(trans='cut', amb='wind', sfx=[(0.1,'wind',-20),(0.7,'step',-18),(1.3,'step',-18)]),
+    11: dict(trans='cut', amb='hum', sfx=[(0.1,'hum',-20),(0.8,'whoosh_down',-18),(1.6,'tick',-19)]),
+    12: dict(trans='cut', amb='room', sfx=[(0.1,'tick',-19),(0.5,'room',-20),(0.9,'tick',-18)]),
 }
 
 SHOTS = []
