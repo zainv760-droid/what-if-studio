@@ -340,7 +340,7 @@ def s19(c):   # 28.80-30.10 stage_front hero sweeping to stage
     cam = c.cam(z=(0.55, 0.60), cx=(640, 800), cy=(340, 340))
     img = bg(c, 'stage_front', cam, off=0)
     stage(img, cam, 1000, tilt=0.8, gy=GY)
-    ly = GY - 500 + 150
+    ly = GY - 500 + 270
     shadow(img, cam, 900, ly + 2, 50, 8)
     put(img, cam, 'LILY_16', 900, ly, hand_up(c.t), 'worry', flip=False, t=c.t)
     for i, ex in enumerate((420, 520, 620)):
@@ -424,6 +424,97 @@ def s24(c):   # 35.17-36.60 night_road ten years legs never rested
     return img
 
 
+def s25(c):   # 36.60-38.09 night_road ten years TEN YEARS
+    cam = c.cam(z=(1.0, 1.05), cx=(620, 660), cy=(470, 470))
+    img = bg(c, 'night_road', cam, dark=1, off=c.lt * 160)
+    for i in range(6):
+        mx = ((i * 260 - c.lt * 400) % 1560) - 140
+        k = X(cam, mx, GY + 10, 1.0, 0)
+        k.rect(img, -4, -8, 4, 8, (120, 200, 255), 0)
+        k.rect(img, -4, -30, 4, -10, (120, 200, 255), 0)
+    hx = 620
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    chip(c, 'TEN YEARS', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+
+def s26(c):   # 38.09-40.01 stage_front not falling like child
+    cam = c.cam(z=(0.52, 0.56), cx=(740, 760), cy=(330, 330))
+    img = bg(c, 'stage_front', cam, off=0)
+    stage(img, cam, 880, tilt=0.72, gy=GY)
+    slide = lerp(60, 200, eo(c.u))
+    ly = GY - 500 + slide * 1.15
+    shadow(img, cam, 830 - slide, ly + 2, 50, 8)
+    put(img, cam, 'LILY_16', 830 - slide, ly, hand_up(c.t), 'worry', flip=False, t=c.t)
+    hx = lerp(260, 480, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
+
+def s27(c):   # 40.01-41.60 stage_front sixteen SIXTEEN
+    cam = c.cam(z=(0.62, 0.68), cx=(600, 620), cy=(GY - 250, GY - 250))
+    img = bg(c, 'stage_front', cam, off=0)
+    stage(img, cam, 880, tilt=0.72, gy=GY)
+    lx = 640
+    ly = GY - 500 + 270
+    shadow(img, cam, lx, ly + 2, 50, 8)
+    put(img, cam, 'LILY_16', lx, ly, pose_stand(c.t), 'happy', flip=False, t=c.t)
+    hx = 480
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    chip(c, 'SIXTEEN', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+
+def s28(c):   # 41.60-43.16 stage_front nearly tall glance down
+    cam = c.cam(z=(0.60, 0.66), cx=(620, 640), cy=(GY - 250, GY - 250))
+    img = bg(c, 'stage_front', cam, off=0)
+    stage(img, cam, 880, tilt=0.72, gy=GY)
+    lx = 640
+    ly = GY - 500 + 270
+    shadow(img, cam, lx, ly + 2, 50, 8)
+    put(img, cam, 'LILY_16', lx, ly, pose_stand(c.t), 'worry', flip=False, t=c.t)
+    hx = lerp(200, 500, eo(c.u))
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
+
+def s29(c):   # 43.16-45.20 stage_front she sees you coming
+    cam = c.cam(z=(0.95, 1.05), cx=(640, 650), cy=(GY - 330, GY - 330))
+    img = bg(c, 'stage_front', cam, off=0)
+    stage(img, cam, 880, tilt=0.72, gy=GY)
+    lx = 700
+    ly = GY - 500 + 270
+    ov = img.copy()
+    k = X(cam, lx, ly - 120, 1.0, 0)
+    k.circ(ov, (0, 0), 150 + 10 * math.sin(c.t * 3), (170, 220, 255), 0)
+    img = cv2.addWeighted(img, 0.82, ov, 0.18, 0)
+    shadow(img, cam, lx, ly + 2, 50, 8)
+    put(img, cam, 'LILY_16', lx, ly, pose_stand(c.t), 'happy', flip=False, t=c.t)
+    hx = 520
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
+
+def s30(c):   # 45.20-47.23 porch flashback thousand times
+    cam = c.cam(z=(1.1, 1.16), cx=(640, 650), cy=(470, 470))
+    img = bg(c, 'porch', cam, dark=.45, off=0)
+    u = c.u
+    lx = lerp(760, 600, u)
+    ly = GY - 140 * math.sin(math.pi * min(1.0, u * 1.2)) - 60 * (1 - u)
+    ly = min(ly, GY)
+    shadow(img, cam, lx, GY + 2, 36, 6)
+    put(img, cam, 'LILY_10', lx, ly, pose_stand(c.t), 'worry', flip=(int(c.lt * 6) % 2 == 0), t=c.t)
+    hx = 520
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
+
 def placeholder(i, env):
     def f(c):
         cam = c.cam(z=(1.0, 1.05), cx=(640, 640), cy=(470, 470))
@@ -434,7 +525,7 @@ def placeholder(i, env):
 
 CUTS = [(0, 1.4, 'night_road'), (1.4, 2.45, 'night_road'), (2.45, 3.77, 'night_road'), (3.77, 5.1, 'stage_front'), (5.1, 6.4, 'stage_front'), (6.4, 7.9, 'stage_front'), (7.9, 9.78, 'stage_front'), (9.78, 11.15, 'stage_front'), (11.15, 12.9, 'stage_front'), (12.9, 14.99, 'stage_front'), (14.99, 16.79, 'night_road'), (16.79, 18.42, 'stage_front'), (18.42, 20.06, 'night_road'), (20.06, 22.74, 'lawn_ring_dusk'), (22.74, 24.07, 'stage_front'), (24.07, 25.64, 'night_road'), (25.64, 27.27, 'night_road'), (27.27, 28.8, 'lawn_ring_dusk'), (28.8, 30.1, 'stage_front'), (30.1, 31.25, 'lawn_ring_dusk'), (31.25, 32.53, 'porch'), (32.53, 34.05, 'stage_front'), (34.05, 35.17, 'stage_front'), (35.17, 36.6, 'night_road'), (36.6, 38.09, 'night_road'), (38.09, 40.01, 'stage_front'), (40.01, 41.6, 'stage_front'), (41.6, 43.16, 'stage_front'), (43.16, 45.2, 'stage_front'), (45.2, 47.23, 'porch'), (47.23, 49.3, 'stage_front'), (49.3, 51.31, 'stage_front'), (51.31, 52.83, 'stage_front'), (52.83, TOTAL, 'night_road')]
 
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24, 25: s25, 26: s26, 27: s27, 28: s28, 29: s29, 30: s30}
 
 OPTS = {
     1: dict(trans='cut', amb='crickets', sfx=[(0.10,'hum',-20),(0.50,'step',-19),(1.00,'step',-19)]),
@@ -461,6 +552,12 @@ OPTS = {
     22: dict(trans='cut', amb='hum', sfx=[(0.05,'whoosh',-18),(0.70,'thud',-17),(1.30,'whoosh',-20)]),
     23: dict(trans='cut', amb='hum', sfx=[(0.10,'tick',-19),(0.50,'heartbeat',-17),(0.95,'tick',-19)]),
     24: dict(trans='cut', amb='crickets', sfx=[(0.10,'step',-19),(0.60,'drone',-20),(1.10,'step',-19)]),
+    25: dict(trans='cut', amb='crickets', sfx=[(0.10,'step',-19),(0.70,'wind',-20),(1.30,'step',-19)]),
+    26: dict(trans='cut', amb='hum', sfx=[(0.10,'whoosh_down',-18),(0.90,'hum',-20),(1.60,'whoosh_down',-20)]),
+    27: dict(trans='cut', amb='hum', sfx=[(0.10,'ping',-17),(0.60,'swell',-18),(1.20,'ping',-20)]),
+    28: dict(trans='cut', amb='hum', sfx=[(0.10,'heartbeat',-17),(0.60,'tick',-19),(1.10,'heartbeat',-18)]),
+    29: dict(trans='cut', amb='hum', sfx=[(0.10,'hum',-20),(0.80,'ping',-18),(1.60,'hum',-20)]),
+    30: dict(trans='cut', amb='crickets', sfx=[(0.10,'birds',-20),(0.90,'thud',-17),(1.60,'thud',-19)]),
 }
 
 SHOTS = []
