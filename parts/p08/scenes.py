@@ -364,6 +364,104 @@ def s18(c):   # 28.21-30.02 lawn_ring_dusk feet together
     return img
 
 
+def s19(c):   # 30.02-30.61 lawn_ring_dusk like this nod
+    cam = c.cam(z=(1.5, 1.6), cx=(640, 640), cy=(GY - 215, GY - 210))
+    img = bg(c, 'lawn_ring_dusk', cam, off=0)
+    nod = 8 * math.sin(c.u * math.pi * 2.0)
+    lx = 640
+    shadow(img, cam, lx, GY + 2, 46, 8)
+    put(img, cam, 'LILY_16', lx, GY + nod * 0.5, pose_stand(c.t), 'happy', flip=False, t=c.t)
+    chip(c, 'LIKE THIS', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+
+def s20(c):   # 30.61-31.86 lawn_ring_dusk I'll hold you
+    cam = c.cam(z=(1.1, 1.22), cx=(640, 650), cy=(GY - 150, GY - 140))
+    img = bg(c, 'lawn_ring_dusk', cam, off=0)
+    k = sm(0.0, 0.8, c.u)
+    wob = 8 * math.sin(c.t * 5.0) * (1 - k)
+    hx = 560 + wob
+    lx = lerp(900, 720, eo(clamp(c.u / 0.6)))
+    shadow(img, cam, hx, GY + 2, 56, 8)
+    put(img, cam, 'HERO_28', hx, GY, pose_stand(c.t), 'worry', flip=False, t=c.t)
+    shadow(img, cam, lx, GY + 2, 46, 8)
+    put(img, cam, 'LILY_16', lx, GY, pose_stand(c.t), 'happy', flip=True, t=c.t)
+    hh = X(cam, hx + 70, GY - 150, 1.0)
+    hh.circ(img, (0, 0), 13, SKIN, 2.6)
+    gl = img.copy()
+    g = X(cam, (hx + lx) / 2, GY - 160, 1.0)
+    g.circ(gl, (0, 0), 240, (140, 220, 255), 1.0)
+    a = 0.08 + 0.16 * k
+    img = cv2.addWeighted(img, 1 - a, gl, a, 0)
+    return img
+
+
+def s21(c):   # 31.86-33.22 lawn_ring_dusk feet together close
+    cam = c.cam(z=(1.3, 1.45), cx=(640, 640), cy=(540, 540))
+    img = bg(c, 'lawn_ring_dusk', cam, off=0)
+    shadow(img, cam, 640, GY + 2, 56, 8)
+    put(img, cam, 'HERO_28', 640, GY, pose_stand(c.t), 'worry', flip=False, t=c.t)
+    dust_ring(img, cam, 640, GY + 6, eo(clamp(c.u / 0.7)))
+    return img
+
+
+def s22(c):   # 33.22-34.19 lawn_ring_dusk you wobble
+    cam = c.cam(z=(1.1, 1.22), cx=(640, 650), cy=(GY - 150, GY - 140))
+    img = bg(c, 'lawn_ring_dusk', cam, off=0)
+    wob = 14 * math.sin(c.t * 7.0)
+    sag = 14 * math.sin(c.u * math.pi)
+    hx = 600 + wob
+    shadow(img, cam, hx, GY + 2, 56, 8)
+    put(img, cam, 'HERO_28', hx, GY + sag, hand_up(c.t), 'worry', flip=False, t=c.t)
+    lx = 750
+    shadow(img, cam, lx, GY + 2, 46, 8)
+    put(img, cam, 'LILY_16', lx, GY, pose_stand(c.t), 'worry', flip=True, t=c.t)
+    hh = X(cam, hx + 78, GY - 140, 1.0)
+    hh.circ(img, (0, 0), 13, SKIN, 2.6)
+    dk = 0.18
+    ov = np.full_like(img, (30, 14, 20))
+    img = cv2.addWeighted(img, 1 - dk, ov, dk, 0)
+    return img
+
+
+def s23(c):   # 34.19-35.80 lawn_ring_dusk wraps both arms
+    cam = c.cam(z=(1.2, 1.32), cx=(640, 650), cy=(GY - 170, GY - 160))
+    img = bg(c, 'lawn_ring_dusk', cam, off=0)
+    sway = 12 * math.sin(c.t * 4.0) * (1 - sm(0.3, 0.9, c.u))
+    hx = 600 + sway
+    lx = hx + 80
+    shadow(img, cam, hx + 40, GY + 2, 80, 8)
+    put(img, cam, 'HERO_28', hx, GY, pose_stand(c.t), 'worry', flip=False, t=c.t)
+    put(img, cam, 'LILY_16', lx, GY, pose_stand(c.t), 'happy', flip=True, t=c.t)
+    ar = X(cam, hx + 40, GY - 110, 1.0)
+    ar.line(img, (-30, 0), (50, 0), 12, SKIN)
+    ar.circ(img, (50, 0), 10, SKIN, 2.0)
+    gl = img.copy()
+    g = X(cam, hx + 40, GY - 170, 1.0)
+    g.circ(gl, (0, 0), 260, (140, 220, 255), 1.0)
+    a = 0.10 + 0.12 * sm(0.4, 1.0, c.u)
+    img = cv2.addWeighted(img, 1 - a, gl, a, 0)
+    return img
+
+
+def s24(c):   # 35.80-37.36 lawn_ring_dusk standing still wide
+    cam = c.cam(z=(0.9, 0.95), cx=(640, 650), cy=(476, 466))
+    img = bg(c, 'lawn_ring_dusk', cam, off=0)
+    hx, lx = 600, 700
+    ly = img.copy()
+    for sx in (hx, lx):
+        sh = X(cam, sx, GY + 4, 1.0)
+        sh.poly(ly, [(-20, 0), (20, 0), (-420, 16), (-440, 6)], (14, 10, 18), 1.0)
+    img = cv2.addWeighted(img, 0.6, ly, 0.4, 0)
+    shadow(img, cam, hx + 50, GY + 2, 80, 8)
+    put(img, cam, 'HERO_28', hx, GY, pose_stand(c.t), 'worry', flip=False, t=c.t)
+    put(img, cam, 'LILY_16', lx, GY, pose_stand(c.t), 'happy', flip=True, t=c.t)
+    warm = np.full_like(img, (90, 170, 255))
+    a = 0.08 + 0.06 * c.u
+    img = cv2.addWeighted(img, 1 - a, warm, a, 0)
+    return img
+
+
 def placeholder(i, env):
     def f(c):
         cam = c.cam(z=(1.0, 1.05), cx=(640, 640), cy=(470, 470))
@@ -374,7 +472,7 @@ def placeholder(i, env):
 
 CUTS = [(0, 1.63, 'night_road'), (1.63, 3.3, 'stage_front'), (3.3, 5.2, 'tv_studio'), (5.2, 7.2, 'stage_front'), (7.2, 9.42, 'tv_studio'), (9.42, 11.27, 'desert_night'), (11.27, 12.09, 'night_road'), (12.09, 13.75, 'night_road'), (13.75, 15.41, 'night_road'), (15.41, 17.27, 'lawn_ring_dusk'), (17.27, 19.15, 'lawn_ring_dusk'), (19.15, 20.51, 'lawn_ring_dusk'), (20.51, 22.62, 'highway'), (22.62, 24.76, 'lawn_ring_dusk'), (24.76, 25.84, 'lawn_ring_dusk'), (25.84, 27.2, 'lawn_ring_dusk'), (27.2, 28.21, 'lawn_ring_dusk'), (28.21, 30.02, 'lawn_ring_dusk'), (30.02, 30.61, 'lawn_ring_dusk'), (30.61, 31.86, 'lawn_ring_dusk'), (31.86, 33.22, 'lawn_ring_dusk'), (33.22, 34.19, 'lawn_ring_dusk'), (34.19, 35.8, 'lawn_ring_dusk'), (35.8, 37.36, 'lawn_ring_dusk'), (37.36, 39.14, 'porch'), (39.14, 41.14, 'lawn_ring_dusk'), (41.14, 42.65, 'desert_night'), (42.65, TOTAL, 'night_road')]
 
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24}
 
 OPTS = {
     1: dict(trans='cut', amb='crickets', sfx=[(0.05,'slam',-17),(0.50,'whoosh_down',-18),(1.10,'thud',-18)]),
@@ -395,6 +493,12 @@ OPTS = {
     16: dict(trans='cut', amb='birds', sfx=[(0.2,'hum',-20),(0.7,'ping',-18),(1.1,'swell',-19)]),
     17: dict(trans='cut', amb='birds', sfx=[(0.1,'heartbeat',-19),(0.5,'tick',-19),(0.9,'heartbeat',-20)]),
     18: dict(trans='cut', amb='birds', sfx=[(0.1,'ping',-18),(0.8,'hum',-20),(1.5,'ping',-19)]),
+    19: dict(trans='cut', amb='birds', sfx=[(0.05,'tick',-19),(0.25,'hum',-20),(0.45,'tick',-19)]),
+    20: dict(trans='cut', amb='birds', sfx=[(0.1,'swell',-18),(0.6,'hum',-20),(1.1,'hum',-20)]),
+    21: dict(trans='cut', amb='birds', sfx=[(0.1,'step',-18),(0.7,'step',-18),(1.1,'thud',-17)]),
+    22: dict(trans='cut', amb='wind', sfx=[(0.1,'heartbeat',-18),(0.5,'drone',-19),(0.8,'heartbeat',-18)]),
+    23: dict(trans='cut', amb='birds', sfx=[(0.1,'swell',-18),(0.7,'hum',-20),(1.3,'hum',-20)]),
+    24: dict(trans='dissolve', amb='birds', sfx=[(0.1,'hum',-20),(0.6,'birds',-20),(1.2,'birds',-20)]),
 }
 
 SHOTS = []
