@@ -462,6 +462,83 @@ def s24(c):   # 35.80-37.36 lawn_ring_dusk standing still wide
     return img
 
 
+def s25(c):   # 37.36-39.14 porch flashback she was six
+    cam = c.cam(z=(1.05, 1.15), cx=(640, 650), cy=(GY - 160, GY - 150))
+    img = bg(c, 'porch', cam, dark=.45, off=0)
+    warm = np.full_like(img, (90, 170, 255))
+    img = cv2.addWeighted(img, 0.9, warm, 0.1, 0)
+    hx = 820
+    shadow(img, cam, hx, GY + 2, 60, 8)
+    put(img, cam, 'HERO_28', hx, GY, pose_stand(c.t), 'worry', flip=True, t=c.t)
+    lx = hx - 70 + 2 * math.sin(c.t * 4)
+    shadow(img, cam, lx, GY + 2, 36, 7)
+    put(img, cam, 'LILY_10', lx, GY, pose_stand(c.t), 'happy', flip=False, t=c.t)
+    ar = X(cam, lx + 30, GY - 70, 1.0)
+    ar.line(img, (0, 0), (34, 6), 9, SKIN)
+    ar.circ(img, (34, 6), 8, SKIN, 2.0)
+    wh = np.full_like(img, (200, 225, 245))
+    img = cv2.addWeighted(img, 0.9, wh, 0.1, 0)
+    chip(c, 'SIX', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+
+def s26(c):   # 39.14-41.14 lawn_ring_dusk into your shoulder
+    cam = c.cam(z=(1.35, 1.48), cx=(640, 650), cy=(GY - 200, GY - 195))
+    img = bg(c, 'lawn_ring_dusk', cam, off=0)
+    sway = 3 * math.sin(c.t * 2.0)
+    hx = 600 + sway
+    shadow(img, cam, hx + 50, GY + 2, 80, 8)
+    put(img, cam, 'HERO_28', hx, GY, pose_stand(c.t), 'worry', flip=False, t=c.t)
+    put(img, cam, 'LILY_16', hx + 90, GY, pose_stand(c.t), 'happy', flip=True, t=c.t)
+    gl = img.copy()
+    g = X(cam, hx + 45, GY - 220, 1.0)
+    g.circ(gl, (0, 0), 260, (140, 220, 255), 1.0)
+    a = 0.10 + 0.08 * math.sin(c.t * 3)
+    img = cv2.addWeighted(img, 1 - a, gl, a, 0)
+    return img
+
+
+def s27(c):   # 41.14-42.65 desert_night wasn't so hard
+    cam = c.cam(z=(1.0, 1.06), cx=(640, 650), cy=(476, 466))
+    img = bg(c, 'desert_night', cam, off=0)
+    for i in range(22):
+        sx = (i * 61 + 25) % 1280
+        sy = 30 + (i * 43) % 220
+        r = 1 + int(1.5 * (0.5 + 0.5 * math.sin(c.t * 3 + i)))
+        cv2.circle(img, (sx, sy), r, (240, 240, 255), -1)
+    hx, lx = 600, 700
+    shadow(img, cam, hx + 50, GY + 2, 80, 8)
+    put(img, cam, 'HERO_28', hx, GY, pose_stand(c.t), 'worry', flip=False, t=c.t)
+    put(img, cam, 'LILY_16', lx, GY, pose_stand(c.t), 'happy', flip=True, t=c.t)
+    return img
+
+
+def s28(c):   # 42.65-46.33 night_road ten years fade out
+    cam = c.cam(z=(0.9, 1.05), cx=(640, 650), cy=(476, 464))
+    img = bg(c, 'night_road', cam, off=0)
+    gl = img.copy()
+    g = X(cam, 640, GY - 120, 1.0)
+    g.circ(gl, (0, 0), 300, (60, 150, 255), 1.0)
+    a = 0.10 + 0.04 * c.u
+    img = cv2.addWeighted(img, 1 - a, gl, a, 0)
+    hx, lx = 600, 700
+    ly = img.copy()
+    for sx in (hx, lx):
+        sh = X(cam, sx, GY + 4, 1.0)
+        sh.poly(ly, [(-20, 0), (20, 0), (-400, 16), (-420, 6)], (14, 10, 18), 1.0)
+    img = cv2.addWeighted(img, 0.65, ly, 0.35, 0)
+    shadow(img, cam, hx + 50, GY + 2, 80, 8)
+    put(img, cam, 'HERO_28', hx, GY, pose_stand(c.t), 'worry', flip=False, t=c.t)
+    put(img, cam, 'LILY_16', lx, GY, pose_stand(c.t), 'happy', flip=True, t=c.t)
+    chip(c, 'TEN YEARS', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    L = 3.68
+    f = sm(L - 1.0, L, c.lt)
+    if f > 0:
+        blk = np.zeros_like(img)
+        img = cv2.addWeighted(img, 1 - f, blk, f, 0)
+    return img
+
+
 def placeholder(i, env):
     def f(c):
         cam = c.cam(z=(1.0, 1.05), cx=(640, 640), cy=(470, 470))
@@ -472,7 +549,7 @@ def placeholder(i, env):
 
 CUTS = [(0, 1.63, 'night_road'), (1.63, 3.3, 'stage_front'), (3.3, 5.2, 'tv_studio'), (5.2, 7.2, 'stage_front'), (7.2, 9.42, 'tv_studio'), (9.42, 11.27, 'desert_night'), (11.27, 12.09, 'night_road'), (12.09, 13.75, 'night_road'), (13.75, 15.41, 'night_road'), (15.41, 17.27, 'lawn_ring_dusk'), (17.27, 19.15, 'lawn_ring_dusk'), (19.15, 20.51, 'lawn_ring_dusk'), (20.51, 22.62, 'highway'), (22.62, 24.76, 'lawn_ring_dusk'), (24.76, 25.84, 'lawn_ring_dusk'), (25.84, 27.2, 'lawn_ring_dusk'), (27.2, 28.21, 'lawn_ring_dusk'), (28.21, 30.02, 'lawn_ring_dusk'), (30.02, 30.61, 'lawn_ring_dusk'), (30.61, 31.86, 'lawn_ring_dusk'), (31.86, 33.22, 'lawn_ring_dusk'), (33.22, 34.19, 'lawn_ring_dusk'), (34.19, 35.8, 'lawn_ring_dusk'), (35.8, 37.36, 'lawn_ring_dusk'), (37.36, 39.14, 'porch'), (39.14, 41.14, 'lawn_ring_dusk'), (41.14, 42.65, 'desert_night'), (42.65, TOTAL, 'night_road')]
 
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24, 25: s25, 26: s26, 27: s27, 28: s28}
 
 OPTS = {
     1: dict(trans='cut', amb='crickets', sfx=[(0.05,'slam',-17),(0.50,'whoosh_down',-18),(1.10,'thud',-18)]),
@@ -499,6 +576,10 @@ OPTS = {
     22: dict(trans='cut', amb='wind', sfx=[(0.1,'heartbeat',-18),(0.5,'drone',-19),(0.8,'heartbeat',-18)]),
     23: dict(trans='cut', amb='birds', sfx=[(0.1,'swell',-18),(0.7,'hum',-20),(1.3,'hum',-20)]),
     24: dict(trans='dissolve', amb='birds', sfx=[(0.1,'hum',-20),(0.6,'birds',-20),(1.2,'birds',-20)]),
+    25: dict(trans='cut', amb='room', sfx=[(0.1,'hum',-20),(0.8,'ping',-18),(1.4,'hum',-20)]),
+    26: dict(trans='cut', amb='birds', sfx=[(0.1,'ping',-18),(0.9,'hum',-20),(1.6,'hum',-20)]),
+    27: dict(trans='dissolve', amb='crickets', sfx=[(0.1,'swell',-18),(0.6,'crickets',-20),(1.1,'crickets',-20)]),
+    28: dict(trans='dissolve', amb='crickets', sfx=[(0.1,'hum',-20),(1.2,'wind',-20),(2.2,'swell',-19)]),
 }
 
 SHOTS = []
