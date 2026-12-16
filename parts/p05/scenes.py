@@ -723,6 +723,121 @@ def s36(c):   # 52.80-54.30 lawn_ring_night, spinning under window
     spin_fig(img, cam, x, GY, c.t, rate=0.7, **HERO_18W)
     return img
 
+def s37(c):   # 54.30-55.80 lawn_ring_night, spin faster close
+    cam = c.cam(z=(1.2, 1.32), cx=(640, 650), cy=(GY - 190, GY - 180))
+    img = bg(c, 'lawn_ring_night', cam, off=0)
+    x = 640
+    shadow(img, cam, x, GY + 2, 60, 8)
+    dust_ring(img, cam, x, GY + 4, c.lt * 1.4)
+    rate = 0.7 + 0.5 * sm(0.0, 0.8, c.u)
+    spin_fig(img, cam, x, GY, c.t, rate=rate, **HERO_18W)
+    for i in range(4):
+        a = c.t * 12 + i * math.pi / 2
+        sp = X(cam, x + 150 * math.cos(a), GY - 60 + 14 * math.sin(a), 1.0)
+        sp.line(img, (-18, 0), (18, 0), 3, (210, 210, 225))
+    return img
+
+
+def s38(c):   # 55.80-57.41 lawn_ring_night, moon arc clock 3 hours
+    cam = c.cam(z=(1.0, 1.08), cx=(640, 650), cy=(476, 466))
+    img = bg(c, 'lawn_ring_night', cam, off=0)
+    ang = lerp(math.pi * 0.88, math.pi * 0.12, c.u)
+    mx = 640 + 520 * math.cos(ang)
+    my = 330 - 230 * math.sin(ang)
+    mn = X(cam, mx, my, 1.0)
+    mn.circ(img, (0, 0), 38, (225, 240, 250), 2.0)
+    mn.circ(img, (14, -8), 32, (60, 40, 30), 0)
+    cx0, cy0 = 190, 210
+    ck = X(cam, cx0, cy0, 1.0)
+    ck.circ(img, (0, 0), 82, (245, 245, 240), 2.6)
+    for h in range(12):
+        a = h / 12 * 2 * math.pi
+        ck.line(img, (66 * math.sin(a), -66 * math.cos(a)), (76 * math.sin(a), -76 * math.cos(a)), 3, (40, 40, 60))
+    hh = (c.u * 3 / 12) * 2 * math.pi
+    mm = (c.u * 3) * 2 * math.pi
+    ck.line(img, (0, 0), (40 * math.sin(hh), -40 * math.cos(hh)), 7, (40, 40, 60))
+    ck.line(img, (0, 0), (64 * math.sin(mm), -64 * math.cos(mm)), 4, (60, 60, 220))
+    ck.circ(img, (0, 0), 6, (40, 40, 60), 1.0)
+    x = 780
+    shadow(img, cam, x, GY + 2, 60, 8)
+    dust_ring(img, cam, x, GY + 4, c.lt * 1.2)
+    spin_fig(img, cam, x, GY, c.t, rate=0.9, **HERO_18W)
+    chip(c, 'THREE HOURS', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+
+def s39(c):   # 57.41-58.40 porch night, curtain twitch
+    cam = c.cam(z=(1.1, 1.2), cx=(640, 650), cy=(GY - 220, GY - 210))
+    img = bg(c, 'porch', cam, dark=.45, off=0)
+    pk = 0.15 + 0.3 * sm(0.2, 0.7, c.u) + 0.05 * math.sin(c.t * 18)
+    curtain_window(img, cam, 640, 250, w=160, h=190, shadow_a=1, peek=pk, t=c.t)
+    sp = img.copy()
+    ls = X(cam, 640, GY, 1.0)
+    ls.poly(sp, [(-70, -40), (70, -40), (200, 14), (-200, 14)], (140, 220, 255), 1.0)
+    a = 0.12 + 0.18 * sm(0.2, 0.8, c.u)
+    img = cv2.addWeighted(img, 1 - a, sp, a, 0)
+    x = 640
+    shadow(img, cam, x, GY + 2, 60, 8)
+    spin_fig(img, cam, x, GY, c.t, rate=0.9, **HERO_18W)
+    return img
+
+
+def s40(c):   # 58.40-60.72 porch night, Lily hand over mouth
+    cam = c.cam(z=(1.05, 1.15), cx=(640, 650), cy=(476, 462))
+    img = bg(c, 'porch', cam, dark=.45, off=0)
+    curtain_window(img, cam, 640, 250, w=160, h=190, shadow_a=0, peek=1.0, t=c.t)
+    sh = 3 * math.sin(c.t * 22)
+    lw = X(cam, 640 + sh, 262, 1.0)
+    lw.rect(img, -40, 10, 40, 80, (150, 80, 110), 2.6)
+    lw.circ(img, (0, -30), 34, SKIN, 2.6)
+    lw.circ(img, (-12, -36), 3, INK, 1.0)
+    lw.circ(img, (12, -36), 3, INK, 1.0)
+    lw.circ(img, (0, -8), 16, SKIN, 2.6)
+    for k in range(3):
+        lw.line(img, (-10 + k * 10, -14), (-10 + k * 10, -2), 4, SKIN)
+    x = 640
+    shadow(img, cam, x, GY + 2, 60, 8)
+    dust_ring(img, cam, x, GY + 4, c.lt * 1.2)
+    spin_fig(img, cam, x, GY, c.t, rate=0.9, **HERO_18W)
+    return img
+
+
+def s41(c):   # 60.72-62.00 porch night, Lily laughing close
+    cam = c.cam(z=(1.5, 1.6), cx=(640, 640), cy=(262, 262))
+    img = bg(c, 'porch', cam, dark=.45, off=0)
+    curtain_window(img, cam, 640, 250, w=160, h=190, shadow_a=0, peek=1.0, t=c.t)
+    sh = 3 * math.sin(c.t * 20)
+    lw = X(cam, 640 + sh, 262, 1.0)
+    lw.rect(img, -40, 12, 40, 80, (150, 80, 110), 2.6)
+    lw.circ(img, (0, -30), 36, SKIN, 2.6)
+    lw.line(img, (-20, -44), (-8, -48), 3, INK)
+    lw.line(img, (8, -48), (20, -44), 3, INK)
+    lw.line(img, (-16, -36), (-8, -36), 3, INK)
+    lw.line(img, (8, -36), (16, -36), 3, INK)
+    lw.poly(img, [(-18, -16), (18, -16), (12, 0), (-12, 0)], (60, 60, 200), 2.0)
+    chip(c, "YOU'RE SO DUMB", pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+
+def s42(c):   # 62.00-63.00 lawn_ring_night, wide end
+    cam = c.cam(z=(0.95, 1.0), cx=(640, 650), cy=(476, 462))
+    img = bg(c, 'lawn_ring_night', cam, off=0)
+    curtain_window(img, cam, 640, 240, w=160, h=190, shadow_a=0, peek=1.0, t=c.t)
+    sh = 3 * math.sin(c.t * 20)
+    lw = X(cam, 640 + sh, 252, 1.0)
+    lw.rect(img, -40, 10, 40, 80, (150, 80, 110), 2.6)
+    lw.circ(img, (0, -30), 34, SKIN, 2.6)
+    lw.poly(img, [(-16, -14), (16, -14), (10, -2), (-10, -2)], (60, 60, 200), 2.0)
+    x = 640
+    shadow(img, cam, x, GY + 2, 60, 8)
+    dust_ring(img, cam, x, GY + 4, c.lt * 1.2)
+    spin_fig(img, cam, x, GY, c.t, rate=0.7, **HERO_18W)
+    wg = img.copy()
+    gw = X(cam, 640, 250, 1.0)
+    gw.circ(wg, (0, 0), 240, (120, 210, 255), 1.0)
+    img = cv2.addWeighted(img, 0.92, wg, 0.08, 0)
+    return img
+
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -734,7 +849,7 @@ def placeholder(i, env):
 
 CUTS = [(0, 1.8, 'lawn_ring_night'), (1.8, 3.62, 'lawn_ring_day'), (3.62, 5.0, 'yard'), (5.0, 6.09, 'garden'), (6.09, 7.4, 'tv_studio'), (7.4, 8.8, 'night_road'), (8.8, 10.2, 'snow_road'), (10.2, 11.6, 'desert_day'), (11.6, 12.87, 'mountain_pass'), (12.87, 14.41, 'vance_office'), (14.41, 15.68, 'tv_studio'), (15.68, 17.83, 'city_street_night'), (17.83, 19.9, 'lawn_ring_dusk'), (19.9, 21.95, 'highway'), (21.95, 23.92, 'porch'), (23.92, 25.76, 'city_street_night'), (25.76, 27.66, 'lawn_ring_night'), (27.66, 28.55, 'lawn_ring_night'), (28.55, 30.38, 'lawn_ring_night'), (30.38, 32.26, 'lawn_ring_night'), (32.26, 34.29, 'lawn_ring_dusk'), (34.29, 35.41, 'lawn_ring_night'), (35.41, 36.3, 'lawn_ring_night'), (36.3, 37.2, 'yard'), (37.2, 38.53, 'porch'), (38.53, 40.3, 'porch'), (40.3, 41.6, 'desert_day'), (41.6, 43.33, 'desert_day'), (43.33, 45.0, 'lawn_ring_night'), (45.0, 45.66, 'lawn_ring_night'), (45.66, 47.2, 'garden'), (47.2, 48.73, 'porch'), (48.73, 50.0, 'lawn_ring_night'), (50.0, 51.29, 'night_road'), (51.29, 52.8, 'lawn_ring_night'), (52.8, 54.3, 'lawn_ring_night'), (54.3, 55.8, 'lawn_ring_night'), (55.8, 57.41, 'lawn_ring_night'), (57.41, 58.4, 'porch'), (58.4, 60.72, 'porch'), (60.72, 62.0, 'porch'), (62.0, TOTAL, 'lawn_ring_night')]
 assert len(CUTS) == 42
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24, 25: s25, 26: s26, 27: s27, 28: s28, 29: s29, 30: s30, 31: s31, 32: s32, 33: s33, 34: s34, 35: s35, 36: s36}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24, 25: s25, 26: s26, 27: s27, 28: s28, 29: s29, 30: s30, 31: s31, 32: s32, 33: s33, 34: s34, 35: s35, 36: s36, 37: s37, 38: s38, 39: s39, 40: s40, 41: s41, 42: s42}
 
 OPTS = {
 1: dict(trans='cut', amb='crickets', sfx=[(0.1,'hum',-19),(0.6,'step',-18),(0.9,'crickets',-20),(1.4,'step',-18)]),
@@ -773,6 +888,12 @@ OPTS = {
     34: dict(trans='whip', amb='wind', sfx=[(0.1,'whoosh',-15),(0.6,'step',-16),(1.0,'step',-17)]),
     35: dict(trans='cut', amb='crickets', sfx=[(0.1,'whoosh_hi',-15),(0.6,'step',-16),(1.1,'step',-17)]),
     36: dict(trans='cut', amb='crickets', sfx=[(0.1,'hum',-19),(0.7,'crickets',-20),(1.3,'hum',-19)]),
+37: dict(trans='cut', amb='crickets', sfx=[(0.1,'whoosh',-15),(0.6,'crickets',-20),(1.1,'whoosh',-16)]),
+    38: dict(trans='cut', amb='crickets', sfx=[(0.1,'tick',-17),(0.8,'drone',-18),(1.4,'tick',-16)]),
+    39: dict(trans='cut', amb='crickets', sfx=[(0.1,'ping',-16),(0.45,'hum',-19),(0.8,'hum',-19)]),
+    40: dict(trans='cut', amb='crickets', sfx=[(0.1,'hum',-19),(1.0,'birds',-21),(1.9,'hum',-19)]),
+    41: dict(trans='cut', amb='crickets', sfx=[(0.1,'ping',-16),(0.6,'hum',-19),(1.1,'ping',-17)]),
+    42: dict(trans='cut', amb='crickets', sfx=[(0.1,'hum',-19),(0.5,'crickets',-20),(0.85,'hum',-20)]),
 }
 
 SHOTS = []
