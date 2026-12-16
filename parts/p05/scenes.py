@@ -329,6 +329,118 @@ def s12(c):   # 15.68-17.83 city_street_night, neon, glances at legs
     gl.circ(img, (0, 0), 5 + 7 * g, (120, 240, 255), 1.5)
     return img
 
+def s13(c):   # 17.83-19.90 lawn_ring_dusk, pair_walk, eyes to horizon
+    cam = c.cam(z=(1.1, 1.22), cx=(640, 650), cy=(GY - 150, GY - 140))
+    img = bg(c, 'lawn_ring_dusk', cam, off=c.lt * 70)
+    x = lerp(430, 760, c.u)
+    shadow(img, cam, x, GY + 2, 70, 8)
+    pair_walk(img, cam, x, GY, c.t, lily=LILY_10, ratio=1.5)
+    hz = X(cam, 1120, GY - 210, 1.0)
+    pu = 0.5 + 0.5 * math.sin(c.t * 5)
+    hz.circ(img, (0, 0), 30 + 6 * pu, (120, 220, 255), 2.0)
+    hz.circ(img, (0, 0), 14, (200, 245, 255), 1.0)
+    gp = X(cam, x + 36, GY - 118, 1.0)
+    for i in range(3):
+        gp.circ(img, (i * 14, 0), 3, (210, 210, 220), 1.0)
+    return img
+
+
+def s14(c):   # 19.90-21.95 highway, crowd phones flashes
+    cam = c.cam(z=(1.0, 1.1), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'highway', cam, off=c.lt * 120)
+    for i in range(9):
+        px = 80 + i * 135
+        hb = 6 * abs(math.sin(c.t * 5 + i))
+        cr = X(cam, px, GY - 30 - hb, 1.0)
+        col = ((70, 90, 180), (60, 150, 90), (170, 100, 60), (110, 70, 160))[i % 4]
+        cr.rect(img, -22, -110, 22, 0, col, 2.6)
+        cr.circ(img, (0, -134), 22, SKIN, 2.6)
+        cr.circ(img, (-7, -138), 3, INK, 1.0)
+        cr.circ(img, (7, -138), 3, INK, 1.0)
+        cr.line(img, (16, -96), (25, -156), 7, col)
+        cr.rect(img, 14, -190, 36, -150, (30, 30, 36), 2.0)
+        fl = (int(c.t * 9) + i * 3) % 11 == 0
+        if fl:
+            cr.circ(img, (25, -170), 22, (255, 255, 255), 1.0)
+    hx = lerp(330, 760, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    if int(c.t * 9) % 5 == 0:
+        wh = np.full_like(img, (255, 255, 255))
+        img = cv2.addWeighted(img, 0.88, wh, 0.12, 0)
+    return img
+
+
+def s15(c):   # 21.95-23.92 porch, calendar TUESDAY
+    cam = c.cam(z=(1.05, 1.15), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'porch', cam, off=c.lt * 30)
+    warm = np.full_like(img, (90, 170, 255))
+    img = cv2.addWeighted(img, 0.88, warm, 0.12, 0)
+    hx = lerp(300, 520, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    bx, by = 980, 250
+    cb = X(cam, bx, by, 1.0)
+    cb.rect(img, -150, -110, 150, 110, (60, 60, 200), 2.6)
+    cb.rect(img, -136, -80, 136, 96, (245, 245, 240), 2.0)
+    sx = int(640 + (bx - 640) * 1.05)
+    sy = int(360 + (by - 470) * 1.05)
+    add_text('TUESDAY', (sx - 120, sy + 22), 56, (40, 40, 60), 0)
+    return img
+
+
+def s16(c):   # 23.92-25.76 city_street_night, cameras end of street
+    cam = c.cam(z=(1.0, 1.1), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'city_street_night', cam, off=c.lt * 80)
+    glow = 0.5 + 0.5 * math.sin(c.t * 6)
+    for i, tx in enumerate((930, 1100)):
+        tp = X(cam, tx, GY - 6, 0.8)
+        tp.line(img, (0, -150), (-40, 0), 5, (50, 50, 58))
+        tp.line(img, (0, -150), (40, 0), 5, (50, 50, 58))
+        tp.line(img, (0, -150), (0, 0), 5, (50, 50, 58))
+        tp.rect(img, -44, -230, 44, -150, (36, 36, 44), 2.6)
+        tp.circ(img, (-52, -190), 18, (60, 60, 230), 2.0)
+        tp.rect(img, -30, -300, 30, -260, (255, 245, 210), 2.0)
+    wh = np.full_like(img, (230, 245, 255))
+    a = 0.10 + 0.06 * glow
+    img = cv2.addWeighted(img, 1 - a, wh, a, 0)
+    hx = lerp(260, 560, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
+
+def s17(c):   # 25.76-27.66 lawn_ring_night, Lily hand up close
+    cam = c.cam(z=(1.2, 1.32), cx=(640, 650), cy=(GY - 190, GY - 180))
+    img = bg(c, 'lawn_ring_night', cam, off=c.lt * 40)
+    lx = 540
+    shadow(img, cam, lx, GY + 2, 50, 8)
+    put(img, cam, 'LILY_10', lx, GY, hand_up(c.t), 'happy', flip=False, t=c.t)
+    hx = lerp(880, 1100, c.u)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
+
+def s18(c):   # 27.66-28.55 lawn_ring_night, palm out, not tonight
+    cam = c.cam(z=(1.05, 1.15), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'lawn_ring_night', cam, off=c.lt * 50)
+    gl = 0.5 + 0.5 * math.sin(c.t * 9)
+    cl = X(cam, 1150, GY - 190, 1.0)
+    cl.circ(img, (0, 0), 22 + 6 * gl, (255, 245, 210), 2.0)
+    hx = lerp(560, 700, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    lx = 270
+    shadow(img, cam, lx, GY + 2, 46, 8)
+    put(img, cam, 'LILY_10', lx, GY, hand_up(c.t), 'worry', flip=False, t=c.t)
+    pw = 8 * math.sin(c.t * 14)
+    ph = X(cam, hx - 110 + pw, GY - 150, 1.0)
+    ph.circ(img, (0, 0), 20, SKIN, 2.6)
+    for k in range(4):
+        ph.line(img, (-14 + k * 9, -12), (-14 + k * 9, -34), 6, SKIN)
+    chip(c, 'NOT TONIGHT', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -340,7 +452,7 @@ def placeholder(i, env):
 
 CUTS = [(0, 1.8, 'lawn_ring_night'), (1.8, 3.62, 'lawn_ring_day'), (3.62, 5.0, 'yard'), (5.0, 6.09, 'garden'), (6.09, 7.4, 'tv_studio'), (7.4, 8.8, 'night_road'), (8.8, 10.2, 'snow_road'), (10.2, 11.6, 'desert_day'), (11.6, 12.87, 'mountain_pass'), (12.87, 14.41, 'vance_office'), (14.41, 15.68, 'tv_studio'), (15.68, 17.83, 'city_street_night'), (17.83, 19.9, 'lawn_ring_dusk'), (19.9, 21.95, 'highway'), (21.95, 23.92, 'porch'), (23.92, 25.76, 'city_street_night'), (25.76, 27.66, 'lawn_ring_night'), (27.66, 28.55, 'lawn_ring_night'), (28.55, 30.38, 'lawn_ring_night'), (30.38, 32.26, 'lawn_ring_night'), (32.26, 34.29, 'lawn_ring_dusk'), (34.29, 35.41, 'lawn_ring_night'), (35.41, 36.3, 'lawn_ring_night'), (36.3, 37.2, 'yard'), (37.2, 38.53, 'porch'), (38.53, 40.3, 'porch'), (40.3, 41.6, 'desert_day'), (41.6, 43.33, 'desert_day'), (43.33, 45.0, 'lawn_ring_night'), (45.0, 45.66, 'lawn_ring_night'), (45.66, 47.2, 'garden'), (47.2, 48.73, 'porch'), (48.73, 50.0, 'lawn_ring_night'), (50.0, 51.29, 'night_road'), (51.29, 52.8, 'lawn_ring_night'), (52.8, 54.3, 'lawn_ring_night'), (54.3, 55.8, 'lawn_ring_night'), (55.8, 57.41, 'lawn_ring_night'), (57.41, 58.4, 'porch'), (58.4, 60.72, 'porch'), (60.72, 62.0, 'porch'), (62.0, TOTAL, 'lawn_ring_night')]
 assert len(CUTS) == 42
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18}
 
 OPTS = {
 1: dict(trans='cut', amb='crickets', sfx=[(0.1,'hum',-19),(0.6,'step',-18),(0.9,'crickets',-20),(1.4,'step',-18)]),
@@ -355,6 +467,12 @@ OPTS = {
     10: dict(trans='cut', amb='room', sfx=[(0.1,'tick',-17),(0.7,'tick',-17),(1.2,'sting',-14)]),
     11: dict(trans='cut', amb='hum', sfx=[(0.1,'ping',-16),(0.5,'ping',-16),(0.9,'tick',-17)]),
     12: dict(trans='dissolve', amb='traffic', sfx=[(0.1,'drone',-18),(0.7,'step',-16),(1.5,'step',-16)]),
+13: dict(trans='cut', amb='birds', sfx=[(0.1,'hum',-19),(0.8,'step',-16),(1.6,'step',-16)]),
+    14: dict(trans='cut', amb='traffic', sfx=[(0.1,'traffic',-16),(0.8,'whoosh',-15),(1.5,'whoosh',-15)]),
+    15: dict(trans='dissolve', amb='birds', sfx=[(0.1,'birds',-20),(0.9,'ping',-16),(1.6,'birds',-20)]),
+    16: dict(trans='cut', amb='traffic', sfx=[(0.1,'drone',-18),(0.8,'tick',-17),(1.5,'tick',-16)]),
+    17: dict(trans='cut', amb='crickets', sfx=[(0.1,'hum',-19),(0.9,'ping',-16),(1.6,'step',-17)]),
+    18: dict(trans='cut', amb='crickets', sfx=[(0.1,'step',-16),(0.3,'thud',-13),(0.7,'drone',-19)]),
 }
 
 SHOTS = []
