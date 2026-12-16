@@ -94,7 +94,7 @@ def s01(c):   # 0.00-1.40 night_road sunset glow march
 
 
 def s02(c):   # 1.40-2.45 night_road ankle close AT SUNSET
-    cam = c.cam(z=(1.55, 1.65), cx=(560, 580), cy=(560, 560))
+    cam = c.cam(z=(1.55, 1.65), cx=(560, 580), cy=(520, 520))
     img = bg(c, 'night_road', cam, dark=1, off=c.lt * 120)
     hx = 560
     shadow(img, cam, hx, GY + 2, 54, 8)
@@ -108,7 +108,7 @@ def s02(c):   # 1.40-2.45 night_road ankle close AT SUNSET
 
 
 def s03(c):   # 2.45-3.77 night_road anklet countdown FOUR MINUTES
-    cam = c.cam(z=(1.6, 1.7), cx=(560, 560), cy=(560, 560))
+    cam = c.cam(z=(1.6, 1.7), cx=(560, 560), cy=(520, 520))
     img = bg(c, 'night_road', cam, dark=1, off=c.lt * 120)
     hx = 560
     shadow(img, cam, hx, GY + 2, 54, 8)
