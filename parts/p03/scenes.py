@@ -588,6 +588,133 @@ def s24(c):   # 34.83-36.57 hall: crowd of phones aimed at him, view counter run
     chip(c, '40 MILLION', pos=(640, 92), size=84, col=(255, 218, 50), anim='pop', t0=.7)
     return img
 
+# ---------------------------------------------------------------- 25-30: soup video, the black truck, Mr. Vance
+def tripod_phone(img, cam, x, gy, s=1.0, flip=False, t=0.0):
+    """small phone on a tripod, blinking REC (lens faces right; flip = left)."""
+    o = X(cam, x, gy, s, flip=flip); shadow(img, cam, x, gy + 3, 34 * s, 5 * s)
+    for dx in (-26, 0, 26): o.ink(img, (0, -118), (dx, 0), 5, (70, 66, 76), 1.4)
+    o.rect(img, -9, -168, 9, -112, (34, 30, 40), 2.4); o.rect(img, -6, -163, 6, -118, (255, 215, 130), 0)
+    if int(t * 2.4) % 2 == 0: o.circ(img, (0, -174), 3.6, (50, 50, 235), 0)
+
+def s25(c):   # 36.57-38.27 kitchen: he walks and eats soup while a phone on a tripod films him
+    cam = c.cam(z=(1.0, 1.12), cx=(640, 700), cy=(470, 468))
+    img = bg(c, 'kitchen', cam)
+    tripod_phone(img, cam, 1010, GY, 1.0, flip=True, t=c.t)
+    x = 240 + 560 * c.u
+    info = hero(c, img, cam, x, p=walk_steady(c.t, arms='eat'), face='calm')
+    hx, hy = info['hands'][1]
+    soup_bowl(img, cam, hx + 6, hy + 14, .42, c.t)
+    return img
+
+def tremble(img, box, amp, t, hz=19):
+    """shake a screen region (oak canopy leaves) by a few px."""
+    x0, y0, x1, y1 = box
+    dx = int(round(amp * math.sin(t * hz * 2 * math.pi))); dy = int(round(amp * .6 * math.sin(t * hz * 1.7 * 2 * math.pi + 1)))
+    reg = img[y0:y1, x0:x1].copy()
+    img[y0:y1, x0:x1] = np.roll(np.roll(reg, dx, axis=1), dy, axis=0)
+
+def s26(c):   # 38.27-40.15 bright morning ring march: oak leaves tremble, a black truck shadow slides over the grass; chip MONDAY
+    cam = c.cam(z=(1.0, 1.05), cx=(640, 650), cy=(480, 476))
+    img = bg(c, 'lawn_ring_day', cam, off=0)
+    k = sm(.05, 1.75, c.lt); x = lerp(-520, 1500, k)
+    near = 1 - clamp(abs(x - 900) / 700)
+    tremble(img, (int(cam.p(880, 20)[0]), int(cam.p(880, 20)[1]), W, int(cam.p(880, 330)[1])), .8 + 3.2 * near, c.t)
+    hero(c, img, cam, 300 + 560 * c.u, p=walk_steady(c.t), face='worry')
+    sh = [(-215, 0), (-215, -48), (-150, -52), (-148, -88), (-24, -88), (-6, -52), (30, -54), (60, -96), (140, -100), (170, -70), (214, -62), (216, 0)]
+    pts = np.array([cam.p(x + px * 1.5, GY + 30 + py * .42) for px, py in sh], np.int32)
+    ov = img.copy(); cv2.fillPoly(ov, [pts], (22, 18, 30), cv2.LINE_AA)
+    blend(img, ov, .62)
+    chip(c, 'MONDAY', pos=(640, 96), size=96, col=(255, 218, 50), anim='pop', t0=.85)
+    return img
+
+_DRIVE_CLEAN = []
+def drive_clean():
+    """driveway_truck plate with the baked-in truck painted out (so the real truck can drive in)."""
+    if not _DRIVE_CLEAN:
+        im = background(Cam(1.0, W / 2, H / 2), 'driveway_truck', 0, 0, 0, 1.0, 0)
+        m = np.zeros(im.shape[:2], np.uint8); cv2.rectangle(m, (590, 215), (1250, 500), 255, -1)
+        sm_ = cv2.resize(im, (640, 360)); mm = cv2.resize(m, (640, 360), interpolation=cv2.INTER_NEAREST)
+        out = cv2.inpaint(sm_, mm, 9, cv2.INPAINT_TELEA)
+        out = cv2.GaussianBlur(cv2.resize(out, (1280, 720)), (0, 0), 3)
+        im[m > 0] = out[m > 0]
+        _DRIVE_CLEAN.append(im)
+    return _DRIVE_CLEAN[0]
+
+def s27(c):   # 40.15-42.09 driveway: the black truck rolls in and parks, headlights hit him, he squints, legs never stop
+    BR = 1.05
+    sh = 7 * max(0, 1 - abs(c.lt - BR) / .3) if c.lt >= BR else 0
+    cam = c.cam(z=(1.0, 1.08), cx=(640, 650), cy=(480, 476), shake=sh)
+    img = drive_clean().copy()
+    cm = Cam(1.0, W / 2, H / 2)
+    k = eo(clamp(c.lt / BR)); tx = lerp(1700, 900, k)
+    dip = .025 * max(0, 1 - abs(c.lt - BR) / .25) if c.lt >= BR else 0
+    black_truck(img, cm, tx, GY - 4 + dip * 80, 1.35, flip=True, t=c.t * (1 - k) * 4, lights=c.lt > BR - .25)
+    lit = sm(BR - .1, BR + .3, c.lt)
+    hx = 330 + 40 * c.u
+    p = walk_steady(c.t)
+    if lit > 0: arm_to(p, 1, hx, GY, 1.0, (hx + 22, GY - 168), down=False)
+    hero(c, img, cm, hx, p=p, face='strain' if lit > .3 else 'worry')
+    if lit > 0:
+        spot(img, int(hx + 20), GY - 150, 150, 190, .5 * lit, col=(215, 245, 255))
+        c.fx['flash'] = .12 * lit * max(0, 1 - (c.lt - BR) / .25) if c.lt >= BR else 0
+    if c.lt >= BR:
+        d = c.lt - BR; dust_ring(img, cm, 1060, GY + 6, d)
+    return img
+
+def s28(c):   # 42.09-43.61 TV studio: ON AIR blinks red, Vance opens his arms; chip MR. VANCE
+    cam = c.cam(z=(1.45, 1.7), cx=(640, 640), cy=(GY - 130, GY - 140))
+    img = bg(c, 'tv_studio', cam)
+    if int(c.lt * 5) % 2 == 0: spot(img, 60, 330, 200, 90, .3, col=(60, 60, 255))
+    for sx in (260, 1010): spot(img, sx, 330, 140, 280, .13, col=(210, 235, 255))
+    p = open_arms(c.t, run=False)
+    shadow(img, cam, 640, GY + 2, 56, 8)
+    put(img, cam, 'VANCE_GRIN', 640, GY, p, 'happy', flip=False, t=c.t, teeth=.5)
+    chip(c, 'MR. VANCE', pos=(640, 96), size=100, col=(255, 218, 50), anim='pop', t0=.05)
+    return img
+
+def sparkle(img, cx, cy, r, a=1.0):
+    """4-point star glint (screen px)."""
+    if a <= 0: return
+    ov = img.copy()
+    for rr, col in ((r, (255, 255, 255)), (r * .55, (255, 245, 200))):
+        pts = np.array([(cx, cy - rr), (cx + rr * .18, cy - rr * .18), (cx + rr, cy), (cx + rr * .18, cy + rr * .18),
+                        (cx, cy + rr), (cx - rr * .18, cy + rr * .18), (cx - rr, cy), (cx - rr * .18, cy - rr * .18)], np.int32)
+        cv2.fillPoly(ov, [pts], col, cv2.LINE_AA)
+    blend(img, ov, a)
+
+def s29(c):   # 43.61-45.27 Vance's office, EXTREME close push on the grin: teeth go half -> HUGE, a glint sparkles
+    probe = put(np.zeros((720, 1280, 3), np.uint8), Cam(1.0, W / 2, H / 2), 'VANCE_GRIN', 640, GY, pose_stand(c.t), 'happy', t=c.t)
+    fx, fy = probe['hc']
+    cam = c.cam(z=(5.0, 6.0), cx=(fx + 8, fx + 10), cy=(fy + 6, fy + 8))
+    img = bg(c, 'vance_office', cam)
+    info = put(img, cam, 'VANCE_GRIN', 640, GY, pose_stand(c.t), 'happy', flip=False, t=c.t, teeth=lerp(.5, 1.0, sm(.2, 1.0, c.lt)))
+    hc = info['hc']; q = cam.p(hc[0] + 11, hc[1] + 9)
+    g = sm(1.0, 1.15, c.lt) * (1 - sm(1.4, 1.65, c.lt))
+    sparkle(img, int(q[0]), int(q[1]), 56 * cam.z / 5.0 * (.6 + .6 * g), a=g)
+    return img
+
+def s30(c):   # 45.27-47.64 office, wide: a stack of contract pages slams onto the desk (hit 'contract' at 1.53 s)
+    HIT = 1.53
+    d = c.lt - HIT
+    cam = c.cam(z=(1.0, 1.22), cx=(680, 700), cy=(470, 440), shake=9 * max(0, 1 - max(0, d) / .5) if d >= 0 else 0)
+    img = bg(c, 'vance_office', cam)
+    if d >= 0:
+        a = cam.p(560, 262); b = cam.p(1130, 402); y0, y1, x0, x1 = int(a[1]), int(b[1]), int(a[0]), int(b[0])
+        jp = int(15 * math.exp(-d * 9) * abs(math.cos(d * 22)))
+        if jp > 0: img[y0 - jp:y1 - jp, x0:x1] = img[y0:y1, x0:x1].copy()
+    shadow(img, cam, 330, GY + 2, 56, 8)
+    put(img, cam, 'VANCE_GRIN', 330, GY, pose_stand(c.t), 'happy', flip=False, t=c.t, teeth=1.0)
+    DY = 372
+    fall = eo(clamp(c.lt / HIT)) ** 1.8 if d < 0 else 1.0
+    for j in range(6):
+        px = 790 + 4 * (j % 2) - 3 * j; py = lerp(-140 - 14 * j, DY - 20 - 15 * j, fall)
+        if d >= 0: py += 7 * max(0, 1 - d / .12) * (1 + .1 * j)
+        contract(img, cam, px, py, 210, page=(j % 8) + 1, hot=False, t=c.t, deg=(j - 3) * 2.2)
+    if d >= 0:
+        dust_ring(img, cam, 790, DY + 4, d)
+        c.fx['flash'] = .45 * max(0, 1 - d / .1)
+    return img
+
 # ---------------------------------------------------------------- placeholders (19-41), coded in steps 7-10
 def placeholder(i, env):
     def fn(c):
@@ -612,7 +739,7 @@ CUTS = [
     (63.72, TOTAL, 'office'),
 ]
 assert len(CUTS) == 41 and abs(CUTS[-1][1] - TOTAL) < 1e-6
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24, 25: s25, 26: s26, 27: s27, 28: s28, 29: s29, 30: s30}
 
 OPTS = {
     1: dict(trans='cut', amb='crickets', sfx=[(0.3, 'step', -17), (0.8, 'step', -17), (0.9, 'ping', -16), (1.3, 'tick', -16)]),
@@ -639,6 +766,12 @@ OPTS = {
     22: dict(trans='whip', amb='traffic', sfx=[(0.2, 'step', -17), (0.7, 'step', -17), (0.5, 'tick', -18), (0.85, 'tick', -14), (0.9, 'ping', -16), (0.95, 'whoosh_hi', -17)]),
     23: dict(trans='glitch', amb='hum', sfx=[(0.05, 'sting', -13), (0.1, 'glitch', -17), (0.12, 'ping', -16), (0.8, 'tick', -19), (1.5, 'tick', -19)]),
     24: dict(trans='zoom', amb='room', sfx=[(0.05, 'swell', -20), (0.2, 'tick', -17), (0.5, 'tick', -17), (0.8, 'tick', -16), (0.7, 'ping', -15), (1.1, 'tick', -15), (1.35, 'thud', -13), (0.3, 'step', -18), (0.9, 'step', -18)]),
+    25: dict(trans='dissolve', amb='room', sfx=[(0.1, 'tick', -17), (0.25, 'step', -17), (0.45, 'spoon', -17), (0.75, 'step', -17), (1.0, 'spoon', -17), (1.25, 'step', -17)]),
+    26: dict(trans='whip', amb='birds', sfx=[(0.3, 'whoosh', -19), (0.4, 'step', -18), (0.9, 'step', -18), (0.9, 'ping', -16), (1.2, 'drone', -22)]),
+    27: dict(trans='cut', amb='traffic', sfx=[(0.0, 'drone', -22), (0.1, 'whoosh', -20), (0.8, 'riser', -20), (1.05, 'thud', -10), (1.1, 'impact', -14), (1.15, 'ping', -19)]),
+    28: dict(trans='zoom', amb='hum', sfx=[(0.05, 'sting', -14), (0.08, 'ping', -16), (0.5, 'swell', -22), (1.0, 'tick', -20)]),
+    29: dict(trans='cut', amb='room', sfx=[(0.1, 'swell', -22), (0.6, 'tick', -19), (1.0, 'ping', -15), (1.05, 'sting', -17)]),
+    30: dict(trans='push', amb='room', sfx=[(0.1, 'tick', -19), (0.9, 'whoosh_down', -18), (1.53, 'slam', -9), (1.53, 'impact', -8), (1.6, 'whoosh', -22)]),
 }
 
 SHOTS = []
