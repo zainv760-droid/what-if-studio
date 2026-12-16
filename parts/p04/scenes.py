@@ -169,6 +169,94 @@ def s06(c):   # 7.98-8.82 desert day, hero marching a sunbaked road under a big 
         hz.line(img, (-140, 0), (140, 0), 3, (200, 230, 240))
     return img
 
+def s07(c):   # 8.82-9.60 bridge_day, hero crosses the bridge L->R, railings streak past
+    cam = c.cam(z=(1.1, 1.2), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'bridge_day', cam, off=c.lt * 220)
+    for i in range(6):
+        px = (i * 260 - (c.lt * 1400)) % 1600 - 160
+        rp = X(cam, px, GY + 14, 1.0)
+        rp.rect(img, -9, -70, 9, 0, (70, 76, 90), 2.6)
+    hx = lerp(330, 900, c.u)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
+def s08(c):   # 9.60-10.56 city_street_night, hero through neon and passing cars, legs never stop
+    cam = c.cam(z=(1.1, 1.2), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'city_street_night', cam, off=c.lt * 130)
+    hx = lerp(380, 860, c.u)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    cxp = lerp(1500, -300, c.u)
+    cr = X(cam, cxp, GY - 40, 1.0)
+    cr.rect(img, -130, -50, 130, 0, (50, 40, 160), 2.6)
+    cr.rect(img, -80, -90, 60, -50, (60, 50, 180), 2.6)
+    cr.rect(img, -70, -82, 50, -56, (200, 220, 240), 2.0)
+    cr.circ(img, (-80, 4), 22, (30, 30, 34), 2.6)
+    cr.circ(img, (80, 4), 22, (30, 30, 34), 2.6)
+    cr.circ(img, (128, -26), 8, (120, 240, 255), 2.0)
+    for i in range(3):
+        ng = X(cam, 200 + i * 400, 180 + 12 * math.sin(c.t * 8 + i), 1.0)
+        ng.rect(img, -60, -10, 60, 10, ((255, 60, 220), (255, 220, 60), (60, 255, 240))[i], 2.0)
+    return img
+
+def s09(c):   # 10.56-12.40 highway, hero on the road edge, trucks blast past, sky darkens
+    cam = c.cam(z=(1.0, 1.1), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'highway', cam, off=c.lt * 160)
+    hx = lerp(330, 760, c.u)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    for j in range(2):
+        k = (c.u * 1.6 + j * 0.5) % 1.0
+        tx = lerp(1700, -500, k)
+        tk = X(cam, tx, GY - 70, 1.0)
+        tk.rect(img, -190, -130, 90, 0, (170, 170, 178), 2.6)
+        tk.rect(img, 90, -90, 190, 0, (60, 60, 190), 2.6)
+        tk.rect(img, 118, -80, 172, -44, (200, 225, 240), 2.0)
+        tk.circ(img, (-120, 6), 26, (30, 30, 34), 2.6)
+        tk.circ(img, (-40, 6), 26, (30, 30, 34), 2.6)
+        tk.circ(img, (140, 6), 26, (30, 30, 34), 2.6)
+    dark = 0.62 * sm(0.1, 0.95, c.u)
+    ov = np.full_like(img, (46, 22, 14))
+    img = cv2.addWeighted(img, 1 - dark, ov, dark, 0)
+    chip(c, '3 MILES AN HOUR', pos=(640, 96), size=100, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+def s10(c):   # 12.40-14.00 snow_road, hero trudges, mile counter ticks up beside him
+    cam = c.cam(z=(1.05, 1.15), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'snow_road', cam, off=c.lt * 90)
+    hx = lerp(380, 640, c.u)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    bx, by = 1000, 250
+    cb = X(cam, bx, by, 1.0)
+    cb.rect(img, -190, -62, 190, 62, (30, 26, 34), 2.6)
+    cb.rect(img, -178, -50, 178, 50, (20, 40, 30), 2.0)
+    miles = int(lerp(18000, 25000, eo(c.u)))
+    add_text(f'{miles:,}', (bx - 150, by + 28), 80, (90, 255, 140), 0)
+    return img
+
+def s11(c):   # 14.00-15.54 mountain_pass, counter hits 26,000, big chip, hero small on the pass
+    cam = c.cam(z=(1.0, 1.08), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'mountain_pass', cam, off=c.lt * 90)
+    hx = lerp(300, 620, c.u)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    bx, by = 920, 250
+    pulse = 1.0 + 0.05 * math.sin(c.t * 16) * sm(0.3, 0.5, c.u)
+    cb = X(cam, bx, by, pulse)
+    cb.rect(img, -230, -80, 230, 80, (30, 26, 34), 2.6)
+    cb.rect(img, -216, -66, 216, 66, (20, 40, 30), 2.0)
+    miles = int(lerp(25000, 26000, eo(clamp(c.u / 0.4))))
+    add_text(f'{miles:,}', (bx - 180, by + 34), 100, (90, 255, 140), 0)
+    chip(c, '26,000 MILES', pos=(640, 96), size=110, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+def s12(c):   # 15.54-17.70 night_road, earth, path wraps the globe and closes the loop
+    cam = c.cam(z=(1.0, 1.04), cx=(640, 640), cy=(360, 360))
+    img = bg(c, 'night_road', cam, off=c.lt * 20)
+    dim = np.full_like(img, (20, 10, 6))
+    img = cv2.addWeighted(img, 0.25, dim, 0.75, 0)
+    miles = 26000 * eo(clamp(c.u / 0.85))
+    earth_moon(img, cam, 640, 360, 1000, miles, around=True, t=c.t)
+    chip(c, 'ONCE AROUND THE EARTH', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -180,7 +268,7 @@ def placeholder(i, env):
 
 CUTS = [(0.0, 1.5, 'office'), (1.5, 3.0, 'meeting_room'), (3.0, 4.78, 'vance_office'), (4.78, 6.35, 'office'), (6.35, 7.98, 'driveway_truck'), (7.98, 8.82, 'desert_day'), (8.82, 9.6, 'bridge_day'), (9.6, 10.56, 'city_street_night'), (10.56, 12.4, 'highway'), (12.4, 14.0, 'snow_road'), (14.0, 15.54, 'mountain_pass'), (15.54, 17.7, 'night_road'), (17.7, 19.5, 'rain_road'), (19.5, 20.48, 'porch'), (20.48, 22.5, 'lawn_ring_dusk'), (22.5, 24.27, 'lawn_ring_night'), (24.27, 25.6, 'lawn_ring_day'), (25.6, 26.73, 'porch'), (26.73, 28.08, 'lawn_ring_day'), (28.08, 29.6, 'lawn_ring_dusk'), (29.6, 31.78, 'yard'), (31.78, 33.07, 'garden'), (33.07, 34.6, 'lawn_ring_dusk'), (34.6, 36.2, 'lawn_ring_dusk'), (36.2, 37.5, 'lawn_ring_night'), (37.5, 38.84, 'lawn_ring_night'), (38.84, 40.46, 'lawn_ring_day'), (40.46, 41.6, 'yard'), (41.6, 42.76, 'garden'), (42.76, 44.1, 'lawn_ring_dusk'), (44.1, 45.32, 'porch'), (45.32, 46.9, 'lawn_ring_night'), (46.9, 48.4, 'lawn_ring_night'), (48.4, 50.04, 'lawn_ring_night'), (50.04, 51.59, 'night_road'), (51.59, 53.195, 'porch')]
 assert len(CUTS) == 36
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12}
 
 OPTS = {
 1: dict(trans='cut', amb='room', sfx=[(0.1, 'sting', -14), (0.5, 'tick', -17), (1.0, 'heartbeat', -17)]),
@@ -189,6 +277,12 @@ OPTS = {
     4: dict(trans='whip', amb='room', sfx=[(0.1, 'whoosh', -16), (0.5, 'step', -16), (1.0, 'step', -16)]),
     5: dict(trans='cut', amb='traffic', sfx=[(0.1, 'heavy_step', -14), (0.7, 'impact', -14), (1.1, 'ping', -16)]),
     6: dict(trans='whip', amb='wind', sfx=[(0.05, 'wind', -16), (0.3, 'step', -16), (0.6, 'step', -16)]),
+7: dict(trans='whip', amb='wind', sfx=[(0.05, 'whoosh', -15), (0.3, 'step', -16), (0.6, 'step', -16)]),
+    8: dict(trans='cut', amb='traffic', sfx=[(0.1, 'traffic', -16), (0.5, 'tick', -17), (0.8, 'step', -17)]),
+    9: dict(trans='cut', amb='traffic', sfx=[(0.1, 'whoosh', -14), (0.8, 'traffic', -15), (1.4, 'whoosh', -15)]),
+    10: dict(trans='dissolve', amb='wind', sfx=[(0.1, 'tick', -17), (0.6, 'hum', -19), (1.1, 'tick', -16)]),
+    11: dict(trans='cut', amb='wind', sfx=[(0.1, 'riser', -17), (0.65, 'impact', -13), (0.7, 'ping', -15)]),
+    12: dict(trans='zoom', amb='hum', sfx=[(0.1, 'swell', -16), (1.0, 'tick', -17), (1.85, 'impact', -13)]),
 }
 
 SHOTS = []
