@@ -319,6 +319,103 @@ def s12(c):   # 18.56-19.75 meeting_room, exec hand up
         hd.line(img, (-9 + k * 6, -8), (-9 + k * 6, -26), 5, SKIN)
     return img
 
+def s13(c):   # 19.75-21.36 meeting_room, suits turned to Vance
+    cam = c.cam(z=(1.0, 1.06), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'meeting_room', cam, off=0)
+    vx = 1000
+    shadow(img, cam, vx, GY + 2, 60, 8)
+    put(img, cam, 'VANCE_GRIN', vx, GY, pose_stand(c.t), 'happy', flip=True, t=c.t, teeth=.9)
+    for i, px in enumerate((200, 370, 540, 700)):
+        shadow(img, cam, px, GY + 2, 48, 8)
+        put(img, cam, 'EXTRA_%d' % (3 + i), px, GY, pose_stand(c.t), 'worry', flip=False, t=c.t)
+    sw = 40 * math.sin(c.t * 2.2)
+    lp = X(cam, 640 + sw, 120, 1.0)
+    lp.line(img, (-sw * 0.3, -120), (0, 0), 3, (60, 60, 70))
+    lp.poly(img, [(-40, 0), (40, 0), (24, -26), (-24, -26)], (70, 70, 80), 2.6)
+    ov = np.full_like(img, (30, 14, 20))
+    d = 0.18 * sm(0.0, 1.0, c.u)
+    img = cv2.addWeighted(img, 1 - d, ov, d, 0)
+    return img
+
+
+def s14(c):   # 21.36-22.90 vance_office, cold smile Lily photo
+    cam = c.cam(z=(1.25, 1.38), cx=(640, 650), cy=(GY - 190, GY - 180))
+    img = bg(c, 'vance_office', cam, off=0)
+    vx = 560
+    shadow(img, cam, vx, GY + 2, 60, 8)
+    put(img, cam, 'VANCE_GRIN', vx, GY, pose_stand(c.t), 'happy', flip=False, t=c.t, teeth=.6)
+    fx, fy = 900, GY - 150
+    fr = X(cam, fx, fy, 1.0)
+    fr.rect(img, -70, -90, 70, 90, (60, 110, 160), 2.6)
+    fr.rect(img, -58, -78, 58, 78, (200, 215, 235), 2.0)
+    fr.circ(img, (0, -18), 26, SKIN, 2.0)
+    fr.poly(img, [(-30, 78), (30, 78), (22, 20), (-22, 20)], (150, 80, 110), 2.0)
+    gk = (c.u * 1.6) % 1.0
+    gx = -58 + 116 * gk
+    fr.poly(img, [(gx - 8, -78), (gx + 8, -78), (gx - 14, 78), (gx - 30, 78)], (245, 250, 255), 1.0)
+    return img
+
+
+def s15(c):   # 22.90-25.28 vance_office, countdown resets 365
+    cam = c.cam(z=(1.0, 1.08), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'vance_office', cam, off=0)
+    bx, by = 330, 270
+    cb = X(cam, bx, by, 1.0)
+    cb.rect(img, -230, -110, 230, 110, (30, 26, 34), 2.6)
+    cb.rect(img, -216, -96, 216, 96, (12, 12, 20), 2.0)
+    k = sm(0.25, 0.8, c.u)
+    if c.u < 0.25:
+        n = 3
+        spin = False
+    elif c.u < 0.8:
+        n = int(lerp(3, 365, k))
+        spin = True
+    else:
+        n = 365
+        spin = False
+    sx = int(640 + (bx - 650) * 1.0)
+    sy = int(360 + (by - 470) * 1.0)
+    pu = 0.5 + 0.5 * math.sin(c.t * 10)
+    col = (255, int(60 + 60 * pu), int(60 + 60 * pu)) if spin else (255, 60, 60)
+    add_text(f'{n}', (sx - 60, sy + 10), 130, col, 0)
+    lean = 26 * sm(0.0, 0.5, c.u)
+    vx = 900 + lean
+    shadow(img, cam, vx, GY + 2, 60, 8)
+    put(img, cam, 'VANCE_GRIN', vx, GY, pose_stand(c.t), 'happy', flip=True, t=c.t, teeth=.8)
+    return img
+
+
+def s16(c):   # 25.28-26.40 vance_office, extreme close grin
+    cam = c.cam(z=(1.7, 1.85), cx=(640, 640), cy=(GY - 340, GY - 335))
+    img = bg(c, 'vance_office', cam, off=0)
+    vx = 640
+    put(img, cam, 'VANCE_GRIN', vx, GY, pose_stand(c.t), 'happy', flip=False, t=c.t, teeth=1.0)
+    dk = 0.28 * sm(0.0, 1.0, c.u)
+    ov = np.full_like(img, (14, 8, 6))
+    img = cv2.addWeighted(img, 1 - dk, ov, dk, 0)
+    return img
+
+
+def s17(c):   # 26.40-27.58 porch night, shadow curtain cold creep
+    cam = c.cam(z=(1.05, 1.12), cx=(640, 650), cy=(476, 462))
+    img = bg(c, 'porch', cam, dark=.45, off=0)
+    curtain_window(img, cam, 640, 250, w=160, h=190, shadow_a=1, peek=0, t=c.t)
+    ly = img.copy()
+    cr = lerp(1300, 520, eo(c.u))
+    sh = X(cam, cr, GY + 8, 1.0)
+    sh.poly(ly, [(0, -6), (700, -6), (700, 26), (-40, 26)], (30, 14, 8), 1.0)
+    img = cv2.addWeighted(img, 0.45, ly, 0.55, 0)
+    return img
+
+
+def s18(c):   # 27.58-29.79 road_wall, wall blocks road
+    cam = c.cam(z=(1.0, 0.95), cx=(640, 700), cy=(476, 450))
+    img = bg(c, 'road_wall', cam, off=c.lt * 60)
+    hx = lerp(260, 640, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    return img
+
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -330,7 +427,7 @@ def placeholder(i, env):
 
 CUTS = [(0, 1.97, 'lawn_ring_night'), (1.97, 3.28, 'lawn_ring_day'), (3.28, 4.8, 'highway'), (4.8, 6.36, 'desert_night'), (6.36, 8.0, 'night_road'), (8.0, 9.78, 'mountain_pass'), (9.78, 11.5, 'vance_office'), (11.5, 13.47, 'tv_studio'), (13.47, 14.63, 'city_street_night'), (14.63, 16.4, 'rain_road'), (16.4, 18.56, 'tv_studio'), (18.56, 19.75, 'meeting_room'), (19.75, 21.36, 'meeting_room'), (21.36, 22.9, 'vance_office'), (22.9, 25.28, 'vance_office'), (25.28, 26.4, 'vance_office'), (26.4, 27.58, 'porch'), (27.58, 29.79, 'road_wall'), (29.79, 31.16, 'road_wall'), (31.16, 32.7, 'road_gate'), (32.7, 34.2, 'lawn_ring_dusk'), (34.2, 35.65, 'road_gate'), (35.65, 37.0, 'vance_office'), (37.0, 37.99, 'meeting_room'), (37.99, 39.69, 'office'), (39.69, 40.8, 'city_street_day'), (40.8, 41.85, 'desert_day'), (41.85, 43.3, 'porch'), (43.3, 44.78, 'lawn_ring_day'), (44.78, 46.4, 'highway'), (46.4, 48.12, 'party_road'), (48.12, 49.2, 'party_road'), (49.2, 50.13, 'party_road'), (50.13, 50.99, 'party_road'), (50.99, 52.18, 'party_road'), (52.18, 54.0, 'stage_front'), (54.0, 56.2, 'stage_front'), (56.2, TOTAL, 'night_road')]
 assert len(CUTS) == 38
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18}
 
 OPTS = {
 1: dict(trans='cut', amb='crickets', sfx=[(0.1,'hum',-19),(0.8,'step',-18),(1.5,'step',-18)]),
@@ -345,6 +442,12 @@ OPTS = {
     10: dict(trans='cut', amb='wind', sfx=[(0.1,'wind',-20),(0.7,'step',-18),(1.3,'step',-18)]),
     11: dict(trans='cut', amb='hum', sfx=[(0.1,'hum',-20),(0.8,'whoosh_down',-18),(1.6,'tick',-19)]),
     12: dict(trans='cut', amb='room', sfx=[(0.1,'tick',-19),(0.5,'room',-20),(0.9,'tick',-18)]),
+13: dict(trans='cut', amb='room', sfx=[(0.1,'room',-20),(0.7,'drone',-19),(1.3,'tick',-18)]),
+    14: dict(trans='cut', amb='room', sfx=[(0.1,'sting',-17),(0.6,'heartbeat',-18),(1.1,'heartbeat',-18)]),
+    15: dict(trans='cut', amb='room', sfx=[(0.1,'tick',-19),(0.9,'riser',-19),(1.8,'tick',-18)]),
+    16: dict(trans='cut', amb='hum', sfx=[(0.1,'drone',-20),(0.5,'hum',-20),(0.9,'heartbeat',-19)]),
+    17: dict(trans='cut', amb='crickets', sfx=[(0.1,'hum',-20),(0.5,'crickets',-20),(0.9,'drone',-20)]),
+    18: dict(trans='cut', amb='wind', sfx=[(0.1,'heavy_step',-17),(1.0,'step',-18),(1.9,'impact',-16)]),
 }
 
 SHOTS = []
