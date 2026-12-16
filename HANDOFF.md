@@ -18,7 +18,7 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 | p05 | 63.0 | done | done (42/42, sound.json done) | done (out/sheets/p05.jpg) | done | done (check_part FLAGS none, mixcheck FLAGS none) | part5 — DONE — prompts/p05.md |
 | p06 | 58.1 | done | done (38/38, sound.json done) | done (out/sheets/p06.jpg) | done | done (check_part FLAGS none, mixcheck FLAGS none) | part6 — DONE — prompts/p06.md |
 | p07 | 54.9 | done | done (34/34, sound.json done) | done (out/sheets/p07.jpg) | done | done (check_part FLAGS none, mixcheck FLAGS none) | part7 — DONE — prompts/p07.md |
-| p08 | 46.3 | claimed | todo | todo | todo | todo | part8 — claimed, step 2 next (shotlist A) — prompts/p08.md |
+| p08 | 46.3 | claimed | todo | todo | todo | todo | part8 — shotlist A done (14 shots), step 3 next (shotlist B) — prompts/p08.md |
 
 ## Owner feedback 2026-12-14 (applies to ALL parts)
 OWNER APPROVED `references/demo2-approved/demo2-sound.mp4` (worker1's version) as the quality bar: story-scored music, hand-timed SFX, ALL-CAPS phrase captions with yellow/red words, big chips. Earlier note: demo2 v1 had no sound effects, no transitions, too few text overlays. Fixed in engine (engine/sfx.py, transitions, chips, captions, tools/mix_audio.py, tools/mixcheck.py). Every part must follow docs/SOUND.md.
