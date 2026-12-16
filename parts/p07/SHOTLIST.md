@@ -19,3 +19,20 @@
 | 15 | 22.74-24.07 | stage_front | Stage tilt .8 near collapse, Lily sliding down deck | ONE AND A HALF | heartbeat, riser |
 | 16 | 24.07-25.64 | night_road | Hero shakes head, no curve, straightens | - | thud, tick |
 | 17 | 25.64-27.27 | night_road | Hero plants left toe, right foot lifts to swing | - | thud, whoosh, riser |
+| 18 | 27.27-28.80 | lawn_ring_dusk | Hero marches tight arc right foot swinging around pivot toe dust ring | - | whoosh, step |
+| 19 | 28.80-30.10 | stage_front | Low cam hero sweeping toward stage through crowd edge | - | whoosh_hi, step |
+| 20 | 30.10-31.25 | lawn_ring_dusk | Close hero legs anklet blurring fast march dust | - | step, heartbeat |
+| 21 | 31.25-32.53 | porch | Night porch lit window hero passes under fast (window flashback) | WASHING MACHINE | tick, hum |
+| 22 | 32.53-34.05 | stage_front | spin_fig pivots face stage, Lily tilted deck above | - | whoosh, thud |
+| 23 | 34.05-35.17 | stage_front | Hero foreground ten steps ground to stage edge | TEN STEPS | tick, heartbeat |
+| 24 | 35.17-36.60 | night_road | Close hero legs anklet walking steadily never resting | - | step, drone |
+| 25 | 36.60-38.09 | night_road | Road sliding by hero legs same rhythm ten years | TEN YEARS | step, wind |
+| 26 | 38.09-40.01 | stage_front | Lily slides down tilted deck upright balanced | - | whoosh_down, hum |
+| 27 | 40.01-41.60 | stage_front | Medium Lily deck edge nearly hero height calm | SIXTEEN | ping, swell |
+| 28 | 41.60-43.16 | stage_front | Lily glances down hero running into frame below | - | heartbeat, tick |
+| 29 | 43.16-45.20 | stage_front | Lily sees him steady face memory beat | - | hum, ping |
+| 30 | 45.20-47.23 | porch | Flashback small Lily tumbling porch step tucking rolling hero below | - | thud, birds |
+| 31 | 47.23-49.30 | stage_front | Lily turns back to fall tucks knees arms reaching down | - | riser, whoosh |
+| 32 | 49.30-51.31 | stage_front | Wide Lily drops hero sprinting underneath arms out | - | heartbeat, riser |
+| 33 | 51.31-52.83 | stage_front | Close Lily lands hero arms eyes forward legs moving | - | impact, sting |
+| 34 | 52.83-54.92 | night_road | Hero carrying Lily marching away road anklet glow | - | step, whoosh, hum |
