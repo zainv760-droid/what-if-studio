@@ -306,12 +306,12 @@ def s15(c):   # 24.76-25.84 lawn_ring_dusk start to fall
     f = eo(c.u)
     hx = 600 + 150 * f
     shadow(img, cam, hx, GY + 2, 56 + 30 * f, 8)
-    hero(c, img, cam, hx, p=hand_up(c.t, rate=2.6), face='worry')
+    hero(c, img, cam, hx, p=hand_up(c.t), face='worry')
     if c.u > 0.75:
         dust_ring(img, cam, hx + 60, GY + 4, sm(0.75, 1.0, c.u))
     lx = lerp(980, 820, eo(c.u))
     shadow(img, cam, lx, GY + 2, 46, 8)
-    put(img, cam, 'LILY_16', lx, GY, hand_up(c.t, rate=1.8), 'worry', flip=True, t=c.t)
+    put(img, cam, 'LILY_16', lx, GY, hand_up(c.t), 'worry', flip=True, t=c.t)
     return img
 
 
