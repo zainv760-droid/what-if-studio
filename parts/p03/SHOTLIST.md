@@ -31,3 +31,33 @@ Notes for scenes.py:
 - Repeats are only lawn_ring_dusk (12 wide vs 15 hands close-up). Every other env appears once in part A.
 - Use only these sfx names: birds chain clank crickets drone fall gasp glitch heartbeat heavy_step hum impact monitor ping riser room slam spoon step sting swell thud tick traffic whoosh whoosh_down whoosh_hi wind. Transition 'dip' is NOT allowed (black-frame flag); use cut/whip/zoom/dissolve/push.
 - Chips (script words only): 6 WEEKS (1), 6 SECONDS (3), LILY (11). Pair each with ping/tick.
+
+## Part B = shots 21-41, 29.53-65.05 s ("Month two." to the signing)
+Total **41 shots** (A 20 + B 21). Scenes steps: 4=1-6, 5=7-12, 6=13-18, 7=19-24, 8=25-30, 9=31-36, 10=37-41.
+Mood: weeks fly (21), internet finds him (22-26 cold phone-blue), Vance (27-34 red/black/gold), money+tape (35-38 grey), cold signing (39-41).
+
+| # | time | voice | env | what happens | chip/sfx |
+|---|---|---|---|---|---|
+|21|29.53-31.27|Month two.|snow_road|calendar pages flip, walk_steady now (limp gone), snow|MONTH 2 ping tick wind|
+|22|31.27-32.77|Somebody posts a video.|bus_stop|EXTRA_3 films hero on phone, taps POST|tick ping whoosh_hi|
+|23|32.77-34.83|THE MAN WHO CAN'T STOP.|bedroom dark|phone tv_frame title, LIVE dot|chip sting glitch|
+|24|34.83-36.57|By Friday, forty million|hall|crowd with phones, counter to 40,000,000|40 MILLION ping swell|
+|25|36.57-38.27|people have watched you eat soup while|kitchen|soup_bowl eat walk, tripod phone|spoon tick|
+|26|38.27-40.15|walking. By Monday, there is a|lawn_ring_day|truck shadow slides over grass|MONDAY ping drone|
+|27|40.15-42.09|black truck in your driveway.|driveway_truck|black_truck parks, headlights|drone thud riser|
+|28|42.09-43.61|Mr. Vance owns a television|tv_studio|ON AIR, VANCE arms open|MR. VANCE ping sting|
+|29|43.61-45.27|show. He has very white|vance_office|VANCE_GRIN teeth sparkle|ping swell|
+|30|45.27-47.64|teeth and a very thick contract.|vance_office|contract stack slams desk|slam impact whoosh|
+|31|47.64-49.20|"Walk for me," he says.|yard|VANCE open hand, hero marches|heavy_step sting|
+|32|49.20-51.38|"A new road every week.|4 panels bridge/desert/snow/city|hero walks across all panels|EVERY WEEK ping whoosh|
+|33|51.38-53.48|I pay for her doctors, her school,|split exam_room/hall|Lily exam + school, Vance hand coins|tick ping swell|
+|34|53.48-54.68|everything.|mountain_pass|VANCE arms wide, tiny hero|swell whoosh_hi|
+|35|54.68-56.16|Your parents are broke.|living_room|DAD+MOM sofa, bills, empty wallet|room thud drone|
+|36|56.16-57.99|Your shoes are held together with tape.|forest|taped_shoes sole flaps|tick step thud|
+|37|57.99-59.57|A pair only lasts a few|night_road|tape peels, sole hole|impact glitch|
+|38|59.57-60.74|hundred miles.|rain_road|mountain of worn shoes|HUNDRED MILES ping thud|
+|39|60.74-62.08|You sign. You have to|meeting_room|contract+pen, hand snatches pen|ping tick riser|
+|40|62.08-63.72|sign while walking, so it looks like a|driveway_truck|arms='sign', VANCE jogs with clipboard|tick heavy_step|
+|41|63.72-65.05|lie detector test.|office|signature = polygraph spikes|LIE DETECTOR TEST sting drone|
+
+Cuts: 31.27 32.77 34.83 36.57 38.27 40.15 42.09 43.61 45.27 47.64 49.20 51.38 53.48 54.68 56.16 57.99 59.57 60.74 62.08 63.72 65.05. No 'dip'. Approved sfx only.
