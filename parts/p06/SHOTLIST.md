@@ -24,3 +24,29 @@ Hero HERO_28 anklet legs never stop / LILY_10 early, LILY_16 later / VANCE_GRIN 
 | 18 | 27.58-29.79 | First, a wall across your road. | road_wall | hero marches toward huge wall() blocking road | heavy_step impact |
 
 Notes: chips script only, long chips size<=64. Sfx allowed only list as p05. Trans never dip/glitch. porch/garden daytime envs dark=.45 at night.
+
+## Part B = shots 19-38, 29.79-58.10 s
+Total **38 shots**. Scenes steps 6 each: 1-6,7-12,13-18,19-24,25-30,31-36,37-38.
+
+| # | time | voice | env | what happens | chip/sfx |
+|---|---|---|---|---|---|
+| 19 | 29.79-31.16 | You curve around it. | road_wall | hero marches wall base, road arcs around end | step whoosh |
+| 20 | 31.16-32.70 | Then a locked gate. | road_gate | gate(cut=0) chain padlock big, hero turns fence | clank impact |
+| 21 | 32.70-34.20 | You walk in circles | lawn_ring_dusk | wide tight circle dust trail loop | step tick |
+| 22 | 34.20-35.65 | until your dad cuts the chain. | road_gate | DAD bolt_cutters bite chain, gate cut 0->1 opens | clank chain |
+| 23 | 35.65-37.00 | Then Vance stops trying to block you. | vance_office | Vance lean back, wall/gate photos crossed out board | tick sting |
+| 24 | 37.00-37.99 | (beat) | meeting_room | contract slides down long table to Vance | room riser |
+| 25 | 37.99-39.69 | He reads page nine. | office | close contract page nine finger under line | tick drone |
+| 26 | 39.69-40.80 | Day three thousand, six hundred and fifty-two. | city_street_day | day counter board locks 3,652 | chip DAY 3,652, tick impact |
+| 27 | 40.80-41.85 | (beat) | desert_day | wide small hero long road counter sky | wind step |
+| 28 | 41.85-43.30 | It is also Lily's sixteenth birthday. | porch | daytime LILY_16 rail cake candle searching road | ping birds |
+| 29 | 43.30-44.78 | (beat) | lawn_ring_day | close LILY_16 hand reaching his, cannot stop | hum step |
+| 30 | 44.78-46.40 | You cannot stop for a party, | highway | hero road edge balloons distant | traffic step |
+| 31 | 46.40-48.12 | so the party comes to the road. | party_road | wide party reveal bunting townsfolk hero enters | swell whoosh_hi |
+| 32 | 48.12-49.20 | Long tables down both sides. | party_road | low tracking table rows hero middle lane | step tick |
+| 33 | 49.20-50.13 | (beat) | party_road | close LILY_16 laughing table wave, DAD clapping | ping birds |
+| 34 | 50.13-50.99 | Balloons. | party_road | balloons fill frame hero beneath | whoosh ping |
+| 35 | 50.99-52.18 | The whole town. | party_road | wide crowd both sides make_crowd hero through | swell traffic |
+| 36 | 52.18-54.00 | And Vance's stage, thirty feet high, | stage_front | low cam stage rises lights speakers towering | chip THIRTY FEET HIGH, riser heavy_step |
+| 37 | 54.00-56.20 | because the walker's family appears wherever the show requires. | stage_front | hero toward giant stage, LILY_16+DAD crowd edge, Vance on stage arms open | sting drone |
+| 38 | 56.20-58.10 | (beat) | night_road | stage lights orange sunset glow, hero silhouette marching toward, clean p07 | hum whoosh_down |
