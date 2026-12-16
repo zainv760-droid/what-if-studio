@@ -171,6 +171,86 @@ def s06(c):   # 6.40-7.90 stage_front under stage crew bolt
     return img
 
 
+def s07(c):   # 7.90-9.78 stage_front bolt close turning loose
+    cam = c.cam(z=(2.2, 2.4), cx=(640, 640), cy=(470, 470))
+    img = bg(c, 'stage_front', cam, dark=1, off=0)
+    k = X(cam, 640, 470, 1.0, 0)
+    k.rect(img, -700, -400, 700, 400, (12, 10, 14), 0)
+    turn = lerp(0, 50, sm(0.2, 0.9, c.lt))
+    k.circ(img, (0, 0), 70, (150, 150, 160), 2.6)
+    k.circ(img, (0, 0), 48, (110, 110, 120), 2.0)
+    k.poly(img, [(0, -34), (30, -17), (30, 17), (0, 34), (-30, 17), (-30, -17)], (190, 190, 200), 2.6)
+    a = math.radians(turn)
+    k.line(img, (0, 0), (110 * math.cos(a), 110 * math.sin(a)), 8, (60, 60, 70))
+    w = X(cam, 640 + 110 * math.cos(a), 470 + 110 * math.sin(a), 0.35, turn)
+    w.rect(img, -30, -10, 30, 10, (80, 80, 90), 2.6)
+    k.rect(img, -140, 90, -60, 130, (170, 195, 235), 2.6)
+    k.rect(img, 60, 90, 140, 130, (170, 195, 235), 2.6)
+    return img
+
+
+def s08(c):   # 9.78-11.15 stage_front tilt shake meant to shake
+    jx = 6 * math.sin(c.t * 40) * (1 - c.u)
+    jy = 4 * math.sin(c.t * 33)
+    cam = c.cam(z=(0.50, 0.54), cx=(760 + jx, 780 + jx), cy=(330 + jy, 330 + jy))
+    img = bg(c, 'stage_front', cam, off=0)
+    stage(img, cam, 880, tilt=lerp(0, 0.2, c.u), gy=GY)
+    vy = GY - 500
+    shadow(img, cam, 960, vy + 2, 54, 8)
+    put(img, cam, 'VANCE_GRIN', 960, vy, pose_stand(c.t), 'happy', flip=True, t=c.t, teeth=.9)
+    shadow(img, cam, 830, vy + 2, 50, 8)
+    put(img, cam, 'LILY_16', 830, vy, hand_up(c.t), 'worry', flip=False, t=c.t)
+    return img
+
+
+def s09(c):   # 11.15-12.90 stage_front crowd stare stop and look
+    cam = c.cam(z=(0.62, 0.66), cx=(700, 740), cy=(380, 380))
+    img = bg(c, 'stage_front', cam, off=0)
+    stage(img, cam, 880, tilt=0.25, gy=GY)
+    face = 'happy' if c.lt < 0.6 else 'worry'
+    for i, ex in enumerate((380, 480, 580, 680)):
+        shadow(img, cam, ex, GY + 2, 50, 8)
+        put(img, cam, 'EXTRA_%d' % (i + 3), ex, GY, hand_up(c.t + i * 0.2), face, flip=False, t=c.t)
+    camera_tripod(img, cam, 300, GY)
+    return img
+
+
+def s10(c):   # 12.90-14.99 stage_front platform tips Lily slides
+    cam = c.cam(z=(0.50, 0.54), cx=(780, 800), cy=(330, 330))
+    img = bg(c, 'stage_front', cam, off=0)
+    tl = lerp(0.25, 0.5, eo(c.u))
+    stage(img, cam, 880, tilt=tl, gy=GY)
+    slide = 120 * eo(c.u)
+    shadow(img, cam, 830 - slide, GY - 500 + slide * 0.5 + 2, 50, 8)
+    put(img, cam, 'LILY_16', 830 - slide, GY - 500 + slide * 0.5, hand_up(c.t), 'worry', flip=False, t=c.t)
+    shadow(img, cam, 980, GY - 500 + 2, 54, 8)
+    put(img, cam, 'VANCE_GRIN', 980, GY - 500, hand_up(c.t), 'worry', flip=True, t=c.t)
+    return img
+
+
+def s11(c):   # 14.99-16.79 night_road ten steps past TEN STEPS
+    cam = c.cam(z=(0.85, 0.9), cx=(640, 700), cy=(450, 450))
+    img = bg(c, 'night_road', cam, dark=1, off=c.lt * 80)
+    k = X(cam, 140, 360, 1.0, 0)
+    for r, col in ((60, (40, 90, 150)), (36, (60, 140, 230)), (18, (110, 200, 255))):
+        k.circ(img, (0, 0), r, col, 0)
+    hx = lerp(500, 760, c.u)
+    shadow(img, cam, hx, GY + 2, 54, 8)
+    hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
+    chip(c, 'TEN STEPS', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+
+def s12(c):   # 16.79-18.42 stage_front Lily screams reaching
+    cam = c.cam(z=(1.0, 1.1), cx=(800, 780), cy=(GY - 520, GY - 520))
+    img = bg(c, 'stage_front', cam, off=0)
+    stage(img, cam, 880, tilt=0.55, gy=GY)
+    ly = GY - 500 + 70
+    shadow(img, cam, 760, ly + 2, 50, 8)
+    put(img, cam, 'LILY_16', 760, ly, hand_up(c.t), 'worry', flip=True, t=c.t)
+    return img
+
+
 def placeholder(i, env):
     def f(c):
         cam = c.cam(z=(1.0, 1.05), cx=(640, 640), cy=(470, 470))
@@ -181,7 +261,7 @@ def placeholder(i, env):
 
 CUTS = [(0, 1.4, 'night_road'), (1.4, 2.45, 'night_road'), (2.45, 3.77, 'night_road'), (3.77, 5.1, 'stage_front'), (5.1, 6.4, 'stage_front'), (6.4, 7.9, 'stage_front'), (7.9, 9.78, 'stage_front'), (9.78, 11.15, 'stage_front'), (11.15, 12.9, 'stage_front'), (12.9, 14.99, 'stage_front'), (14.99, 16.79, 'night_road'), (16.79, 18.42, 'stage_front'), (18.42, 20.06, 'night_road'), (20.06, 22.74, 'lawn_ring_dusk'), (22.74, 24.07, 'stage_front'), (24.07, 25.64, 'night_road'), (25.64, 27.27, 'night_road'), (27.27, 28.8, 'lawn_ring_dusk'), (28.8, 30.1, 'stage_front'), (30.1, 31.25, 'lawn_ring_dusk'), (31.25, 32.53, 'porch'), (32.53, 34.05, 'stage_front'), (34.05, 35.17, 'stage_front'), (35.17, 36.6, 'night_road'), (36.6, 38.09, 'night_road'), (38.09, 40.01, 'stage_front'), (40.01, 41.6, 'stage_front'), (41.6, 43.16, 'stage_front'), (43.16, 45.2, 'stage_front'), (45.2, 47.23, 'porch'), (47.23, 49.3, 'stage_front'), (49.3, 51.31, 'stage_front'), (51.31, 52.83, 'stage_front'), (52.83, TOTAL, 'night_road')]
 
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12}
 
 OPTS = {
     1: dict(trans='cut', amb='crickets', sfx=[(0.10,'hum',-20),(0.50,'step',-19),(1.00,'step',-19)]),
@@ -190,6 +270,12 @@ OPTS = {
     4: dict(trans='cut', amb='traffic', sfx=[(0.05,'swell',-18),(0.60,'whoosh_hi',-19),(1.10,'swell',-20)]),
     5: dict(trans='cut', amb='hum', sfx=[(0.10,'hum',-20),(0.50,'tick',-19),(0.95,'tick',-19)]),
     6: dict(trans='cut', amb='hum', sfx=[(0.05,'sting',-17),(0.70,'clank',-16),(1.20,'clank',-18)]),
+    7: dict(trans='cut', amb='hum', sfx=[(0.10,'clank',-17),(0.80,'tick',-19),(1.40,'heartbeat',-17)]),
+    8: dict(trans='cut', amb='traffic', sfx=[(0.05,'thud',-17),(0.45,'whoosh',-19),(0.95,'thud',-19)]),
+    9: dict(trans='cut', amb='traffic', sfx=[(0.10,'gasp',-18),(0.70,'swell',-18),(1.40,'swell',-20)]),
+    10: dict(trans='cut', amb='hum', sfx=[(0.10,'impact',-16),(0.60,'whoosh_down',-18),(1.40,'riser',-17)]),
+    11: dict(trans='cut', amb='crickets', sfx=[(0.10,'step',-19),(0.80,'wind',-20),(1.40,'step',-19)]),
+    12: dict(trans='cut', amb='hum', sfx=[(0.05,'gasp',-17),(0.60,'sting',-17),(1.20,'sting',-19)]),
 }
 
 SHOTS = []
