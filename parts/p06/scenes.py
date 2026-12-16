@@ -129,14 +129,14 @@ def s03(c):   # 3.28-4.80 highway, counter past 200,000
     hx = lerp(330, 600, c.u)
     shadow(img, cam, hx, GY + 2, 54, 8)
     hero(c, img, cam, hx, p=walk_steady(c.t), face='worry')
-    bx, by = 960, 200
+    bx, by = 960, 270
     cb = X(cam, bx, by, 1.0)
     cb.rect(img, -200, -62, 200, 62, (30, 26, 34), 2.6)
     cb.rect(img, -188, -50, 188, 50, (20, 40, 30), 2.0)
     miles = int(lerp(196000, 200000, eo(c.u)))
     sx = int(640 + (bx - 650) * 1.0)
     sy = int(360 + (by - 470) * 1.0)
-    add_text(f'{miles:,}', (sx - 150, sy + 28), 84, (90, 255, 140), 0)
+    add_text(f'{miles:,}', (sx + 20, sy + 12), 84, (90, 255, 140), 0)
     return img
 
 
@@ -386,7 +386,7 @@ def s15(c):   # 22.90-25.28 vance_office, countdown resets 365
 
 
 def s16(c):   # 25.28-26.40 vance_office, extreme close grin
-    cam = c.cam(z=(1.7, 1.85), cx=(640, 640), cy=(GY - 340, GY - 335))
+    cam = c.cam(z=(1.5, 1.65), cx=(640, 640), cy=(GY - 175, GY - 170))
     img = bg(c, 'vance_office', cam, off=0)
     vx = 640
     put(img, cam, 'VANCE_GRIN', vx, GY, pose_stand(c.t), 'happy', flip=False, t=c.t, teeth=1.0)
@@ -543,7 +543,6 @@ def s26(c):   # 39.69-40.80 city_street_day, day counter 3,652
     bx = 640 + (900 - 640) * 1.04
     by = 360 + (250 - 470) * 1.04
     add_text(txt, (bx - 90, by + 20), 56, (200, 40, 40), 0)
-    chip(c, 'DAY 3,652', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
     return img
 
 
