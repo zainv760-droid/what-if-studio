@@ -813,7 +813,137 @@ def s36(c):   # 56.16-57.99 autumn forest, low and close: duct-taped shoes, the 
     taped_shoes(img, cam, 640, GY + 6 - 3 * abs(math.sin(c.t * math.pi * 1.7)), 1.0, deg=rock, t=c.t)
     return img
 
-# ---------------------------------------------------------------- placeholders (19-41), coded in steps 7-10
+# ---------------------------------------------------------------- 37-41: sole hole, shoe mountain, sign, sign while walking, lie detector
+def s37(c):   # 57.99-59.57 night road, extreme close on the taped shoe: tape strip peels away, hole opens in the sole
+    cam = c.cam(z=(1.25, 1.45), cx=(640, 640), cy=(GY - 70, GY - 62))
+    img = bg(c, 'night_road', cam, off=c.lt * 120)
+    rock = 5 * math.sin(c.t * math.pi * 1.7)
+    hop = 3 * abs(math.sin(c.t * math.pi * 1.7))
+    taped_shoes(img, cam, 640, GY + 6 - hop, 1.0, deg=rock, t=c.t)
+    k = sm(0.10, 0.85, c.u)
+    d = X(cam, 640, GY + 6 - hop, 1.0, deg=rock)
+    r = 4 + 20 * k
+    d.circ(img, (8, 34), r, (14, 12, 18), 2.6)
+    d.circ(img, (8, 34), max(2, r * 0.55), (40, 36, 48), 2.0)
+    ln = 60 + 120 * k
+    lift = 70 * k
+    flap = 10 * math.sin(c.t * 14)
+    pts = [(-70, 14), (-70 + ln, 14 - lift * 0.35 + flap),
+           (-70 + ln + 14, 6 - lift * 0.5 + flap), (-56, 28)]
+    d.poly(img, pts, (150, 150, 155), 2.6)
+    d.line(img, (-70, 14), (-70 + ln * 0.5, 14 - lift * 0.18), 4, (110, 110, 118))
+    for i in range(3):
+        fx = -20 + 60 * i + 80 * k
+        fy = -10 - 50 * k * (1 + 0.3 * i) + 25 * k * k
+        d.rect(img, fx, fy, fx + 22, fy + 6, (150, 150, 155), 2.2)
+    return img
+
+def s38(c):   # 59.57-60.74 rain road, mountain of worn-out shoes, hero walks past small
+    cam = c.cam(z=(1.0, 1.1), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'rain_road', cam, off=c.lt * 100)
+    m = X(cam, 430, GY, 1.0)
+    m.poly(img, [(-330, 0), (-250, -120), (-140, -220), (-30, -290), (80, -230), (190, -140), (300, -50), (340, 0)], (48, 62, 84), 2.6)
+    cols = [(60, 90, 140), (80, 110, 70), (50, 50, 160), (120, 120, 130), (70, 130, 170), (40, 70, 110)]
+    n = 0
+    for row in range(7):
+        yy = -12 - row * 40
+        span = 320 - row * 42
+        if span < 20:
+            break
+        xs = -span + 20
+        while xs < span - 10:
+            col = cols[(n * 3 + row) % len(cols)]
+            ang = ((n * 37) % 50) - 25
+            w, h = 44, 22
+            sx = xs + (n % 3) * 4
+            m.poly(img, [(sx, yy), (sx + w, yy - 3 + ang * 0.15), (sx + w + 6, yy - h), (sx + 10, yy - h - 4)], col, 2.2)
+            m.rect(img, sx - 2, yy - 2, sx + w - 6, yy + 5, (30, 30, 36), 2.0)
+            xs += 50
+            n += 1
+    hero_x = lerp(300, 1040, eo(c.u))
+    hero(c, img, cam, hero_x, p=walk_steady(c.t), face='worry')
+    chip(c, 'HUNDRED MILES', pos=(640, 96), size=100, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+def s39(c):   # 60.74-62.08 meeting room, contract + big pen on the env table, hand snatches pen, hero marches on the left
+    cam = c.cam(z=(1.05, 1.18), cx=(640, 650), cy=(476, 470))
+    img = bg(c, 'meeting_room', cam, off=c.lt * 60)
+    hero(c, img, cam, 300, p=walk_steady(c.t), face='worry')
+    cy0 = GY - 170
+    contract(img, cam, 680, cy0, w=280, page=9, hot=False, t=c.t, deg=-3)
+    k = sm(0.30, 0.95, c.u)
+    px = lerp(690, 1010, k)
+    py = lerp(cy0 - 6, cy0 - 190, k)
+    pdeg = lerp(-25, -55, k)
+    pd = X(cam, px, py, 1.0, deg=pdeg)
+    pd.rect(img, -85, -9, 70, 9, (40, 40, 40), 2.6)
+    pd.rect(img, -80, -6, 62, 6, (60, 130, 230), 2.0)
+    pd.rect(img, -80, -6, -40, 6, (235, 235, 240), 2.0)
+    pd.poly(img, [(70, -9), (98, 0), (70, 9)], (60, 210, 240), 2.6)
+    pd.line(img, (-30, -3), (50, -3), 2, (140, 190, 250))
+    grab = sm(0.20, 0.42, c.u)
+    hx0 = lerp(1240, 690, eo(clamp(c.u / 0.32)))
+    hy0 = lerp(cy0 - 150, cy0 - 30, eo(clamp(c.u / 0.32)))
+    hx = lerp(hx0, px + 10, grab) if c.u < 0.42 else px + 10
+    hy = lerp(hy0, py - 28, grab) if c.u < 0.42 else py - 28
+    big_hand(img, cam, hx, hy, 1.0, curl=sm(0.28, 0.45, c.u))
+    pt = X(cam, px, py, 1.0, deg=pdeg)
+    pt.poly(img, [(62, -9), (98, 0), (62, 9)], (60, 210, 240), 2.6)
+    pt.rect(img, 40, -9, 64, 9, (60, 130, 230), 2.6)
+    return img
+
+def s40(c):   # 62.08-63.72 driveway, hero signs while walking, VANCE jogs beside holding clipboard at chest height
+    cam = c.cam(z=(1.0, 1.12), cx=(640, 660), cy=(476, 470))
+    img = bg(c, 'driveway_truck', cam, off=c.lt * 100)
+    hx = lerp(430, 640, c.u)
+    vx = hx + 250
+    bob = 8 * abs(math.sin(c.t * math.pi * 3.4))
+    hero(c, img, cam, hx, p=walk_steady(c.t, arms='sign'), face='worry')
+    shadow(img, cam, vx, GY + 2, 56, 8)
+    put(img, cam, 'VANCE_GRIN', vx, GY - bob, walk_steady(c.t, rate=3.4), 'happy', flip=True, t=c.t, teeth=.7)
+    cbx = vx - 105
+    cby = GY - 165 - bob
+    cb = X(cam, cbx, cby, 1.0, deg=-6)
+    cb.rect(img, -58, -44, 58, 44, (60, 110, 160), 2.6)
+    cb.rect(img, -48, -36, 48, 36, (240, 240, 235), 2.0)
+    cb.rect(img, -16, -50, 16, -38, (150, 150, 160), 2.0)
+    for i in range(4):
+        cb.line(img, (-38, -18 + i * 13), (38 - (i % 2) * 16, -18 + i * 13), 2, (150, 130, 120))
+    cb.circ(img, (46, 40), 10, SKIN, 2.0)
+    cb.circ(img, (46, -8), 10, SKIN, 2.0)
+    t2 = c.lt * 6
+    sg = [(-34 + 14 * i, 22 + 9 * math.sin(i * 1.7 + t2)) for i in range(6)]
+    cb.pl(img, sg, (20, 40, 150), 3)
+    return img
+
+def s41(c):   # 63.72-65.05 office, extreme close: signature turns into polygraph spikes
+    cam = c.cam(z=(1.15, 1.3), cx=(640, 640), cy=(430, 430))
+    img = bg(c, 'office', cam, off=c.lt * 40)
+    contract(img, cam, 640, 400, w=900, page=9, hot=False, t=c.t, deg=-2)
+    k = clamp(c.u / 0.85)
+    pg = X(cam, 640, 400, 1.0, deg=-2)
+    pg.line(img, (-330, 90), (330, 90), 3, (70, 70, 80))
+    pts = []
+    N = 60
+    for i in range(N + 1):
+        u = i / N
+        x = -320 + 640 * u
+        if u < 0.35:
+            y = 70 + 22 * math.sin(u * 40) * (1 - u)
+        else:
+            amp = 12 + 90 * sm(0.35, 0.7, u)
+            sgn = 1 if i % 2 == 0 else -1
+            y = 70 + sgn * amp * (0.55 + 0.45 * math.sin(i * 1.9))
+        pts.append((x, y))
+    cnt = max(2, int(len(pts) * k))
+    shown = pts[:cnt]
+    pg.pl(img, shown, (30, 30, 230), 7)
+    tip = shown[-1]
+    pg.circ(img, (tip[0], tip[1]), 9, (60, 60, 255), 2.2)
+    chip(c, 'LIE DETECTOR TEST', pos=(640, 96), size=100, col=(255, 218, 50), anim='pop', t0=.05, box=True)
+    return img
+
+# ---------------------------------------------------------------- placeholders (none left, 1-41 coded)
 def placeholder(i, env):
     def fn(c):
         cam = Cam(1.0, W / 2, H / 2)
@@ -837,7 +967,7 @@ CUTS = [
     (63.72, TOTAL, 'office'),
 ]
 assert len(CUTS) == 41 and abs(CUTS[-1][1] - TOTAL) < 1e-6
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24, 25: s25, 26: s26, 27: s27, 28: s28, 29: s29, 30: s30, 31: s31, 32: s32, 33: s33, 34: s34, 35: s35, 36: s36}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24, 25: s25, 26: s26, 27: s27, 28: s28, 29: s29, 30: s30, 31: s31, 32: s32, 33: s33, 34: s34, 35: s35, 36: s36, 37: s37, 38: s38, 39: s39, 40: s40, 41: s41}
 
 OPTS = {
     1: dict(trans='cut', amb='crickets', sfx=[(0.3, 'step', -17), (0.8, 'step', -17), (0.9, 'ping', -16), (1.3, 'tick', -16)]),
@@ -876,6 +1006,11 @@ OPTS = {
     34: dict(trans='zoom', amb='wind', sfx=[(0.02, 'whoosh_hi', -19), (0.1, 'swell', -19), (0.6, 'step', -22), (1.0, 'step', -22)]),
     35: dict(trans='cut', amb='room', sfx=[(0.0, 'drone', -23), (0.2, 'thud', -14), (0.8, 'tick', -18), (1.2, 'thud', -16)]),
     36: dict(trans='whip', amb='wind', sfx=[(0.1, 'tick', -17), (0.3, 'step', -16), (0.6, 'thud', -14), (0.85, 'step', -16), (1.15, 'thud', -14), (1.4, 'step', -16), (1.7, 'thud', -14)]),
+    37: dict(trans='cut', amb='wind', sfx=[(0.1, 'impact', -14), (0.55, 'glitch', -16), (0.3, 'step', -17), (0.9, 'step', -17), (1.3, 'thud', -15)]),
+    38: dict(trans='whip', amb='wind', sfx=[(0.1, 'ping', -16), (0.45, 'thud', -14), (0.2, 'step', -17), (0.75, 'step', -17)]),
+    39: dict(trans='cut', amb='room', sfx=[(0.1, 'ping', -16), (0.5, 'tick', -17), (0.8, 'riser', -18), (0.45, 'step', -18), (1.0, 'step', -18)]),
+    40: dict(trans='push', amb='traffic', sfx=[(0.1, 'tick', -17), (0.5, 'heavy_step', -14), (0.9, 'tick', -16), (1.2, 'heavy_step', -14), (1.45, 'tick', -15)]),
+    41: dict(trans='zoom', amb='room', sfx=[(0.1, 'sting', -14), (0.6, 'drone', -18), (0.35, 'tick', -17), (0.8, 'tick', -16), (1.1, 'heartbeat', -16)]),
 }
 
 SHOTS = []
