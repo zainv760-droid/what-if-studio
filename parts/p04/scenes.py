@@ -288,7 +288,7 @@ def s14(c):   # 19.50-20.48 porch, warm door light, calendar week flips past
     pg = min(6, int(c.u * 7))
     fr = (c.u * 7) % 1.0
     cb.rect(img, -116, -80, 116, -80 + 176 * (1 - fr) * 0.35, (225, 225, 220), 2.0)
-    add_text(str(pg + 1), (bx - 36, by + 50), 110, (40, 40, 60), 0)
+    add_text(str(pg + 1), (bx - 28, by + 18), 110, (40, 40, 60), 0)
     chip(c, 'ONE WEEK', pos=(640, 96), size=90, col=(255, 218, 50), anim='pop', t0=.05, box=True)
     return img
 
@@ -324,7 +324,7 @@ def s17(c):   # 24.27-25.60 lawn_ring_day, hero marches the ring, year counter f
     cb = X(cam, bx, by, 1.0)
     cb.rect(img, -110, -100, 110, 100, (40, 40, 60), 2.6)
     cb.rect(img, -98, -88, 98, 88, (245, 245, 240), 2.0)
-    add_text(str(yr), (bx - 34, by + 46), 150, (40, 40, 60), 0)
+    add_text(str(yr), (bx - 28, by + 20), 150, (40, 40, 60), 0)
     chip(c, 'YEAR THREE', pos=(640, 96), size=90, col=(255, 218, 50), anim='pop', t0=.05, box=True)
     return img
 
@@ -373,12 +373,12 @@ def s21(c):   # 29.60-31.78 yard, pair_walk ratio 2.0 -> 1.5, counter flicks
     x = lerp(430, 800, c.u)
     ratio = lerp(2.0, 1.5, sm(0.35, 0.6, c.u))
     pair_walk(img, cam, x, GY, c.t, lily=LILY_9, ratio=ratio)
-    bx, by = 1060, 230
+    bx, by = 1000, 230
     cb = X(cam, bx, by, 1.0)
     cb.rect(img, -130, -62, 130, 62, (30, 26, 34), 2.6)
     cb.rect(img, -118, -50, 118, 50, (20, 40, 30), 2.0)
     txt = '2' if c.u < 0.4 else ('1.5' if c.u > 0.6 else '1.8')
-    add_text(txt, (bx - 70, by + 34), 90, (90, 255, 140), 0)
+    add_text(txt, (bx - 55, by + 15), 90, (90, 255, 140), 0)
     chip(c, 'ONE AND A HALF', pos=(640, 96), size=64, col=(255, 218, 50), anim='pop', t0=.05, box=True)
     return img
 
