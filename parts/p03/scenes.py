@@ -430,6 +430,164 @@ def s18(c):
     pair_walk(img, cam, x, GY + 6, c.t, hero=spec(HERO_18W, s=.5), lily=spec(LILY_6, s=.5), ratio=2.0, hface='strain', lface='happy')
     return img
 
+# ---------------------------------------------------------------- 19-24: the one lap, month two, the video goes out
+def palm_glow(img, cam, pt, a=1.0, r=26):
+    """small warm light resting in an open palm (world pt)."""
+    q = cam.p(*pt)
+    spot(img, int(q[0]), int(q[1]), r * 3.2 * cam.z, r * 3.2 * cam.z, .55 * a, col=(110, 205, 255))
+    cv2.circle(img, (int(q[0]), int(q[1])), max(2, int(r * .42 * cam.z * (.6 + .4 * a))), (215, 247, 255), -1, cv2.LINE_AA)
+
+def s19(c):   # 26.72-28.12 sunset road, slow pull back: he walks alone toward the low sun, empty hand swings open, a tiny glow in his palm
+    cam = c.cam(z=(1.55, 1.0), cx=(700, 640), cy=(500, 480))
+    img = bg(c, 'sunset_hill_road', cam, off=c.lt * 55)
+    warm(img, .1)
+    p = walk_steady(c.t, lean=.06)
+    info = hero(c, img, cam, 520, p=p, face='calm')
+    palm_glow(img, cam, info['hands'][1], a=sm(.25, .8, c.lt))
+    return img
+
+def s20(c):   # 28.12-29.53 night town, wide, slow tilt up: his silhouette on the street, Lily's lit window above, her shadow waves, a light in his chest
+    cam = c.cam(z=(1.2, 1.2), cx=(660, 700), cy=(430, 345))
+    img = bg(c, 'night_town', cam, dark=.8, off=c.lt * 40)
+    o = X(cam, 900, 330, 1.0)
+    o.rect(img, -150, -230, 150, 300, (44, 36, 58), 3)
+    o.poly(img, [(-170, -230), (0, -300), (170, -230)], (36, 30, 50), 3)
+    curtain_window(img, cam, 900, 270, w=190, h=250, peek=.5 + .5 * math.sin(c.lt * 7), t=c.t)
+    x = 300 + 190 * c.u
+    fg = img.copy()
+    info = put(fg, cam, HERO_18W, x, GY, walk_steady(c.t), 'calm', t=c.t)
+    shadow(img, cam, x, GY + 2, 52, 8)
+    m = cv2.absdiff(fg, img).sum(axis=2) > 0
+    img[m] = (fg[m].astype(np.float32) * .3 + np.array((34, 20, 24), np.float32) * .7).astype(np.uint8)
+    sh = info['sh']; q = cam.p(sh[0] + 2, sh[1] + 20)
+    k = sm(.2, .6, c.lt) * (.75 + .25 * math.sin(c.lt * 9))
+    spot(img, int(q[0]), int(q[1]), 46 * cam.z, 46 * cam.z, .6 * k, col=(110, 205, 255))
+    cv2.circle(img, (int(q[0]), int(q[1])), max(2, int(9 * cam.z * k)), (220, 248, 255), -1, cv2.LINE_AA)
+    return img
+
+CAL_RATE = 4.4
+
+def calendar(img, cx, cy, w, h, lt):
+    """wall calendar in screen px, pages flip away (no digits: a yellow ring on a new day each page)."""
+    x0, x1, y0, y1 = int(cx - w / 2), int(cx + w / 2), int(cy - h / 2), int(cy + h / 2)
+    def page(top, bot, idx, hdr):
+        cv2.rectangle(img, (x0, top), (x1, bot), INK, 5, cv2.LINE_AA)
+        cv2.rectangle(img, (x0, top), (x1, bot), (248, 248, 250), -1)
+        ph = max(1, int((bot - top) * .2))
+        cv2.rectangle(img, (x0, top), (x1, top + ph), hdr, -1)
+        gh = bot - top - ph
+        for r in range(1, 5): cv2.line(img, (x0, top + ph + gh * r // 5), (x1, top + ph + gh * r // 5), (190, 190, 200), 2)
+        for cc in range(1, 5): cv2.line(img, (x0 + (x1 - x0) * cc // 5, top + ph), (x0 + (x1 - x0) * cc // 5, bot), (190, 190, 200), 2)
+        cell = (idx * 7) % 20
+        gx = x0 + (x1 - x0) * (cell % 5 + .5) / 5; gy_ = top + ph + gh * (cell // 5 + .5) / 4
+        cv2.circle(img, (int(gx), int(gy_)), max(3, int(min(x1 - x0, gh) / 11)), (40, 190, 250), 4, cv2.LINE_AA)
+        cv2.rectangle(img, (x0, top), (x1, bot), INK, 3, cv2.LINE_AA)
+    k = lt * CAL_RATE; idx = int(k); f = k - idx
+    page(y0, y1, idx + 1, (60, 60, 210))
+    top_h = int((y1 - y0) * (1 - eo(clamp(f * 1.15))))
+    if top_h > 6: page(y0 - int(12 * f), y0 - int(12 * f) + top_h, idx, (60, 60, 210) if idx % 2 else (200, 120, 50))
+    for rx in (x0 + 40, x1 - 40): cv2.circle(img, (rx, y0 - 4), 7, INK, -1, cv2.LINE_AA)
+
+_SR = np.random.default_rng(11)
+_SNOWF = [(_SR.uniform(0, 1280), _SR.uniform(0, 720), _SR.uniform(2, 5), _SR.uniform(70, 150), _SR.uniform(0, 6.28)) for _ in range(120)]
+
+def snowfall(img, t):
+    for sx, sy, r, sp, ph in _SNOWF:
+        x = (sx + 30 * math.sin(t * 1.3 + ph)) % 1280; y = (sy + sp * t) % 720
+        cv2.circle(img, (int(x), int(y)), int(r), (252, 252, 255), -1, cv2.LINE_AA)
+
+def s21(c):   # 29.53-31.27 snow road: calendar pages flip, the limp is gone (walk_steady), snow
+    cam = c.cam(z=(1.0, 1.06), cx=(640, 640), cy=(480, 476))
+    img = bg(c, 'snow_road', cam, off=c.lt * 130)
+    hero(c, img, cam, 400, p=walk_steady(c.t), face='worry')
+    calendar(img, 960, 280, 230, 250, c.lt)
+    snowfall(img, c.t)
+    chip(c, 'MONTH 2', pos=(640, 96), size=100, col=(255, 218, 50), anim='pop', t0=.1)
+    return img
+
+def s22(c):   # 31.27-32.77 bus stop: EXTRA_3 films him, then taps POST (phone close-up inset)
+    cam = Cam(1.0, W / 2, H / 2)
+    img = bg(c, 'bus_stop', cam, off=0)
+    ex = 760
+    pe = pose_stand(c.t); arm_to(pe, 1, ex, GY, spec('EXTRA_3')['s'], (ex + 70, GY - 150), down=False)
+    inf = put(img, cam, 'EXTRA_3', ex, GY, pe, 'happy', flip=True, t=c.t)
+    shadow(img, cam, ex, GY + 2, 40, 7)
+    hx, hy = inf['hands'][1]
+    ph = X(cam, hx, hy, 1.0); ph.rect(img, -7, -20, 7, 6, (34, 30, 40), 2); ph.rect(img, -4, -17, 4, 2, (255, 210, 120), 0)
+    if int(c.lt * 3) % 2 == 0: cv2.circle(img, P(cam.p(hx + 2, hy - 24)), 4, (50, 50, 230), -1, cv2.LINE_AA)
+    hero(c, img, cam, 200 + 320 * c.u, p=walk_steady(c.t), face='worry')
+    TAP = .85
+    def screen(im, cm, r):
+        x0, y0, x1, y1 = r
+        im[:] = im
+        o = X(cm, 0, 0); o.rect(im, x0, y0, x1, y1, (110, 70, 48), 0)
+        o.rect(im, x0, y1 - 74, x1, y1 - 36, (96, 130, 90), 0)
+        put(im, cm, spec(HERO_18W, s=.28), (x0 + x1) / 2, y1 - 40, walk_steady(c.t), 'worry', t=c.t)
+        bx0, bx1, by0, by1 = x0 + 16, x1 - 16, y1 - 30, y1 - 4
+        press = sm(TAP, TAP + .12, c.lt)
+        o.rect(im, bx0, by0, bx1, by1, lerp(np.array((235, 130, 40)), np.array((170, 80, 20)), press).tolist(), 2.4)
+        add_text('POST', cm.p((bx0 + bx1) / 2, (by0 + by1) / 2), 17, (255, 255, 255), 2)
+    tv_frame(img, cam, 1165, 280, 300, kind='phone', t=c.t, content=screen)
+    d = c.lt - TAP
+    if d > -.35:
+        k = eo(clamp((c.lt - (TAP - .35)) / .35))
+        fx_, fy_ = lerp(1262, 1165, k), lerp(540, 438, k)
+        cv2.circle(img, (int(fx_), int(fy_)), 18, INK, -1, cv2.LINE_AA); cv2.circle(img, (int(fx_), int(fy_)), 15, SKIN, -1, cv2.LINE_AA)
+    if d > 0:
+        cv2.circle(img, (1165, 438), int(10 + 70 * d), (255, 255, 255), max(1, int(5 * (1 - clamp(d / .5)))), cv2.LINE_AA)
+        ax, ay = 1165 - 120 * d, 438 - 330 * d * d * 2 - 120 * d
+        if d < .6: cv2.fillConvexPoly(img, np.array([(ax, ay), (ax - 26, ay + 8), (ax - 16, ay + 22)], np.int32), (255, 255, 255), cv2.LINE_AA)
+    return img
+
+def hearts(img, cx, cy, w, lt):
+    for j in range(5):
+        ph = (lt * .8 + j / 5) % 1
+        x = cx + (j - 2) * w / 6 + 8 * math.sin(lt * 5 + j); y = cy - 150 * ph
+        r = 9 + 3 * (j % 2)
+        col = (70, 60, 235)
+        cv2.circle(img, (int(x - r * .5), int(y)), int(r * .6), col, -1, cv2.LINE_AA); cv2.circle(img, (int(x + r * .5), int(y)), int(r * .6), col, -1, cv2.LINE_AA)
+        cv2.fillConvexPoly(img, np.array([(x - r * 1.05, y + 2), (x + r * 1.05, y + 2), (x, y + r * 1.5)], np.int32), col, cv2.LINE_AA)
+
+def s23(c):   # 32.77-34.83 dark bedroom, phone glow: the video's title, red LIVE dot, hearts
+    cam = Cam(1.0, W / 2, H / 2)
+    img = bg(c, 'bedroom', cam, dark=.3)
+    spot(img, 640, 340, 430, 330, .5, col=(235, 150, 70))
+    def screen(im, cm, r):
+        x0, y0, x1, y1 = r
+        o = X(cm, 0, 0); o.rect(im, x0, y0, x1, y1, (120, 80, 52), 0)
+        o.rect(im, x0, y1 - 150, x1, y1, (96, 130, 90), 0)
+        put(im, cm, spec(HERO_18W, s=.8), (x0 + x1) / 2, y1 - 56, walk_steady(c.t), 'strain', t=c.t)
+        if int(c.lt * 2.5) % 2 == 0: cv2.circle(im, P(cm.p(x0 + 28, y0 + 30)), 9, (50, 50, 235), -1, cv2.LINE_AA)
+        else: cv2.circle(im, P(cm.p(x0 + 28, y0 + 30)), 9, (50, 50, 235), 2, cv2.LINE_AA)
+        hearts(im, int((x0 + x1) / 2 + 40), int(y1 - 120), x1 - x0, c.lt)
+    r = tv_frame(img, cam, 640, 335, 520, kind='phone', t=c.t, content=screen)
+    for sx in (r[0] - 6, r[2] + 6):
+        cv2.circle(img, (int(sx), int(r[3] - 100)), 21, INK, -1, cv2.LINE_AA); cv2.circle(img, (int(sx), int(r[3] - 100)), 18, SKIN, -1, cv2.LINE_AA)
+    chip(c, "THE MAN WHO CAN'T STOP", pos=(640, 96), size=66, col=(255, 80, 70), anim='shake', t0=.05)
+    return img
+
+_CROWD = make_crowd(16, 500, 1230, seed=5, depth=70, smin=2.3, smax=2.9)
+for _k, _p in enumerate(_CROWD): _p['arms'] = 1 + _k % 2
+
+def s24(c):   # 34.83-36.57 hall: crowd of phones aimed at him, view counter runs up to 40,000,000
+    cam = Cam(1.0, W / 2, H / 2)
+    img = bg(c, 'hall', cam, off=c.lt * 40)
+    CH = .7
+    draw_crowd(img, cam, _CROWD, c.t, walk=0, cheer=CH, flip=True)
+    for p in _CROWD:
+        s, x, y = p['s'], p['x'], GY + p['dy']
+        up = CH * (.5 + .5 * math.sin(c.t * 6 * p['sp'] + p['ph']))
+        hop = abs(math.sin(c.t * 6 * p['sp'] + p['ph'])) * 7 * s * CH
+        shy = y - hop - 51 * s
+        for k in ((1,) if p['arms'] == 1 else (-1, 1)):
+            hx, hy = x + k * (9 * s + 6 * s * up) - 6 * s, shy + 22 * s - up * 42 * s
+            o = X(cam, hx, hy, s); o.rect(img, -4, -13, 4, 3, (34, 30, 40), 1.4); o.rect(img, -2.4, -11, 2.4, 1, (255, 215, 130), 0)
+    hero(c, img, cam, 250, p=walk_steady(c.t), face='worry')
+    n = int(40000000 * eo(clamp(c.lt / 1.35)))
+    add_text(f'{n:,}', (640, 196), 92, (255, 255, 255), 7)
+    chip(c, '40 MILLION', pos=(640, 92), size=84, col=(255, 218, 50), anim='pop', t0=.7)
+    return img
+
 # ---------------------------------------------------------------- placeholders (19-41), coded in steps 7-10
 def placeholder(i, env):
     def fn(c):
@@ -454,7 +612,7 @@ CUTS = [
     (63.72, TOTAL, 'office'),
 ]
 assert len(CUTS) == 41 and abs(CUTS[-1][1] - TOTAL) < 1e-6
-REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18}
+REAL = {1: s01, 2: s02, 3: s03, 4: s04, 5: s05, 6: s06, 7: s07, 8: s08, 9: s09, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 19: s19, 20: s20, 21: s21, 22: s22, 23: s23, 24: s24}
 
 OPTS = {
     1: dict(trans='cut', amb='crickets', sfx=[(0.3, 'step', -17), (0.8, 'step', -17), (0.9, 'ping', -16), (1.3, 'tick', -16)]),
@@ -475,6 +633,12 @@ OPTS = {
     16: dict(trans='dissolve', amb='room', sfx=[(0.5, 'tick', -17), (0.9, 'tick', -15), (0.4, 'swell', -24)]),
     17: dict(trans='dissolve', amb='crickets', sfx=[(0.2, 'step', -17), (0.5, 'step', -19), (0.7, 'heavy_step', -15), (1.2, 'heavy_step', -15), (0.05, 'ping', -18)]),
     18: dict(trans='cut', amb='crickets', sfx=[(0.02, 'tick', -15), (0.47, 'tick', -15), (0.94, 'tick', -15), (0.1, 'swell', -23)]),
+    19: dict(trans='cut', amb='crickets', sfx=[(0.2, 'step', -17), (0.7, 'step', -17), (1.2, 'step', -17), (0.05, 'swell', -24), (0.45, 'ping', -19)]),
+    20: dict(trans='dissolve', amb='crickets', sfx=[(0.2, 'step', -18), (0.7, 'step', -18), (0.35, 'heartbeat', -16), (0.95, 'heartbeat', -15), (0.5, 'ping', -17), (1.15, 'drone', -22)]),
+    21: dict(trans='dissolve', amb='wind', sfx=[(0.1, 'ping', -15), (0.25, 'step', -17), (0.8, 'step', -17), (1.35, 'step', -17)] + [(0.02 + k / CAL_RATE, 'tick', -17) for k in range(8)]),
+    22: dict(trans='whip', amb='traffic', sfx=[(0.2, 'step', -17), (0.7, 'step', -17), (0.5, 'tick', -18), (0.85, 'tick', -14), (0.9, 'ping', -16), (0.95, 'whoosh_hi', -17)]),
+    23: dict(trans='glitch', amb='hum', sfx=[(0.05, 'sting', -13), (0.1, 'glitch', -17), (0.12, 'ping', -16), (0.8, 'tick', -19), (1.5, 'tick', -19)]),
+    24: dict(trans='zoom', amb='room', sfx=[(0.05, 'swell', -20), (0.2, 'tick', -17), (0.5, 'tick', -17), (0.8, 'tick', -16), (0.7, 'ping', -15), (1.1, 'tick', -15), (1.35, 'thud', -13), (0.3, 'step', -18), (0.9, 'step', -18)]),
 }
 
 SHOTS = []

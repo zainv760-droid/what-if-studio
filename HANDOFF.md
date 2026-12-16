@@ -13,7 +13,7 @@ Look + engine + quality bar (approved demo2) ready. FULL STORY received (survivr
 | demo2 | 30.6 | done | done | done | done (OWNER APPROVED = quality bar) | done | worker1 |
 | p01 | 53.3 | done | done (34/34, sound.json done) | done | done | done (check_part FLAGS none, mixcheck FLAGS none) | part1 — DONE — prompts/p01.md |
 | p02 | 61.0 | done | done (37/37, sound.json done) | done | done | done (check_part FLAGS none, mixcheck FLAGS none) | part2 — DONE — prompts/p02.md |
-| p03 | 65.0 | claimed | todo | todo | todo | todo | part3 — scenes 18/41, step 7 next — prompts/p03.md |
+| p03 | 65.0 | claimed | todo | todo | todo | todo | part3 — scenes 24/41, step 8 next — prompts/p03.md |
 | p04 | 53.2 | todo | todo | todo | todo | todo | (free) — prompts/p04.md |
 | p05 | 63.0 | todo | todo | todo | todo | todo | (free) — prompts/p05.md |
 | p06 | 58.1 | todo | todo | todo | todo | todo | (free) — prompts/p06.md |
