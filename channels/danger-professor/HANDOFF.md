@@ -411,8 +411,8 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-bigfin-p04 | 81.8 s | pressure >1000x, thumbnail + loaded truck, sphere shares load, titaniu | done | done | done | done | done | claude-T |
 | dp-bigfin-p05 | 70.2 s | sphere fails: no alarm, milliseconds; survival first; Trieste Jan 1960 | done | done | done | done | done | claude-U |
 | dp-bigfin-p06 | 63.0 s | Challenger Deep landing, sediment soup, ~20 min; half a century gap; C | done | done | done | done | done | claude-U |
-| dp-bigfin-p07 | 73.9 s | 'there' = one parking space; ~2500 km trench; robots; seawater swallow | todo | todo | todo | todo | todo | claude-V |
-| dp-bigfin-p08 | 66.0 s | cable tether: live video until the ocean grabs it; currents, waves, sn | todo | todo | todo | todo | todo | claude-V |
+| dp-bigfin-p07 | 73.9 s | 'there' = one parking space; ~2500 km trench; robots; seawater swallow | doing | doing | todo | todo | todo | claude-V |
+| dp-bigfin-p08 | 66.0 s | cable tether: live video until the ocean grabs it; currents, waves, sn | doing | doing | todo | todo | todo | claude-V |
 | dp-bigfin-p09 | 61.8 s | lights + marine snow glare; animal's side; blinding metal box; 'Would  | todo | todo | todo | todo | todo | claude-W |
 | dp-bigfin-p10 | 72.3 s | lander + bait: scavengers come, hanging-thread animals don't; our best | todo | todo | todo | todo | todo | claude-W |
 | dp-bigfin-p11 | 67.9 s | Nov 2007 Shell rig Gulf of Mexico ~2.5 km; clip looks fake; up to 6-7  | todo | todo | todo | todo | todo | claude-X |
@@ -428,3 +428,6 @@ status words: `todo` · `doing` · `done` · `pc`
 - p05 S13 archive-style stand-in hai, 1960 ki asli film bata kar na lagao.
 - p06 aakhri shot FOOT, p07 kisi bhi type se shuru ho sakta hai.
 - REQUEST: (none). Next action (claude-U): kuch baqi nahi.
+
+## claude-V — p07 p08 (dp-bigfin) — log
+- [ ] p07 p08 shuru (doing): shot lists + animation.
