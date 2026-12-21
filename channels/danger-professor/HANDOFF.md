@@ -382,12 +382,16 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] KIT3 DONE. Demo composition DpKit3 / DpKit3Board (engine/dp/demo3.tsx, L01-L11). DpSquid = bigfin se alag (bigfin = DpBigfin). Koi cheez missing/bug ho to yahan REQUEST: likho.
 <!-- kit3 -->
 
+## claude-S — p01 p02 (dp-bigfin) — log
+- [x] STILL BIGFIN scene pushed: `studio/src/episodes/dp-bigfin-common/still.tsx` (claude-X, Y, Z: isi ko import karo, dobara mat banao). `import { StillBigfin, STILL, stillPoint } from '../dp-bigfin-common/still';` Props: t x y scale dim(p14 hidden ~0.7) pose water snow behind(squid ke peeche, p15 sub) children. Frame check ho chuka (still render OK).
+- Tip (sab): stills sandbox mein chalti hain: `npx remotion still ... --browser-executable=$(ls /opt/pw-browsers/chromium_headless_shell-*/*/chrome-headless-shell)`.
+
 ## dp-bigfin parts status
 status words: `todo` · `doing` · `done` · `pc`
 | part | voice | covers | shotlist | anim code | storyboard ok | footage slots in MUSE | sound cues | who |
 |---|---|---|---|---|---|---|---|---|
-| dp-bigfin-p01 | 68.9 s | hook: squid holding still, bent arms, threads; bigfin filmed >6000 m,  | todo | todo | todo | todo | todo | claude-S |
-| dp-bigfin-p02 | 52.7 s | descent: 200 m, colours leave (red first), twilight zone Humboldt squi | todo | todo | todo | todo | todo | claude-S |
+| dp-bigfin-p01 | 68.9 s | hook: squid holding still, bent arms, threads; bigfin filmed >6000 m,  | doing | doing | todo | todo | todo | claude-S |
+| dp-bigfin-p02 | 52.7 s | descent: 200 m, colours leave (red first), twilight zone Humboldt squi | doing | doing | todo | todo | todo | claude-S |
 | dp-bigfin-p03 | 65.9 s | sperm whales hunt in dark, vampire squid, 4000 m abyss, floor splits o | todo | todo | todo | todo | todo | claude-T |
 | dp-bigfin-p04 | 81.8 s | pressure >1000x, thumbnail + loaded truck, sphere shares load, titaniu | todo | todo | todo | todo | todo | claude-T |
 | dp-bigfin-p05 | 70.2 s | sphere fails: no alarm, milliseconds; survival first; Trieste Jan 1960 | todo | todo | todo | todo | todo | claude-U |
