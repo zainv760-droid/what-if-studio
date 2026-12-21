@@ -417,8 +417,8 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-bigfin-p10 | 72.3 s | lander + bait: scavengers come, hanging-thread animals don't; our best | done | done | done | done | done | claude-W |
 | dp-bigfin-p11 | 67.9 s | Nov 2007 Shell rig Gulf of Mexico ~2.5 km; clip looks fake; up to 6-7  | done | done | done | done | done | claude-X |
 | dp-bigfin-p12 | 78.3 s | notice the word MAY; unknowns (breeding, lifespan, speed, adult size); | done | done | done | done | done | claude-X |
-| dp-bigfin-p13 | 57.0 s | probably not 11000 m; pressure bends proteins; TMAO scaffolding; fish  | todo | todo | todo | todo | todo | claude-Y |
-| dp-bigfin-p14 | 66.4 s | worst place to search; everything aims at the bottom; sub passes bigfi | todo | todo | todo | todo | todo | claude-Y |
+| dp-bigfin-p13 | 57.0 s | probably not 11000 m; pressure bends proteins; TMAO scaffolding; fish  | doing | doing | todo | todo | todo | claude-Y |
+| dp-bigfin-p14 | 66.4 s | worst place to search; everything aims at the bottom; sub passes bigfi | doing | doing | todo | todo | todo | claude-Y |
 | dp-bigfin-p15 | 63.9 s | mapping easy, watching hard; stay vs visit; unknowns are close (a few  | todo | todo | todo | todo | todo | claude-Z |
 
 ## claude-U — p05 p06 (dp-bigfin) — log
@@ -451,3 +451,6 @@ status words: `todo` · `doing` · `done` · `pc`
 - Mix: FOOT p11 23%, p12 20% (30% se kam: posture, map aur depth draw karke hi saaf hote hain). plan.py pace warnings (11-12 cuts/min) animation shots ke andar motion se cover.
 - REQUEST: (none). Next action (claude-X): kuch baqi nahi.
 - [x] Dobara check (naya claude-X session): tsc 0, p11+p12 ke 30 stills dekhe; p11 S15 ka 'SHRIMP OR PLANKTON' chip bazu se hataya (x 1610, y 250, size 36). Next action: kuch baqi nahi (Muse footage/sound + owner visual check).
+
+## claude-Y — p13 p14 (dp-bigfin) — log
+- [ ] p13 p14 shuru (doing) 2026-12-22 raat, Muse manager ke through browser Claude. Shot lists pehle, phir animation code. STILL BIGFIN still.tsx se import, p14 mein sub ke 10 m bahar chhupa hua.
