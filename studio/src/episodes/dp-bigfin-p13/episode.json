@@ -6,12 +6,176 @@
  "script": [
   {
    "beat": "part 13",
-   "text": "And honestly, even that squid probably couldn\u2019t go all the way down to eleven thousand meters. At extreme hadal depths, physics stops attacking steel and starts attacking biology directly. Crushing pressure literally begins distorting the shape of proteins inside living cells, keeping them from doing their jobs. Many deep- sea creatures fight back using a molecule called TMAO, which acts like tiny scaffolding inside their cells to keep proteins stable. But that chemical shield has a breaking point too. Fish appear to hit their absolute limit somewhere just past eight thousand meters. Deeper than that, there isn\u2019t enough biological scaffolding left to survive. Which means the squid zone isn\u2019t the muddy floor of Challenger Deep. If bigfin squid live inside the Mariana Trench, they\u2019re hanging somewhere above the floor, suspended inside the gigantic, pitch- black midwater column stretching between the trench walls."
+   "text": "And honestly, even that squid probably couldn’t go all the way down to eleven thousand meters. At extreme hadal depths, physics stops attacking steel and starts attacking biology directly. Crushing pressure literally begins distorting the shape of proteins inside living cells, keeping them from doing their jobs. Many deep- sea creatures fight back using a molecule called TMAO, which acts like tiny scaffolding inside their cells to keep proteins stable. But that chemical shield has a breaking point too. Fish appear to hit their absolute limit somewhere just past eight thousand meters. Deeper than that, there isn’t enough biological scaffolding left to survive. Which means the squid zone isn’t the muddy floor of Challenger Deep. If bigfin squid live inside the Mariana Trench, they’re hanging somewhere above the floor, suspended inside the gigantic, pitch- black midwater column stretching between the trench walls."
   }
  ],
  "voice": {
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: black deep water with marine snow, no animal. Search: deep sea marine snow; dark ocean particles; ROV midwater bla"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "small squid high in a dark depth shaft; dashed line travels down toward a floor mark and stops short with a ?"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: real deep trench / abyssal seafloor from ROV. Search: NOAA hadal trench ROV; deep seafloor dive; abyssal sediment"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "dark text card, words appear with voice"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: submersible or ROV hull in very dark water. Search: submersible deep dive; ROV lights deep sea; underwater vehicle"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "inside a cell: folded protein chains squeezed by inward arrows, bend out of shape, stop working (dim)"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: real deep-sea animals. Search: NOAA deep sea creatures ROV; deep sea shrimp; deep sea fish close up"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "set": "",
+   "note": "same cell as S06; small TMAO pieces lock into scaffolding around proteins; shapes recover and hold (schematic)"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "shield icon made of scaffold bars; a crack spreads"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: real deep-sea fish (snailfish ya cusk eel stand-in). Search: snailfish deep sea; hadal fish ROV; cusk eel deep sea"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "thin cyan depth line drops, limit mark just below the 8,000 tick"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "below the limit line: scaffold pieces run thin around a protein, structure sags and the cell goes dim"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: real muddy deep seafloor, ROV view. Search: deep sea mud floor ROV; abyssal plain sediment; ocean floor silt cloud"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "Mariana Trench cross-section (schematic), two walls and floor; dashed bigfin outline fades in"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "dashed bigfin lifts off the floor and hangs above it"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "whole midwater column between the walls lights up as a highlighted band; floor stays unlit; tiny dashed squid inside"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "s:0.360"
+  },
+  {
+   "shot": "S02",
+   "at": "s:2.221"
+  },
+  {
+   "shot": "S03",
+   "at": "s:5.960"
+  },
+  {
+   "shot": "S04",
+   "at": "s:7.960"
+  },
+  {
+   "shot": "S05",
+   "at": "s:12.640"
+  },
+  {
+   "shot": "S06",
+   "at": "s:14.574"
+  },
+  {
+   "shot": "S07",
+   "at": "s:18.453"
+  },
+  {
+   "shot": "S08",
+   "at": "s:21.301"
+  },
+  {
+   "shot": "S09",
+   "at": "s:28.590"
+  },
+  {
+   "shot": "S10",
+   "at": "s:31.260"
+  },
+  {
+   "shot": "S11",
+   "at": "s:33.883"
+  },
+  {
+   "shot": "S12",
+   "at": "s:36.750"
+  },
+  {
+   "shot": "S13",
+   "at": "s:41.450"
+  },
+  {
+   "shot": "S14",
+   "at": "s:45.470"
+  },
+  {
+   "shot": "S15",
+   "at": "s:48.890"
+  },
+  {
+   "shot": "S16",
+   "at": "s:51.270"
+  }
+ ]
 }

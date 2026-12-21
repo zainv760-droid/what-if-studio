@@ -453,4 +453,4 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] Dobara check (naya claude-X session): tsc 0, p11+p12 ke 30 stills dekhe; p11 S15 ka 'SHRIMP OR PLANKTON' chip bazu se hataya (x 1610, y 250, size 36). Next action: kuch baqi nahi (Muse footage/sound + owner visual check).
 
 ## claude-Y — p13 p14 (dp-bigfin) — log
-- [x] p13 (16 shots) + p14 (22 shots) shot lists done: parts/dp-bigfin-p13.md / p14.md, script exact verified, timings contiguous. Animation code agla chunk. STILL BIGFIN still.tsx se import (p14 S08-S11), sub ke 10 m bahar chhupa hua.
+- [x] p13 (16 shots) + p14 (22 shots) shot lists done: parts/dp-bigfin-p13.md / p14.md, script exact verified, timings contiguous. p13 code done (16 shots, tsc 0, registered DpBigfinP13, FOOT slots + sound cues bigfin-MUSE.md mein). p14 code agla chunk. STILL BIGFIN still.tsx se import (p14 S08-S11), sub ke 10 m bahar chhupa hua.

@@ -1,0 +1,136 @@
+{
+ "slug": "dp-bigfin-p13",
+ "title": "",
+ "fps": 30,
+ "total": 1710,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 64,
+   "t0": 0,
+   "t1": 64,
+   "line": "And honestly, even that squid"
+  },
+  {
+   "shot": "S02",
+   "a": 64,
+   "b": 177,
+   "t0": 0,
+   "t1": 113,
+   "line": "probably couldn’t go all the way down to eleven thousand meters."
+  },
+  {
+   "shot": "S03",
+   "a": 177,
+   "b": 237,
+   "t0": 0,
+   "t1": 60,
+   "line": "At extreme hadal depths,"
+  },
+  {
+   "shot": "S04",
+   "a": 237,
+   "b": 377,
+   "t0": 0,
+   "t1": 140,
+   "line": "physics stops attacking steel and starts attacking biology directly."
+  },
+  {
+   "shot": "S05",
+   "a": 377,
+   "b": 435,
+   "t0": 0,
+   "t1": 58,
+   "line": "Crushing pressure literally begins"
+  },
+  {
+   "shot": "S06",
+   "a": 435,
+   "b": 552,
+   "t0": 0,
+   "t1": 117,
+   "line": "distorting the shape of proteins inside living cells, keeping them from doing their jobs."
+  },
+  {
+   "shot": "S07",
+   "a": 552,
+   "b": 637,
+   "t0": 0,
+   "t1": 85,
+   "line": "Many deep- sea creatures fight back"
+  },
+  {
+   "shot": "S08",
+   "a": 637,
+   "b": 856,
+   "t0": 0,
+   "t1": 219,
+   "line": "using a molecule called TMAO, which acts like tiny scaffolding inside their cells to keep proteins stable."
+  },
+  {
+   "shot": "S09",
+   "a": 856,
+   "b": 936,
+   "t0": 0,
+   "t1": 80,
+   "line": "But that chemical shield has a breaking point too."
+  },
+  {
+   "shot": "S10",
+   "a": 936,
+   "b": 1015,
+   "t0": 0,
+   "t1": 79,
+   "line": "Fish appear to hit their absolute limit"
+  },
+  {
+   "shot": "S11",
+   "a": 1015,
+   "b": 1100,
+   "t0": 0,
+   "t1": 85,
+   "line": "somewhere just past eight thousand meters."
+  },
+  {
+   "shot": "S12",
+   "a": 1100,
+   "b": 1241,
+   "t0": 0,
+   "t1": 141,
+   "line": "Deeper than that, there isn’t enough biological scaffolding left to survive."
+  },
+  {
+   "shot": "S13",
+   "a": 1241,
+   "b": 1362,
+   "t0": 0,
+   "t1": 121,
+   "line": "Which means the squid zone isn’t the muddy floor of Challenger Deep."
+  },
+  {
+   "shot": "S14",
+   "a": 1362,
+   "b": 1465,
+   "t0": 0,
+   "t1": 103,
+   "line": "If bigfin squid live inside the Mariana Trench,"
+  },
+  {
+   "shot": "S15",
+   "a": 1465,
+   "b": 1536,
+   "t0": 0,
+   "t1": 71,
+   "line": "they’re hanging somewhere above the floor,"
+  },
+  {
+   "shot": "S16",
+   "a": 1536,
+   "b": 1710,
+   "t0": 0,
+   "t1": 174,
+   "line": "suspended inside the gigantic, pitch- black midwater column stretching between the trench walls."
+  }
+ ]
+}
