@@ -1,6 +1,6 @@
 {
  "slug": "dp-bigfin-p14",
- "title": "",
+ "title": "THE SQUID WE CAN'T FIND EVEN THOUGH WE'VE REACHED THE BOTTOM",
  "fps": 30,
  "total": 1992,
  "segments": [
@@ -180,5 +180,207 @@
    "t1": 63,
    "line": "to modern high- resolution standards."
   }
- ]
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 59,
+   "len": 118,
+   "first": 0,
+   "line": "And that is the worst possible place on Earth to search.",
+   "note": "dark text card"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 41,
+   "len": 83,
+   "first": 118,
+   "line": "Landers sink past it to sit on the bottom.",
+   "note": "lander sinks through empty midwater, lands on floor; arrow points down"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 50,
+   "len": 100,
+   "first": 201,
+   "line": "Submarines dive straight past it aiming for the bottom.",
+   "note": "NEED: real submersible diving. Search: submersible diving underwater; research submarine descent; deep submergence vehic"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 30,
+   "len": 61,
+   "first": 301,
+   "line": "Sonar bounces off the bottom.",
+   "note": "sonar rings travel down, skip through midwater, bounce off floor"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 51,
+   "len": 102,
+   "first": 362,
+   "line": "Records and headlines are all about touching the bottom.",
+   "note": "flag and trophy icons on a seafloor line (koi nakli newspaper ya naam nahi)"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 43,
+   "len": 87,
+   "first": 464,
+   "line": "Meanwhile, the thousands of vertical meters in between",
+   "note": "tall ocean cross-section; the huge band between surface and floor highlights"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 68,
+   "len": 136,
+   "first": 551,
+   "line": "are just the dark empty space we fall through on the way to somewhere else.",
+   "note": "NEED: real dark midwater with particles moving upward (descent feel). Search: marine snow descent; dark ocean descending"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 64,
+   "len": 129,
+   "first": 687,
+   "line": "We could have drifted right past a bigfin squid on every single expedition,",
+   "note": "still.tsx scene: sub with floodlight drifts through black water; bigfin not yet visible"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 27,
+   "len": 55,
+   "first": 816,
+   "line": "ten meters outside the floodlight,",
+   "note": "camera reveals the still bigfin just outside the light cone; distance line from light edge to squid"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 25,
+   "len": 51,
+   "first": 871,
+   "line": "holding completely still,",
+   "note": "bigfin motionless in the dark, particles keep drifting"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 46,
+   "len": 92,
+   "first": 922,
+   "line": "watching a bright metal ball tumble into the dark.",
+   "note": "bigfin in foreground, the lit sphere sinks away below and shrinks"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 27,
+   "len": 54,
+   "first": 1014,
+   "line": "Could we solve this with enough money?",
+   "note": "text card"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 25,
+   "len": 51,
+   "first": 1068,
+   "line": "Some of it, yes.",
+   "note": "NEED: real research ship at sea. Search: oceanographic research vessel; research ship ocean aerial; survey ship deck"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 35,
+   "len": 71,
+   "first": 1119,
+   "line": "More research ships, quieter thrusters,",
+   "note": "NEED: real ROV with thrusters visible, deployment or underwater. Search: ROV thrusters underwater; ROV deployment from s"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 36,
+   "len": 73,
+   "first": 1190,
+   "line": "dim red cameras that animals can’t see,",
+   "note": "camera with faint red glow in black water; a squid silhouette nearby does not react"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 53,
+   "len": 106,
+   "first": 1263,
+   "line": "drifting sensors that hang in midwater for weeks without blinking,",
+   "note": "small sensor floats hang at midwater depth, sway; faint day/night pulses pass"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 72,
+   "len": 145,
+   "first": 1369,
+   "line": "even collecting microscopic traces of environmental DNA right out of the water column.",
+   "note": "NEED: real water sampling (CTD rosette ya sample bottles/lab). Search: CTD rosette water sampling; Niskin bottles ocean;"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 52,
+   "len": 105,
+   "first": 1514,
+   "line": "All of that helps, and marine scientists are slowly pushing those tools deeper.",
+   "note": "camera, sensor and sample bottle icons move slowly down a depth shaft"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 40,
+   "len": 81,
+   "first": 1619,
+   "line": "But deep- sea expeditions cost fortunes,",
+   "note": "NEED: real research ship at dusk or in heavy sea. Search: research vessel dusk; ship rough sea night; expedition ship de"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 63,
+   "len": 126,
+   "first": 1700,
+   "line": "and a mysterious, fragile squid doesn’t pay the bill.",
+   "note": "dim fragile bigfin alone beside a blank invoice icon that drifts away (still.tsx motif nahi, normal DpBigfin)"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 51,
+   "len": 103,
+   "first": 1826,
+   "line": "Even today, less than a third of the global seafloor has been mapped",
+   "note": "wireframe seafloor grid fills partway and stops, visibly under one third (no percentage)"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 31,
+   "len": 63,
+   "first": 1929,
+   "line": "to modern high- resolution standards.",
+   "note": "same map continues: small sharp mapped patch, the rest dark and blurred"
+  }
+ ],
+ "fx": [],
+ "audio": {}
 }

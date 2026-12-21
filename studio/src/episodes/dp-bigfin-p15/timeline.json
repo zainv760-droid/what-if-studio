@@ -1,8 +1,8 @@
 {
  "slug": "dp-bigfin-p15",
- "title": "",
+ "title": "THE SQUID WE CAN'T FIND EVEN THOUGH WE'VE REACHED THE BOTTOM",
  "fps": 30,
- "total": 1917,
+ "total": 1947,
  "segments": [
   {
    "shot": "S01",
@@ -207,10 +207,248 @@
   {
    "shot": "S26",
    "a": 1820,
-   "b": 1917,
+   "b": 1947,
    "t0": 0,
-   "t1": 97,
+   "t1": 127,
    "line": "that video is on your screen right now. Thanks for watching."
   }
- ]
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 31,
+   "len": 63,
+   "first": 0,
+   "line": "And mapping is the easy part.",
+   "note": "p14 ka seafloor grid wapas, sonar sweep ek patch aasani se bharta hai"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 26,
+   "len": 52,
+   "first": 63,
+   "line": "Watching is much harder.",
+   "note": "vast black water, ek chhota sa lamp cone"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 43,
+   "len": 86,
+   "first": 115,
+   "line": "To truly explore a place, you have to stay.",
+   "note": "NEED: ROV holding position near seafloor. Search: ROV hovering seafloor; NOAA ROV observing; deep sea ROV station keepin"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 49,
+   "len": 99,
+   "first": 201,
+   "line": "You have to return to the same corner again and again,",
+   "note": "ek nishan wali chattan; sub ka dotted path baar baar usi par lautta hai"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 25,
+   "len": 50,
+   "first": 300,
+   "line": "follow an animal across months,",
+   "note": "calendar pages palat-te hain, saath ek chhota squid icon"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 46,
+   "len": 93,
+   "first": 350,
+   "line": "and see what it does when nobody is blinding it with a lamp.",
+   "note": "tez lamp band hota hai; andhere mein bioluminescent animal azaadi se chalta hai"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 52,
+   "len": 105,
+   "first": 443,
+   "line": "In the trench, we don’t stay. We visit.",
+   "note": "dark card, do lines beat par aati hain"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 36,
+   "len": 73,
+   "first": 548,
+   "line": "We like to think the great unknowns are far away,",
+   "note": "NEED: real night sky. Search: milky way night sky; starry sky timelapse; NASA deep space"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 33,
+   "len": 67,
+   "first": 621,
+   "line": "out past the edge of the solar system.",
+   "note": "orbits chhote hote jaate hain, camera bahri kinare se aage"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 45,
+   "len": 91,
+   "first": 688,
+   "line": "But some of them are just a few kilometers straight down,",
+   "note": "surface se seedha neeche line (koi exact number nahi)"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 34,
+   "len": 69,
+   "first": 779,
+   "line": "closer than your drive to the next city.",
+   "note": "NEED: driving at night toward city lights. Search: night highway city lights POV; driving toward city night"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 15,
+   "len": 31,
+   "first": 848,
+   "line": "We can reach it.",
+   "note": "NEED: submersible descending. Search: submersible descent underwater; deep submergence vehicle"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 41,
+   "len": 82,
+   "first": 879,
+   "line": "We can touch the bottom,",
+   "note": "NEED: seafloor touchdown, silt uthta hua. Search: ROV touchdown seafloor silt; lander seabed sediment"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 36,
+   "len": 73,
+   "first": 961,
+   "line": "plant a flag in the mud,",
+   "note": "robotic arm ek saada flag (koi mulk nahi) mud mein gaarta hai, silt puff"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 17,
+   "len": 35,
+   "first": 1034,
+   "line": "take a photo,",
+   "note": "camera shutter icon, safed flash, photo frame"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 35,
+   "len": 70,
+   "first": 1069,
+   "line": "and come home with proof.",
+   "note": "NEED: submersible recovery onto ship. Search: submersible recovery ship; ROV recovery deck crane"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 56,
+   "len": 113,
+   "first": 1139,
+   "line": "What we can’t do is turn on the lights everywhere at once.",
+   "note": "bohot bada kaala paani, sirf ek chhota roshan daira idhar udhar ghoomta hai, baqi sab andhera"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 38,
+   "len": 76,
+   "first": 1252,
+   "line": "So somewhere inside that cold, silent water right now,",
+   "note": "NEED: empty dark midwater, marine snow. Search: marine snow dark ocean; midwater particles ROV"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 40,
+   "len": 80,
+   "first": 1328,
+   "line": "something may be hanging with its long threads spread wide,",
+   "note": "still.tsx: StillBigfin (scale ~0.5, dim ~0.35) andhere se ubharta hai"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 34,
+   "len": 68,
+   "first": 1408,
+   "line": "while a submersible sinks past it,",
+   "note": "wahi scene: roshan sub bigfin ke PEECHE (behind prop) upar se neeche doobta hai; bigfin bilkul still"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 34,
+   "len": 68,
+   "first": 1476,
+   "line": "full of people looking the other way.",
+   "note": "wahi scene: sub ki window mein chhoti silhouettes, sab bigfin se ulti taraf dekh rahe"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 19,
+   "len": 39,
+   "first": 1544,
+   "line": "They’ll reach the bottom.",
+   "note": "NEED: sub ya lander lights on the seabed. Search: submersible lights seafloor; lander on seabed"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 20,
+   "len": 41,
+   "first": 1583,
+   "line": "They’ll celebrate.",
+   "note": "roshan window ke andar silhouettes haath uthate hain"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 39,
+   "len": 78,
+   "first": 1624,
+   "line": "And it will still be waiting.",
+   "note": "still.tsx: sirf bigfin, sub ja chuka, roshni nahi; bas marine snow"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "key": 59,
+   "len": 118,
+   "first": 1702,
+   "line": "If you want to meet the squid that actually fights sperm whales in the dark,",
+   "note": "sperm whale aur ek bade squid ke silhouettes andhere mein aamne saamne; daayan hissa end screen ke liye khali"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "key": 63,
+   "len": 127,
+   "first": 1820,
+   "line": "that video is on your screen right now. Thanks for watching.",
+   "note": "closing CTA card: next video ka khali slot, subscribe button, comment sawal; tail 1.0 s hold"
+  }
+ ],
+ "fx": [],
+ "audio": {}
 }

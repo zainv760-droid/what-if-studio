@@ -1,6 +1,6 @@
 {
  "slug": "dp-bigfin-p13",
- "title": "",
+ "title": "THE SQUID WE CAN'T FIND EVEN THOUGH WE'VE REACHED THE BOTTOM",
  "fps": 30,
  "total": 1710,
  "segments": [
@@ -132,5 +132,153 @@
    "t1": 174,
    "line": "suspended inside the gigantic, pitch- black midwater column stretching between the trench walls."
   }
- ]
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 32,
+   "len": 64,
+   "first": 0,
+   "line": "And honestly, even that squid",
+   "note": "NEED: black deep water with marine snow, no animal. Search: deep sea marine snow; dark ocean particles; ROV midwater bla"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 56,
+   "len": 113,
+   "first": 64,
+   "line": "probably couldn’t go all the way down to eleven thousand meters.",
+   "note": "small squid high in a dark depth shaft; dashed line travels down toward a floor mark and stops short with a ?"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 30,
+   "len": 60,
+   "first": 177,
+   "line": "At extreme hadal depths,",
+   "note": "NEED: real deep trench / abyssal seafloor from ROV. Search: NOAA hadal trench ROV; deep seafloor dive; abyssal sediment"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 70,
+   "len": 140,
+   "first": 237,
+   "line": "physics stops attacking steel and starts attacking biology directly.",
+   "note": "dark text card, words appear with voice"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 29,
+   "len": 58,
+   "first": 377,
+   "line": "Crushing pressure literally begins",
+   "note": "NEED: submersible or ROV hull in very dark water. Search: submersible deep dive; ROV lights deep sea; underwater vehicle"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 58,
+   "len": 117,
+   "first": 435,
+   "line": "distorting the shape of proteins inside living cells, keeping them from doing their jobs.",
+   "note": "inside a cell: folded protein chains squeezed by inward arrows, bend out of shape, stop working (dim)"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 42,
+   "len": 85,
+   "first": 552,
+   "line": "Many deep- sea creatures fight back",
+   "note": "NEED: real deep-sea animals. Search: NOAA deep sea creatures ROV; deep sea shrimp; deep sea fish close up"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 109,
+   "len": 219,
+   "first": 637,
+   "line": "using a molecule called TMAO, which acts like tiny scaffolding inside their cells to keep proteins stable.",
+   "note": "same cell as S06; small TMAO pieces lock into scaffolding around proteins; shapes recover and hold (schematic)"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 40,
+   "len": 80,
+   "first": 856,
+   "line": "But that chemical shield has a breaking point too.",
+   "note": "shield icon made of scaffold bars; a crack spreads"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 39,
+   "len": 79,
+   "first": 936,
+   "line": "Fish appear to hit their absolute limit",
+   "note": "NEED: real deep-sea fish (snailfish ya cusk eel stand-in). Search: snailfish deep sea; hadal fish ROV; cusk eel deep sea"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 42,
+   "len": 85,
+   "first": 1015,
+   "line": "somewhere just past eight thousand meters.",
+   "note": "thin cyan depth line drops, limit mark just below the 8,000 tick"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 70,
+   "len": 141,
+   "first": 1100,
+   "line": "Deeper than that, there isn’t enough biological scaffolding left to survive.",
+   "note": "below the limit line: scaffold pieces run thin around a protein, structure sags and the cell goes dim"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 60,
+   "len": 121,
+   "first": 1241,
+   "line": "Which means the squid zone isn’t the muddy floor of Challenger Deep.",
+   "note": "NEED: real muddy deep seafloor, ROV view. Search: deep sea mud floor ROV; abyssal plain sediment; ocean floor silt cloud"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 51,
+   "len": 103,
+   "first": 1362,
+   "line": "If bigfin squid live inside the Mariana Trench,",
+   "note": "Mariana Trench cross-section (schematic), two walls and floor; dashed bigfin outline fades in"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 35,
+   "len": 71,
+   "first": 1465,
+   "line": "they’re hanging somewhere above the floor,",
+   "note": "dashed bigfin lifts off the floor and hangs above it"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 87,
+   "len": 174,
+   "first": 1536,
+   "line": "suspended inside the gigantic, pitch- black midwater column stretching between the trench walls.",
+   "note": "whole midwater column between the walls lights up as a highlighted band; floor stays unlit; tiny dashed squid inside"
+  }
+ ],
+ "fx": [],
+ "audio": {}
 }
