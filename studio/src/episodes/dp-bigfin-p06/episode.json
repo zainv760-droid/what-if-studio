@@ -6,12 +6,186 @@
  "script": [
   {
    "beat": "part 6",
-   "text": "When they finally touched the bottom of Challenger Deep, the landing threw up so much loose sediment that the view outside turned into thick brown soup. They stayed for around twenty minutes, staring out into cloudiness, and then dropped their weights to float back up. Humanity\u2019s first visit to the deepest place on Earth, and the weather was bad. Then, for more than half a century, no human went back. In 2012, the film director James Cameron went down alone in a bright green vertical craft called Deepsea Challenger. He broke the silence, made it to the bottom, and found a flat, pale, almost empty landscape stretching out into the dark. A leak in his hydraulic system cut his planned exploration short, and once again, the trench only gave up a quick look. Starting in 2019, the explorer Victor Vescovo began making repeated dives in a far more modern titanium sub called Limiting Factor, mapping parts of the trench and proving we could return more than once. Others have followed since."
+   "text": "When they finally touched the bottom of Challenger Deep, the landing threw up so much loose sediment that the view outside turned into thick brown soup. They stayed for around twenty minutes, staring out into cloudiness, and then dropped their weights to float back up. Humanity’s first visit to the deepest place on Earth, and the weather was bad. Then, for more than half a century, no human went back. In 2012, the film director James Cameron went down alone in a bright green vertical craft called Deepsea Challenger. He broke the silence, made it to the bottom, and found a flat, pale, almost empty landscape stretching out into the dark. A leak in his hydraulic system cut his planned exploration short, and once again, the trench only gave up a quick look. Starting in 2019, the explorer Victor Vescovo began making repeated dives in a far more modern titanium sub called Limiting Factor, mapping parts of the trench and proving we could return more than once. Others have followed since."
   }
  ],
  "voice": {
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.6,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "Trieste seafloor par utarta hai"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "window POV: sediment ka bhoora baadal view bhar deta hai"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "window POV, soup, stopwatch"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "ballast girta hai, Trieste upar"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "gehri seafloor par mitti ka baadal (stand-in)"
+  },
+  {
+   "id": "S06",
+   "size": "card",
+   "set": "",
+   "note": "card"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "timeline 1960 -> khali gap"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "set": "",
+   "note": "research ship samundar par (stand-in)"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "Deepsea Challenger (hara, vertical) reveal"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "craft lights ke saath floor tak utarta hai"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "chapta, pheeka, khali maidan andhere tak; chhota craft"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "craft se hydraulic fluid leak"
+  },
+  {
+   "id": "S13",
+   "size": "card",
+   "set": "",
+   "note": "card"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "submersible launch (stand-in)"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "Limiting Factor (titanium sub)"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "trench cross-section: sonar sweep map banata hai, dive paths baar baar"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "",
+   "note": "deck par submersibles / doosri dive (stand-in)"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "f:0"
+  },
+  {
+   "shot": "S02",
+   "at": "f:83"
+  },
+  {
+   "shot": "S03",
+   "at": "f:252"
+  },
+  {
+   "shot": "S04",
+   "at": "f:362"
+  },
+  {
+   "shot": "S05",
+   "at": "f:438"
+  },
+  {
+   "shot": "S06",
+   "at": "f:529"
+  },
+  {
+   "shot": "S07",
+   "at": "f:593"
+  },
+  {
+   "shot": "S08",
+   "at": "f:703"
+  },
+  {
+   "shot": "S09",
+   "at": "f:816"
+  },
+  {
+   "shot": "S10",
+   "at": "f:926"
+  },
+  {
+   "shot": "S11",
+   "at": "f:1016"
+  },
+  {
+   "shot": "S12",
+   "at": "f:1206"
+  },
+  {
+   "shot": "S13",
+   "at": "f:1328"
+  },
+  {
+   "shot": "S14",
+   "at": "f:1446"
+  },
+  {
+   "shot": "S15",
+   "at": "f:1598"
+  },
+  {
+   "shot": "S16",
+   "at": "f:1703"
+  },
+  {
+   "shot": "S17",
+   "at": "f:1845"
+  }
+ ]
 }

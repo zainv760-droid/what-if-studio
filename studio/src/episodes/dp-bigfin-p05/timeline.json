@@ -1,0 +1,369 @@
+{
+ "slug": "dp-bigfin-p05",
+ "title": "",
+ "fps": 30,
+ "total": 2107,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 74,
+   "t0": 0,
+   "t1": 74,
+   "line": "And you really can’t cut corners."
+  },
+  {
+   "shot": "S02",
+   "a": 74,
+   "b": 180,
+   "t0": 0,
+   "t1": 106,
+   "line": "If that sphere fails down here, there’s no alarm,"
+  },
+  {
+   "shot": "S03",
+   "a": 180,
+   "b": 313,
+   "t0": 0,
+   "t1": 133,
+   "line": "no dramatic crack spreading across the window while you make a brave speech,"
+  },
+  {
+   "shot": "S04",
+   "a": 313,
+   "b": 371,
+   "t0": 0,
+   "t1": 58,
+   "line": "and no chance to swim for it."
+  },
+  {
+   "shot": "S05",
+   "a": 371,
+   "b": 423,
+   "t0": 0,
+   "t1": 52,
+   "line": "Water slams inward so violently"
+  },
+  {
+   "shot": "S06",
+   "a": 423,
+   "b": 521,
+   "t0": 0,
+   "t1": 98,
+   "line": "it compresses the air like a diesel engine."
+  },
+  {
+   "shot": "S07",
+   "a": 521,
+   "b": 597,
+   "t0": 0,
+   "t1": 76,
+   "line": "The hull collapses in milliseconds,"
+  },
+  {
+   "shot": "S08",
+   "a": 597,
+   "b": 677,
+   "t0": 0,
+   "t1": 80,
+   "line": "faster than your brain can even register pain."
+  },
+  {
+   "shot": "S09",
+   "a": 677,
+   "b": 769,
+   "t0": 0,
+   "t1": 92,
+   "line": "Which is comforting, in the worst possible way."
+  },
+  {
+   "shot": "S10",
+   "a": 769,
+   "b": 848,
+   "t0": 0,
+   "t1": 79,
+   "line": "So engineers build for survival first."
+  },
+  {
+   "shot": "S11",
+   "a": 848,
+   "b": 1047,
+   "t0": 0,
+   "t1": 199,
+   "line": "Speed, range, comfort, and a nice big window all have to wait in line."
+  },
+  {
+   "shot": "S12",
+   "a": 1047,
+   "b": 1195,
+   "t0": 0,
+   "t1": 148,
+   "line": "And even when you get all of that right, surviving the drop is only half the problem."
+  },
+  {
+   "shot": "S13",
+   "a": 1195,
+   "b": 1265,
+   "t0": 0,
+   "t1": 70,
+   "line": "In January 1960,"
+  },
+  {
+   "shot": "S14",
+   "a": 1265,
+   "b": 1362,
+   "t0": 0,
+   "t1": 97,
+   "line": "two men named Jacques Piccard and Don Walsh went all the way down"
+  },
+  {
+   "shot": "S15",
+   "a": 1362,
+   "b": 1422,
+   "t0": 0,
+   "t1": 60,
+   "line": "in a craft called the Trieste."
+  },
+  {
+   "shot": "S16",
+   "a": 1422,
+   "b": 1655,
+   "t0": 0,
+   "t1": 233,
+   "line": "It was less a sleek submarine and more a steel ball dangling beneath a giant fuel tank filled with gasoline for buoyancy."
+  },
+  {
+   "shot": "S17",
+   "a": 1655,
+   "b": 1756,
+   "t0": 0,
+   "t1": 101,
+   "line": "It took them nearly five hours just to fall to the bottom."
+  },
+  {
+   "shot": "S18",
+   "a": 1756,
+   "b": 1832,
+   "t0": 0,
+   "t1": 76,
+   "line": "On the way down, around nine kilometers deep,"
+  },
+  {
+   "shot": "S19",
+   "a": 1832,
+   "b": 1919,
+   "t0": 0,
+   "t1": 87,
+   "line": "a sudden crack echoed through the tiny cabin."
+  },
+  {
+   "shot": "S20",
+   "a": 1919,
+   "b": 2032,
+   "t0": 0,
+   "t1": 113,
+   "line": "One of the outer Plexiglas windows had split under the strain."
+  },
+  {
+   "shot": "S21",
+   "a": 2032,
+   "b": 2107,
+   "t0": 0,
+   "t1": 75,
+   "line": "They checked the seals. They kept going."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 37,
+   "len": 74,
+   "first": 0,
+   "line": "And you really can’t cut corners.",
+   "note": "titanium sphere gehre paani mein"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 53,
+   "len": 106,
+   "first": 74,
+   "line": "If that sphere fails down here, there’s no alarm,",
+   "note": "wahi sphere, alarm icon par orange cut"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 66,
+   "len": 133,
+   "first": 180,
+   "line": "no dramatic crack spreading across the window while you make a brave speech,",
+   "note": "window close-up bilkul saaf, ghost crack cross out"
+  },
+  {
+   "id": "S04",
+   "size": "card",
+   "key": 29,
+   "len": 58,
+   "first": 313,
+   "line": "and no chance to swim for it.",
+   "note": "card"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 26,
+   "len": 52,
+   "first": 371,
+   "line": "Water slams inward so violently",
+   "note": "paani ke arrows sphere ki taraf; aakhri frames mein white flash (sphere toot-ta nahi dikhta)"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 49,
+   "len": 98,
+   "first": 423,
+   "line": "it compresses the air like a diesel engine.",
+   "note": "diesel cylinder: piston hawa ko dabata hai, hawa garam orange"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 38,
+   "len": 76,
+   "first": 521,
+   "line": "The hull collapses in milliseconds,",
+   "note": "white flash -> khamosh kaala frame, ek lafz"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 40,
+   "len": 80,
+   "first": 597,
+   "line": "faster than your brain can even register pain.",
+   "note": "do lines: flash pehle pohanch gaya, signal dot abhi raaste mein"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 46,
+   "len": 92,
+   "first": 677,
+   "line": "Which is comforting, in the worst possible way.",
+   "note": "khamosh kaala paani, halke particles"
+  },
+  {
+   "id": "S10",
+   "size": "card",
+   "key": 39,
+   "len": 79,
+   "first": 769,
+   "line": "So engineers build for survival first.",
+   "note": "card"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 99,
+   "len": 199,
+   "first": 848,
+   "line": "Speed, range, comfort, and a nice big window all have to wait in line.",
+   "note": "SURVIVAL sphere ke peeche 4 tiles line mein"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 74,
+   "len": 148,
+   "first": 1047,
+   "line": "And even when you get all of that right, surviving the drop is only half the problem.",
+   "note": "submersible pani mein utarta hai (stand-in)"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 35,
+   "len": 70,
+   "first": 1195,
+   "line": "In January 1960,",
+   "note": "purana jahaz / samundar, black-and-white archive-style stand-in"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 48,
+   "len": 97,
+   "first": 1265,
+   "line": "two men named Jacques Piccard and Don Walsh went all the way down",
+   "note": "do naam cards, saada silhouettes"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 30,
+   "len": 60,
+   "first": 1362,
+   "line": "in a craft called the Trieste.",
+   "note": "Trieste reveal gehre paani mein"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 116,
+   "len": 233,
+   "first": 1422,
+   "line": "It was less a sleek submarine and more a steel ball dangling beneath a giant fuel tank filled with gasoline for buoyancy.",
+   "note": "ghost sleek sub cross; Trieste: ball, tank, tank cutaway mein gasoline (ek lamba move)"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 50,
+   "len": 101,
+   "first": 1655,
+   "line": "It took them nearly five hours just to fall to the bottom.",
+   "note": "neeche jate hue dark water (stand-in) + depth gauge"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 38,
+   "len": 76,
+   "first": 1756,
+   "line": "On the way down, around nine kilometers deep,",
+   "note": "Trieste utarta rehta hai, gauge neeche"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 43,
+   "len": 87,
+   "first": 1832,
+   "line": "a sudden crack echoed through the tiny cabin.",
+   "note": "tang dark cabin ke dials (stand-in)"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 56,
+   "len": 113,
+   "first": 1919,
+   "line": "One of the outer Plexiglas windows had split under the strain.",
+   "note": "window close-up, bahar wali Plexiglas par crack"
+  },
+  {
+   "id": "S21",
+   "size": "card",
+   "key": 37,
+   "len": 75,
+   "first": 2032,
+   "line": "They checked the seals. They kept going.",
+   "note": "card"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

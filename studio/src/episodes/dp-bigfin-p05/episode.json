@@ -6,12 +6,226 @@
  "script": [
   {
    "beat": "part 5",
-   "text": "And you really can\u2019t cut corners. If that sphere fails down here, there\u2019s no alarm, no dramatic crack spreading across the window while you make a brave speech, and no chance to swim for it. Water slams inward so violently it compresses the air like a diesel engine. The hull collapses in milliseconds, faster than your brain can even register pain. Which is comforting, in the worst possible way. So engineers build for survival first. Speed, range, comfort, and a nice big window all have to wait in line. And even when you get all of that right, surviving the drop is only half the problem. In January 1960, two men named Jacques Piccard and Don Walsh went all the way down in a craft called the Trieste. It was less a sleek submarine and more a steel ball dangling beneath a giant fuel tank filled with gasoline for buoyancy. It took them nearly five hours just to fall to the bottom. On the way down, around nine kilometers deep, a sudden crack echoed through the tiny cabin. One of the outer Plexiglas windows had split under the strain. They checked the seals. They kept going."
+   "text": "And you really can’t cut corners. If that sphere fails down here, there’s no alarm, no dramatic crack spreading across the window while you make a brave speech, and no chance to swim for it. Water slams inward so violently it compresses the air like a diesel engine. The hull collapses in milliseconds, faster than your brain can even register pain. Which is comforting, in the worst possible way. So engineers build for survival first. Speed, range, comfort, and a nice big window all have to wait in line. And even when you get all of that right, surviving the drop is only half the problem. In January 1960, two men named Jacques Piccard and Don Walsh went all the way down in a craft called the Trieste. It was less a sleek submarine and more a steel ball dangling beneath a giant fuel tank filled with gasoline for buoyancy. It took them nearly five hours just to fall to the bottom. On the way down, around nine kilometers deep, a sudden crack echoed through the tiny cabin. One of the outer Plexiglas windows had split under the strain. They checked the seals. They kept going."
   }
  ],
  "voice": {
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.6,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "titanium sphere gehre paani mein"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "wahi sphere, alarm icon par orange cut"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "window close-up bilkul saaf, ghost crack cross out"
+  },
+  {
+   "id": "S04",
+   "size": "card",
+   "set": "",
+   "note": "card"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "paani ke arrows sphere ki taraf; aakhri frames mein white flash (sphere toot-ta nahi dikhta)"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "diesel cylinder: piston hawa ko dabata hai, hawa garam orange"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "white flash -> khamosh kaala frame, ek lafz"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "set": "",
+   "note": "do lines: flash pehle pohanch gaya, signal dot abhi raaste mein"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "khamosh kaala paani, halke particles"
+  },
+  {
+   "id": "S10",
+   "size": "card",
+   "set": "",
+   "note": "card"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "SURVIVAL sphere ke peeche 4 tiles line mein"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "submersible pani mein utarta hai (stand-in)"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "purana jahaz / samundar, black-and-white archive-style stand-in"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "do naam cards, saada silhouettes"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "Trieste reveal gehre paani mein"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "ghost sleek sub cross; Trieste: ball, tank, tank cutaway mein gasoline (ek lamba move)"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "",
+   "note": "neeche jate hue dark water (stand-in) + depth gauge"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "",
+   "note": "Trieste utarta rehta hai, gauge neeche"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "",
+   "note": "tang dark cabin ke dials (stand-in)"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "",
+   "note": "window close-up, bahar wali Plexiglas par crack"
+  },
+  {
+   "id": "S21",
+   "size": "card",
+   "set": "",
+   "note": "card"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "f:0"
+  },
+  {
+   "shot": "S02",
+   "at": "f:74"
+  },
+  {
+   "shot": "S03",
+   "at": "f:180"
+  },
+  {
+   "shot": "S04",
+   "at": "f:313"
+  },
+  {
+   "shot": "S05",
+   "at": "f:371"
+  },
+  {
+   "shot": "S06",
+   "at": "f:423"
+  },
+  {
+   "shot": "S07",
+   "at": "f:521"
+  },
+  {
+   "shot": "S08",
+   "at": "f:597"
+  },
+  {
+   "shot": "S09",
+   "at": "f:677"
+  },
+  {
+   "shot": "S10",
+   "at": "f:769"
+  },
+  {
+   "shot": "S11",
+   "at": "f:848"
+  },
+  {
+   "shot": "S12",
+   "at": "f:1047"
+  },
+  {
+   "shot": "S13",
+   "at": "f:1195"
+  },
+  {
+   "shot": "S14",
+   "at": "f:1265"
+  },
+  {
+   "shot": "S15",
+   "at": "f:1362"
+  },
+  {
+   "shot": "S16",
+   "at": "f:1422"
+  },
+  {
+   "shot": "S17",
+   "at": "f:1655"
+  },
+  {
+   "shot": "S18",
+   "at": "f:1756"
+  },
+  {
+   "shot": "S19",
+   "at": "f:1832"
+  },
+  {
+   "shot": "S20",
+   "at": "f:1919"
+  },
+  {
+   "shot": "S21",
+   "at": "f:2032"
+  }
+ ]
 }

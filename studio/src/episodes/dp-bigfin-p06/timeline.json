@@ -1,0 +1,301 @@
+{
+ "slug": "dp-bigfin-p06",
+ "title": "",
+ "fps": 30,
+ "total": 1902,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 83,
+   "t0": 0,
+   "t1": 83,
+   "line": "When they finally touched the bottom of Challenger Deep,"
+  },
+  {
+   "shot": "S02",
+   "a": 83,
+   "b": 252,
+   "t0": 0,
+   "t1": 169,
+   "line": "the landing threw up so much loose sediment that the view outside turned into thick brown soup."
+  },
+  {
+   "shot": "S03",
+   "a": 252,
+   "b": 362,
+   "t0": 0,
+   "t1": 110,
+   "line": "They stayed for around twenty minutes, staring out into cloudiness,"
+  },
+  {
+   "shot": "S04",
+   "a": 362,
+   "b": 438,
+   "t0": 0,
+   "t1": 76,
+   "line": "and then dropped their weights to float back up."
+  },
+  {
+   "shot": "S05",
+   "a": 438,
+   "b": 529,
+   "t0": 0,
+   "t1": 91,
+   "line": "Humanity’s first visit to the deepest place on Earth,"
+  },
+  {
+   "shot": "S06",
+   "a": 529,
+   "b": 593,
+   "t0": 0,
+   "t1": 64,
+   "line": "and the weather was bad."
+  },
+  {
+   "shot": "S07",
+   "a": 593,
+   "b": 703,
+   "t0": 0,
+   "t1": 110,
+   "line": "Then, for more than half a century, no human went back."
+  },
+  {
+   "shot": "S08",
+   "a": 703,
+   "b": 816,
+   "t0": 0,
+   "t1": 113,
+   "line": "In 2012, the film director James Cameron went down alone"
+  },
+  {
+   "shot": "S09",
+   "a": 816,
+   "b": 926,
+   "t0": 0,
+   "t1": 110,
+   "line": "in a bright green vertical craft called Deepsea Challenger."
+  },
+  {
+   "shot": "S10",
+   "a": 926,
+   "b": 1016,
+   "t0": 0,
+   "t1": 90,
+   "line": "He broke the silence, made it to the bottom,"
+  },
+  {
+   "shot": "S11",
+   "a": 1016,
+   "b": 1206,
+   "t0": 0,
+   "t1": 190,
+   "line": "and found a flat, pale, almost empty landscape stretching out into the dark."
+  },
+  {
+   "shot": "S12",
+   "a": 1206,
+   "b": 1328,
+   "t0": 0,
+   "t1": 122,
+   "line": "A leak in his hydraulic system cut his planned exploration short,"
+  },
+  {
+   "shot": "S13",
+   "a": 1328,
+   "b": 1446,
+   "t0": 0,
+   "t1": 118,
+   "line": "and once again, the trench only gave up a quick look."
+  },
+  {
+   "shot": "S14",
+   "a": 1446,
+   "b": 1598,
+   "t0": 0,
+   "t1": 152,
+   "line": "Starting in 2019, the explorer Victor Vescovo began making repeated dives"
+  },
+  {
+   "shot": "S15",
+   "a": 1598,
+   "b": 1703,
+   "t0": 0,
+   "t1": 105,
+   "line": "in a far more modern titanium sub called Limiting Factor,"
+  },
+  {
+   "shot": "S16",
+   "a": 1703,
+   "b": 1845,
+   "t0": 0,
+   "t1": 142,
+   "line": "mapping parts of the trench and proving we could return more than once."
+  },
+  {
+   "shot": "S17",
+   "a": 1845,
+   "b": 1902,
+   "t0": 0,
+   "t1": 57,
+   "line": "Others have followed since."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 41,
+   "len": 83,
+   "first": 0,
+   "line": "When they finally touched the bottom of Challenger Deep,",
+   "note": "Trieste seafloor par utarta hai"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 84,
+   "len": 169,
+   "first": 83,
+   "line": "the landing threw up so much loose sediment that the view outside turned into thick brown soup.",
+   "note": "window POV: sediment ka bhoora baadal view bhar deta hai"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 55,
+   "len": 110,
+   "first": 252,
+   "line": "They stayed for around twenty minutes, staring out into cloudiness,",
+   "note": "window POV, soup, stopwatch"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 38,
+   "len": 76,
+   "first": 362,
+   "line": "and then dropped their weights to float back up.",
+   "note": "ballast girta hai, Trieste upar"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 45,
+   "len": 91,
+   "first": 438,
+   "line": "Humanity’s first visit to the deepest place on Earth,",
+   "note": "gehri seafloor par mitti ka baadal (stand-in)"
+  },
+  {
+   "id": "S06",
+   "size": "card",
+   "key": 32,
+   "len": 64,
+   "first": 529,
+   "line": "and the weather was bad.",
+   "note": "card"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 55,
+   "len": 110,
+   "first": 593,
+   "line": "Then, for more than half a century, no human went back.",
+   "note": "timeline 1960 -> khali gap"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 56,
+   "len": 113,
+   "first": 703,
+   "line": "In 2012, the film director James Cameron went down alone",
+   "note": "research ship samundar par (stand-in)"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 55,
+   "len": 110,
+   "first": 816,
+   "line": "in a bright green vertical craft called Deepsea Challenger.",
+   "note": "Deepsea Challenger (hara, vertical) reveal"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 45,
+   "len": 90,
+   "first": 926,
+   "line": "He broke the silence, made it to the bottom,",
+   "note": "craft lights ke saath floor tak utarta hai"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 95,
+   "len": 190,
+   "first": 1016,
+   "line": "and found a flat, pale, almost empty landscape stretching out into the dark.",
+   "note": "chapta, pheeka, khali maidan andhere tak; chhota craft"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 61,
+   "len": 122,
+   "first": 1206,
+   "line": "A leak in his hydraulic system cut his planned exploration short,",
+   "note": "craft se hydraulic fluid leak"
+  },
+  {
+   "id": "S13",
+   "size": "card",
+   "key": 59,
+   "len": 118,
+   "first": 1328,
+   "line": "and once again, the trench only gave up a quick look.",
+   "note": "card"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 76,
+   "len": 152,
+   "first": 1446,
+   "line": "Starting in 2019, the explorer Victor Vescovo began making repeated dives",
+   "note": "submersible launch (stand-in)"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 52,
+   "len": 105,
+   "first": 1598,
+   "line": "in a far more modern titanium sub called Limiting Factor,",
+   "note": "Limiting Factor (titanium sub)"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 71,
+   "len": 142,
+   "first": 1703,
+   "line": "mapping parts of the trench and proving we could return more than once.",
+   "note": "trench cross-section: sonar sweep map banata hai, dive paths baar baar"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 28,
+   "len": 57,
+   "first": 1845,
+   "line": "Others have followed since.",
+   "note": "deck par submersibles / doosri dive (stand-in)"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}
