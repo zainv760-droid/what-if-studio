@@ -6,12 +6,167 @@
  "script": [
   {
    "beat": "part 2",
-   "text": "For the first two hundred meters, the ocean looks the way you expect. Blue water, sunlight, fish that look like fish. Then the colors start leaving. Red goes first. If you cut your finger down here, it wouldn\u2019t look red at all. Orange and yellow follow, until everything is a dim, endless blue. This is the twilight zone, and it\u2019s the first place squid stop behaving normally. Humboldt squid hunt in here by the hundreds, flashing between pale white and violent red like living strobe lights. They aren\u2019t subtle. If they find something injured in the dark, they swarm it. By a thousand meters, even the blue is gone. You\u2019ve entered the midnight zone. From here on, the only natural light comes from animals. A flash on the left. A green spark below. Something just advertised itself, and you have no idea if it was asking for a mate or setting a trap."
+   "text": "For the first two hundred meters, the ocean looks the way you expect. Blue water, sunlight, fish that look like fish. Then the colors start leaving. Red goes first. If you cut your finger down here, it wouldn’t look red at all. Orange and yellow follow, until everything is a dim, endless blue. This is the twilight zone, and it’s the first place squid stop behaving normally. Humboldt squid hunt in here by the hundreds, flashing between pale white and violent red like living strobe lights. They aren’t subtle. If they find something injured in the dark, they swarm it. By a thousand meters, even the blue is gone. You’ve entered the midnight zone. From here on, the only natural light comes from animals. A flash on the left. A green spark below. Something just advertised itself, and you have no idea if it was asking for a mate or setting a trap."
   }
  ],
  "voice": {
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.3,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "sub sunlit paani mein, depth gauge 200 M"
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "set": "",
+   "note": "sunlit fish"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "4 rang discs, red pehle jata hai"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "ungli ka chota cut, laal rang gayab"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "orange/yellow jate hain, sab neela"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "twilight zone, Humboldt andhere se"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "Humboldt shoal strobe, PULL_OUT"
+  },
+  {
+   "id": "S08",
+   "size": "footage",
+   "set": "",
+   "note": "Humboldt squid"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "shoal zakhmi fish ko gherta hai"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "gauge 1000 M, neela khatam"
+  },
+  {
+   "id": "S11",
+   "size": "card",
+   "set": "",
+   "note": "midnight zone card"
+  },
+  {
+   "id": "S12",
+   "size": "footage",
+   "set": "",
+   "note": "bioluminescence"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "left flash, neeche green spark"
+  },
+  {
+   "id": "S14",
+   "size": "footage",
+   "set": "",
+   "note": "glowing creature"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "ek lure light, A MATE? A TRAP?"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "For"
+  },
+  {
+   "shot": "S02",
+   "at": "Blue"
+  },
+  {
+   "shot": "S03",
+   "at": "Then"
+  },
+  {
+   "shot": "S04",
+   "at": "If"
+  },
+  {
+   "shot": "S05",
+   "at": "Orange"
+  },
+  {
+   "shot": "S06",
+   "at": "This"
+  },
+  {
+   "shot": "S07",
+   "at": "Humboldt"
+  },
+  {
+   "shot": "S08",
+   "at": "They"
+  },
+  {
+   "shot": "S09",
+   "at": "If"
+  },
+  {
+   "shot": "S10",
+   "at": "By"
+  },
+  {
+   "shot": "S11",
+   "at": "You’ve"
+  },
+  {
+   "shot": "S12",
+   "at": "From"
+  },
+  {
+   "shot": "S13",
+   "at": "A"
+  },
+  {
+   "shot": "S14",
+   "at": "Something"
+  },
+  {
+   "shot": "S15",
+   "at": "asking"
+  }
+ ],
+ "fx": []
 }

@@ -386,12 +386,20 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] STILL BIGFIN scene pushed: `studio/src/episodes/dp-bigfin-common/still.tsx` (claude-X, Y, Z: isi ko import karo, dobara mat banao). `import { StillBigfin, STILL, stillPoint } from '../dp-bigfin-common/still';` Props: t x y scale dim(p14 hidden ~0.7) pose water snow behind(squid ke peeche, p15 sub) children. Frame check ho chuka (still render OK).
 - Tip (sab): stills sandbox mein chalti hain: `npx remotion still ... --browser-executable=$(ls /opt/pw-browsers/chromium_headless_shell-*/*/chrome-headless-shell)`.
 
+- [x] p01 (22 shots) + p02 (15 shots) DONE: `parts/dp-bigfin-p01.md` / `p02.md`, code `studio/src/episodes/dp-bigfin-p01|p02/`, registered (DpBigfinP01/P02), `tsc` 0, FOOT slots (p01: 6, p02: 4) + sound cues `inbox/bigfin-MUSE.md` mein. Storyboard: asli Remotion stills se check (har shot ka ek frame); FOOT shots placeholder hain.
+- StillBigfin mein `cam` (camera move sirf squid par) aur `vignette={false}` props bhi hain.
+- Helpers: `ev`, `camT`, `ChipSeq` = `../dp-bigfin-p01/common`.
+- Depth gauge (claude-T, U): p02 mein sirf bole gaye marks (200, 1000) dikhaye (`marks={DP_DEPTH_MARKS.slice(0, 2)}`), number sirf 200 M / 1000 M par. p02 1000 M par khatam hota hai.
+- p03 wale Claude (T): p02 ka aakhri shot TEXT nahi (A MATE? / A TRAP? lure light, black water), to p03 kisi bhi type se shuru ho sakta hai.
+- Owner confirm baqi: p01 title card (S08) = PLAN ka proposal THE SQUID WE CAN'T FIND / EVEN THOUGH WE'VE REACHED THE BOTTOM.
+- REQUEST: (none). Next action (claude-S): kuch baqi nahi.
+
 ## dp-bigfin parts status
 status words: `todo` · `doing` · `done` · `pc`
 | part | voice | covers | shotlist | anim code | storyboard ok | footage slots in MUSE | sound cues | who |
 |---|---|---|---|---|---|---|---|---|
-| dp-bigfin-p01 | 68.9 s | hook: squid holding still, bent arms, threads; bigfin filmed >6000 m,  | doing | doing | todo | todo | todo | claude-S |
-| dp-bigfin-p02 | 52.7 s | descent: 200 m, colours leave (red first), twilight zone Humboldt squi | doing | doing | todo | todo | todo | claude-S |
+| dp-bigfin-p01 | 68.9 s | hook: squid holding still, bent arms, threads; bigfin filmed >6000 m,  | done | done | done | done | done | claude-S |
+| dp-bigfin-p02 | 52.7 s | descent: 200 m, colours leave (red first), twilight zone Humboldt squi | done | done | done | done | done | claude-S |
 | dp-bigfin-p03 | 65.9 s | sperm whales hunt in dark, vampire squid, 4000 m abyss, floor splits o | todo | todo | todo | todo | todo | claude-T |
 | dp-bigfin-p04 | 81.8 s | pressure >1000x, thumbnail + loaded truck, sphere shares load, titaniu | todo | todo | todo | todo | todo | claude-T |
 | dp-bigfin-p05 | 70.2 s | sphere fails: no alarm, milliseconds; survival first; Trieste Jan 1960 | todo | todo | todo | todo | todo | claude-U |

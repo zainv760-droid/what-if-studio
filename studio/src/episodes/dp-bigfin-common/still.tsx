@@ -13,6 +13,8 @@ import { BIGFIN_POINTS, DpBigfin, DpDeepWater, DpMarineSnow } from '../../engine
 //   dim 0..1   sinks the squid into the dark (p14: outside the floodlight, ~0.7)
 //   water      false = draw no water (put it over your own scene, e.g. p14 beside a sub beam)
 //   snow       false = no marine snow
+//   cam        SVG transform for the camera move: moves the squid (+behind/children); water, snow and vignette stay on screen
+//   vignette   false = draw no vignette
 //   behind     drawn between water and squid (p15: the sub sinking past BEHIND it)
 //   children   drawn in front of the squid (beams, chips inside the camera, foreground sub)
 
@@ -36,20 +38,24 @@ export type StillBigfinProps = {
   threadLen?: number;
   water?: boolean;
   snow?: boolean;
+  cam?: string;
+  vignette?: boolean;
   opacity?: number;
   behind?: React.ReactNode;
   children?: React.ReactNode;
 };
 
-export const StillBigfin: React.FC<StillBigfinProps> = ({ t, x = STILL.x, y = STILL.y, scale = STILL.scale, dim = 0, pose = 1, threadLen = 1100, water = true, snow = true, opacity = 1, behind, children }) => (
+export const StillBigfin: React.FC<StillBigfinProps> = ({ t, x = STILL.x, y = STILL.y, scale = STILL.scale, dim = 0, pose = 1, threadLen = 1100, water = true, snow = true, cam, vignette = true, opacity = 1, behind, children }) => (
   <g>
     {water ? <DpDeepWater depth={STILL.depth} /> : null}
     {snow ? <DpMarineSnow t={t} n={90} seed={11} fall={0.35} opacity={0.35} size={0.8} drift={0.08} /> : null}
-    {behind}
-    <ellipse cx={x} cy={y - 40 * scale} rx={520 * scale} ry={400 * scale} fill="url(#dpGlowCyan)" opacity={0.1 * (1 - clamp(dim)) * opacity} />
-    <DpBigfin x={x} y={y} scale={scale} t={t} pose={pose} threadLen={threadLen} drift={0.7} dim={dim} opacity={opacity} />
+    <g transform={cam}>
+      {behind}
+      <ellipse cx={x} cy={y - 40 * scale} rx={520 * scale} ry={400 * scale} fill="url(#dpGlowCyan)" opacity={0.1 * (1 - clamp(dim)) * opacity} />
+      <DpBigfin x={x} y={y} scale={scale} t={t} pose={pose} threadLen={threadLen} drift={0.7} dim={dim} opacity={opacity} />
+      {children}
+    </g>
     {snow ? <DpMarineSnow t={t} n={14} seed={23} fall={0.6} opacity={0.3} size={1.3} drift={0.12} /> : null}
-    {children}
-    <rect width={1920} height={1080} fill="url(#dpVig)" />
+    {vignette ? <rect width={1920} height={1080} fill="url(#dpVig)" /> : null}
   </g>
 );

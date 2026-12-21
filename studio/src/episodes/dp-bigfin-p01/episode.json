@@ -6,15 +6,240 @@
  "script": [
   {
    "beat": "part 1",
-   "text": "Somewhere below you right now, there is a squid holding perfectly still. Its arms stick out sideways, then bend sharply downward, like someone broke them and it never noticed. Below those bends hang threads so long that the camera can\u2019t fit them all in the frame. It isn\u2019t chasing anything. It isn\u2019t hiding. It is just waiting. We call it the bigfin squid. It has been filmed deeper than any other squid on Earth, more than six thousand meters down. And we have never collected a single adult. So you\u2019d think the next step is obvious. Go to the deepest place on the planet, the Mariana Trench, turn on the lights, and look for it. People have been to the bottom of that trench. They made it back. And they still can\u2019t tell you what\u2019s living across most of it. Because down there, the ocean doesn\u2019t care how advanced we are. One crack, one snag, one wrong drop, and you don\u2019t return. The question isn\u2019t whether we can reach the trench. The question is why reaching it tells us almost nothing. Let\u2019s take the trip. You\u2019re inside a small submersible, and the surface is about to become a memory."
+   "text": "Somewhere below you right now, there is a squid holding perfectly still. Its arms stick out sideways, then bend sharply downward, like someone broke them and it never noticed. Below those bends hang threads so long that the camera can’t fit them all in the frame. It isn’t chasing anything. It isn’t hiding. It is just waiting. We call it the bigfin squid. It has been filmed deeper than any other squid on Earth, more than six thousand meters down. And we have never collected a single adult. So you’d think the next step is obvious. Go to the deepest place on the planet, the Mariana Trench, turn on the lights, and look for it. People have been to the bottom of that trench. They made it back. And they still can’t tell you what’s living across most of it. Because down there, the ocean doesn’t care how advanced we are. One crack, one snag, one wrong drop, and you don’t return. The question isn’t whether we can reach the trench. The question is why reaching it tells us almost nothing. Let’s take the trip. You’re inside a small submersible, and the surface is about to become a memory."
   }
  ],
  "voice": {
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [
-  "TITLE LINE 1",
-  "TITLE LINE 2"
+  "THE SQUID WE CAN'T FIND",
+  "EVEN THOUGH WE'VE REACHED THE BOTTOM"
  ],
- "tail": 0.0
+ "tail": 0.3,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "surface se camera seedha neeche plunge"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "STILL BIGFIN door, chota (motif)"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "hero pose, elbows par chips"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "right elbow par PUSH_FAST"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "threads par neeche tilt, viewfinder corners"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "amphipod guzarta hai, squid nahi hilta"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "sir/aankhon par slow push"
+  },
+  {
+   "id": "S08",
+   "size": "card",
+   "set": "",
+   "note": "TITLE CARD (dim bigfin ke upar)"
+  },
+  {
+   "id": "S09",
+   "size": "footage",
+   "set": "",
+   "note": "deep-sea ROV view"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "6000+ M depth line"
+  },
+  {
+   "id": "S11",
+   "size": "footage",
+   "set": "",
+   "note": "specimen jars"
+  },
+  {
+   "id": "S12",
+   "size": "footage",
+   "set": "",
+   "note": "research ship deck"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "trench cross-section, Mariana"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "sub lights on, beam sweep"
+  },
+  {
+   "id": "S15",
+   "size": "footage",
+   "set": "",
+   "note": "submersible recovery"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "PULL_OUT: ek chota roshan patch, baqi andhera"
+  },
+  {
+   "id": "S17",
+   "size": "footage",
+   "set": "",
+   "note": "kala bhaari paani"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "",
+   "note": "crack / snag / drop, phir black"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "",
+   "note": "sub trench floor par utarta hai"
+  },
+  {
+   "id": "S20",
+   "size": "card",
+   "set": "",
+   "note": "why reaching it tells us almost nothing"
+  },
+  {
+   "id": "S21",
+   "size": "footage",
+   "set": "",
+   "note": "submersible launch"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "set": "",
+   "note": "POV window, surface door jati hai"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "Somewhere"
+  },
+  {
+   "shot": "S02",
+   "at": "there"
+  },
+  {
+   "shot": "S03",
+   "at": "Its"
+  },
+  {
+   "shot": "S04",
+   "at": "like"
+  },
+  {
+   "shot": "S05",
+   "at": "Below"
+  },
+  {
+   "shot": "S06",
+   "at": "It"
+  },
+  {
+   "shot": "S07",
+   "at": "It#2"
+  },
+  {
+   "shot": "S08",
+   "at": "We"
+  },
+  {
+   "shot": "S09",
+   "at": "It#2"
+  },
+  {
+   "shot": "S10",
+   "at": "more"
+  },
+  {
+   "shot": "S11",
+   "at": "And"
+  },
+  {
+   "shot": "S12",
+   "at": "So"
+  },
+  {
+   "shot": "S13",
+   "at": "Go"
+  },
+  {
+   "shot": "S14",
+   "at": "turn"
+  },
+  {
+   "shot": "S15",
+   "at": "People"
+  },
+  {
+   "shot": "S16",
+   "at": "And"
+  },
+  {
+   "shot": "S17",
+   "at": "Because"
+  },
+  {
+   "shot": "S18",
+   "at": "One"
+  },
+  {
+   "shot": "S19",
+   "at": "The"
+  },
+  {
+   "shot": "S20",
+   "at": "The#2"
+  },
+  {
+   "shot": "S21",
+   "at": "Let’s"
+  },
+  {
+   "shot": "S22",
+   "at": "You’re"
+  }
+ ],
+ "fx": []
 }

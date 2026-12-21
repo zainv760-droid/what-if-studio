@@ -1,0 +1,386 @@
+{
+ "slug": "dp-bigfin-p01",
+ "title": "THE SQUID WE CAN'T FIND EVEN THOUGH WE'VE REACHED THE BOTTOM",
+ "fps": 30,
+ "total": 2065,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 55,
+   "t0": 0,
+   "t1": 55,
+   "line": "Somewhere below you right now,"
+  },
+  {
+   "shot": "S02",
+   "a": 55,
+   "b": 146,
+   "t0": 0,
+   "t1": 91,
+   "line": "there is a squid holding perfectly still."
+  },
+  {
+   "shot": "S03",
+   "a": 146,
+   "b": 269,
+   "t0": 0,
+   "t1": 123,
+   "line": "Its arms stick out sideways, then bend sharply downward,"
+  },
+  {
+   "shot": "S04",
+   "a": 269,
+   "b": 350,
+   "t0": 0,
+   "t1": 81,
+   "line": "like someone broke them and it never noticed."
+  },
+  {
+   "shot": "S05",
+   "a": 350,
+   "b": 519,
+   "t0": 0,
+   "t1": 169,
+   "line": "Below those bends hang threads so long that the camera can’t fit them all in the frame."
+  },
+  {
+   "shot": "S06",
+   "a": 519,
+   "b": 599,
+   "t0": 0,
+   "t1": 80,
+   "line": "It isn’t chasing anything. It isn’t hiding."
+  },
+  {
+   "shot": "S07",
+   "a": 599,
+   "b": 666,
+   "t0": 0,
+   "t1": 67,
+   "line": "It is just waiting."
+  },
+  {
+   "shot": "S08",
+   "a": 666,
+   "b": 733,
+   "t0": 0,
+   "t1": 67,
+   "line": "We call it the bigfin squid."
+  },
+  {
+   "shot": "S09",
+   "a": 733,
+   "b": 827,
+   "t0": 0,
+   "t1": 94,
+   "line": "It has been filmed deeper than any other squid on Earth,"
+  },
+  {
+   "shot": "S10",
+   "a": 827,
+   "b": 905,
+   "t0": 0,
+   "t1": 78,
+   "line": "more than six thousand meters down."
+  },
+  {
+   "shot": "S11",
+   "a": 905,
+   "b": 996,
+   "t0": 0,
+   "t1": 91,
+   "line": "And we have never collected a single adult."
+  },
+  {
+   "shot": "S12",
+   "a": 996,
+   "b": 1054,
+   "t0": 0,
+   "t1": 58,
+   "line": "So you’d think the next step is obvious."
+  },
+  {
+   "shot": "S13",
+   "a": 1054,
+   "b": 1166,
+   "t0": 0,
+   "t1": 112,
+   "line": "Go to the deepest place on the planet, the Mariana Trench,"
+  },
+  {
+   "shot": "S14",
+   "a": 1166,
+   "b": 1231,
+   "t0": 0,
+   "t1": 65,
+   "line": "turn on the lights, and look for it."
+  },
+  {
+   "shot": "S15",
+   "a": 1231,
+   "b": 1340,
+   "t0": 0,
+   "t1": 109,
+   "line": "People have been to the bottom of that trench. They made it back."
+  },
+  {
+   "shot": "S16",
+   "a": 1340,
+   "b": 1427,
+   "t0": 0,
+   "t1": 87,
+   "line": "And they still can’t tell you what’s living across most of it."
+  },
+  {
+   "shot": "S17",
+   "a": 1427,
+   "b": 1544,
+   "t0": 0,
+   "t1": 117,
+   "line": "Because down there, the ocean doesn’t care how advanced we are."
+  },
+  {
+   "shot": "S18",
+   "a": 1544,
+   "b": 1708,
+   "t0": 0,
+   "t1": 164,
+   "line": "One crack, one snag, one wrong drop, and you don’t return."
+  },
+  {
+   "shot": "S19",
+   "a": 1708,
+   "b": 1782,
+   "t0": 0,
+   "t1": 74,
+   "line": "The question isn’t whether we can reach the trench."
+  },
+  {
+   "shot": "S20",
+   "a": 1782,
+   "b": 1891,
+   "t0": 0,
+   "t1": 109,
+   "line": "The question is why reaching it tells us almost nothing."
+  },
+  {
+   "shot": "S21",
+   "a": 1891,
+   "b": 1938,
+   "t0": 0,
+   "t1": 47,
+   "line": "Let’s take the trip."
+  },
+  {
+   "shot": "S22",
+   "a": 1938,
+   "b": 2065,
+   "t0": 0,
+   "t1": 127,
+   "line": "You’re inside a small submersible, and the surface is about to become a memory."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 27,
+   "len": 55,
+   "first": 0,
+   "line": "Somewhere below you right now,",
+   "note": "surface se camera seedha neeche plunge"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 45,
+   "len": 91,
+   "first": 55,
+   "line": "there is a squid holding perfectly still.",
+   "note": "STILL BIGFIN door, chota (motif)"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 61,
+   "len": 123,
+   "first": 146,
+   "line": "Its arms stick out sideways, then bend sharply downward,",
+   "note": "hero pose, elbows par chips"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 40,
+   "len": 81,
+   "first": 269,
+   "line": "like someone broke them and it never noticed.",
+   "note": "right elbow par PUSH_FAST"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 84,
+   "len": 169,
+   "first": 350,
+   "line": "Below those bends hang threads so long that the camera can’t fit them all in the frame.",
+   "note": "threads par neeche tilt, viewfinder corners"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 40,
+   "len": 80,
+   "first": 519,
+   "line": "It isn’t chasing anything. It isn’t hiding.",
+   "note": "amphipod guzarta hai, squid nahi hilta"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 33,
+   "len": 67,
+   "first": 599,
+   "line": "It is just waiting.",
+   "note": "sir/aankhon par slow push"
+  },
+  {
+   "id": "S08",
+   "size": "card",
+   "key": 33,
+   "len": 67,
+   "first": 666,
+   "line": "We call it the bigfin squid.",
+   "note": "TITLE CARD (dim bigfin ke upar)"
+  },
+  {
+   "id": "S09",
+   "size": "footage",
+   "key": 47,
+   "len": 94,
+   "first": 733,
+   "line": "It has been filmed deeper than any other squid on Earth,",
+   "note": "deep-sea ROV view"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 39,
+   "len": 78,
+   "first": 827,
+   "line": "more than six thousand meters down.",
+   "note": "6000+ M depth line"
+  },
+  {
+   "id": "S11",
+   "size": "footage",
+   "key": 45,
+   "len": 91,
+   "first": 905,
+   "line": "And we have never collected a single adult.",
+   "note": "specimen jars"
+  },
+  {
+   "id": "S12",
+   "size": "footage",
+   "key": 29,
+   "len": 58,
+   "first": 996,
+   "line": "So you’d think the next step is obvious.",
+   "note": "research ship deck"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 56,
+   "len": 112,
+   "first": 1054,
+   "line": "Go to the deepest place on the planet, the Mariana Trench,",
+   "note": "trench cross-section, Mariana"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 32,
+   "len": 65,
+   "first": 1166,
+   "line": "turn on the lights, and look for it.",
+   "note": "sub lights on, beam sweep"
+  },
+  {
+   "id": "S15",
+   "size": "footage",
+   "key": 54,
+   "len": 109,
+   "first": 1231,
+   "line": "People have been to the bottom of that trench. They made it back.",
+   "note": "submersible recovery"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 43,
+   "len": 87,
+   "first": 1340,
+   "line": "And they still can’t tell you what’s living across most of it.",
+   "note": "PULL_OUT: ek chota roshan patch, baqi andhera"
+  },
+  {
+   "id": "S17",
+   "size": "footage",
+   "key": 58,
+   "len": 117,
+   "first": 1427,
+   "line": "Because down there, the ocean doesn’t care how advanced we are.",
+   "note": "kala bhaari paani"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 82,
+   "len": 164,
+   "first": 1544,
+   "line": "One crack, one snag, one wrong drop, and you don’t return.",
+   "note": "crack / snag / drop, phir black"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 37,
+   "len": 74,
+   "first": 1708,
+   "line": "The question isn’t whether we can reach the trench.",
+   "note": "sub trench floor par utarta hai"
+  },
+  {
+   "id": "S20",
+   "size": "card",
+   "key": 54,
+   "len": 109,
+   "first": 1782,
+   "line": "The question is why reaching it tells us almost nothing.",
+   "note": "why reaching it tells us almost nothing"
+  },
+  {
+   "id": "S21",
+   "size": "footage",
+   "key": 23,
+   "len": 47,
+   "first": 1891,
+   "line": "Let’s take the trip.",
+   "note": "submersible launch"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 63,
+   "len": 127,
+   "first": 1938,
+   "line": "You’re inside a small submersible, and the surface is about to become a memory.",
+   "note": "POV window, surface door jati hai"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

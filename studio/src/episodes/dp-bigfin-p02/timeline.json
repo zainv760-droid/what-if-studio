@@ -1,0 +1,267 @@
+{
+ "slug": "dp-bigfin-p02",
+ "title": "",
+ "fps": 30,
+ "total": 1580,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 109,
+   "t0": 0,
+   "t1": 109,
+   "line": "For the first two hundred meters, the ocean looks the way you expect."
+  },
+  {
+   "shot": "S02",
+   "a": 109,
+   "b": 223,
+   "t0": 0,
+   "t1": 114,
+   "line": "Blue water, sunlight, fish that look like fish."
+  },
+  {
+   "shot": "S03",
+   "a": 223,
+   "b": 323,
+   "t0": 0,
+   "t1": 100,
+   "line": "Then the colors start leaving. Red goes first."
+  },
+  {
+   "shot": "S04",
+   "a": 323,
+   "b": 423,
+   "t0": 0,
+   "t1": 100,
+   "line": "If you cut your finger down here, it wouldn’t look red at all."
+  },
+  {
+   "shot": "S05",
+   "a": 423,
+   "b": 558,
+   "t0": 0,
+   "t1": 135,
+   "line": "Orange and yellow follow, until everything is a dim, endless blue."
+  },
+  {
+   "shot": "S06",
+   "a": 558,
+   "b": 702,
+   "t0": 0,
+   "t1": 144,
+   "line": "This is the twilight zone, and it’s the first place squid stop behaving normally."
+  },
+  {
+   "shot": "S07",
+   "a": 702,
+   "b": 902,
+   "t0": 0,
+   "t1": 200,
+   "line": "Humboldt squid hunt in here by the hundreds, flashing between pale white and violent red like living strobe lights."
+  },
+  {
+   "shot": "S08",
+   "a": 902,
+   "b": 930,
+   "t0": 0,
+   "t1": 28,
+   "line": "They aren’t subtle."
+  },
+  {
+   "shot": "S09",
+   "a": 930,
+   "b": 1036,
+   "t0": 0,
+   "t1": 106,
+   "line": "If they find something injured in the dark, they swarm it."
+  },
+  {
+   "shot": "S10",
+   "a": 1036,
+   "b": 1116,
+   "t0": 0,
+   "t1": 80,
+   "line": "By a thousand meters, even the blue is gone."
+  },
+  {
+   "shot": "S11",
+   "a": 1116,
+   "b": 1181,
+   "t0": 0,
+   "t1": 65,
+   "line": "You’ve entered the midnight zone."
+  },
+  {
+   "shot": "S12",
+   "a": 1181,
+   "b": 1287,
+   "t0": 0,
+   "t1": 106,
+   "line": "From here on, the only natural light comes from animals."
+  },
+  {
+   "shot": "S13",
+   "a": 1287,
+   "b": 1392,
+   "t0": 0,
+   "t1": 105,
+   "line": "A flash on the left. A green spark below."
+  },
+  {
+   "shot": "S14",
+   "a": 1392,
+   "b": 1502,
+   "t0": 0,
+   "t1": 110,
+   "line": "Something just advertised itself, and you have no idea if it was"
+  },
+  {
+   "shot": "S15",
+   "a": 1502,
+   "b": 1580,
+   "t0": 0,
+   "t1": 78,
+   "line": "asking for a mate or setting a trap."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 54,
+   "len": 109,
+   "first": 0,
+   "line": "For the first two hundred meters, the ocean looks the way you expect.",
+   "note": "sub sunlit paani mein, depth gauge 200 M"
+  },
+  {
+   "id": "S02",
+   "size": "footage",
+   "key": 57,
+   "len": 114,
+   "first": 109,
+   "line": "Blue water, sunlight, fish that look like fish.",
+   "note": "sunlit fish"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 50,
+   "len": 100,
+   "first": 223,
+   "line": "Then the colors start leaving. Red goes first.",
+   "note": "4 rang discs, red pehle jata hai"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 50,
+   "len": 100,
+   "first": 323,
+   "line": "If you cut your finger down here, it wouldn’t look red at all.",
+   "note": "ungli ka chota cut, laal rang gayab"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 67,
+   "len": 135,
+   "first": 423,
+   "line": "Orange and yellow follow, until everything is a dim, endless blue.",
+   "note": "orange/yellow jate hain, sab neela"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 72,
+   "len": 144,
+   "first": 558,
+   "line": "This is the twilight zone, and it’s the first place squid stop behaving normally.",
+   "note": "twilight zone, Humboldt andhere se"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 100,
+   "len": 200,
+   "first": 702,
+   "line": "Humboldt squid hunt in here by the hundreds, flashing between pale white and violent red like living strobe lights.",
+   "note": "Humboldt shoal strobe, PULL_OUT"
+  },
+  {
+   "id": "S08",
+   "size": "footage",
+   "key": 14,
+   "len": 28,
+   "first": 902,
+   "line": "They aren’t subtle.",
+   "note": "Humboldt squid"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 53,
+   "len": 106,
+   "first": 930,
+   "line": "If they find something injured in the dark, they swarm it.",
+   "note": "shoal zakhmi fish ko gherta hai"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 40,
+   "len": 80,
+   "first": 1036,
+   "line": "By a thousand meters, even the blue is gone.",
+   "note": "gauge 1000 M, neela khatam"
+  },
+  {
+   "id": "S11",
+   "size": "card",
+   "key": 32,
+   "len": 65,
+   "first": 1116,
+   "line": "You’ve entered the midnight zone.",
+   "note": "midnight zone card"
+  },
+  {
+   "id": "S12",
+   "size": "footage",
+   "key": 53,
+   "len": 106,
+   "first": 1181,
+   "line": "From here on, the only natural light comes from animals.",
+   "note": "bioluminescence"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 52,
+   "len": 105,
+   "first": 1287,
+   "line": "A flash on the left. A green spark below.",
+   "note": "left flash, neeche green spark"
+  },
+  {
+   "id": "S14",
+   "size": "footage",
+   "key": 55,
+   "len": 110,
+   "first": 1392,
+   "line": "Something just advertised itself, and you have no idea if it was",
+   "note": "glowing creature"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 39,
+   "len": 78,
+   "first": 1502,
+   "line": "asking for a mate or setting a trap.",
+   "note": "ek lure light, A MATE? A TRAP?"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}
