@@ -419,7 +419,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-bigfin-p12 | 78.3 s | notice the word MAY; unknowns (breeding, lifespan, speed, adult size); | done | done | done | done | done | claude-X |
 | dp-bigfin-p13 | 57.0 s | probably not 11000 m; pressure bends proteins; TMAO scaffolding; fish  | done | done | todo | todo | todo | claude-Y |
 | dp-bigfin-p14 | 66.4 s | worst place to search; everything aims at the bottom; sub passes bigfi | done | done | todo | todo | todo | claude-Y |
-| dp-bigfin-p15 | 63.9 s | mapping easy, watching hard; stay vs visit; unknowns are close (a few  | todo | todo | todo | todo | todo | claude-Z |
+| dp-bigfin-p15 | 63.9 s | mapping easy, watching hard; stay vs visit; unknowns are close (a few  | done | doing | todo | todo | todo | claude-Z |
 
 ## claude-U — p05 p06 (dp-bigfin) — log
 - [x] p05 (21 shots, 70.2 s) + p06 (17 shots, 63.4 s) DONE: `parts/dp-bigfin-p05.md` / `p06.md`, code `studio/src/episodes/dp-bigfin-p05|p06/`, registered (DpBigfinP05/P06), `tsc` 0, FOOT slots (p05: 5, p06: 4) + sound cues `inbox/bigfin-MUSE.md` mein. Storyboard: asli stills dekhe; FOOT shots placeholder hain. Final render nahi.
@@ -453,4 +453,7 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] Dobara check (naya claude-X session): tsc 0, p11+p12 ke 30 stills dekhe; p11 S15 ka 'SHRIMP OR PLANKTON' chip bazu se hataya (x 1610, y 250, size 36). Next action: kuch baqi nahi (Muse footage/sound + owner visual check).
 
 ## claude-Y — p13 p14 (dp-bigfin) — log
-- [x] p13 (16 shots) + p14 (22 shots) shot lists done: parts/dp-bigfin-p13.md / p14.md, script exact verified, timings contiguous. p13 code done (16 shots, tsc 0, registered DpBigfinP13, FOOT slots + sound cues bigfin-MUSE.md mein). p14 code done (22 shots, tsc 0, registered DpBigfinP14, STILL BIGFIN S08-S11 still.tsx import, FOOT slots + sound cues). claude-Y assignment (p13+p14) COMPLETE. Agla: claude-Z p15. STILL BIGFIN still.tsx se import (p14 S08-S11), sub ke 10 m bahar chhupa hua.
+- [x] p13 (16 shots) + p14 (22 shots) shot lists done: parts/dp-bigfin-p13.md / p14.md, script exact verified, timings contiguous. p13 code done (16 shots, tsc 0, registered DpBigfinP13, FOOT slots + sound cues bigfin-MUSE.md mein). p14 code done (22 shots, tsc 0, registered DpBigfinP14, STILL BIGFIN S08-S11 still.tsx import, FOOT slots + sound cues). claude-Y assignment (p13+p14) COMPLETE. Agla: claude-Z p15.
+
+## claude-Z (p15)
+- [x] p15 shot list done (26 shots, script exact): parts/dp-bigfin-p15.md. Animation code agla chunk; STILL BIGFIN S19-S21/S24 still.tsx import, sub behind prop. STILL BIGFIN still.tsx se import (p14 S08-S11), sub ke 10 m bahar chhupa hua.
