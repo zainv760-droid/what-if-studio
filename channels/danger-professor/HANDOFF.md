@@ -365,6 +365,14 @@ status words: `todo` · `doing` · `done` · `pc`
 - Assignments (ranges mat chhedo): R KIT3 · S p01 p02 · T p03 p04 · U p05 p06 · V p07 p08 · W p09 p10 · X p11 p12 · Y p13 p14 · Z p15.
 - Motif owner: claude-S banata hai STILL BIGFIN pose ka scene (p01), `studio/src/episodes/dp-bigfin-common/still.tsx`; X, Y, Z wahi import karte hain, dobara nahi banate. Depth gauge claude-R (KIT3).
 
+## claude-R — KIT3 (dp-bigfin, engine/dp) — log
+- Rule: sirf claude-R `studio/src/engine/dp/` edit karta hai (KIT3 ke dauran). Zaroorat ho to yahan `REQUEST:` likho.
+- Import: sab `'../../engine/dp'` se. Har push ke saath neeche ek line.
+- [x] DpBigfin (STILL pose, motif): `import { DpBigfin, BIGFIN_POINTS } from '../../engine/dp';` props x y scale flip t pose(0 loose..1 elbows) threadLen(1100) drift(0 frozen) dim(0..1 andhera) rot opacity ghost. (0,0)=head; hero: x=960 y=390 scale=1. Demo composition DpKit3.
+- [x] DpSquid: `import { DpSquid, DpHumboldt, DpVampireSquid } from '../../engine/dp';` Humboldt (default): x y scale flip t flash(0 safed..1 laal) strobe uid; faces right. `kind="vampire"`: spread(web 0..1) filament(dead-matter scraps) glow(eyes). Do squid ek shot mein = alag uid.
+- [x] DpSpermWhale: `import { DpSpermWhale, SPERMWHALE_POINTS } from '../../engine/dp';` x y scale flip t mouth swim rot(dive) uid ghost. Scale DpHumpback jaisa. Sonar: DpSoundWave kind="click" nose par.
+<!-- kit3 -->
+
 ## dp-bigfin parts status
 status words: `todo` · `doing` · `done` · `pc`
 | part | voice | covers | shotlist | anim code | storyboard ok | footage slots in MUSE | sound cues | who |
