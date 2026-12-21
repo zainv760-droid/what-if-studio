@@ -6,12 +6,226 @@
  "script": [
   {
    "beat": "part 3",
-   "text": "This is where sperm whales come to hunt giant squid, in total darkness, using sound. They\u2019re some of the best deep divers alive, holding their breath and diving into absolute black for over an hour. And yet even they turn around long before the depth we\u2019re heading to. A little deeper, you drift past strangers that barely look related to surface squid. The vampire squid, named for its dark webbing and glowing blue eyes, doesn\u2019t chase prey at all. It floats slowly in low- oxygen water, collecting drifting scraps of dead matter out of the dark. At four thousand meters, you enter the abyss. Across most of the planet, this is where the ride ends, because this is roughly where the seafloor is. But not here. Here the floor splits open, and you keep falling. Past six thousand meters you cross into the hadal zone, named after Hades. The Greeks picked him to rule the underworld. Scientists picked him to name the trenches. Nobody was trying to make you feel relaxed. And from here, you still have almost five kilometers left to fall."
+   "text": "This is where sperm whales come to hunt giant squid, in total darkness, using sound. They’re some of the best deep divers alive, holding their breath and diving into absolute black for over an hour. And yet even they turn around long before the depth we’re heading to. A little deeper, you drift past strangers that barely look related to surface squid. The vampire squid, named for its dark webbing and glowing blue eyes, doesn’t chase prey at all. It floats slowly in low- oxygen water, collecting drifting scraps of dead matter out of the dark. At four thousand meters, you enter the abyss. Across most of the planet, this is where the ride ends, because this is roughly where the seafloor is. But not here. Here the floor splits open, and you keep falling. Past six thousand meters you cross into the hadal zone, named after Hades. The Greeks picked him to rule the underworld. Scientists picked him to name the trenches. Nobody was trying to make you feel relaxed. And from here, you still have almost five kilometers left to fall."
   }
  ],
  "voice": {
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.3,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "footage",
+   "set": "",
+   "note": "sperm whale dive (stand-in)"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "sperm whale, sonar clicks squid tak"
+  },
+  {
+   "id": "S03",
+   "size": "footage",
+   "set": "",
+   "note": "whale surface par fluke uthata hai"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "whale andhere mein utarta hai"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "whale upar mur jata hai, sub neeche jata rehta hai; gauge"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "sub ajeeb silhouettes ke paas se guzarta hai"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "vampire squid, web khulta hai, neeli aankhen"
+  },
+  {
+   "id": "S08",
+   "size": "card",
+   "set": "",
+   "note": "card"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "vampire squid aahista tairta hai, filament"
+  },
+  {
+   "id": "S10",
+   "size": "footage",
+   "set": "",
+   "note": "marine snow"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "sub + gauge 4000 M par"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "sub flat seafloor par utarta hai"
+  },
+  {
+   "id": "S13",
+   "size": "footage",
+   "set": "",
+   "note": "flat muddy seafloor (ROV)"
+  },
+  {
+   "id": "S14",
+   "size": "card",
+   "set": "",
+   "note": "card"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "floor phat kar khulta hai, sub girta hai"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "gauge 6000 M, hadal zone"
+  },
+  {
+   "id": "S17",
+   "size": "card",
+   "set": "",
+   "note": "card"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "",
+   "note": "columns + khali takht (underworld)"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "",
+   "note": "trench profile, gehra hissa roshan"
+  },
+  {
+   "id": "S20",
+   "size": "footage",
+   "set": "",
+   "note": "lagbhag kaala pani"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "set": "",
+   "note": "sub se neeche dotted line floor tak"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "f:0"
+  },
+  {
+   "shot": "S02",
+   "at": "f:100"
+  },
+  {
+   "shot": "S03",
+   "at": "f:168"
+  },
+  {
+   "shot": "S04",
+   "at": "f:248"
+  },
+  {
+   "shot": "S05",
+   "at": "f:378"
+  },
+  {
+   "shot": "S06",
+   "at": "f:519"
+  },
+  {
+   "shot": "S07",
+   "at": "f:667"
+  },
+  {
+   "shot": "S08",
+   "at": "f:796"
+  },
+  {
+   "shot": "S09",
+   "at": "f:850"
+  },
+  {
+   "shot": "S10",
+   "at": "f:938"
+  },
+  {
+   "shot": "S11",
+   "at": "f:1059"
+  },
+  {
+   "shot": "S12",
+   "at": "f:1160"
+  },
+  {
+   "shot": "S13",
+   "at": "f:1241"
+  },
+  {
+   "shot": "S14",
+   "at": "f:1322"
+  },
+  {
+   "shot": "S15",
+   "at": "f:1365"
+  },
+  {
+   "shot": "S16",
+   "at": "f:1473"
+  },
+  {
+   "shot": "S17",
+   "at": "f:1587"
+  },
+  {
+   "shot": "S18",
+   "at": "f:1623"
+  },
+  {
+   "shot": "S19",
+   "at": "f:1696"
+  },
+  {
+   "shot": "S20",
+   "at": "f:1765"
+  },
+  {
+   "shot": "S21",
+   "at": "f:1838"
+  }
+ ]
 }

@@ -1,0 +1,369 @@
+{
+ "slug": "dp-bigfin-p03",
+ "title": "",
+ "fps": 30,
+ "total": 1965,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 100,
+   "t0": 0,
+   "t1": 100,
+   "line": "This is where sperm whales come to hunt giant squid,"
+  },
+  {
+   "shot": "S02",
+   "a": 100,
+   "b": 168,
+   "t0": 0,
+   "t1": 68,
+   "line": "in total darkness, using sound."
+  },
+  {
+   "shot": "S03",
+   "a": 168,
+   "b": 248,
+   "t0": 0,
+   "t1": 80,
+   "line": "They’re some of the best deep divers alive,"
+  },
+  {
+   "shot": "S04",
+   "a": 248,
+   "b": 378,
+   "t0": 0,
+   "t1": 130,
+   "line": "holding their breath and diving into absolute black for over an hour."
+  },
+  {
+   "shot": "S05",
+   "a": 378,
+   "b": 519,
+   "t0": 0,
+   "t1": 141,
+   "line": "And yet even they turn around long before the depth we’re heading to."
+  },
+  {
+   "shot": "S06",
+   "a": 519,
+   "b": 667,
+   "t0": 0,
+   "t1": 148,
+   "line": "A little deeper, you drift past strangers that barely look related to surface squid."
+  },
+  {
+   "shot": "S07",
+   "a": 667,
+   "b": 796,
+   "t0": 0,
+   "t1": 129,
+   "line": "The vampire squid, named for its dark webbing and glowing blue eyes,"
+  },
+  {
+   "shot": "S08",
+   "a": 796,
+   "b": 850,
+   "t0": 0,
+   "t1": 54,
+   "line": "doesn’t chase prey at all."
+  },
+  {
+   "shot": "S09",
+   "a": 850,
+   "b": 938,
+   "t0": 0,
+   "t1": 88,
+   "line": "It floats slowly in low- oxygen water,"
+  },
+  {
+   "shot": "S10",
+   "a": 938,
+   "b": 1059,
+   "t0": 0,
+   "t1": 121,
+   "line": "collecting drifting scraps of dead matter out of the dark."
+  },
+  {
+   "shot": "S11",
+   "a": 1059,
+   "b": 1160,
+   "t0": 0,
+   "t1": 101,
+   "line": "At four thousand meters, you enter the abyss."
+  },
+  {
+   "shot": "S12",
+   "a": 1160,
+   "b": 1241,
+   "t0": 0,
+   "t1": 81,
+   "line": "Across most of the planet, this is where the ride ends,"
+  },
+  {
+   "shot": "S13",
+   "a": 1241,
+   "b": 1322,
+   "t0": 0,
+   "t1": 81,
+   "line": "because this is roughly where the seafloor is."
+  },
+  {
+   "shot": "S14",
+   "a": 1322,
+   "b": 1365,
+   "t0": 0,
+   "t1": 43,
+   "line": "But not here."
+  },
+  {
+   "shot": "S15",
+   "a": 1365,
+   "b": 1473,
+   "t0": 0,
+   "t1": 108,
+   "line": "Here the floor splits open, and you keep falling."
+  },
+  {
+   "shot": "S16",
+   "a": 1473,
+   "b": 1587,
+   "t0": 0,
+   "t1": 114,
+   "line": "Past six thousand meters you cross into the hadal zone,"
+  },
+  {
+   "shot": "S17",
+   "a": 1587,
+   "b": 1623,
+   "t0": 0,
+   "t1": 36,
+   "line": "named after Hades."
+  },
+  {
+   "shot": "S18",
+   "a": 1623,
+   "b": 1696,
+   "t0": 0,
+   "t1": 73,
+   "line": "The Greeks picked him to rule the underworld."
+  },
+  {
+   "shot": "S19",
+   "a": 1696,
+   "b": 1765,
+   "t0": 0,
+   "t1": 69,
+   "line": "Scientists picked him to name the trenches."
+  },
+  {
+   "shot": "S20",
+   "a": 1765,
+   "b": 1838,
+   "t0": 0,
+   "t1": 73,
+   "line": "Nobody was trying to make you feel relaxed."
+  },
+  {
+   "shot": "S21",
+   "a": 1838,
+   "b": 1965,
+   "t0": 0,
+   "t1": 127,
+   "line": "And from here, you still have almost five kilometers left to fall."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "footage",
+   "key": 50,
+   "len": 100,
+   "first": 0,
+   "line": "This is where sperm whales come to hunt giant squid,",
+   "note": "sperm whale dive (stand-in)"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 34,
+   "len": 68,
+   "first": 100,
+   "line": "in total darkness, using sound.",
+   "note": "sperm whale, sonar clicks squid tak"
+  },
+  {
+   "id": "S03",
+   "size": "footage",
+   "key": 40,
+   "len": 80,
+   "first": 168,
+   "line": "They’re some of the best deep divers alive,",
+   "note": "whale surface par fluke uthata hai"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 65,
+   "len": 130,
+   "first": 248,
+   "line": "holding their breath and diving into absolute black for over an hour.",
+   "note": "whale andhere mein utarta hai"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 70,
+   "len": 141,
+   "first": 378,
+   "line": "And yet even they turn around long before the depth we’re heading to.",
+   "note": "whale upar mur jata hai, sub neeche jata rehta hai; gauge"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 74,
+   "len": 148,
+   "first": 519,
+   "line": "A little deeper, you drift past strangers that barely look related to surface squid.",
+   "note": "sub ajeeb silhouettes ke paas se guzarta hai"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 64,
+   "len": 129,
+   "first": 667,
+   "line": "The vampire squid, named for its dark webbing and glowing blue eyes,",
+   "note": "vampire squid, web khulta hai, neeli aankhen"
+  },
+  {
+   "id": "S08",
+   "size": "card",
+   "key": 27,
+   "len": 54,
+   "first": 796,
+   "line": "doesn’t chase prey at all.",
+   "note": "card"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 44,
+   "len": 88,
+   "first": 850,
+   "line": "It floats slowly in low- oxygen water,",
+   "note": "vampire squid aahista tairta hai, filament"
+  },
+  {
+   "id": "S10",
+   "size": "footage",
+   "key": 60,
+   "len": 121,
+   "first": 938,
+   "line": "collecting drifting scraps of dead matter out of the dark.",
+   "note": "marine snow"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 50,
+   "len": 101,
+   "first": 1059,
+   "line": "At four thousand meters, you enter the abyss.",
+   "note": "sub + gauge 4000 M par"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 40,
+   "len": 81,
+   "first": 1160,
+   "line": "Across most of the planet, this is where the ride ends,",
+   "note": "sub flat seafloor par utarta hai"
+  },
+  {
+   "id": "S13",
+   "size": "footage",
+   "key": 40,
+   "len": 81,
+   "first": 1241,
+   "line": "because this is roughly where the seafloor is.",
+   "note": "flat muddy seafloor (ROV)"
+  },
+  {
+   "id": "S14",
+   "size": "card",
+   "key": 21,
+   "len": 43,
+   "first": 1322,
+   "line": "But not here.",
+   "note": "card"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 54,
+   "len": 108,
+   "first": 1365,
+   "line": "Here the floor splits open, and you keep falling.",
+   "note": "floor phat kar khulta hai, sub girta hai"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 57,
+   "len": 114,
+   "first": 1473,
+   "line": "Past six thousand meters you cross into the hadal zone,",
+   "note": "gauge 6000 M, hadal zone"
+  },
+  {
+   "id": "S17",
+   "size": "card",
+   "key": 18,
+   "len": 36,
+   "first": 1587,
+   "line": "named after Hades.",
+   "note": "card"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 36,
+   "len": 73,
+   "first": 1623,
+   "line": "The Greeks picked him to rule the underworld.",
+   "note": "columns + khali takht (underworld)"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 34,
+   "len": 69,
+   "first": 1696,
+   "line": "Scientists picked him to name the trenches.",
+   "note": "trench profile, gehra hissa roshan"
+  },
+  {
+   "id": "S20",
+   "size": "footage",
+   "key": 36,
+   "len": 73,
+   "first": 1765,
+   "line": "Nobody was trying to make you feel relaxed.",
+   "note": "lagbhag kaala pani"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 63,
+   "len": 127,
+   "first": 1838,
+   "line": "And from here, you still have almost five kilometers left to fall.",
+   "note": "sub se neeche dotted line floor tak"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

@@ -1,0 +1,420 @@
+{
+ "slug": "dp-bigfin-p04",
+ "title": "",
+ "fps": 30,
+ "total": 2446,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 76,
+   "t0": 0,
+   "t1": 76,
+   "line": "At the bottom, the water presses on you"
+  },
+  {
+   "shot": "S02",
+   "a": 76,
+   "b": 193,
+   "t0": 0,
+   "t1": 117,
+   "line": "with more than a thousand times the pressure you’re feeling right now."
+  },
+  {
+   "shot": "S03",
+   "a": 193,
+   "b": 299,
+   "t0": 0,
+   "t1": 106,
+   "line": "That number is hard to feel, so try"
+  },
+  {
+   "shot": "S04",
+   "a": 299,
+   "b": 338,
+   "t0": 0,
+   "t1": 39,
+   "line": "this. Look at your thumbnail."
+  },
+  {
+   "shot": "S05",
+   "a": 338,
+   "b": 511,
+   "t0": 0,
+   "t1": 173,
+   "line": "Now picture a loaded truck balanced on it, several tonnes of weight on that one tiny square."
+  },
+  {
+   "shot": "S06",
+   "a": 511,
+   "b": 611,
+   "t0": 0,
+   "t1": 100,
+   "line": "Then do the same to every other square on your body."
+  },
+  {
+   "shot": "S07",
+   "a": 611,
+   "b": 749,
+   "t0": 0,
+   "t1": 138,
+   "line": "That’s why the part of the submersible you sit in is usually a thick metal ball."
+  },
+  {
+   "shot": "S08",
+   "a": 749,
+   "b": 819,
+   "t0": 0,
+   "t1": 70,
+   "line": "A ball shares the load evenly."
+  },
+  {
+   "shot": "S09",
+   "a": 819,
+   "b": 909,
+   "t0": 0,
+   "t1": 90,
+   "line": "No corners, no flat walls, no weak side."
+  },
+  {
+   "shot": "S10",
+   "a": 909,
+   "b": 1062,
+   "t0": 0,
+   "t1": 153,
+   "line": "Even a tiny box shape would give the ocean a corner to crush inward first."
+  },
+  {
+   "shot": "S11",
+   "a": 1062,
+   "b": 1175,
+   "t0": 0,
+   "t1": 113,
+   "line": "So engineers shape the crew cabin like a thick titanium sphere."
+  },
+  {
+   "shot": "S12",
+   "a": 1175,
+   "b": 1260,
+   "t0": 0,
+   "t1": 85,
+   "line": "Simple geometry. Zero style points."
+  },
+  {
+   "shot": "S13",
+   "a": 1260,
+   "b": 1325,
+   "t0": 0,
+   "t1": 65,
+   "line": "But thick metal is heavy,"
+  },
+  {
+   "shot": "S14",
+   "a": 1325,
+   "b": 1402,
+   "t0": 0,
+   "t1": 77,
+   "line": "and a heavy vehicle doesn’t come back up."
+  },
+  {
+   "shot": "S15",
+   "a": 1402,
+   "b": 1496,
+   "t0": 0,
+   "t1": 94,
+   "line": "So you wrap it in specialized syntactic foam,"
+  },
+  {
+   "shot": "S16",
+   "a": 1496,
+   "b": 1610,
+   "t0": 0,
+   "t1": 114,
+   "line": "millions of microscopic hollow glass spheres packed into resin,"
+  },
+  {
+   "shot": "S17",
+   "a": 1610,
+   "b": 1681,
+   "t0": 0,
+   "t1": 71,
+   "line": "built to float without being crushed."
+  },
+  {
+   "shot": "S18",
+   "a": 1681,
+   "b": 1749,
+   "t0": 0,
+   "t1": 68,
+   "line": "And that creates a frustrating loop."
+  },
+  {
+   "shot": "S19",
+   "a": 1749,
+   "b": 1852,
+   "t0": 0,
+   "t1": 103,
+   "line": "More crew space needs a bigger sphere. A bigger sphere needs more foam."
+  },
+  {
+   "shot": "S20",
+   "a": 1852,
+   "b": 2035,
+   "t0": 0,
+   "t1": 183,
+   "line": "More foam means a heavier, wider machine that needs bigger batteries just to crawl through dense water."
+  },
+  {
+   "shot": "S21",
+   "a": 2035,
+   "b": 2099,
+   "t0": 0,
+   "t1": 64,
+   "line": "Bigger batteries mean even more foam."
+  },
+  {
+   "shot": "S22",
+   "a": 2099,
+   "b": 2198,
+   "t0": 0,
+   "t1": 99,
+   "line": "By the time you’re done making it safe,"
+  },
+  {
+   "shot": "S23",
+   "a": 2198,
+   "b": 2328,
+   "t0": 0,
+   "t1": 130,
+   "line": "you haven’t built an underwater fighter jet."
+  },
+  {
+   "shot": "S24",
+   "a": 2328,
+   "b": 2446,
+   "t0": 0,
+   "t1": 118,
+   "line": "You’ve built a very expensive elevator that barely steers."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 38,
+   "len": 76,
+   "first": 0,
+   "line": "At the bottom, the water presses on you",
+   "note": "sub trench floor par, pressure arrows dabate hain"
+  },
+  {
+   "id": "S02",
+   "size": "card",
+   "key": 58,
+   "len": 117,
+   "first": 76,
+   "line": "with more than a thousand times the pressure you’re feeling right now.",
+   "note": "1000x card"
+  },
+  {
+   "id": "S03",
+   "size": "card",
+   "key": 53,
+   "len": 106,
+   "first": 193,
+   "line": "That number is hard to feel, so try",
+   "note": "card"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 19,
+   "len": 39,
+   "first": 299,
+   "line": "this. Look at your thumbnail.",
+   "note": "angootha, nakhun par chota square"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 86,
+   "len": 173,
+   "first": 338,
+   "line": "Now picture a loaded truck balanced on it, several tonnes of weight on that one tiny square.",
+   "note": "loaded truck nakhun par utarta hai (ek lamba shot)"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 50,
+   "len": 100,
+   "first": 511,
+   "line": "Then do the same to every other square on your body.",
+   "note": "insani shakal par har square bharta hai"
+  },
+  {
+   "id": "S07",
+   "size": "footage",
+   "key": 69,
+   "len": 138,
+   "first": 611,
+   "line": "That’s why the part of the submersible you sit in is usually a thick metal ball.",
+   "note": "asli submersible deck par"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 35,
+   "len": 70,
+   "first": 749,
+   "line": "A ball shares the load evenly.",
+   "note": "ball par barabar arrows"
+  },
+  {
+   "id": "S09",
+   "size": "card",
+   "key": 45,
+   "len": 90,
+   "first": 819,
+   "line": "No corners, no flat walls, no weak side.",
+   "note": "card"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 76,
+   "len": 153,
+   "first": 909,
+   "line": "Even a tiny box shape would give the ocean a corner to crush inward first.",
+   "note": "khali box ka kona andar murta hai"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 56,
+   "len": 113,
+   "first": 1062,
+   "line": "So engineers shape the crew cabin like a thick titanium sphere.",
+   "note": "titanium sphere cutaway barhta hai"
+  },
+  {
+   "id": "S12",
+   "size": "card",
+   "key": 42,
+   "len": 85,
+   "first": 1175,
+   "line": "Simple geometry. Zero style points.",
+   "note": "card"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 32,
+   "len": 65,
+   "first": 1260,
+   "line": "But thick metal is heavy,",
+   "note": "bhari sphere neeche doobta hai"
+  },
+  {
+   "id": "S14",
+   "size": "footage",
+   "key": 38,
+   "len": 77,
+   "first": 1325,
+   "line": "and a heavy vehicle doesn’t come back up.",
+   "note": "cable par bhari saman pani mein"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 47,
+   "len": 94,
+   "first": 1402,
+   "line": "So you wrap it in specialized syntactic foam,",
+   "note": "sphere ke gird foam lagta hai"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 57,
+   "len": 114,
+   "first": 1496,
+   "line": "millions of microscopic hollow glass spheres packed into resin,",
+   "note": "magnifier: resin mein khokhle glass spheres"
+  },
+  {
+   "id": "S17",
+   "size": "footage",
+   "key": 35,
+   "len": 71,
+   "first": 1610,
+   "line": "built to float without being crushed.",
+   "note": "submersible wapas surface par"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 34,
+   "len": 68,
+   "first": 1681,
+   "line": "And that creates a frustrating loop.",
+   "note": "khali loop diagram"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 51,
+   "len": 103,
+   "first": 1749,
+   "line": "More crew space needs a bigger sphere. A bigger sphere needs more foam.",
+   "note": "loop: sphere, phir foam roshan"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 91,
+   "len": 183,
+   "first": 1852,
+   "line": "More foam means a heavier, wider machine that needs bigger batteries just to crawl through dense water.",
+   "note": "sub chaura, bhari, batteries barhti hain, rengta hai"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 32,
+   "len": 64,
+   "first": 2035,
+   "line": "Bigger batteries mean even more foam.",
+   "note": "loop mukammal aur tez ghoomta hai"
+  },
+  {
+   "id": "S22",
+   "size": "footage",
+   "key": 49,
+   "len": 99,
+   "first": 2099,
+   "line": "By the time you’re done making it safe,",
+   "note": "crane se submersible uthana"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 65,
+   "len": 130,
+   "first": 2198,
+   "line": "you haven’t built an underwater fighter jet.",
+   "note": "fighter jet ghost, orange line se cut"
+  },
+  {
+   "id": "S24",
+   "size": "card",
+   "key": 59,
+   "len": 118,
+   "first": 2328,
+   "line": "You’ve built a very expensive elevator that barely steers.",
+   "note": "card"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}
