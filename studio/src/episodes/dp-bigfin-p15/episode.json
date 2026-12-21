@@ -6,12 +6,276 @@
  "script": [
   {
    "beat": "part 15",
-   "text": "And mapping is the easy part. Watching is much harder. To truly explore a place, you have to stay. You have to return to the same corner again and again, follow an animal across months, and see what it does when nobody is blinding it with a lamp. In the trench, we don\u2019t stay. We visit. We like to think the great unknowns are far away, out past the edge of the solar system. But some of them are just a few kilometers straight down, closer than your drive to the next city. We can reach it. We can touch the bottom, plant a flag in the mud, take a photo, and come home with proof. What we can\u2019t do is turn on the lights everywhere at once. So somewhere inside that cold, silent water right now, something may be hanging with its long threads spread wide, while a submersible sinks past it, full of people looking the other way. They\u2019ll reach the bottom. They\u2019ll celebrate. And it will still be waiting. If you want to meet the squid that actually fights sperm whales in the dark, that video is on your screen right now. Thanks for watching."
+   "text": "And mapping is the easy part. Watching is much harder. To truly explore a place, you have to stay. You have to return to the same corner again and again, follow an animal across months, and see what it does when nobody is blinding it with a lamp. In the trench, we don’t stay. We visit. We like to think the great unknowns are far away, out past the edge of the solar system. But some of them are just a few kilometers straight down, closer than your drive to the next city. We can reach it. We can touch the bottom, plant a flag in the mud, take a photo, and come home with proof. What we can’t do is turn on the lights everywhere at once. So somewhere inside that cold, silent water right now, something may be hanging with its long threads spread wide, while a submersible sinks past it, full of people looking the other way. They’ll reach the bottom. They’ll celebrate. And it will still be waiting. If you want to meet the squid that actually fights sperm whales in the dark, that video is on your screen right now. Thanks for watching."
   }
  ],
  "voice": {
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 1.0
+ "tail": 1.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "p14 ka seafloor grid wapas, sonar sweep ek patch aasani se bharta hai"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "vast black water, ek chhota sa lamp cone"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: ROV holding position near seafloor. Search: ROV hovering seafloor; NOAA ROV observing; deep sea ROV station keepin"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "ek nishan wali chattan; sub ka dotted path baar baar usi par lautta hai"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "calendar pages palat-te hain, saath ek chhota squid icon"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "tez lamp band hota hai; andhere mein bioluminescent animal azaadi se chalta hai"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "dark card, do lines beat par aati hain"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: real night sky. Search: milky way night sky; starry sky timelapse; NASA deep space"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "orbits chhote hote jaate hain, camera bahri kinare se aage"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "surface se seedha neeche line (koi exact number nahi)"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: driving at night toward city lights. Search: night highway city lights POV; driving toward city night"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: submersible descending. Search: submersible descent underwater; deep submergence vehicle"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: seafloor touchdown, silt uthta hua. Search: ROV touchdown seafloor silt; lander seabed sediment"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "robotic arm ek saada flag (koi mulk nahi) mud mein gaarta hai, silt puff"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "camera shutter icon, safed flash, photo frame"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: submersible recovery onto ship. Search: submersible recovery ship; ROV recovery deck crane"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "",
+   "note": "bohot bada kaala paani, sirf ek chhota roshan daira idhar udhar ghoomta hai, baqi sab andhera"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: empty dark midwater, marine snow. Search: marine snow dark ocean; midwater particles ROV"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "",
+   "note": "still.tsx: StillBigfin (scale ~0.5, dim ~0.35) andhere se ubharta hai"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "",
+   "note": "wahi scene: roshan sub bigfin ke PEECHE (behind prop) upar se neeche doobta hai; bigfin bilkul still"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "set": "",
+   "note": "wahi scene: sub ki window mein chhoti silhouettes, sab bigfin se ulti taraf dekh rahe"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: sub ya lander lights on the seabed. Search: submersible lights seafloor; lander on seabed"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "set": "",
+   "note": "roshan window ke andar silhouettes haath uthate hain"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "set": "",
+   "note": "still.tsx: sirf bigfin, sub ja chuka, roshni nahi; bas marine snow"
+  },
+  {
+   "id": "S25",
+   "size": "wide",
+   "set": "",
+   "note": "sperm whale aur ek bade squid ke silhouettes andhere mein aamne saamne; daayan hissa end screen ke liye khali"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "set": "",
+   "note": "closing CTA card: next video ka khali slot, subscribe button, comment sawal; tail 1.0 s hold"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "s:0.286"
+  },
+  {
+   "shot": "S02",
+   "at": "s:2.166"
+  },
+  {
+   "shot": "S03",
+   "at": "s:3.906"
+  },
+  {
+   "shot": "S04",
+   "at": "s:6.776"
+  },
+  {
+   "shot": "S05",
+   "at": "s:10.056"
+  },
+  {
+   "shot": "S06",
+   "at": "s:11.726"
+  },
+  {
+   "shot": "S07",
+   "at": "s:14.826"
+  },
+  {
+   "shot": "S08",
+   "at": "s:18.316"
+  },
+  {
+   "shot": "S09",
+   "at": "s:20.766"
+  },
+  {
+   "shot": "S10",
+   "at": "s:22.995"
+  },
+  {
+   "shot": "S11",
+   "at": "s:26.046"
+  },
+  {
+   "shot": "S12",
+   "at": "s:28.316"
+  },
+  {
+   "shot": "S13",
+   "at": "s:29.376"
+  },
+  {
+   "shot": "S14",
+   "at": "s:32.115"
+  },
+  {
+   "shot": "S15",
+   "at": "s:34.546"
+  },
+  {
+   "shot": "S16",
+   "at": "s:35.686"
+  },
+  {
+   "shot": "S17",
+   "at": "s:38.046"
+  },
+  {
+   "shot": "S18",
+   "at": "s:41.796"
+  },
+  {
+   "shot": "S19",
+   "at": "s:44.346"
+  },
+  {
+   "shot": "S20",
+   "at": "s:46.986"
+  },
+  {
+   "shot": "S21",
+   "at": "s:49.256"
+  },
+  {
+   "shot": "S22",
+   "at": "s:51.526"
+  },
+  {
+   "shot": "S23",
+   "at": "s:52.826"
+  },
+  {
+   "shot": "S24",
+   "at": "s:54.216"
+  },
+  {
+   "shot": "S25",
+   "at": "s:56.796"
+  },
+  {
+   "shot": "S26",
+   "at": "s:60.745"
+  }
+ ]
 }

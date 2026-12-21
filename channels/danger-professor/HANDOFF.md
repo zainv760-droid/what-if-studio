@@ -419,7 +419,7 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-bigfin-p12 | 78.3 s | notice the word MAY; unknowns (breeding, lifespan, speed, adult size); | done | done | done | done | done | claude-X |
 | dp-bigfin-p13 | 57.0 s | probably not 11000 m; pressure bends proteins; TMAO scaffolding; fish  | done | done | todo | todo | todo | claude-Y |
 | dp-bigfin-p14 | 66.4 s | worst place to search; everything aims at the bottom; sub passes bigfi | done | done | todo | todo | todo | claude-Y |
-| dp-bigfin-p15 | 63.9 s | mapping easy, watching hard; stay vs visit; unknowns are close (a few  | done | doing | todo | todo | todo | claude-Z |
+| dp-bigfin-p15 | 63.9 s | mapping easy, watching hard; stay vs visit; unknowns are close (a few  | done | done | todo | todo | todo | claude-Z |
 
 ## claude-U — p05 p06 (dp-bigfin) — log
 - [x] p05 (21 shots, 70.2 s) + p06 (17 shots, 63.4 s) DONE: `parts/dp-bigfin-p05.md` / `p06.md`, code `studio/src/episodes/dp-bigfin-p05|p06/`, registered (DpBigfinP05/P06), `tsc` 0, FOOT slots (p05: 5, p06: 4) + sound cues `inbox/bigfin-MUSE.md` mein. Storyboard: asli stills dekhe; FOOT shots placeholder hain. Final render nahi.
@@ -456,4 +456,4 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] p13 (16 shots) + p14 (22 shots) shot lists done: parts/dp-bigfin-p13.md / p14.md, script exact verified, timings contiguous. p13 code done (16 shots, tsc 0, registered DpBigfinP13, FOOT slots + sound cues bigfin-MUSE.md mein). p14 code done (22 shots, tsc 0, registered DpBigfinP14, STILL BIGFIN S08-S11 still.tsx import, FOOT slots + sound cues). claude-Y assignment (p13+p14) COMPLETE. Agla: claude-Z p15.
 
 ## claude-Z (p15)
-- [x] p15 shot list done (26 shots, script exact): parts/dp-bigfin-p15.md. Animation code agla chunk; STILL BIGFIN S19-S21/S24 still.tsx import, sub behind prop. STILL BIGFIN still.tsx se import (p14 S08-S11), sub ke 10 m bahar chhupa hua.
+- [x] p15 shot list done (26 shots, script exact): parts/dp-bigfin-p15.md. Animation code done (26 shots, tsc 0, registered DpBigfinP15, tail 1.0s, STILL BIGFIN S19-S21/S24 still.tsx import). claude-Z assignment COMPLETE. p01-p15 CODE COMPLETE. Agla: footage filling, sound, final render (Muse). STILL BIGFIN still.tsx se import (p14 S08-S11), sub ke 10 m bahar chhupa hua.
