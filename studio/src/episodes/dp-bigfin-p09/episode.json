@@ -13,5 +13,169 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "sub in black water; battery fills, lamps blaze, red record dot (one move)"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "view out: small lit volume shrinking into black"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "clear swimming pool underwater"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "marine snow in ROV lights (stand-in)"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "three magnified circles appear one by one"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "camera rises from black to sunlit surface, snow falling"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "side view: beam hits particles, light streaks fly back into lens"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "set": "",
+   "note": "car high beams in thick fog"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "LIGHT and GLARE bars climb, frame whites out (no numbers)"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "text card"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "deep-sea animal in darkness (stand-in)"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "black water, dim animal eyes, one tiny pulse far away"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "animal POV: lit metal box drops from the top, frame shakes"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "text card"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "squid jetting away (stand-in)"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "sub lights arrive at empty water"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "f:0"
+  },
+  {
+   "shot": "S02",
+   "at": "f:236"
+  },
+  {
+   "shot": "S03",
+   "at": "f:371"
+  },
+  {
+   "shot": "S04",
+   "at": "f:465"
+  },
+  {
+   "shot": "S05",
+   "at": "f:547"
+  },
+  {
+   "shot": "S06",
+   "at": "f:719"
+  },
+  {
+   "shot": "S07",
+   "at": "f:803"
+  },
+  {
+   "shot": "S08",
+   "at": "f:973"
+  },
+  {
+   "shot": "S09",
+   "at": "f:1056"
+  },
+  {
+   "shot": "S10",
+   "at": "f:1152"
+  },
+  {
+   "shot": "S11",
+   "at": "f:1228"
+  },
+  {
+   "shot": "S12",
+   "at": "f:1325"
+  },
+  {
+   "shot": "S13",
+   "at": "f:1481"
+  },
+  {
+   "shot": "S14",
+   "at": "f:1657"
+  },
+  {
+   "shot": "S15",
+   "at": "f:1710"
+  },
+  {
+   "shot": "S16",
+   "at": "f:1776"
+  }
+ ]
 }

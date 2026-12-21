@@ -1,0 +1,268 @@
+{
+ "slug": "dp-bigfin-p09",
+ "title": "",
+ "fps": 30,
+ "total": 1854,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 236,
+   "t0": 0,
+   "t1": 236,
+   "line": "Say you somehow solve all of it. You’re there, your battery is full, your lamps are blazing, and your camera is rolling."
+  },
+  {
+   "shot": "S02",
+   "a": 236,
+   "b": 371,
+   "t0": 0,
+   "t1": 135,
+   "line": "You can see a few meters. Past that, solid black."
+  },
+  {
+   "shot": "S03",
+   "a": 371,
+   "b": 465,
+   "t0": 0,
+   "t1": 94,
+   "line": "And the water down here isn’t crystal clear like a swimming pool."
+  },
+  {
+   "shot": "S04",
+   "a": 465,
+   "b": 547,
+   "t0": 0,
+   "t1": 82,
+   "line": "It’s filled with marine snow, which sounds"
+  },
+  {
+   "shot": "S05",
+   "a": 547,
+   "b": 719,
+   "t0": 0,
+   "t1": 172,
+   "line": "lovely until you learn it’s mostly dead plankton, crushed shells, and animal waste"
+  },
+  {
+   "shot": "S06",
+   "a": 719,
+   "b": 803,
+   "t0": 0,
+   "t1": 84,
+   "line": "drifting endlessly down from the sunlit ocean above."
+  },
+  {
+   "shot": "S07",
+   "a": 803,
+   "b": 973,
+   "t0": 0,
+   "t1": 170,
+   "line": "Your powerful floodlights slam straight into those floating particles and bounce right back into your lens,"
+  },
+  {
+   "shot": "S08",
+   "a": 973,
+   "b": 1056,
+   "t0": 0,
+   "t1": 83,
+   "line": "like switching on high beams in thick fog."
+  },
+  {
+   "shot": "S09",
+   "a": 1056,
+   "b": 1152,
+   "t0": 0,
+   "t1": 96,
+   "line": "The harder you try to see, the worse the glare gets."
+  },
+  {
+   "shot": "S10",
+   "a": 1152,
+   "b": 1228,
+   "t0": 0,
+   "t1": 76,
+   "line": "Now think about this from the animal’s side."
+  },
+  {
+   "shot": "S11",
+   "a": 1228,
+   "b": 1325,
+   "t0": 0,
+   "t1": 97,
+   "line": "It has spent its entire life in total darkness,"
+  },
+  {
+   "shot": "S12",
+   "a": 1325,
+   "b": 1481,
+   "t0": 0,
+   "t1": 156,
+   "line": "where the brightest thing for miles is a tiny bioluminescent pulse from another creature."
+  },
+  {
+   "shot": "S13",
+   "a": 1481,
+   "b": 1657,
+   "t0": 0,
+   "t1": 176,
+   "line": "Then, without warning, a roaring, humming, blinding metal box drops out of the ceiling."
+  },
+  {
+   "shot": "S14",
+   "a": 1657,
+   "b": 1710,
+   "t0": 0,
+   "t1": 53,
+   "line": "Would you swim toward that?"
+  },
+  {
+   "shot": "S15",
+   "a": 1710,
+   "b": 1776,
+   "t0": 0,
+   "t1": 66,
+   "line": "Most smart, mobile animals clear out"
+  },
+  {
+   "shot": "S16",
+   "a": 1776,
+   "b": 1854,
+   "t0": 0,
+   "t1": 78,
+   "line": "long before the lights ever reach them."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 118,
+   "len": 236,
+   "first": 0,
+   "line": "Say you somehow solve all of it. You’re there, your battery is full, your lamps are blazing, and your camera is rolling."
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 67,
+   "len": 135,
+   "first": 236,
+   "line": "You can see a few meters. Past that, solid black."
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 47,
+   "len": 94,
+   "first": 371,
+   "line": "And the water down here isn’t crystal clear like a swimming pool."
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 41,
+   "len": 82,
+   "first": 465,
+   "line": "It’s filled with marine snow, which sounds"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 86,
+   "len": 172,
+   "first": 547,
+   "line": "lovely until you learn it’s mostly dead plankton, crushed shells, and animal waste"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 42,
+   "len": 84,
+   "first": 719,
+   "line": "drifting endlessly down from the sunlit ocean above."
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 85,
+   "len": 170,
+   "first": 803,
+   "line": "Your powerful floodlights slam straight into those floating particles and bounce right back into your lens,"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 41,
+   "len": 83,
+   "first": 973,
+   "line": "like switching on high beams in thick fog."
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 48,
+   "len": 96,
+   "first": 1056,
+   "line": "The harder you try to see, the worse the glare gets."
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 38,
+   "len": 76,
+   "first": 1152,
+   "line": "Now think about this from the animal’s side."
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 48,
+   "len": 97,
+   "first": 1228,
+   "line": "It has spent its entire life in total darkness,"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 78,
+   "len": 156,
+   "first": 1325,
+   "line": "where the brightest thing for miles is a tiny bioluminescent pulse from another creature."
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 88,
+   "len": 176,
+   "first": 1481,
+   "line": "Then, without warning, a roaring, humming, blinding metal box drops out of the ceiling."
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 26,
+   "len": 53,
+   "first": 1657,
+   "line": "Would you swim toward that?"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 33,
+   "len": 66,
+   "first": 1710,
+   "line": "Most smart, mobile animals clear out"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 39,
+   "len": 78,
+   "first": 1776,
+   "line": "long before the lights ever reach them."
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

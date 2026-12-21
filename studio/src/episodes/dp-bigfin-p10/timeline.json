@@ -1,0 +1,252 @@
+{
+ "slug": "dp-bigfin-p10",
+ "title": "",
+ "fps": 30,
+ "total": 2170,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 93,
+   "t0": 0,
+   "t1": 93,
+   "line": "So scientists often try something quieter."
+  },
+  {
+   "shot": "S02",
+   "a": 93,
+   "b": 363,
+   "t0": 0,
+   "t1": 270,
+   "line": "Instead of driving around, they drop a lander, a simple steel frame carrying a camera and a piece of dead fish, straight to the bottom, and wait."
+  },
+  {
+   "shot": "S03",
+   "a": 363,
+   "b": 465,
+   "t0": 0,
+   "t1": 102,
+   "line": "It works brilliantly for animals that love dead fish."
+  },
+  {
+   "shot": "S04",
+   "a": 465,
+   "b": 566,
+   "t0": 0,
+   "t1": 101,
+   "line": "Amphipods, snailfish, and scavengers pour into the frame."
+  },
+  {
+   "shot": "S05",
+   "a": 566,
+   "b": 708,
+   "t0": 0,
+   "t1": 142,
+   "line": "It’s cheap, quiet, and reliable."
+  },
+  {
+   "shot": "S06",
+   "a": 708,
+   "b": 939,
+   "t0": 0,
+   "t1": 231,
+   "line": "But an animal that catches tiny living prey with hanging threads has zero reason to show up for your buffet."
+  },
+  {
+   "shot": "S07",
+   "a": 939,
+   "b": 998,
+   "t0": 0,
+   "t1": 59,
+   "line": "Our best tool for seeing the deep ocean"
+  },
+  {
+   "shot": "S08",
+   "a": 998,
+   "b": 1157,
+   "t0": 0,
+   "t1": 159,
+   "line": "might be politely filtering out the very creatures we want to meet."
+  },
+  {
+   "shot": "S09",
+   "a": 1157,
+   "b": 1225,
+   "t0": 0,
+   "t1": 68,
+   "line": "Which brings us back to the bigfin."
+  },
+  {
+   "shot": "S10",
+   "a": 1225,
+   "b": 1269,
+   "t0": 0,
+   "t1": 44,
+   "line": "Most squid are built like darts."
+  },
+  {
+   "shot": "S11",
+   "a": 1269,
+   "b": 1510,
+   "t0": 0,
+   "t1": 241,
+   "line": "Pointed body, muscular arms, and a built- in water jet that fires them backward through the ocean like a torpedo."
+  },
+  {
+   "shot": "S12",
+   "a": 1510,
+   "b": 1605,
+   "t0": 0,
+   "t1": 95,
+   "line": "The bigfin looks like it skipped that meeting."
+  },
+  {
+   "shot": "S13",
+   "a": 1605,
+   "b": 1741,
+   "t0": 0,
+   "t1": 136,
+   "line": "Its Latin name is Magnapinna, literally big fin."
+  },
+  {
+   "shot": "S14",
+   "a": 1741,
+   "b": 1901,
+   "t0": 0,
+   "t1": 160,
+   "line": "Two huge, delicate fins sit on its head, rippling slowly like wings."
+  },
+  {
+   "shot": "S15",
+   "a": 1901,
+   "b": 2170,
+   "t0": 0,
+   "t1": 269,
+   "line": "Its ten appendages spread straight out, bend sharply downward like human elbows, and then trail downward in absurdly thin strands."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 46,
+   "len": 93,
+   "first": 0,
+   "line": "So scientists often try something quieter."
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 135,
+   "len": 270,
+   "first": 93,
+   "line": "Instead of driving around, they drop a lander, a simple steel frame carrying a camera and a piece of dead fish, straight to the bottom, and wait."
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 51,
+   "len": 102,
+   "first": 363,
+   "line": "It works brilliantly for animals that love dead fish."
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 50,
+   "len": 101,
+   "first": 465,
+   "line": "Amphipods, snailfish, and scavengers pour into the frame."
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 71,
+   "len": 142,
+   "first": 566,
+   "line": "It’s cheap, quiet, and reliable."
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 115,
+   "len": 231,
+   "first": 708,
+   "line": "But an animal that catches tiny living prey with hanging threads has zero reason to show up for your buffet."
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 29,
+   "len": 59,
+   "first": 939,
+   "line": "Our best tool for seeing the deep ocean"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 79,
+   "len": 159,
+   "first": 998,
+   "line": "might be politely filtering out the very creatures we want to meet."
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 34,
+   "len": 68,
+   "first": 1157,
+   "line": "Which brings us back to the bigfin."
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 22,
+   "len": 44,
+   "first": 1225,
+   "line": "Most squid are built like darts."
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 120,
+   "len": 241,
+   "first": 1269,
+   "line": "Pointed body, muscular arms, and a built- in water jet that fires them backward through the ocean like a torpedo."
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 47,
+   "len": 95,
+   "first": 1510,
+   "line": "The bigfin looks like it skipped that meeting."
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 68,
+   "len": 136,
+   "first": 1605,
+   "line": "Its Latin name is Magnapinna, literally big fin."
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 80,
+   "len": 160,
+   "first": 1741,
+   "line": "Two huge, delicate fins sit on its head, rippling slowly like wings."
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 134,
+   "len": 269,
+   "first": 1901,
+   "line": "Its ten appendages spread straight out, bend sharply downward like human elbows, and then trail downward in absurdly thin strands."
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

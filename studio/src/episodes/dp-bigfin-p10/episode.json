@@ -13,5 +13,159 @@
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "text card"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "lander sinks to the floor, dust, waits (one move)"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "amphipods start arriving at the bait"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "amphipods/fish swarming bait"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "instrument frame lowered from ship (stand-in)"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "tiny prey drifts into hanging threads, pull out to far lander"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "ROV camera working in dark water (stand-in)"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "set": "",
+   "note": "text card"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "bigfin comes out of the dark"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "ordinary squid swimming"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "dart squid labelled, then jets backward (one move)"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "dart squid shoots off, bigfin just hangs"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "text card"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "close on the two rippling fins"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "arms spread, bend into elbows, camera pans down the threads (one move)"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "f:0"
+  },
+  {
+   "shot": "S02",
+   "at": "f:93"
+  },
+  {
+   "shot": "S03",
+   "at": "f:363"
+  },
+  {
+   "shot": "S04",
+   "at": "f:465"
+  },
+  {
+   "shot": "S05",
+   "at": "f:566"
+  },
+  {
+   "shot": "S06",
+   "at": "f:708"
+  },
+  {
+   "shot": "S07",
+   "at": "f:939"
+  },
+  {
+   "shot": "S08",
+   "at": "f:998"
+  },
+  {
+   "shot": "S09",
+   "at": "f:1157"
+  },
+  {
+   "shot": "S10",
+   "at": "f:1225"
+  },
+  {
+   "shot": "S11",
+   "at": "f:1269"
+  },
+  {
+   "shot": "S12",
+   "at": "f:1510"
+  },
+  {
+   "shot": "S13",
+   "at": "f:1605"
+  },
+  {
+   "shot": "S14",
+   "at": "f:1741"
+  },
+  {
+   "shot": "S15",
+   "at": "f:1901"
+  }
+ ]
 }

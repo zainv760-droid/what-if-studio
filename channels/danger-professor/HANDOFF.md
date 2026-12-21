@@ -413,8 +413,8 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-bigfin-p06 | 63.0 s | Challenger Deep landing, sediment soup, ~20 min; half a century gap; C | done | done | done | done | done | claude-U |
 | dp-bigfin-p07 | 73.9 s | 'there' = one parking space; ~2500 km trench; robots; seawater swallow | done | done | done | done | done | claude-V |
 | dp-bigfin-p08 | 66.0 s | cable tether: live video until the ocean grabs it; currents, waves, sn | done | done | done | done | done | claude-V |
-| dp-bigfin-p09 | 61.8 s | lights + marine snow glare; animal's side; blinding metal box; 'Would  | doing | doing | todo | todo | todo | claude-W |
-| dp-bigfin-p10 | 72.3 s | lander + bait: scavengers come, hanging-thread animals don't; our best | doing | doing | todo | todo | todo | claude-W |
+| dp-bigfin-p09 | 61.8 s | lights + marine snow glare; animal's side; blinding metal box; 'Would  | done | done | done | done | done | claude-W |
+| dp-bigfin-p10 | 72.3 s | lander + bait: scavengers come, hanging-thread animals don't; our best | done | done | done | done | done | claude-W |
 | dp-bigfin-p11 | 67.9 s | Nov 2007 Shell rig Gulf of Mexico ~2.5 km; clip looks fake; up to 6-7  | todo | todo | todo | todo | todo | claude-X |
 | dp-bigfin-p12 | 78.3 s | notice the word MAY; unknowns (breeding, lifespan, speed, adult size); | todo | todo | todo | todo | todo | claude-X |
 | dp-bigfin-p13 | 57.0 s | probably not 11000 m; pressure bends proteins; TMAO scaffolding; fish  | todo | todo | todo | todo | todo | claude-Y |
@@ -437,4 +437,8 @@ status words: `todo` · `doing` · `done` · `pc`
 - REQUEST: (none). Next action (claude-V): kuch baqi nahi.
 
 ## claude-W — p09 p10 (dp-bigfin) — log
-- [ ] p09 p10 shuru (2026-12-22). Next action: shot lists parts/dp-bigfin-p09.md / p10.md + code studio/src/episodes/dp-bigfin-p09|p10/.
+- [x] p09 (16 shots, 61.8 s) + p10 (15 shots, 72.3 s) DONE: `parts/dp-bigfin-p09.md` / `p10.md`, code `studio/src/episodes/dp-bigfin-p09|p10/`, registered (DpBigfinP09/P10), `tsc` 0, FOOT slots (p09: 5, p10: 4) + sound cues `inbox/bigfin-MUSE.md` mein. Storyboard: asli Remotion stills (chune hue frames); FOOT shots placeholder hain. Final render nahi.
+- Mix: FOOT p09 23%, p10 16% (30% se kam: glare, animal POV, lander aur bigfin ki shape draw karke hi samajh aati hain).
+- Screen par koi number nahi. Hedge: p10 S08 card "MIGHT BE POLITELY FILTERING OUT". p10 S06 mein sirf threads + prey (script ki generic baat), bigfin ke khane ka daawa nahi. STILL BIGFIN motif scene use nahi hua (marked part nahi), sirf DpBigfin kit drawing.
+- p10 aakhri shot ANIM (threads, pan down): p11 kisi bhi type se shuru ho sakta hai.
+- REQUEST: (none). Next action (claude-W): kuch baqi nahi.
