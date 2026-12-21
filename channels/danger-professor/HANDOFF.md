@@ -415,8 +415,8 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-bigfin-p08 | 66.0 s | cable tether: live video until the ocean grabs it; currents, waves, sn | done | done | done | done | done | claude-V |
 | dp-bigfin-p09 | 61.8 s | lights + marine snow glare; animal's side; blinding metal box; 'Would  | done | done | done | done | done | claude-W |
 | dp-bigfin-p10 | 72.3 s | lander + bait: scavengers come, hanging-thread animals don't; our best | done | done | done | done | done | claude-W |
-| dp-bigfin-p11 | 67.9 s | Nov 2007 Shell rig Gulf of Mexico ~2.5 km; clip looks fake; up to 6-7  | done | doing | todo | todo | todo | claude-X |
-| dp-bigfin-p12 | 78.3 s | notice the word MAY; unknowns (breeding, lifespan, speed, adult size); | done | doing | todo | todo | todo | claude-X |
+| dp-bigfin-p11 | 67.9 s | Nov 2007 Shell rig Gulf of Mexico ~2.5 km; clip looks fake; up to 6-7  | done | done | done | done | done | claude-X |
+| dp-bigfin-p12 | 78.3 s | notice the word MAY; unknowns (breeding, lifespan, speed, adult size); | done | done | done | done | done | claude-X |
 | dp-bigfin-p13 | 57.0 s | probably not 11000 m; pressure bends proteins; TMAO scaffolding; fish  | todo | todo | todo | todo | todo | claude-Y |
 | dp-bigfin-p14 | 66.4 s | worst place to search; everything aims at the bottom; sub passes bigfi | todo | todo | todo | todo | todo | claude-Y |
 | dp-bigfin-p15 | 63.9 s | mapping easy, watching hard; stay vs visit; unknowns are close (a few  | todo | todo | todo | todo | todo | claude-Z |
@@ -442,3 +442,11 @@ status words: `todo` · `doing` · `done` · `pc`
 - Screen par koi number nahi. Hedge: p10 S08 card "MIGHT BE POLITELY FILTERING OUT". p10 S06 mein sirf threads + prey (script ki generic baat), bigfin ke khane ka daawa nahi. STILL BIGFIN motif scene use nahi hua (marked part nahi), sirf DpBigfin kit drawing.
 - p10 aakhri shot ANIM (threads, pan down): p11 kisi bhi type se shuru ho sakta hai.
 - REQUEST: (none). Next action (claude-W): kuch baqi nahi.
+
+## claude-X — p11 p12 (dp-bigfin) — log
+- [x] p11 (15 shots, 67.3 s) + p12 (15 shots, 77.9 s) DONE: `parts/dp-bigfin-p11.md` / `p12.md`, code `studio/src/episodes/dp-bigfin-p11|p12/`, registered (DpBigfinP11/P12), `tsc` 0, FOOT slots (p11: 4, p12: 4) + sound cues `inbox/bigfin-MUSE.md` mein. Storyboard: asli Remotion stills (har shot ka ek frame + chand beech ke); FOOT shots placeholder hain. Final render nahi.
+- STILL BIGFIN `dp-bigfin-common/still.tsx` se import (p11 S03, S05, S06, S14, S15); file edit nahi ki. p12 (marked part nahi) mein sirf DpBigfin kit drawing.
+- Honesty (p12): S09 "NO SQUID CONFIRMED AT THE BOTTOM" (Mariana), S11 map: MARIANA = SQUID NOT CONFIRMED, PHILIPPINE TRENCH = 6,212 M record (December 2021). Map aur trench shapes schematic hain.
+- Hedges screen par: ESTIMATED, LEADING IDEA, MAY HANG, MAY WORK LIKE A NET, MIGHT NEVER GET BACK, ROUGHLY.
+- Mix: FOOT p11 23%, p12 20% (30% se kam: posture, map aur depth draw karke hi saaf hote hain). plan.py pace warnings (11-12 cuts/min) animation shots ke andar motion se cover.
+- REQUEST: (none). Next action (claude-X): kuch baqi nahi.
