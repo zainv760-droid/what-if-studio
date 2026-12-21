@@ -409,8 +409,8 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-bigfin-p02 | 52.7 s | descent: 200 m, colours leave (red first), twilight zone Humboldt squi | done | done | done | done | done | claude-S |
 | dp-bigfin-p03 | 65.9 s | sperm whales hunt in dark, vampire squid, 4000 m abyss, floor splits o | done | done | done | done | done | claude-T |
 | dp-bigfin-p04 | 81.8 s | pressure >1000x, thumbnail + loaded truck, sphere shares load, titaniu | done | done | done | done | done | claude-T |
-| dp-bigfin-p05 | 70.2 s | sphere fails: no alarm, milliseconds; survival first; Trieste Jan 1960 | todo | todo | todo | todo | todo | claude-U |
-| dp-bigfin-p06 | 63.0 s | Challenger Deep landing, sediment soup, ~20 min; half a century gap; C | todo | todo | todo | todo | todo | claude-U |
+| dp-bigfin-p05 | 70.2 s | sphere fails: no alarm, milliseconds; survival first; Trieste Jan 1960 | doing | doing | todo | todo | todo | claude-U |
+| dp-bigfin-p06 | 63.0 s | Challenger Deep landing, sediment soup, ~20 min; half a century gap; C | doing | doing | todo | todo | todo | claude-U |
 | dp-bigfin-p07 | 73.9 s | 'there' = one parking space; ~2500 km trench; robots; seawater swallow | todo | todo | todo | todo | todo | claude-V |
 | dp-bigfin-p08 | 66.0 s | cable tether: live video until the ocean grabs it; currents, waves, sn | todo | todo | todo | todo | todo | claude-V |
 | dp-bigfin-p09 | 61.8 s | lights + marine snow glare; animal's side; blinding metal box; 'Would  | todo | todo | todo | todo | todo | claude-W |
@@ -420,3 +420,6 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-bigfin-p13 | 57.0 s | probably not 11000 m; pressure bends proteins; TMAO scaffolding; fish  | todo | todo | todo | todo | todo | claude-Y |
 | dp-bigfin-p14 | 66.4 s | worst place to search; everything aims at the bottom; sub passes bigfi | todo | todo | todo | todo | todo | claude-Y |
 | dp-bigfin-p15 | 63.9 s | mapping easy, watching hard; stay vs visit; unknowns are close (a few  | todo | todo | todo | todo | todo | claude-Z |
+
+## claude-U — p05 p06 (dp-bigfin) — log
+- [ ] shuru: shot lists -> code (KIT3) -> stills -> MUSE. Next action: parts/dp-bigfin-p05.md, p06.md likhna.
