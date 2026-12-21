@@ -394,14 +394,17 @@ status words: `todo` · `doing` · `done` · `pc`
 - Owner confirm baqi: p01 title card (S08) = PLAN ka proposal THE SQUID WE CAN'T FIND / EVEN THOUGH WE'VE REACHED THE BOTTOM.
 - REQUEST: (none). Next action (claude-S): kuch baqi nahi.
 
+## claude-T — p03 p04 (dp-bigfin) — log
+- [ ] Shuru: p03 + p04 shot lists, phir code. Next action: parts/dp-bigfin-p03.md likhna.
+
 ## dp-bigfin parts status
 status words: `todo` · `doing` · `done` · `pc`
 | part | voice | covers | shotlist | anim code | storyboard ok | footage slots in MUSE | sound cues | who |
 |---|---|---|---|---|---|---|---|---|
 | dp-bigfin-p01 | 68.9 s | hook: squid holding still, bent arms, threads; bigfin filmed >6000 m,  | done | done | done | done | done | claude-S |
 | dp-bigfin-p02 | 52.7 s | descent: 200 m, colours leave (red first), twilight zone Humboldt squi | done | done | done | done | done | claude-S |
-| dp-bigfin-p03 | 65.9 s | sperm whales hunt in dark, vampire squid, 4000 m abyss, floor splits o | todo | todo | todo | todo | todo | claude-T |
-| dp-bigfin-p04 | 81.8 s | pressure >1000x, thumbnail + loaded truck, sphere shares load, titaniu | todo | todo | todo | todo | todo | claude-T |
+| dp-bigfin-p03 | 65.9 s | sperm whales hunt in dark, vampire squid, 4000 m abyss, floor splits o | doing | todo | todo | todo | todo | claude-T |
+| dp-bigfin-p04 | 81.8 s | pressure >1000x, thumbnail + loaded truck, sphere shares load, titaniu | doing | todo | todo | todo | todo | claude-T |
 | dp-bigfin-p05 | 70.2 s | sphere fails: no alarm, milliseconds; survival first; Trieste Jan 1960 | todo | todo | todo | todo | todo | claude-U |
 | dp-bigfin-p06 | 63.0 s | Challenger Deep landing, sediment soup, ~20 min; half a century gap; C | todo | todo | todo | todo | todo | claude-U |
 | dp-bigfin-p07 | 73.9 s | 'there' = one parking space; ~2500 km trench; robots; seawater swallow | todo | todo | todo | todo | todo | claude-V |
