@@ -349,3 +349,10 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] p10 shots S09-S12 PUSHED (tsc 0) — S09 FOOT no hero framing (PROBABLY NOT kept), S10 ANIM AlarmElsewhere (MAY HAVE BEEN kept), S11 FOOT big humpback close, S12 ANIM DpNudge hold (AND MAYBE kept). Next action: shots S13-S16.
 - [x] p10 shots S13-S16 PUSHED (tsc 0) — S13 FOOT ocean animals, S14 ICON NextVideoCard, S15 ANIM CommentBubbles, S16 TEXT it-might-be-the-next-one card.
 - [x] p10 COMPLETE and PUSHED — 16 shots, 1884 frames / 62.8 s, 178 words, registered dpHumpbackP10, tsc 0. Step 5 done locally (words.json verbatim, plan.py, all 16 segment lines match the shot list). Edit-at fixes: S14 'the#2', S16 'It#2'. Mixcheck SKIPPED (no stems, Muse banata hai), storyboard 'blocked-muse'. dp-humpback p01-p10 code ALL complete. Remaining for Muse/owner: footage filling, sound stems/mixcheck, Remotion visual check, final render on owner's PC.
+
+## MANAGER CHECK (claude-manager, 2026-12-21) — dp-humpback
+- tsc --noEmit: 0 errors (fresh npm ci). 10/10 parts: shotlist + anim code + 57 FOOT slots (MUSE table = footage.json per part = 57) + sound cues done. Credits: muse/humpback-credits.txt.
+- Script exact: 10 parts = humpback.txt (tokenizer sirf hyphen par space deta hai). Screen numbers har part ki "Numbers on screen" line se PLAN list ke andar.
+- Mixcheck: NOT RUN — sfx/music stems repo mein nahi (sirf voice_raw.mp3). Storyboard stills sandbox mein nahi chalte. Dono PC par: `python scripts/mixcheck.py dp-humpback-pNN`, `npx remotion studio` (TEXT card timing + the nudge p01/p09/p10).
+- Title abhi proposal: WHY WOULD A HUMPBACK WHALE / SAVE A SEAL FROM ORCAS? (owner confirm baqi).
+- Note: commit 40ed120 "[claude-zain3] rail p01: pro3d" DP ka nahi, alag channel ka hai.
