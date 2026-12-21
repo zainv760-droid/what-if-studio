@@ -450,3 +450,4 @@ status words: `todo` · `doing` · `done` · `pc`
 - Hedges screen par: ESTIMATED, LEADING IDEA, MAY HANG, MAY WORK LIKE A NET, MIGHT NEVER GET BACK, ROUGHLY.
 - Mix: FOOT p11 23%, p12 20% (30% se kam: posture, map aur depth draw karke hi saaf hote hain). plan.py pace warnings (11-12 cuts/min) animation shots ke andar motion se cover.
 - REQUEST: (none). Next action (claude-X): kuch baqi nahi.
+- [x] Dobara check (naya claude-X session): tsc 0, p11+p12 ke 30 stills dekhe; p11 S15 ka 'SHRIMP OR PLANKTON' chip bazu se hataya (x 1610, y 250, size 36). Next action: kuch baqi nahi (Muse footage/sound + owner visual check).

@@ -259,7 +259,7 @@ export const S15: React.FC<ShotProps> = ({ t, len }) => {
       <ChipSeq t={t} chips={[
         { at: ev(61.97, s0), text: 'STICKY THREADS', x: 340, y: 180, size: 54 },
         { at: ev(63.08, s0), text: 'MAY WORK LIKE A NET', x: 340, y: 180, size: 48, accent: true },
-        { at: ev(65.33, s0), text: 'SHRIMP OR PLANKTON', x: 1470, y: 180, size: 48 },
+        { at: ev(65.33, s0), text: 'SHRIMP OR PLANKTON', x: 1610, y: 250, size: 36 },
       ]} />
       <Vig />
     </g>
