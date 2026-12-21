@@ -6,12 +6,196 @@
  "script": [
   {
    "beat": "part 8",
-   "text": "The other option is a cable, a physical fiber- optic tether running from the ship down to the robot, long enough to cross the entire depth. It gives you live video, which is incredible. Right up until the ocean finds something to grab. Deep currents tug on that miles- long line. Waves on the surface yank it up and down. And if it drifts against a sharp ridge of volcanic rock and snaps, you can\u2019t send a diver down to untangle it. You just cut the cord and say goodbye to millions of dollars of robotics. So engineers try a third option. Cut the robot loose and let it think for itself. Autonomous underwater vehicles, or AUVs, are programmed on the deck, dropped overboard, and left to roam. And they\u2019re brilliant at mapping. They can sweep back and forth in neat grids, bouncing sonar off the ground and drawing astonishing three- D models of the seafloor. But a map of a forest is not a list of what lives in it. Sonar can show you a jagged ridge. It won\u2019t tell you what was drifting beside it with its arms bent."
+   "text": "The other option is a cable, a physical fiber- optic tether running from the ship down to the robot, long enough to cross the entire depth. It gives you live video, which is incredible. Right up until the ocean finds something to grab. Deep currents tug on that miles- long line. Waves on the surface yank it up and down. And if it drifts against a sharp ridge of volcanic rock and snaps, you can’t send a diver down to untangle it. You just cut the cord and say goodbye to millions of dollars of robotics. So engineers try a third option. Cut the robot loose and let it think for itself. Autonomous underwater vehicles, or AUVs, are programmed on the deck, dropped overboard, and left to roam. And they’re brilliant at mapping. They can sweep back and forth in neat grids, bouncing sonar off the ground and drawing astonishing three- D models of the seafloor. But a map of a forest is not a list of what lives in it. Sonar can show you a jagged ridge. It won’t tell you what was drifting beside it with its arms bent."
   }
  ],
  "voice": {
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.6,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "one continuous move: ship, then camera follows the cable all the way down to the robot"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "live deep-sea video on a control room screen (stand-in)"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "robot lit on its line, dark ridge shapes slide in around the cable"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "current streaks push the long cable sideways"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "ship heaving on rough waves (stand-in)"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "cable drifts onto a sharp volcanic ridge and snaps"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "diver high up, red cross over the way down"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "set": "",
+   "note": "cut cable, robot sinks into black with lamps off"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "card"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "cable unclips; a torpedo robot swims away on its own"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "AUV hero drawing with label"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "AUV on deck being launched into the sea (stand-in)"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "AUV glides over the floor with sonar fan"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "top-down grid: AUV sweeps back and forth, track draws"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "cyan 3D wireframe seafloor builds line by line"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "card"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "",
+   "note": "sonar wireframe of one jagged ridge"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "",
+   "note": "same ridge; an empty dashed circle with ? beside it (sonar shows nothing there)"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "f:0"
+  },
+  {
+   "shot": "S02",
+   "at": "f:228"
+  },
+  {
+   "shot": "S03",
+   "at": "f:360"
+  },
+  {
+   "shot": "S04",
+   "at": "f:458"
+  },
+  {
+   "shot": "S05",
+   "at": "f:566"
+  },
+  {
+   "shot": "S06",
+   "at": "f:643"
+  },
+  {
+   "shot": "S07",
+   "at": "f:777"
+  },
+  {
+   "shot": "S08",
+   "at": "f:857"
+  },
+  {
+   "shot": "S09",
+   "at": "f:998"
+  },
+  {
+   "shot": "S10",
+   "at": "f:1073"
+  },
+  {
+   "shot": "S11",
+   "at": "f:1185"
+  },
+  {
+   "shot": "S12",
+   "at": "f:1283"
+  },
+  {
+   "shot": "S13",
+   "at": "f:1407"
+  },
+  {
+   "shot": "S14",
+   "at": "f:1467"
+  },
+  {
+   "shot": "S15",
+   "at": "f:1579"
+  },
+  {
+   "shot": "S16",
+   "at": "f:1694"
+  },
+  {
+   "shot": "S17",
+   "at": "f:1808"
+  },
+  {
+   "shot": "S18",
+   "at": "f:1871"
+  }
+ ]
 }

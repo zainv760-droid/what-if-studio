@@ -1,0 +1,403 @@
+{
+ "slug": "dp-bigfin-p07",
+ "title": "",
+ "fps": 30,
+ "total": 2220,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 67,
+   "t0": 0,
+   "t1": 67,
+   "line": "So yes, we’ve been there."
+  },
+  {
+   "shot": "S02",
+   "a": 67,
+   "b": 176,
+   "t0": 0,
+   "t1": 109,
+   "line": "But think about what there actually means."
+  },
+  {
+   "shot": "S03",
+   "a": 176,
+   "b": 340,
+   "t0": 0,
+   "t1": 164,
+   "line": "The Mariana Trench curves across the Pacific for about two and a half thousand kilometers."
+  },
+  {
+   "shot": "S04",
+   "a": 340,
+   "b": 451,
+   "t0": 0,
+   "t1": 111,
+   "line": "A dive gives you a few hours in one tiny patch of it,"
+  },
+  {
+   "shot": "S05",
+   "a": 451,
+   "b": 580,
+   "t0": 0,
+   "t1": 129,
+   "line": "looking through a small window, at whatever your lamps can reach."
+  },
+  {
+   "shot": "S06",
+   "a": 580,
+   "b": 663,
+   "t0": 0,
+   "t1": 83,
+   "line": "That’s like landing in one parking space at midnight,"
+  },
+  {
+   "shot": "S07",
+   "a": 663,
+   "b": 713,
+   "t0": 0,
+   "t1": 50,
+   "line": "shining a phone torch around, and"
+  },
+  {
+   "shot": "S08",
+   "a": 713,
+   "b": 817,
+   "t0": 0,
+   "t1": 104,
+   "line": "announcing that you now understand the whole country."
+  },
+  {
+   "shot": "S09",
+   "a": 817,
+   "b": 923,
+   "t0": 0,
+   "t1": 106,
+   "line": "And if sending humans is slow, cramped, and dangerous,"
+  },
+  {
+   "shot": "S10",
+   "a": 923,
+   "b": 993,
+   "t0": 0,
+   "t1": 70,
+   "line": "the obvious question comes right behind it."
+  },
+  {
+   "shot": "S11",
+   "a": 993,
+   "b": 1048,
+   "t0": 0,
+   "t1": 55,
+   "line": "Fine, you say. Forget people."
+  },
+  {
+   "shot": "S12",
+   "a": 1048,
+   "b": 1083,
+   "t0": 0,
+   "t1": 35,
+   "line": "Send robots."
+  },
+  {
+   "shot": "S13",
+   "a": 1083,
+   "b": 1184,
+   "t0": 0,
+   "t1": 101,
+   "line": "Send a thousand of them and drive them safely from a ship."
+  },
+  {
+   "shot": "S14",
+   "a": 1184,
+   "b": 1216,
+   "t0": 0,
+   "t1": 32,
+   "line": "Here’s the problem."
+  },
+  {
+   "shot": "S15",
+   "a": 1216,
+   "b": 1287,
+   "t0": 0,
+   "t1": 71,
+   "line": "Seawater swallows radio waves."
+  },
+  {
+   "shot": "S16",
+   "a": 1287,
+   "b": 1444,
+   "t0": 0,
+   "t1": 157,
+   "line": "No GPS, no Wi- Fi, no remote control signal reaching kilometers down."
+  },
+  {
+   "shot": "S17",
+   "a": 1444,
+   "b": 1521,
+   "t0": 0,
+   "t1": 77,
+   "line": "The moment your drone slides under the surface,"
+  },
+  {
+   "shot": "S18",
+   "a": 1521,
+   "b": 1606,
+   "t0": 0,
+   "t1": 85,
+   "line": "the ocean cuts it off from the modern world."
+  },
+  {
+   "shot": "S19",
+   "a": 1606,
+   "b": 1734,
+   "t0": 0,
+   "t1": 128,
+   "line": "You can try talking to it with sound, sending acoustic pings through the water."
+  },
+  {
+   "shot": "S20",
+   "a": 1734,
+   "b": 1883,
+   "t0": 0,
+   "t1": 149,
+   "line": "But sound carries very little data and takes several seconds just to make the round trip."
+  },
+  {
+   "shot": "S21",
+   "a": 1883,
+   "b": 1956,
+   "t0": 0,
+   "t1": 73,
+   "line": "Imagine driving a car down a mountain road"
+  },
+  {
+   "shot": "S22",
+   "a": 1956,
+   "b": 2127,
+   "t0": 0,
+   "t1": 171,
+   "line": "where you see the wall, turn the wheel, and the car finds out several seconds later."
+  },
+  {
+   "shot": "S23",
+   "a": 2127,
+   "b": 2220,
+   "t0": 0,
+   "t1": 93,
+   "line": "Good luck steering past an underwater cliff like that."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 33,
+   "len": 67,
+   "first": 0,
+   "line": "So yes, we’ve been there.",
+   "note": "ROV/sub view of a deep seafloor (stand-in)"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 54,
+   "len": 109,
+   "first": 67,
+   "line": "But think about what there actually means.",
+   "note": "card"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 82,
+   "len": 164,
+   "first": 176,
+   "line": "The Mariana Trench curves across the Pacific for about two and a half thousand kilometers.",
+   "note": "dark ocean map: curved trench draws, then distance line"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 55,
+   "len": 111,
+   "first": 340,
+   "line": "A dive gives you a few hours in one tiny patch of it,",
+   "note": "zoom from whole trench into one tiny square patch"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 64,
+   "len": 129,
+   "first": 451,
+   "line": "looking through a small window, at whatever your lamps can reach.",
+   "note": "sub window POV: lamp circle on floor, black around it"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 41,
+   "len": 83,
+   "first": 580,
+   "line": "That’s like landing in one parking space at midnight,",
+   "note": "night parking lot from above, one lit space; pull out to endless spaces"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 25,
+   "len": 50,
+   "first": 663,
+   "line": "shining a phone torch around, and",
+   "note": "person in the dark sweeping a phone torch"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 52,
+   "len": 104,
+   "first": 713,
+   "line": "announcing that you now understand the whole country.",
+   "note": "card"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 53,
+   "len": 106,
+   "first": 817,
+   "line": "And if sending humans is slow, cramped, and dangerous,",
+   "note": "cramped submersible cockpit interior (stand-in)"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 35,
+   "len": 70,
+   "first": 923,
+   "line": "the obvious question comes right behind it.",
+   "note": "small sub in huge black water, big question mark appears behind it"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 27,
+   "len": 55,
+   "first": 993,
+   "line": "Fine, you say. Forget people.",
+   "note": "card"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 17,
+   "len": 35,
+   "first": 1048,
+   "line": "Send robots.",
+   "note": "ROV on a ship deck (stand-in)"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 50,
+   "len": 101,
+   "first": 1083,
+   "line": "Send a thousand of them and drive them safely from a ship.",
+   "note": "ship on the surface, a swarm of little robots drops on control lines"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 16,
+   "len": 32,
+   "first": 1184,
+   "line": "Here’s the problem.",
+   "note": "card"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 35,
+   "len": 71,
+   "first": 1216,
+   "line": "Seawater swallows radio waves.",
+   "note": "ship antenna sends radio arcs; they die just under the surface"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 78,
+   "len": 157,
+   "first": 1287,
+   "line": "No GPS, no Wi- Fi, no remote control signal reaching kilometers down.",
+   "note": "GPS pin, Wi-Fi, remote: each crossed out; depth arrow"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 38,
+   "len": 77,
+   "first": 1444,
+   "line": "The moment your drone slides under the surface,",
+   "note": "ROV/drone slides under the water surface (stand-in)"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 42,
+   "len": 85,
+   "first": 1521,
+   "line": "the ocean cuts it off from the modern world.",
+   "note": "robot under surface; dashed link to the ship breaks"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "key": 64,
+   "len": 128,
+   "first": 1606,
+   "line": "You can try talking to it with sound, sending acoustic pings through the water.",
+   "note": "ship sends acoustic pings down to the robot"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 74,
+   "len": 149,
+   "first": 1734,
+   "line": "But sound carries very little data and takes several seconds just to make the round trip.",
+   "note": "thin data pipe with few bits; ping dot goes down and back with stopwatch"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "key": 36,
+   "len": 73,
+   "first": 1883,
+   "line": "Imagine driving a car down a mountain road",
+   "note": "car on a mountain road at night (stand-in)"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 85,
+   "len": 171,
+   "first": 1956,
+   "line": "where you see the wall, turn the wheel, and the car finds out several seconds later.",
+   "note": "top-down mountain road: wall seen, wheel turns, car reacts late"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 46,
+   "len": 93,
+   "first": 2127,
+   "line": "Good luck steering past an underwater cliff like that.",
+   "note": "robot drifts toward an underwater cliff, stops just short (lag)"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

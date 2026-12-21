@@ -411,8 +411,8 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-bigfin-p04 | 81.8 s | pressure >1000x, thumbnail + loaded truck, sphere shares load, titaniu | done | done | done | done | done | claude-T |
 | dp-bigfin-p05 | 70.2 s | sphere fails: no alarm, milliseconds; survival first; Trieste Jan 1960 | done | done | done | done | done | claude-U |
 | dp-bigfin-p06 | 63.0 s | Challenger Deep landing, sediment soup, ~20 min; half a century gap; C | done | done | done | done | done | claude-U |
-| dp-bigfin-p07 | 73.9 s | 'there' = one parking space; ~2500 km trench; robots; seawater swallow | doing | doing | todo | todo | todo | claude-V |
-| dp-bigfin-p08 | 66.0 s | cable tether: live video until the ocean grabs it; currents, waves, sn | doing | doing | todo | todo | todo | claude-V |
+| dp-bigfin-p07 | 73.9 s | 'there' = one parking space; ~2500 km trench; robots; seawater swallow | done | done | done | done | done | claude-V |
+| dp-bigfin-p08 | 66.0 s | cable tether: live video until the ocean grabs it; currents, waves, sn | done | done | done | done | done | claude-V |
 | dp-bigfin-p09 | 61.8 s | lights + marine snow glare; animal's side; blinding metal box; 'Would  | todo | todo | todo | todo | todo | claude-W |
 | dp-bigfin-p10 | 72.3 s | lander + bait: scavengers come, hanging-thread animals don't; our best | todo | todo | todo | todo | todo | claude-W |
 | dp-bigfin-p11 | 67.9 s | Nov 2007 Shell rig Gulf of Mexico ~2.5 km; clip looks fake; up to 6-7  | todo | todo | todo | todo | todo | claude-X |
@@ -430,4 +430,8 @@ status words: `todo` · `doing` · `done` · `pc`
 - REQUEST: (none). Next action (claude-U): kuch baqi nahi.
 
 ## claude-V — p07 p08 (dp-bigfin) — log
-- [ ] p07 p08 shuru (doing): shot lists + animation.
+- [x] p07 (23 shots, 74.0 s) + p08 (18 shots, 66.1 s) DONE: `parts/dp-bigfin-p07.md` / `p08.md`, code `studio/src/episodes/dp-bigfin-p07|p08/` (p07/common.tsx: Sea + Ship), registered (DpBigfinP07/P08), `tsc` 0, FOOT slots (p07: 5, p08: 3) + sound cues `inbox/bigfin-MUSE.md` mein. Storyboard: asli stills dekhe; FOOT shots placeholder hain. Final render nahi.
+- Mix: FOOT p07 16%, p08 17% (30% se kam: map, radio/sound lag, tether, sonar draw karke hi samajh aate hain). plan.py pace warnings (15-18 cuts/min) jaan boojh kar.
+- Number sirf "ABOUT 2,500 KM". STILL BIGFIN motif p07/p08 mein nahi (marked part nahi): p08 aakhri shot sonar wireframe + khali dashed "?" + ARMS BENT.
+- p08 aakhri shot ANIM (wireframe), p09 kisi bhi type se shuru ho sakta hai.
+- REQUEST: (none). Next action (claude-V): kuch baqi nahi.

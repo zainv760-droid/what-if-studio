@@ -6,12 +6,246 @@
  "script": [
   {
    "beat": "part 7",
-   "text": "So yes, we\u2019ve been there. But think about what there actually means. The Mariana Trench curves across the Pacific for about two and a half thousand kilometers. A dive gives you a few hours in one tiny patch of it, looking through a small window, at whatever your lamps can reach. That\u2019s like landing in one parking space at midnight, shining a phone torch around, and announcing that you now understand the whole country. And if sending humans is slow, cramped, and dangerous, the obvious question comes right behind it. Fine, you say. Forget people. Send robots. Send a thousand of them and drive them safely from a ship. Here\u2019s the problem. Seawater swallows radio waves. No GPS, no Wi- Fi, no remote control signal reaching kilometers down. The moment your drone slides under the surface, the ocean cuts it off from the modern world. You can try talking to it with sound, sending acoustic pings through the water. But sound carries very little data and takes several seconds just to make the round trip. Imagine driving a car down a mountain road where you see the wall, turn the wheel, and the car finds out several seconds later. Good luck steering past an underwater cliff like that."
+   "text": "So yes, we’ve been there. But think about what there actually means. The Mariana Trench curves across the Pacific for about two and a half thousand kilometers. A dive gives you a few hours in one tiny patch of it, looking through a small window, at whatever your lamps can reach. That’s like landing in one parking space at midnight, shining a phone torch around, and announcing that you now understand the whole country. And if sending humans is slow, cramped, and dangerous, the obvious question comes right behind it. Fine, you say. Forget people. Send robots. Send a thousand of them and drive them safely from a ship. Here’s the problem. Seawater swallows radio waves. No GPS, no Wi- Fi, no remote control signal reaching kilometers down. The moment your drone slides under the surface, the ocean cuts it off from the modern world. You can try talking to it with sound, sending acoustic pings through the water. But sound carries very little data and takes several seconds just to make the round trip. Imagine driving a car down a mountain road where you see the wall, turn the wheel, and the car finds out several seconds later. Good luck steering past an underwater cliff like that."
   }
  ],
  "voice": {
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.6,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "ROV/sub view of a deep seafloor (stand-in)"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "card"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "dark ocean map: curved trench draws, then distance line"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "zoom from whole trench into one tiny square patch"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "sub window POV: lamp circle on floor, black around it"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "night parking lot from above, one lit space; pull out to endless spaces"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "person in the dark sweeping a phone torch"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "set": "",
+   "note": "card"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "cramped submersible cockpit interior (stand-in)"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "small sub in huge black water, big question mark appears behind it"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "card"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "ROV on a ship deck (stand-in)"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "ship on the surface, a swarm of little robots drops on control lines"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "card"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "ship antenna sends radio arcs; they die just under the surface"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "GPS pin, Wi-Fi, remote: each crossed out; depth arrow"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "",
+   "note": "ROV/drone slides under the water surface (stand-in)"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "",
+   "note": "robot under surface; dashed link to the ship breaks"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "",
+   "note": "ship sends acoustic pings down to the robot"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "",
+   "note": "thin data pipe with few bits; ping dot goes down and back with stopwatch"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "set": "",
+   "note": "car on a mountain road at night (stand-in)"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "set": "",
+   "note": "top-down mountain road: wall seen, wheel turns, car reacts late"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "set": "",
+   "note": "robot drifts toward an underwater cliff, stops just short (lag)"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "f:0"
+  },
+  {
+   "shot": "S02",
+   "at": "f:67"
+  },
+  {
+   "shot": "S03",
+   "at": "f:176"
+  },
+  {
+   "shot": "S04",
+   "at": "f:340"
+  },
+  {
+   "shot": "S05",
+   "at": "f:451"
+  },
+  {
+   "shot": "S06",
+   "at": "f:580"
+  },
+  {
+   "shot": "S07",
+   "at": "f:663"
+  },
+  {
+   "shot": "S08",
+   "at": "f:713"
+  },
+  {
+   "shot": "S09",
+   "at": "f:817"
+  },
+  {
+   "shot": "S10",
+   "at": "f:923"
+  },
+  {
+   "shot": "S11",
+   "at": "f:993"
+  },
+  {
+   "shot": "S12",
+   "at": "f:1048"
+  },
+  {
+   "shot": "S13",
+   "at": "f:1083"
+  },
+  {
+   "shot": "S14",
+   "at": "f:1184"
+  },
+  {
+   "shot": "S15",
+   "at": "f:1216"
+  },
+  {
+   "shot": "S16",
+   "at": "f:1287"
+  },
+  {
+   "shot": "S17",
+   "at": "f:1444"
+  },
+  {
+   "shot": "S18",
+   "at": "f:1521"
+  },
+  {
+   "shot": "S19",
+   "at": "f:1606"
+  },
+  {
+   "shot": "S20",
+   "at": "f:1734"
+  },
+  {
+   "shot": "S21",
+   "at": "f:1883"
+  },
+  {
+   "shot": "S22",
+   "at": "f:1956"
+  },
+  {
+   "shot": "S23",
+   "at": "f:2127"
+  }
+ ]
 }

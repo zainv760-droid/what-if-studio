@@ -1,0 +1,318 @@
+{
+ "slug": "dp-bigfin-p08",
+ "title": "",
+ "fps": 30,
+ "total": 1983,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 228,
+   "t0": 0,
+   "t1": 228,
+   "line": "The other option is a cable, a physical fiber- optic tether running from the ship down to the robot, long enough to cross the entire depth."
+  },
+  {
+   "shot": "S02",
+   "a": 228,
+   "b": 360,
+   "t0": 0,
+   "t1": 132,
+   "line": "It gives you live video, which is incredible."
+  },
+  {
+   "shot": "S03",
+   "a": 360,
+   "b": 458,
+   "t0": 0,
+   "t1": 98,
+   "line": "Right up until the ocean finds something to grab."
+  },
+  {
+   "shot": "S04",
+   "a": 458,
+   "b": 566,
+   "t0": 0,
+   "t1": 108,
+   "line": "Deep currents tug on that miles- long line."
+  },
+  {
+   "shot": "S05",
+   "a": 566,
+   "b": 643,
+   "t0": 0,
+   "t1": 77,
+   "line": "Waves on the surface yank it up and down."
+  },
+  {
+   "shot": "S06",
+   "a": 643,
+   "b": 777,
+   "t0": 0,
+   "t1": 134,
+   "line": "And if it drifts against a sharp ridge of volcanic rock and snaps,"
+  },
+  {
+   "shot": "S07",
+   "a": 777,
+   "b": 857,
+   "t0": 0,
+   "t1": 80,
+   "line": "you can’t send a diver down to untangle it."
+  },
+  {
+   "shot": "S08",
+   "a": 857,
+   "b": 998,
+   "t0": 0,
+   "t1": 141,
+   "line": "You just cut the cord and say goodbye to millions of dollars of robotics."
+  },
+  {
+   "shot": "S09",
+   "a": 998,
+   "b": 1073,
+   "t0": 0,
+   "t1": 75,
+   "line": "So engineers try a third option."
+  },
+  {
+   "shot": "S10",
+   "a": 1073,
+   "b": 1185,
+   "t0": 0,
+   "t1": 112,
+   "line": "Cut the robot loose and let it think for itself."
+  },
+  {
+   "shot": "S11",
+   "a": 1185,
+   "b": 1283,
+   "t0": 0,
+   "t1": 98,
+   "line": "Autonomous underwater vehicles, or AUVs,"
+  },
+  {
+   "shot": "S12",
+   "a": 1283,
+   "b": 1407,
+   "t0": 0,
+   "t1": 124,
+   "line": "are programmed on the deck, dropped overboard, and left to roam."
+  },
+  {
+   "shot": "S13",
+   "a": 1407,
+   "b": 1467,
+   "t0": 0,
+   "t1": 60,
+   "line": "And they’re brilliant at mapping."
+  },
+  {
+   "shot": "S14",
+   "a": 1467,
+   "b": 1579,
+   "t0": 0,
+   "t1": 112,
+   "line": "They can sweep back and forth in neat grids, bouncing sonar off the ground"
+  },
+  {
+   "shot": "S15",
+   "a": 1579,
+   "b": 1694,
+   "t0": 0,
+   "t1": 115,
+   "line": "and drawing astonishing three- D models of the seafloor."
+  },
+  {
+   "shot": "S16",
+   "a": 1694,
+   "b": 1808,
+   "t0": 0,
+   "t1": 114,
+   "line": "But a map of a forest is not a list of what lives in it."
+  },
+  {
+   "shot": "S17",
+   "a": 1808,
+   "b": 1871,
+   "t0": 0,
+   "t1": 63,
+   "line": "Sonar can show you a jagged ridge."
+  },
+  {
+   "shot": "S18",
+   "a": 1871,
+   "b": 1983,
+   "t0": 0,
+   "t1": 112,
+   "line": "It won’t tell you what was drifting beside it with its arms bent."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 114,
+   "len": 228,
+   "first": 0,
+   "line": "The other option is a cable, a physical fiber- optic tether running from the ship down to the robot, long enough to cross the entire depth.",
+   "note": "one continuous move: ship, then camera follows the cable all the way down to the robot"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 66,
+   "len": 132,
+   "first": 228,
+   "line": "It gives you live video, which is incredible.",
+   "note": "live deep-sea video on a control room screen (stand-in)"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 49,
+   "len": 98,
+   "first": 360,
+   "line": "Right up until the ocean finds something to grab.",
+   "note": "robot lit on its line, dark ridge shapes slide in around the cable"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 54,
+   "len": 108,
+   "first": 458,
+   "line": "Deep currents tug on that miles- long line.",
+   "note": "current streaks push the long cable sideways"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 38,
+   "len": 77,
+   "first": 566,
+   "line": "Waves on the surface yank it up and down.",
+   "note": "ship heaving on rough waves (stand-in)"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 67,
+   "len": 134,
+   "first": 643,
+   "line": "And if it drifts against a sharp ridge of volcanic rock and snaps,",
+   "note": "cable drifts onto a sharp volcanic ridge and snaps"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 40,
+   "len": 80,
+   "first": 777,
+   "line": "you can’t send a diver down to untangle it.",
+   "note": "diver high up, red cross over the way down"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 70,
+   "len": 141,
+   "first": 857,
+   "line": "You just cut the cord and say goodbye to millions of dollars of robotics.",
+   "note": "cut cable, robot sinks into black with lamps off"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 37,
+   "len": 75,
+   "first": 998,
+   "line": "So engineers try a third option.",
+   "note": "card"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 56,
+   "len": 112,
+   "first": 1073,
+   "line": "Cut the robot loose and let it think for itself.",
+   "note": "cable unclips; a torpedo robot swims away on its own"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 49,
+   "len": 98,
+   "first": 1185,
+   "line": "Autonomous underwater vehicles, or AUVs,",
+   "note": "AUV hero drawing with label"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 62,
+   "len": 124,
+   "first": 1283,
+   "line": "are programmed on the deck, dropped overboard, and left to roam.",
+   "note": "AUV on deck being launched into the sea (stand-in)"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 30,
+   "len": 60,
+   "first": 1407,
+   "line": "And they’re brilliant at mapping.",
+   "note": "AUV glides over the floor with sonar fan"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 56,
+   "len": 112,
+   "first": 1467,
+   "line": "They can sweep back and forth in neat grids, bouncing sonar off the ground",
+   "note": "top-down grid: AUV sweeps back and forth, track draws"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 57,
+   "len": 115,
+   "first": 1579,
+   "line": "and drawing astonishing three- D models of the seafloor.",
+   "note": "cyan 3D wireframe seafloor builds line by line"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "key": 57,
+   "len": 114,
+   "first": 1694,
+   "line": "But a map of a forest is not a list of what lives in it.",
+   "note": "card"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "key": 31,
+   "len": 63,
+   "first": 1808,
+   "line": "Sonar can show you a jagged ridge.",
+   "note": "sonar wireframe of one jagged ridge"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 56,
+   "len": 112,
+   "first": 1871,
+   "line": "It won’t tell you what was drifting beside it with its arms bent.",
+   "note": "same ridge; an empty dashed circle with ? beside it (sonar shows nothing there)"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}
