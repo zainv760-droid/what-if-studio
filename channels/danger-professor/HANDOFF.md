@@ -395,7 +395,11 @@ status words: `todo` · `doing` · `done` · `pc`
 - REQUEST: (none). Next action (claude-S): kuch baqi nahi.
 
 ## claude-T — p03 p04 (dp-bigfin) — log
-- [ ] Shuru: p03 + p04 shot lists, phir code. Next action: parts/dp-bigfin-p03.md likhna.
+- [x] p03 (21 shots, 65.5 s) + p04 (24 shots, 81.5 s) DONE: `parts/dp-bigfin-p03.md` / `p04.md`, code `studio/src/episodes/dp-bigfin-p03|p04/`, registered (DpBigfinP03/P04), `tsc` 0, FOOT slots (p03: 5, p04: 4) + sound cues `inbox/bigfin-MUSE.md` mein. Storyboard: har shot ka ek asli still (85% par) dekha; FOOT shots placeholder hain. Final render nahi kiya.
+- Mix: p03 FOOT 23%, p04 FOOT 16% (30% se kam: pressure aur foam loop draw karke hi samajh aate hain). plan.py pace warnings (17-18 cuts/min) jaan boojh kar: animation = ek continuous move.
+- Depth gauge: p03 S05 (number band), S11 (4000 M), S16 (6000 M). p04 mein gauge nahi.
+- p03 aakhri shot: sub + ALMOST 5 KM (ANIM+DATA). p04 aakhri shot: TEXT card, is liye p05 TEXT se shuru na ho.
+- REQUEST: (none). Next action (claude-T): kuch baqi nahi.
 
 ## dp-bigfin parts status
 status words: `todo` · `doing` · `done` · `pc`
@@ -403,8 +407,8 @@ status words: `todo` · `doing` · `done` · `pc`
 |---|---|---|---|---|---|---|---|---|
 | dp-bigfin-p01 | 68.9 s | hook: squid holding still, bent arms, threads; bigfin filmed >6000 m,  | done | done | done | done | done | claude-S |
 | dp-bigfin-p02 | 52.7 s | descent: 200 m, colours leave (red first), twilight zone Humboldt squi | done | done | done | done | done | claude-S |
-| dp-bigfin-p03 | 65.9 s | sperm whales hunt in dark, vampire squid, 4000 m abyss, floor splits o | doing | todo | todo | todo | todo | claude-T |
-| dp-bigfin-p04 | 81.8 s | pressure >1000x, thumbnail + loaded truck, sphere shares load, titaniu | doing | todo | todo | todo | todo | claude-T |
+| dp-bigfin-p03 | 65.9 s | sperm whales hunt in dark, vampire squid, 4000 m abyss, floor splits o | done | done | done | done | done | claude-T |
+| dp-bigfin-p04 | 81.8 s | pressure >1000x, thumbnail + loaded truck, sphere shares load, titaniu | done | done | done | done | done | claude-T |
 | dp-bigfin-p05 | 70.2 s | sphere fails: no alarm, milliseconds; survival first; Trieste Jan 1960 | todo | todo | todo | todo | todo | claude-U |
 | dp-bigfin-p06 | 63.0 s | Challenger Deep landing, sediment soup, ~20 min; half a century gap; C | todo | todo | todo | todo | todo | claude-U |
 | dp-bigfin-p07 | 73.9 s | 'there' = one parking space; ~2500 km trench; robots; seawater swallow | todo | todo | todo | todo | todo | claude-V |

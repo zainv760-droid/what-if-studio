@@ -302,7 +302,7 @@ export const S19: React.FC<ShotProps> = ({ t, len }) => (
   <g>
     <Water t={t} />
     <g transform={camT(t, len, 1, 1.06)}>
-      <Loop lit={t >= ev(61.4, 58.35) ? 2 : t >= ev(59.62, 58.35) ? 1 : 0} spin={t * 3} />
+      <Loop lit={t >= ev(61.27, 58.35) ? 2 : t >= ev(59.62, 58.35) ? 1 : 0} spin={t * 3} />
     </g>
     <Vig />
   </g>
@@ -334,7 +334,7 @@ export const S21: React.FC<ShotProps> = ({ t, len }) => (
     <g transform={camT(t, len, 1.06, 1)}>
       <Loop lit={4} spin={t * 9} />
     </g>
-    <DpLabelChip x={960} y={540} text="MORE FOAM, AGAIN" t={t - ev(68.81, 67.9)} size={44} accent />
+    <DpLabelChip x={960} y={540} text="MORE FOAM, AGAIN" t={t - ev(68.81, 67.9)} size={28} accent />
     <Vig />
   </g>
 );

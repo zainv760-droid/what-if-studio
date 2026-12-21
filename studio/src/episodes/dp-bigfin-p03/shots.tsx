@@ -58,7 +58,7 @@ export const S05: React.FC<ShotProps> = ({ t, len }) => {
     <g>
       <DpDeepWater depth={2500} />
       <DpMarineSnow t={t} n={80} fall={-1.6} opacity={0.3} />
-      <DpSpermWhale x={lerp(620, 800, up)} y={lerp(440, 120, up)} scale={0.5} rot={lerp(30, -45, turn)} t={t} />
+      <DpSpermWhale x={lerp(620, 800, up)} y={lerp(440, 220, up)} scale={0.5} rot={lerp(30, -45, turn)} t={t} />
       <DpSubmersible x={1300} y={lerp(380, 900, clamp(t / len))} scale={0.55} t={t} beam={300} />
       <DpLabelChip x={620} y={860} text="EVEN THEY TURN BACK" t={t - ev(13.95, 12.68)} size={50} accent />
       <DpDepthGauge depth={depthAt(t, [[0, 2000], [len, 2800]])} t={t} readout={false} marks={DP_DEPTH_MARKS.slice(0, 2)} />
@@ -97,9 +97,9 @@ export const S07: React.FC<ShotProps> = ({ t, len }) => {
         <DpVampireSquid x={960} y={450} scale={1.7} t={t} spread={0.25 + 0.65 * open} glow={clamp(0.25 + (t - ev(25.69, s0)) / 14)} />
       </g>
       <ChipSeq t={t} chips={[
-        { at: ev(22.85, s0), text: 'VAMPIRE SQUID', x: 420, y: 220, size: 56, accent: true },
-        { at: ev(24.86, s0), text: 'DARK WEBBING', x: 420, y: 220, size: 50 },
-        { at: ev(25.69, s0), text: 'GLOWING BLUE EYES', x: 420, y: 220, size: 50 },
+        { at: ev(22.85, s0), text: 'VAMPIRE SQUID', x: 370, y: 190, size: 50, accent: true },
+        { at: ev(24.86, s0), text: 'DARK WEBBING', x: 370, y: 190, size: 44 },
+        { at: ev(25.69, s0), text: 'GLOWING BLUE EYES', x: 370, y: 190, size: 40 },
       ]} />
       <Vig />
     </g>
@@ -152,8 +152,9 @@ export const S11: React.FC<ShotProps> = ({ t, len }) => {
 
 const Floor: React.FC<{ gap?: number }> = ({ gap = 0 }) => (
   <g fill="#1B232B" stroke={DP.ink} strokeWidth={12} strokeLinejoin="round">
-    <path d={`M -200 800 L 500 790 L ${960 - gap} 800 L ${930 - gap} 900 L ${975 - gap * 0.7} 1300 L -200 1300 Z`} />
-    <path d={`M 2120 800 L 1420 812 L ${960 + gap} 800 L ${930 + gap} 900 L ${975 + gap * 0.7} 1300 L 2120 1300 Z`} />
+    {gap < 1 ? <path d="M -200 800 L 500 790 L 960 800 L 1420 812 L 2120 800 V 1300 H -200 Z" /> : null}
+    {gap < 1 ? null : <path d={`M -200 800 L 500 790 L ${960 - gap} 800 L ${930 - gap} 900 L ${975 - gap * 0.7} 1300 L -200 1300 Z`} />}
+    {gap < 1 ? null : <path d={`M 2120 800 L 1420 812 L ${960 + gap} 800 L ${930 + gap} 900 L ${975 + gap * 0.7} 1300 L 2120 1300 Z`} />}
   </g>
 );
 
@@ -194,7 +195,7 @@ export const S15: React.FC<ShotProps> = ({ t, len }) => {
       <DpDeepWater depth={lerp(4000, 6000, fall)} />
       <DpMarineSnow t={t} n={60} fall={-2 - fall * 3} opacity={0.3} />
       <g transform={camT(t, len, 1, 1.1, 960, 800)}>
-        <DpSubmersible x={960} y={lerp(682, 1010, fall)} scale={0.65} t={t} beam={350} />
+        <DpSubmersible x={960} y={lerp(682, 930, fall)} scale={0.65} t={t} beam={350} />
         <Floor gap={gap} />
       </g>
       <Vig />
