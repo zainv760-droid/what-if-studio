@@ -1,0 +1,17 @@
+{
+ "id": "DpBigfinP11",
+ "slug": "dp-bigfin-p11",
+ "part": 11,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 11",
+   "text": "In November 2007, an underwater camera attached to a Shell oil drilling site in the Gulf of Mexico, roughly two and a half kilometers down, filmed one drifting slowly past the equipment in eerie silence. The clip spread everywhere online because it didn\u2019t even look real. People stared at the elbows, the hanging threads, and the stillness, trying to convince themselves it wasn\u2019t computer graphics. Between the body and those trailing threads, the largest observed individuals are estimated at up to six or seven meters long. And the wildest part? Even earlier sightings, going all the way back to 1988, when a French submersible filmed one deep off northern Brazil, show the exact same haunting posture. Why would an animal be shaped like that? The leading idea is energy. Food this deep is scarce, and chasing it burns calories you might never get back. So instead of racing through the dark, the bigfin may hang almost motionless, spreading its microscopic sticky threads like a living net and waiting for tiny shrimp or plankton to bump into them."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

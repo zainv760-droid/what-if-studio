@@ -1,0 +1,17 @@
+{
+ "id": "DpBigfinP06",
+ "slug": "dp-bigfin-p06",
+ "part": 6,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 6",
+   "text": "When they finally touched the bottom of Challenger Deep, the landing threw up so much loose sediment that the view outside turned into thick brown soup. They stayed for around twenty minutes, staring out into cloudiness, and then dropped their weights to float back up. Humanity\u2019s first visit to the deepest place on Earth, and the weather was bad. Then, for more than half a century, no human went back. In 2012, the film director James Cameron went down alone in a bright green vertical craft called Deepsea Challenger. He broke the silence, made it to the bottom, and found a flat, pale, almost empty landscape stretching out into the dark. A leak in his hydraulic system cut his planned exploration short, and once again, the trench only gave up a quick look. Starting in 2019, the explorer Victor Vescovo began making repeated dives in a far more modern titanium sub called Limiting Factor, mapping parts of the trench and proving we could return more than once. Others have followed since."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

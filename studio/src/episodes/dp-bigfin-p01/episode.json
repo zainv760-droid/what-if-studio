@@ -1,0 +1,20 @@
+{
+ "id": "DpBigfinP01",
+ "slug": "dp-bigfin-p01",
+ "part": 1,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 1",
+   "text": "Somewhere below you right now, there is a squid holding perfectly still. Its arms stick out sideways, then bend sharply downward, like someone broke them and it never noticed. Below those bends hang threads so long that the camera can\u2019t fit them all in the frame. It isn\u2019t chasing anything. It isn\u2019t hiding. It is just waiting. We call it the bigfin squid. It has been filmed deeper than any other squid on Earth, more than six thousand meters down. And we have never collected a single adult. So you\u2019d think the next step is obvious. Go to the deepest place on the planet, the Mariana Trench, turn on the lights, and look for it. People have been to the bottom of that trench. They made it back. And they still can\u2019t tell you what\u2019s living across most of it. Because down there, the ocean doesn\u2019t care how advanced we are. One crack, one snag, one wrong drop, and you don\u2019t return. The question isn\u2019t whether we can reach the trench. The question is why reaching it tells us almost nothing. Let\u2019s take the trip. You\u2019re inside a small submersible, and the surface is about to become a memory."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [
+  "TITLE LINE 1",
+  "TITLE LINE 2"
+ ],
+ "tail": 0.0
+}

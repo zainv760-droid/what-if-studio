@@ -1,0 +1,17 @@
+{
+ "id": "DpBigfinP13",
+ "slug": "dp-bigfin-p13",
+ "part": 13,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 13",
+   "text": "And honestly, even that squid probably couldn\u2019t go all the way down to eleven thousand meters. At extreme hadal depths, physics stops attacking steel and starts attacking biology directly. Crushing pressure literally begins distorting the shape of proteins inside living cells, keeping them from doing their jobs. Many deep- sea creatures fight back using a molecule called TMAO, which acts like tiny scaffolding inside their cells to keep proteins stable. But that chemical shield has a breaking point too. Fish appear to hit their absolute limit somewhere just past eight thousand meters. Deeper than that, there isn\u2019t enough biological scaffolding left to survive. Which means the squid zone isn\u2019t the muddy floor of Challenger Deep. If bigfin squid live inside the Mariana Trench, they\u2019re hanging somewhere above the floor, suspended inside the gigantic, pitch- black midwater column stretching between the trench walls."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

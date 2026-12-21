@@ -1,0 +1,17 @@
+{
+ "id": "DpBigfinP15",
+ "slug": "dp-bigfin-p15",
+ "part": 15,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 15",
+   "text": "And mapping is the easy part. Watching is much harder. To truly explore a place, you have to stay. You have to return to the same corner again and again, follow an animal across months, and see what it does when nobody is blinding it with a lamp. In the trench, we don\u2019t stay. We visit. We like to think the great unknowns are far away, out past the edge of the solar system. But some of them are just a few kilometers straight down, closer than your drive to the next city. We can reach it. We can touch the bottom, plant a flag in the mud, take a photo, and come home with proof. What we can\u2019t do is turn on the lights everywhere at once. So somewhere inside that cold, silent water right now, something may be hanging with its long threads spread wide, while a submersible sinks past it, full of people looking the other way. They\u2019ll reach the bottom. They\u2019ll celebrate. And it will still be waiting. If you want to meet the squid that actually fights sperm whales in the dark, that video is on your screen right now. Thanks for watching."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 1.0
+}

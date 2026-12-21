@@ -1,0 +1,17 @@
+{
+ "id": "DpBigfinP07",
+ "slug": "dp-bigfin-p07",
+ "part": 7,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 7",
+   "text": "So yes, we\u2019ve been there. But think about what there actually means. The Mariana Trench curves across the Pacific for about two and a half thousand kilometers. A dive gives you a few hours in one tiny patch of it, looking through a small window, at whatever your lamps can reach. That\u2019s like landing in one parking space at midnight, shining a phone torch around, and announcing that you now understand the whole country. And if sending humans is slow, cramped, and dangerous, the obvious question comes right behind it. Fine, you say. Forget people. Send robots. Send a thousand of them and drive them safely from a ship. Here\u2019s the problem. Seawater swallows radio waves. No GPS, no Wi- Fi, no remote control signal reaching kilometers down. The moment your drone slides under the surface, the ocean cuts it off from the modern world. You can try talking to it with sound, sending acoustic pings through the water. But sound carries very little data and takes several seconds just to make the round trip. Imagine driving a car down a mountain road where you see the wall, turn the wheel, and the car finds out several seconds later. Good luck steering past an underwater cliff like that."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

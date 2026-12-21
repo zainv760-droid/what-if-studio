@@ -1,0 +1,95 @@
+Somewhere below you right now, there is a squid holding perfectly still.
+Its arms stick out sideways, then bend sharply downward, like someone broke them and it never noticed. Below those bends hang threads so long that the camera can’t fit them all in the frame.
+It isn’t chasing anything. It isn’t hiding. It is just waiting.
+We call it the bigfin squid. It has been filmed deeper than any other squid on Earth, more than six thousand meters down. And we have never collected a single adult.
+So you’d think the next step is obvious. Go to the deepest place on the planet, the Mariana Trench, turn on the lights, and look for it.
+People have been to the bottom of that trench. They made it back. And they still can’t tell you what’s living across most of it.
+Because down there, the ocean doesn’t care how advanced we are. One crack, one snag, one wrong drop, and you don’t return.
+The question isn’t whether we can reach the trench. The question is why reaching it tells us almost nothing.
+Let’s take the trip. You’re inside a small submersible, and the surface is about to become a memory.
+For the first two hundred meters, the ocean looks the way you expect. Blue water, sunlight, fish that look like fish.
+Then the colors start leaving. Red goes first. If you cut your finger down here, it wouldn’t look red at all. Orange and yellow follow, until everything is a dim, endless blue.
+This is the twilight zone, and it’s the first place squid stop behaving normally. Humboldt squid hunt in here by the hundreds, flashing between pale white and violent red like living strobe lights. They aren’t subtle. If they find something injured in the dark, they swarm it.
+By a thousand meters, even the blue is gone. You’ve entered the midnight zone. From here on, the only natural light comes from animals. A flash on the left. A green spark below. Something just advertised itself, and you have no idea if it was asking for a mate or setting a trap.
+This is where sperm whales come to hunt giant squid, in total darkness, using sound. They’re some of the best deep divers alive, holding their breath and diving into absolute black for over an hour. And yet even they turn around long before the depth we’re heading to.
+A little deeper, you drift past strangers that barely look related to surface squid. The vampire squid, named for its dark webbing and glowing blue eyes, doesn’t chase prey at all. It floats slowly in low-oxygen water, collecting drifting scraps of dead matter out of the dark.
+At four thousand meters, you enter the abyss. Across most of the planet, this is where the ride ends, because this is roughly where the seafloor is.
+But not here. Here the floor splits open, and you keep falling.
+Past six thousand meters you cross into the hadal zone, named after Hades. The Greeks picked him to rule the underworld. Scientists picked him to name the trenches. Nobody was trying to make you feel relaxed.
+And from here, you still have almost five kilometers left to fall.
+At the bottom, the water presses on you with more than a thousand times the pressure you’re feeling right now.
+That number is hard to feel, so try this. Look at your thumbnail. Now picture a loaded truck balanced on it, several tonnes of weight on that one tiny square. Then do the same to every other square on your body.
+That’s why the part of the submersible you sit in is usually a thick metal ball. A ball shares the load evenly. No corners, no flat walls, no weak side. Even a tiny box shape would give the ocean a corner to crush inward first.
+So engineers shape the crew cabin like a thick titanium sphere. Simple geometry. Zero style points.
+But thick metal is heavy, and a heavy vehicle doesn’t come back up. So you wrap it in specialized syntactic foam, millions of microscopic hollow glass spheres packed into resin, built to float without being crushed.
+And that creates a frustrating loop. More crew space needs a bigger sphere. A bigger sphere needs more foam. More foam means a heavier, wider machine that needs bigger batteries just to crawl through dense water. Bigger batteries mean even more foam.
+By the time you’re done making it safe, you haven’t built an underwater fighter jet. You’ve built a very expensive elevator that barely steers.
+And you really can’t cut corners. If that sphere fails down here, there’s no alarm, no dramatic crack spreading across the window while you make a brave speech, and no chance to swim for it. Water slams inward so violently it compresses the air like a diesel engine. The hull collapses in milliseconds, faster than your brain can even register pain.
+Which is comforting, in the worst possible way.
+So engineers build for survival first. Speed, range, comfort, and a nice big window all have to wait in line. And even when you get all of that right, surviving the drop is only half the problem.
+In January 1960, two men named Jacques Piccard and Don Walsh went all the way down in a craft called the Trieste. It was less a sleek submarine and more a steel ball dangling beneath a giant fuel tank filled with gasoline for buoyancy.
+It took them nearly five hours just to fall to the bottom. On the way down, around nine kilometers deep, a sudden crack echoed through the tiny cabin. One of the outer Plexiglas windows had split under the strain.
+They checked the seals. They kept going.
+When they finally touched the bottom of Challenger Deep, the landing threw up so much loose sediment that the view outside turned into thick brown soup. They stayed for around twenty minutes, staring out into cloudiness, and then dropped their weights to float back up. Humanity’s first visit to the deepest place on Earth, and the weather was bad.
+Then, for more than half a century, no human went back.
+In 2012, the film director James Cameron went down alone in a bright green vertical craft called Deepsea Challenger. He broke the silence, made it to the bottom, and found a flat, pale, almost empty landscape stretching out into the dark. A leak in his hydraulic system cut his planned exploration short, and once again, the trench only gave up a quick look.
+Starting in 2019, the explorer Victor Vescovo began making repeated dives in a far more modern titanium sub called Limiting Factor, mapping parts of the trench and proving we could return more than once. Others have followed since.
+So yes, we’ve been there. But think about what there actually means.
+The Mariana Trench curves across the Pacific for about two and a half thousand kilometers. A dive gives you a few hours in one tiny patch of it, looking through a small window, at whatever your lamps can reach.
+That’s like landing in one parking space at midnight, shining a phone torch around, and announcing that you now understand the whole country.
+And if sending humans is slow, cramped, and dangerous, the obvious question comes right behind it.
+Fine, you say. Forget people. Send robots. Send a thousand of them and drive them safely from a ship.
+Here’s the problem. Seawater swallows radio waves. No GPS, no Wi-Fi, no remote control signal reaching kilometers down. The moment your drone slides under the surface, the ocean cuts it off from the modern world.
+You can try talking to it with sound, sending acoustic pings through the water. But sound carries very little data and takes several seconds just to make the round trip. Imagine driving a car down a mountain road where you see the wall, turn the wheel, and the car finds out several seconds later. Good luck steering past an underwater cliff like that.
+The other option is a cable, a physical fiber-optic tether running from the ship down to the robot, long enough to cross the entire depth. It gives you live video, which is incredible. Right up until the ocean finds something to grab.
+Deep currents tug on that miles-long line. Waves on the surface yank it up and down. And if it drifts against a sharp ridge of volcanic rock and snaps, you can’t send a diver down to untangle it. You just cut the cord and say goodbye to millions of dollars of robotics.
+So engineers try a third option. Cut the robot loose and let it think for itself. Autonomous underwater vehicles, or AUVs, are programmed on the deck, dropped overboard, and left to roam.
+And they’re brilliant at mapping. They can sweep back and forth in neat grids, bouncing sonar off the ground and drawing astonishing three-D models of the seafloor.
+But a map of a forest is not a list of what lives in it. Sonar can show you a jagged ridge. It won’t tell you what was drifting beside it with its arms bent.
+Say you somehow solve all of it. You’re there, your battery is full, your lamps are blazing, and your camera is rolling.
+You can see a few meters. Past that, solid black.
+And the water down here isn’t crystal clear like a swimming pool. It’s filled with marine snow, which sounds lovely until you learn it’s mostly dead plankton, crushed shells, and animal waste drifting endlessly down from the sunlit ocean above.
+Your powerful floodlights slam straight into those floating particles and bounce right back into your lens, like switching on high beams in thick fog. The harder you try to see, the worse the glare gets.
+Now think about this from the animal’s side. It has spent its entire life in total darkness, where the brightest thing for miles is a tiny bioluminescent pulse from another creature. Then, without warning, a roaring, humming, blinding metal box drops out of the ceiling.
+Would you swim toward that?
+Most smart, mobile animals clear out long before the lights ever reach them.
+So scientists often try something quieter. Instead of driving around, they drop a lander, a simple steel frame carrying a camera and a piece of dead fish, straight to the bottom, and wait.
+It works brilliantly for animals that love dead fish. Amphipods, snailfish, and scavengers pour into the frame. It’s cheap, quiet, and reliable.
+But an animal that catches tiny living prey with hanging threads has zero reason to show up for your buffet. Our best tool for seeing the deep ocean might be politely filtering out the very creatures we want to meet.
+Which brings us back to the bigfin.
+Most squid are built like darts. Pointed body, muscular arms, and a built-in water jet that fires them backward through the ocean like a torpedo.
+The bigfin looks like it skipped that meeting.
+Its Latin name is Magnapinna, literally big fin. Two huge, delicate fins sit on its head, rippling slowly like wings. Its ten appendages spread straight out, bend sharply downward like human elbows, and then trail downward in absurdly thin strands.
+In November 2007, an underwater camera attached to a Shell oil drilling site in the Gulf of Mexico, roughly two and a half kilometers down, filmed one drifting slowly past the equipment in eerie silence. The clip spread everywhere online because it didn’t even look real. People stared at the elbows, the hanging threads, and the stillness, trying to convince themselves it wasn’t computer graphics.
+Between the body and those trailing threads, the largest observed individuals are estimated at up to six or seven meters long. And the wildest part? Even earlier sightings, going all the way back to 1988, when a French submersible filmed one deep off northern Brazil, show the exact same haunting posture.
+Why would an animal be shaped like that?
+The leading idea is energy. Food this deep is scarce, and chasing it burns calories you might never get back. So instead of racing through the dark, the bigfin may hang almost motionless, spreading its microscopic sticky threads like a living net and waiting for tiny shrimp or plankton to bump into them.
+Notice the word may.
+We haven’t watched enough of its life to be sure. We don’t know how it breeds, how long it lives, how fast it swims when startled, or how big a full adult actually gets. The few physical specimens scientists have ever recovered are mostly young juveniles, and delicate ones, damaged by the violent journey back up to surface pressure.
+This animal has only been caught on camera a handful of times, scattered across the world’s oceans. Every clip is just a few stolen minutes from a life we know almost nothing about.
+Now for the part most videos leave out.
+Nobody has confirmed a squid at the very bottom of the Mariana Trench.
+That world-record sighting we mentioned at the start, filmed at six thousand two hundred and twelve meters down, didn’t even happen in the Mariana Trench. It happened in December 2021, in the Philippine Trench.
+And the crew wasn’t there hunting for deep-sea monsters. Explorers were searching the seabed for the sunken wreckage of a World War Two destroyer, the USS Johnston. While reviewing the footage from just above the floor, something pale and ghostly floated briefly through the edge of the lights. A young bigfin squid, cruising roughly a kilometer and a half deeper than any squid had ever been seen before.
+And honestly, even that squid probably couldn’t go all the way down to eleven thousand meters.
+At extreme hadal depths, physics stops attacking steel and starts attacking biology directly. Crushing pressure literally begins distorting the shape of proteins inside living cells, keeping them from doing their jobs. Many deep-sea creatures fight back using a molecule called TMAO, which acts like tiny scaffolding inside their cells to keep proteins stable.
+But that chemical shield has a breaking point too. Fish appear to hit their absolute limit somewhere just past eight thousand meters. Deeper than that, there isn’t enough biological scaffolding left to survive.
+Which means the squid zone isn’t the muddy floor of Challenger Deep.
+If bigfin squid live inside the Mariana Trench, they’re hanging somewhere above the floor, suspended inside the gigantic, pitch-black midwater column stretching between the trench walls.
+And that is the worst possible place on Earth to search.
+Landers sink past it to sit on the bottom. Submarines dive straight past it aiming for the bottom. Sonar bounces off the bottom. Records and headlines are all about touching the bottom.
+Meanwhile, the thousands of vertical meters in between are just the dark empty space we fall through on the way to somewhere else.
+We could have drifted right past a bigfin squid on every single expedition, ten meters outside the floodlight, holding completely still, watching a bright metal ball tumble into the dark.
+Could we solve this with enough money? Some of it, yes.
+More research ships, quieter thrusters, dim red cameras that animals can’t see, drifting sensors that hang in midwater for weeks without blinking, even collecting microscopic traces of environmental DNA right out of the water column. All of that helps, and marine scientists are slowly pushing those tools deeper.
+But deep-sea expeditions cost fortunes, and a mysterious, fragile squid doesn’t pay the bill. Even today, less than a third of the global seafloor has been mapped to modern high-resolution standards.
+And mapping is the easy part. Watching is much harder.
+To truly explore a place, you have to stay. You have to return to the same corner again and again, follow an animal across months, and see what it does when nobody is blinding it with a lamp.
+In the trench, we don’t stay. We visit.
+We like to think the great unknowns are far away, out past the edge of the solar system.
+But some of them are just a few kilometers straight down, closer than your drive to the next city.
+We can reach it. We can touch the bottom, plant a flag in the mud, take a photo, and come home with proof.
+What we can’t do is turn on the lights everywhere at once.
+So somewhere inside that cold, silent water right now, something may be hanging with its long threads spread wide, while a submersible sinks past it, full of people looking the other way.
+They’ll reach the bottom. They’ll celebrate. And it will still be waiting.
+If you want to meet the squid that actually fights sperm whales in the dark, that video is on your screen right now. Thanks for watching.

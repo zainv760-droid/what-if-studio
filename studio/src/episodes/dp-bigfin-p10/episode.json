@@ -1,0 +1,17 @@
+{
+ "id": "DpBigfinP10",
+ "slug": "dp-bigfin-p10",
+ "part": 10,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 10",
+   "text": "So scientists often try something quieter. Instead of driving around, they drop a lander, a simple steel frame carrying a camera and a piece of dead fish, straight to the bottom, and wait. It works brilliantly for animals that love dead fish. Amphipods, snailfish, and scavengers pour into the frame. It\u2019s cheap, quiet, and reliable. But an animal that catches tiny living prey with hanging threads has zero reason to show up for your buffet. Our best tool for seeing the deep ocean might be politely filtering out the very creatures we want to meet. Which brings us back to the bigfin. Most squid are built like darts. Pointed body, muscular arms, and a built- in water jet that fires them backward through the ocean like a torpedo. The bigfin looks like it skipped that meeting. Its Latin name is Magnapinna, literally big fin. Two huge, delicate fins sit on its head, rippling slowly like wings. Its ten appendages spread straight out, bend sharply downward like human elbows, and then trail downward in absurdly thin strands."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

@@ -1,0 +1,17 @@
+{
+ "id": "DpBigfinP03",
+ "slug": "dp-bigfin-p03",
+ "part": 3,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 3",
+   "text": "This is where sperm whales come to hunt giant squid, in total darkness, using sound. They\u2019re some of the best deep divers alive, holding their breath and diving into absolute black for over an hour. And yet even they turn around long before the depth we\u2019re heading to. A little deeper, you drift past strangers that barely look related to surface squid. The vampire squid, named for its dark webbing and glowing blue eyes, doesn\u2019t chase prey at all. It floats slowly in low- oxygen water, collecting drifting scraps of dead matter out of the dark. At four thousand meters, you enter the abyss. Across most of the planet, this is where the ride ends, because this is roughly where the seafloor is. But not here. Here the floor splits open, and you keep falling. Past six thousand meters you cross into the hadal zone, named after Hades. The Greeks picked him to rule the underworld. Scientists picked him to name the trenches. Nobody was trying to make you feel relaxed. And from here, you still have almost five kilometers left to fall."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

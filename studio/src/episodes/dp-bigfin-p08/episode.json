@@ -1,0 +1,17 @@
+{
+ "id": "DpBigfinP08",
+ "slug": "dp-bigfin-p08",
+ "part": 8,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 8",
+   "text": "The other option is a cable, a physical fiber- optic tether running from the ship down to the robot, long enough to cross the entire depth. It gives you live video, which is incredible. Right up until the ocean finds something to grab. Deep currents tug on that miles- long line. Waves on the surface yank it up and down. And if it drifts against a sharp ridge of volcanic rock and snaps, you can\u2019t send a diver down to untangle it. You just cut the cord and say goodbye to millions of dollars of robotics. So engineers try a third option. Cut the robot loose and let it think for itself. Autonomous underwater vehicles, or AUVs, are programmed on the deck, dropped overboard, and left to roam. And they\u2019re brilliant at mapping. They can sweep back and forth in neat grids, bouncing sonar off the ground and drawing astonishing three- D models of the seafloor. But a map of a forest is not a list of what lives in it. Sonar can show you a jagged ridge. It won\u2019t tell you what was drifting beside it with its arms bent."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

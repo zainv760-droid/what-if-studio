@@ -1,0 +1,17 @@
+{
+ "id": "DpBigfinP05",
+ "slug": "dp-bigfin-p05",
+ "part": 5,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 5",
+   "text": "And you really can\u2019t cut corners. If that sphere fails down here, there\u2019s no alarm, no dramatic crack spreading across the window while you make a brave speech, and no chance to swim for it. Water slams inward so violently it compresses the air like a diesel engine. The hull collapses in milliseconds, faster than your brain can even register pain. Which is comforting, in the worst possible way. So engineers build for survival first. Speed, range, comfort, and a nice big window all have to wait in line. And even when you get all of that right, surviving the drop is only half the problem. In January 1960, two men named Jacques Piccard and Don Walsh went all the way down in a craft called the Trieste. It was less a sleek submarine and more a steel ball dangling beneath a giant fuel tank filled with gasoline for buoyancy. It took them nearly five hours just to fall to the bottom. On the way down, around nine kilometers deep, a sudden crack echoed through the tiny cabin. One of the outer Plexiglas windows had split under the strain. They checked the seals. They kept going."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

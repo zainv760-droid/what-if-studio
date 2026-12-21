@@ -1,0 +1,17 @@
+{
+ "id": "DpBigfinP14",
+ "slug": "dp-bigfin-p14",
+ "part": 14,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 14",
+   "text": "And that is the worst possible place on Earth to search. Landers sink past it to sit on the bottom. Submarines dive straight past it aiming for the bottom. Sonar bounces off the bottom. Records and headlines are all about touching the bottom. Meanwhile, the thousands of vertical meters in between are just the dark empty space we fall through on the way to somewhere else. We could have drifted right past a bigfin squid on every single expedition, ten meters outside the floodlight, holding completely still, watching a bright metal ball tumble into the dark. Could we solve this with enough money? Some of it, yes. More research ships, quieter thrusters, dim red cameras that animals can\u2019t see, drifting sensors that hang in midwater for weeks without blinking, even collecting microscopic traces of environmental DNA right out of the water column. All of that helps, and marine scientists are slowly pushing those tools deeper. But deep- sea expeditions cost fortunes, and a mysterious, fragile squid doesn\u2019t pay the bill. Even today, less than a third of the global seafloor has been mapped to modern high- resolution standards."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

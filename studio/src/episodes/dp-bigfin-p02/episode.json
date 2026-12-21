@@ -1,0 +1,17 @@
+{
+ "id": "DpBigfinP02",
+ "slug": "dp-bigfin-p02",
+ "part": 2,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 2",
+   "text": "For the first two hundred meters, the ocean looks the way you expect. Blue water, sunlight, fish that look like fish. Then the colors start leaving. Red goes first. If you cut your finger down here, it wouldn\u2019t look red at all. Orange and yellow follow, until everything is a dim, endless blue. This is the twilight zone, and it\u2019s the first place squid stop behaving normally. Humboldt squid hunt in here by the hundreds, flashing between pale white and violent red like living strobe lights. They aren\u2019t subtle. If they find something injured in the dark, they swarm it. By a thousand meters, even the blue is gone. You\u2019ve entered the midnight zone. From here on, the only natural light comes from animals. A flash on the left. A green spark below. Something just advertised itself, and you have no idea if it was asking for a mate or setting a trap."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

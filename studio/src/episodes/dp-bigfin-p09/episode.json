@@ -1,0 +1,17 @@
+{
+ "id": "DpBigfinP09",
+ "slug": "dp-bigfin-p09",
+ "part": 9,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 9",
+   "text": "Say you somehow solve all of it. You\u2019re there, your battery is full, your lamps are blazing, and your camera is rolling. You can see a few meters. Past that, solid black. And the water down here isn\u2019t crystal clear like a swimming pool. It\u2019s filled with marine snow, which sounds lovely until you learn it\u2019s mostly dead plankton, crushed shells, and animal waste drifting endlessly down from the sunlit ocean above. Your powerful floodlights slam straight into those floating particles and bounce right back into your lens, like switching on high beams in thick fog. The harder you try to see, the worse the glare gets. Now think about this from the animal\u2019s side. It has spent its entire life in total darkness, where the brightest thing for miles is a tiny bioluminescent pulse from another creature. Then, without warning, a roaring, humming, blinding metal box drops out of the ceiling. Would you swim toward that? Most smart, mobile animals clear out long before the lights ever reach them."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

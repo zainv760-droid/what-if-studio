@@ -1,0 +1,17 @@
+{
+ "id": "DpBigfinP04",
+ "slug": "dp-bigfin-p04",
+ "part": 4,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 4",
+   "text": "At the bottom, the water presses on you with more than a thousand times the pressure you\u2019re feeling right now. That number is hard to feel, so try this. Look at your thumbnail. Now picture a loaded truck balanced on it, several tonnes of weight on that one tiny square. Then do the same to every other square on your body. That\u2019s why the part of the submersible you sit in is usually a thick metal ball. A ball shares the load evenly. No corners, no flat walls, no weak side. Even a tiny box shape would give the ocean a corner to crush inward first. So engineers shape the crew cabin like a thick titanium sphere. Simple geometry. Zero style points. But thick metal is heavy, and a heavy vehicle doesn\u2019t come back up. So you wrap it in specialized syntactic foam, millions of microscopic hollow glass spheres packed into resin, built to float without being crushed. And that creates a frustrating loop. More crew space needs a bigger sphere. A bigger sphere needs more foam. More foam means a heavier, wider machine that needs bigger batteries just to crawl through dense water. Bigger batteries mean even more foam. By the time you\u2019re done making it safe, you haven\u2019t built an underwater fighter jet. You\u2019ve built a very expensive elevator that barely steers."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

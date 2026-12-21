@@ -1,0 +1,17 @@
+{
+ "id": "DpBigfinP12",
+ "slug": "dp-bigfin-p12",
+ "part": 12,
+ "parts": 15,
+ "script": [
+  {
+   "beat": "part 12",
+   "text": "Notice the word may. We haven\u2019t watched enough of its life to be sure. We don\u2019t know how it breeds, how long it lives, how fast it swims when startled, or how big a full adult actually gets. The few physical specimens scientists have ever recovered are mostly young juveniles, and delicate ones, damaged by the violent journey back up to surface pressure. This animal has only been caught on camera a handful of times, scattered across the world\u2019s oceans. Every clip is just a few stolen minutes from a life we know almost nothing about. Now for the part most videos leave out. Nobody has confirmed a squid at the very bottom of the Mariana Trench. That world- record sighting we mentioned at the start, filmed at six thousand two hundred and twelve meters down, didn\u2019t even happen in the Mariana Trench. It happened in December 2021, in the Philippine Trench. And the crew wasn\u2019t there hunting for deep- sea monsters. Explorers were searching the seabed for the sunken wreckage of a World War Two destroyer, the USS Johnston. While reviewing the footage from just above the floor, something pale and ghostly floated briefly through the edge of the lights. A young bigfin squid, cruising roughly a kilometer and a half deeper than any squid had ever been seen before."
+  }
+ ],
+ "voice": {
+  "note": "user-supplied voiceover, split by split_long.py, aligned offline"
+ },
+ "title": [],
+ "tail": 0.0
+}

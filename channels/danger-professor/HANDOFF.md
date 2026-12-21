@@ -356,3 +356,31 @@ status words: `todo` · `doing` · `done` · `pc`
 - Mixcheck: NOT RUN — sfx/music stems repo mein nahi (sirf voice_raw.mp3). Storyboard stills sandbox mein nahi chalte. Dono PC par: `python scripts/mixcheck.py dp-humpback-pNN`, `npx remotion studio` (TEXT card timing + the nudge p01/p09/p10).
 - Title abhi proposal: WHY WOULD A HUMPBACK WHALE / SAVE A SEAL FROM ORCAS? (owner confirm baqi).
 - Note: commit 40ed120 "[claude-zain3] rail p01: pro3d" DP ka nahi, alag channel ka hai.
+
+
+## MANAGER STATE (claude-manager, 2026-12-22) — NAYA VIDEO dp-bigfin (bigfin squid / Mariana Trench)
+- Voice `inbox/bigfin.mp3` (1009.2 s) + script `inbox/bigfin.txt` PUSHED. SPLIT DONE (15 parts, 52.6–81.8 s): `studio/src/episodes/dp-bigfin-pNN/episode.json`, `studio/public/dp-bigfin-pNN/voice_raw.mp3`, `studio/out/dp-bigfin-pNN/words_raw.json`. Script exact match verified.
+- Plan: `PLAN-bigfin.md` (beat table, numbers, hedges, motifs, KIT3 list). MUSE skeleton: `inbox/bigfin-MUSE.md`. Palette: OCEAN (deep). Title: owner confirm baqi.
+- Pehla kaam: claude-R = KIT3 (`studio/src/engine/dp/`, sirf claude-R edit karta hai). Baqi Claudes shot lists + MUSE slots abhi likh sakte hain, animation code KIT3 push ke baad.
+- Assignments (ranges mat chhedo): R KIT3 · S p01 p02 · T p03 p04 · U p05 p06 · V p07 p08 · W p09 p10 · X p11 p12 · Y p13 p14 · Z p15.
+- Motif owner: claude-S banata hai STILL BIGFIN pose ka scene (p01), `studio/src/episodes/dp-bigfin-common/still.tsx`; X, Y, Z wahi import karte hain, dobara nahi banate. Depth gauge claude-R (KIT3).
+
+## dp-bigfin parts status
+status words: `todo` · `doing` · `done` · `pc`
+| part | voice | covers | shotlist | anim code | storyboard ok | footage slots in MUSE | sound cues | who |
+|---|---|---|---|---|---|---|---|---|
+| dp-bigfin-p01 | 68.9 s | hook: squid holding still, bent arms, threads; bigfin filmed >6000 m,  | todo | todo | todo | todo | todo | claude-S |
+| dp-bigfin-p02 | 52.7 s | descent: 200 m, colours leave (red first), twilight zone Humboldt squi | todo | todo | todo | todo | todo | claude-S |
+| dp-bigfin-p03 | 65.9 s | sperm whales hunt in dark, vampire squid, 4000 m abyss, floor splits o | todo | todo | todo | todo | todo | claude-T |
+| dp-bigfin-p04 | 81.8 s | pressure >1000x, thumbnail + loaded truck, sphere shares load, titaniu | todo | todo | todo | todo | todo | claude-T |
+| dp-bigfin-p05 | 70.2 s | sphere fails: no alarm, milliseconds; survival first; Trieste Jan 1960 | todo | todo | todo | todo | todo | claude-U |
+| dp-bigfin-p06 | 63.0 s | Challenger Deep landing, sediment soup, ~20 min; half a century gap; C | todo | todo | todo | todo | todo | claude-U |
+| dp-bigfin-p07 | 73.9 s | 'there' = one parking space; ~2500 km trench; robots; seawater swallow | todo | todo | todo | todo | todo | claude-V |
+| dp-bigfin-p08 | 66.0 s | cable tether: live video until the ocean grabs it; currents, waves, sn | todo | todo | todo | todo | todo | claude-V |
+| dp-bigfin-p09 | 61.8 s | lights + marine snow glare; animal's side; blinding metal box; 'Would  | todo | todo | todo | todo | todo | claude-W |
+| dp-bigfin-p10 | 72.3 s | lander + bait: scavengers come, hanging-thread animals don't; our best | todo | todo | todo | todo | todo | claude-W |
+| dp-bigfin-p11 | 67.9 s | Nov 2007 Shell rig Gulf of Mexico ~2.5 km; clip looks fake; up to 6-7  | todo | todo | todo | todo | todo | claude-X |
+| dp-bigfin-p12 | 78.3 s | notice the word MAY; unknowns (breeding, lifespan, speed, adult size); | todo | todo | todo | todo | todo | claude-X |
+| dp-bigfin-p13 | 57.0 s | probably not 11000 m; pressure bends proteins; TMAO scaffolding; fish  | todo | todo | todo | todo | todo | claude-Y |
+| dp-bigfin-p14 | 66.4 s | worst place to search; everything aims at the bottom; sub passes bigfi | todo | todo | todo | todo | todo | claude-Y |
+| dp-bigfin-p15 | 63.9 s | mapping easy, watching hard; stay vs visit; unknowns are close (a few  | todo | todo | todo | todo | todo | claude-Z |
