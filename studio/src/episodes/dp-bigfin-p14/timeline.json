@@ -1,0 +1,184 @@
+{
+ "slug": "dp-bigfin-p14",
+ "title": "",
+ "fps": 30,
+ "total": 1992,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 118,
+   "t0": 0,
+   "t1": 118,
+   "line": "And that is the worst possible place on Earth to search."
+  },
+  {
+   "shot": "S02",
+   "a": 118,
+   "b": 201,
+   "t0": 0,
+   "t1": 83,
+   "line": "Landers sink past it to sit on the bottom."
+  },
+  {
+   "shot": "S03",
+   "a": 201,
+   "b": 301,
+   "t0": 0,
+   "t1": 100,
+   "line": "Submarines dive straight past it aiming for the bottom."
+  },
+  {
+   "shot": "S04",
+   "a": 301,
+   "b": 362,
+   "t0": 0,
+   "t1": 61,
+   "line": "Sonar bounces off the bottom."
+  },
+  {
+   "shot": "S05",
+   "a": 362,
+   "b": 464,
+   "t0": 0,
+   "t1": 102,
+   "line": "Records and headlines are all about touching the bottom."
+  },
+  {
+   "shot": "S06",
+   "a": 464,
+   "b": 551,
+   "t0": 0,
+   "t1": 87,
+   "line": "Meanwhile, the thousands of vertical meters in between"
+  },
+  {
+   "shot": "S07",
+   "a": 551,
+   "b": 687,
+   "t0": 0,
+   "t1": 136,
+   "line": "are just the dark empty space we fall through on the way to somewhere else."
+  },
+  {
+   "shot": "S08",
+   "a": 687,
+   "b": 816,
+   "t0": 0,
+   "t1": 129,
+   "line": "We could have drifted right past a bigfin squid on every single expedition,"
+  },
+  {
+   "shot": "S09",
+   "a": 816,
+   "b": 871,
+   "t0": 0,
+   "t1": 55,
+   "line": "ten meters outside the floodlight,"
+  },
+  {
+   "shot": "S10",
+   "a": 871,
+   "b": 922,
+   "t0": 0,
+   "t1": 51,
+   "line": "holding completely still,"
+  },
+  {
+   "shot": "S11",
+   "a": 922,
+   "b": 1014,
+   "t0": 0,
+   "t1": 92,
+   "line": "watching a bright metal ball tumble into the dark."
+  },
+  {
+   "shot": "S12",
+   "a": 1014,
+   "b": 1068,
+   "t0": 0,
+   "t1": 54,
+   "line": "Could we solve this with enough money?"
+  },
+  {
+   "shot": "S13",
+   "a": 1068,
+   "b": 1119,
+   "t0": 0,
+   "t1": 51,
+   "line": "Some of it, yes."
+  },
+  {
+   "shot": "S14",
+   "a": 1119,
+   "b": 1190,
+   "t0": 0,
+   "t1": 71,
+   "line": "More research ships, quieter thrusters,"
+  },
+  {
+   "shot": "S15",
+   "a": 1190,
+   "b": 1263,
+   "t0": 0,
+   "t1": 73,
+   "line": "dim red cameras that animals can’t see,"
+  },
+  {
+   "shot": "S16",
+   "a": 1263,
+   "b": 1369,
+   "t0": 0,
+   "t1": 106,
+   "line": "drifting sensors that hang in midwater for weeks without blinking,"
+  },
+  {
+   "shot": "S17",
+   "a": 1369,
+   "b": 1514,
+   "t0": 0,
+   "t1": 145,
+   "line": "even collecting microscopic traces of environmental DNA right out of the water column."
+  },
+  {
+   "shot": "S18",
+   "a": 1514,
+   "b": 1619,
+   "t0": 0,
+   "t1": 105,
+   "line": "All of that helps, and marine scientists are slowly pushing those tools deeper."
+  },
+  {
+   "shot": "S19",
+   "a": 1619,
+   "b": 1700,
+   "t0": 0,
+   "t1": 81,
+   "line": "But deep- sea expeditions cost fortunes,"
+  },
+  {
+   "shot": "S20",
+   "a": 1700,
+   "b": 1826,
+   "t0": 0,
+   "t1": 126,
+   "line": "and a mysterious, fragile squid doesn’t pay the bill."
+  },
+  {
+   "shot": "S21",
+   "a": 1826,
+   "b": 1929,
+   "t0": 0,
+   "t1": 103,
+   "line": "Even today, less than a third of the global seafloor has been mapped"
+  },
+  {
+   "shot": "S22",
+   "a": 1929,
+   "b": 1992,
+   "t0": 0,
+   "t1": 63,
+   "line": "to modern high- resolution standards."
+  }
+ ]
+}

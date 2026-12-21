@@ -6,12 +6,236 @@
  "script": [
   {
    "beat": "part 14",
-   "text": "And that is the worst possible place on Earth to search. Landers sink past it to sit on the bottom. Submarines dive straight past it aiming for the bottom. Sonar bounces off the bottom. Records and headlines are all about touching the bottom. Meanwhile, the thousands of vertical meters in between are just the dark empty space we fall through on the way to somewhere else. We could have drifted right past a bigfin squid on every single expedition, ten meters outside the floodlight, holding completely still, watching a bright metal ball tumble into the dark. Could we solve this with enough money? Some of it, yes. More research ships, quieter thrusters, dim red cameras that animals can\u2019t see, drifting sensors that hang in midwater for weeks without blinking, even collecting microscopic traces of environmental DNA right out of the water column. All of that helps, and marine scientists are slowly pushing those tools deeper. But deep- sea expeditions cost fortunes, and a mysterious, fragile squid doesn\u2019t pay the bill. Even today, less than a third of the global seafloor has been mapped to modern high- resolution standards."
+   "text": "And that is the worst possible place on Earth to search. Landers sink past it to sit on the bottom. Submarines dive straight past it aiming for the bottom. Sonar bounces off the bottom. Records and headlines are all about touching the bottom. Meanwhile, the thousands of vertical meters in between are just the dark empty space we fall through on the way to somewhere else. We could have drifted right past a bigfin squid on every single expedition, ten meters outside the floodlight, holding completely still, watching a bright metal ball tumble into the dark. Could we solve this with enough money? Some of it, yes. More research ships, quieter thrusters, dim red cameras that animals can’t see, drifting sensors that hang in midwater for weeks without blinking, even collecting microscopic traces of environmental DNA right out of the water column. All of that helps, and marine scientists are slowly pushing those tools deeper. But deep- sea expeditions cost fortunes, and a mysterious, fragile squid doesn’t pay the bill. Even today, less than a third of the global seafloor has been mapped to modern high- resolution standards."
   }
  ],
  "voice": {
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "dark text card"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "lander sinks through empty midwater, lands on floor; arrow points down"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: real submersible diving. Search: submersible diving underwater; research submarine descent; deep submergence vehic"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "sonar rings travel down, skip through midwater, bounce off floor"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "flag and trophy icons on a seafloor line (koi nakli newspaper ya naam nahi)"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "tall ocean cross-section; the huge band between surface and floor highlights"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: real dark midwater with particles moving upward (descent feel). Search: marine snow descent; dark ocean descending"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "set": "",
+   "note": "still.tsx scene: sub with floodlight drifts through black water; bigfin not yet visible"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "camera reveals the still bigfin just outside the light cone; distance line from light edge to squid"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "bigfin motionless in the dark, particles keep drifting"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "bigfin in foreground, the lit sphere sinks away below and shrinks"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "text card"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: real research ship at sea. Search: oceanographic research vessel; research ship ocean aerial; survey ship deck"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: real ROV with thrusters visible, deployment or underwater. Search: ROV thrusters underwater; ROV deployment from s"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "camera with faint red glow in black water; a squid silhouette nearby does not react"
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "",
+   "note": "small sensor floats hang at midwater depth, sway; faint day/night pulses pass"
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: real water sampling (CTD rosette ya sample bottles/lab). Search: CTD rosette water sampling; Niskin bottles ocean;"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "set": "",
+   "note": "camera, sensor and sample bottle icons move slowly down a depth shaft"
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "",
+   "note": "NEED: real research ship at dusk or in heavy sea. Search: research vessel dusk; ship rough sea night; expedition ship de"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "",
+   "note": "dim fragile bigfin alone beside a blank invoice icon that drifts away (still.tsx motif nahi, normal DpBigfin)"
+  },
+  {
+   "id": "S21",
+   "size": "wide",
+   "set": "",
+   "note": "wireframe seafloor grid fills partway and stops, visibly under one third (no percentage)"
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "set": "",
+   "note": "same map continues: small sharp mapped patch, the rest dark and blurred"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "s:0.273"
+  },
+  {
+   "shot": "S02",
+   "at": "s:3.983"
+  },
+  {
+   "shot": "S03",
+   "at": "s:6.753"
+  },
+  {
+   "shot": "S04",
+   "at": "s:10.083"
+  },
+  {
+   "shot": "S05",
+   "at": "s:12.113"
+  },
+  {
+   "shot": "S06",
+   "at": "s:15.523"
+  },
+  {
+   "shot": "S07",
+   "at": "s:18.442"
+  },
+  {
+   "shot": "S08",
+   "at": "s:22.963"
+  },
+  {
+   "shot": "S09",
+   "at": "s:27.273"
+  },
+  {
+   "shot": "S10",
+   "at": "s:29.103"
+  },
+  {
+   "shot": "S11",
+   "at": "s:30.783"
+  },
+  {
+   "shot": "S12",
+   "at": "s:33.853"
+  },
+  {
+   "shot": "S13",
+   "at": "s:35.663"
+  },
+  {
+   "shot": "S14",
+   "at": "s:37.380"
+  },
+  {
+   "shot": "S15",
+   "at": "s:39.733"
+  },
+  {
+   "shot": "S16",
+   "at": "s:42.173"
+  },
+  {
+   "shot": "S17",
+   "at": "s:45.683"
+  },
+  {
+   "shot": "S18",
+   "at": "s:50.543"
+  },
+  {
+   "shot": "S19",
+   "at": "s:54.041"
+  },
+  {
+   "shot": "S20",
+   "at": "s:56.723"
+  },
+  {
+   "shot": "S21",
+   "at": "s:60.923"
+  },
+  {
+   "shot": "S22",
+   "at": "s:64.377"
+  }
+ ]
 }
