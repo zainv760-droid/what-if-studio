@@ -374,6 +374,12 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] DpSubmersible: `import { DpSubmersible, DpBeam, DpLamp, SUB_POINTS } from '../../engine/dp';` x y scale flip t rot; frame(false = sirf titanium ball) foam(0..1) battery(0..1) crew(sphere size) cutaway(andar 1 insaan) lights(0..1) beam(length). (0,0)=sphere centre.
 - [x] DpTrieste: `import { DpTrieste, TRIESTE_POINTS } from '../../engine/dp';` x y scale flip t drop(ballast 0..1) crack(window 0..1) cut(tank mein gasoline) lights ghost.
 - [x] DpDeepsea: `import { DpDeepsea } from '../../engine/dp';` kind="challenger"(hara vertical)|"limiting"; silhouette leak(0..1 hydraulic) lights x y scale t.
+- [x] DpMarineSnow: `import { DpMarineSnow } from '../../engine/dp';` t n seed fall(negative = upar, descent ke liye) opacity size drift glare={{x,y,angle,spread,len,k}} (lamp ke andar backscatter). Sab se upar draw karo.
+- [x] DpDepthGauge: `import { DpDepthGauge, DpDeepWater, depthAt, depthPos, DP_DEPTH_MARKS } from '../../engine/dp';` depth(m) t readout(false = number band) x y h. depthAt(t,[[frame,metre],...]). DpDeepWater depth = nila se kaala navy (DpOcean ki jagah).
+- [x] DpLander: `import { DpLander, DpAmphipod, DpSnailfish, LANDER_POINTS } from '../../engine/dp';` (0,0)=floor; x y scale t lights swarm(0..1 amphipods + snailfish bait par) ghost.
+- [x] DpAUV: `import { DpAUV, DpSonarGrid, auvPath } from '../../engine/dp';` x y scale flip t sonar(0..1) depth(fan height); auvPath(p,{x,y,w,h,rows}) -> {x,y,flip}; DpSonarGrid p box.
+- [x] DpTether: `import { DpTether, DpROV } from '../../engine/dp';` x1 y1 (ship) x2 y2 (robot) t tug(0..1) snag={{x,y}} rock snap(0..1) robot robotScale lights.
+- [x] KIT3 DONE. Demo composition DpKit3 / DpKit3Board (engine/dp/demo3.tsx, L01-L11). DpSquid = bigfin se alag (bigfin = DpBigfin). Koi cheez missing/bug ho to yahan REQUEST: likho.
 <!-- kit3 -->
 
 ## dp-bigfin parts status

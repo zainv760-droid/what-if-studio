@@ -1,6 +1,6 @@
 import React from 'react';
 import { defineEpisode, ShotMap, ShotProps, Timeline } from '../episode';
-import { DpBigfin, DpDeepsea, DpOcean, DpSubmersible, DpTrieste, DpSoundWave, DpSpermWhale, DpSquid } from './index';
+import { DpAUV, DpBigfin, DpDeepsea, DpDeepWater, DpDepthGauge, DpLander, DpMarineSnow, DpOcean, DpSonarGrid, DpTether, auvPath, depthAt, DpSubmersible, DpTrieste, DpSoundWave, DpSpermWhale, DpSquid } from './index';
 
 // DP KIT3 DEMO (dp-bigfin): compositions "DpKit3" / "DpKit3Board". Not part of any video.
 
@@ -53,6 +53,55 @@ const Deepsea: React.FC<ShotProps> = ({ t }) => (
   </g>
 );
 
+const Snow: React.FC<ShotProps> = ({ t }) => (
+  <g>
+    <DpOcean t={t} tone="deep" rays={false} bubbles={0} />
+    <DpSubmersible x={360} y={520} t={t} />
+    <DpBigfin x={1560} y={360} scale={0.55} t={t} dim={0.7} />
+    <DpMarineSnow t={t} n={260} glare={{ x: 540, y: 580, angle: 8, len: 1100, k: 1 }} />
+  </g>
+);
+
+const Gauge: React.FC<ShotProps> = ({ t }) => {
+  const d = depthAt(t, [[0, 0], [80, 6000]]);
+  return (
+    <g>
+      <DpDeepWater depth={d} vignette />
+      <DpSubmersible x={900} y={540} t={t} />
+      <DpMarineSnow t={t} n={90} fall={-3} />
+      <DpDepthGauge depth={d} t={t} />
+    </g>
+  );
+};
+
+const Lander: React.FC<ShotProps> = ({ t }) => (
+  <g>
+    <DpOcean t={t} tone="deep" rays={false} bubbles={0} floor />
+    <DpLander x={760} y={960} t={t} swarm={t / 70} />
+    <DpMarineSnow t={t} n={80} />
+  </g>
+);
+
+const Auv: React.FC<ShotProps> = ({ t }) => {
+  const box = { x: 300, y: 760, w: 1300, h: 220, rows: 4 };
+  const q = auvPath(t / 110, box);
+  return (
+    <g>
+      <DpOcean t={t} tone="deep" rays={false} bubbles={0} />
+      <DpSonarGrid p={t / 110} box={box} />
+      <DpAUV x={q.x} y={q.y - 420} flip={q.flip} t={t} sonar={1} depth={400} />
+    </g>
+  );
+};
+
+const Tether: React.FC<ShotProps> = ({ t }) => (
+  <g>
+    <DpOcean t={t} tone="deep" rays={false} bubbles={0} />
+    <DpTether t={t} x1={420} x2={520} y2={720} tug={0.6} />
+    <DpTether t={t} x1={1250} x2={1200} y2={700} tug={1} snag={{ x: 1420, y: 520 }} snap={(t - 40) / 40} />
+  </g>
+);
+
 const LIST: [string, string, React.FC<ShotProps>, number][] = [
   ['L01', 'DpBigfin: the STILL pose', Bigfin, 100],
   ['L02', 'DpSquid: Humboldt pale / red + vampire squid', Squids, 100],
@@ -60,6 +109,11 @@ const LIST: [string, string, React.FC<ShotProps>, number][] = [
   ['L04', 'DpSubmersible: full, cutaway, bare sphere', Sub, 100],
   ['L05', 'DpTrieste: cracked window + ballast drop', Trieste, 100],
   ['L06', 'DpDeepsea: Challenger (leak) + Limiting Factor', Deepsea, 100],
+  ['L07', 'DpMarineSnow: lamp glare (backscatter) + dim bigfin', Snow, 100],
+  ['L08', 'DpDepthGauge + DpDeepWater descent', Gauge, 100],
+  ['L09', 'DpLander: bait + amphipods + snailfish', Lander, 100],
+  ['L10', 'DpAUV: sonar grid sweep', Auv, 100],
+  ['L11', 'DpTether + DpROV: tug, snag, snap', Tether, 100],
 ];
 const starts: number[] = [];
 LIST.reduce((acc, [, , , l]) => {
