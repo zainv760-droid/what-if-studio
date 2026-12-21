@@ -1,6 +1,6 @@
 import React from 'react';
 import { defineEpisode, ShotMap, ShotProps, Timeline } from '../episode';
-import { DpBigfin, DpOcean, DpSoundWave, DpSpermWhale, DpSquid } from './index';
+import { DpBigfin, DpDeepsea, DpOcean, DpSubmersible, DpTrieste, DpSoundWave, DpSpermWhale, DpSquid } from './index';
 
 // DP KIT3 DEMO (dp-bigfin): compositions "DpKit3" / "DpKit3Board". Not part of any video.
 
@@ -28,10 +28,38 @@ const Sperm: React.FC<ShotProps> = ({ t }) => (
   </g>
 );
 
+const Sub: React.FC<ShotProps> = ({ t }) => (
+  <g>
+    <DpOcean t={t} tone="deep" rays={false} />
+    <DpSubmersible x={520} y={420} scale={1.2} t={t} beam={1000} />
+    <DpSubmersible x={420} y={880} scale={0.9} t={t} frame={false} cutaway />
+    <DpSubmersible x={1330} y={820} scale={0.9} t={t} frame={false} />
+  </g>
+);
+
+const Trieste: React.FC<ShotProps> = ({ t }) => (
+  <g>
+    <DpOcean t={t} tone="deep" rays={false} />
+    <DpTrieste x={960} y={480} scale={1.5} t={t} crack={t / 50} drop={(t - 40) / 60} />
+  </g>
+);
+
+const Deepsea: React.FC<ShotProps> = ({ t }) => (
+  <g>
+    <DpOcean t={t} tone="deep" rays={false} />
+    <DpDeepsea x={480} y={540} t={t} leak={1} />
+    <DpDeepsea kind="limiting" x={1160} y={540} t={t} />
+    <DpDeepsea kind="limiting" x={1680} y={540} scale={0.55} t={t} silhouette />
+  </g>
+);
+
 const LIST: [string, string, React.FC<ShotProps>, number][] = [
   ['L01', 'DpBigfin: the STILL pose', Bigfin, 100],
   ['L02', 'DpSquid: Humboldt pale / red + vampire squid', Squids, 100],
   ['L03', 'DpSpermWhale + sonar clicks', Sperm, 100],
+  ['L04', 'DpSubmersible: full, cutaway, bare sphere', Sub, 100],
+  ['L05', 'DpTrieste: cracked window + ballast drop', Trieste, 100],
+  ['L06', 'DpDeepsea: Challenger (leak) + Limiting Factor', Deepsea, 100],
 ];
 const starts: number[] = [];
 LIST.reduce((acc, [, , , l]) => {

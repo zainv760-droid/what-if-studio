@@ -371,6 +371,9 @@ status words: `todo` · `doing` · `done` · `pc`
 - [x] DpBigfin (STILL pose, motif): `import { DpBigfin, BIGFIN_POINTS } from '../../engine/dp';` props x y scale flip t pose(0 loose..1 elbows) threadLen(1100) drift(0 frozen) dim(0..1 andhera) rot opacity ghost. (0,0)=head; hero: x=960 y=390 scale=1. Demo composition DpKit3.
 - [x] DpSquid: `import { DpSquid, DpHumboldt, DpVampireSquid } from '../../engine/dp';` Humboldt (default): x y scale flip t flash(0 safed..1 laal) strobe uid; faces right. `kind="vampire"`: spread(web 0..1) filament(dead-matter scraps) glow(eyes). Do squid ek shot mein = alag uid.
 - [x] DpSpermWhale: `import { DpSpermWhale, SPERMWHALE_POINTS } from '../../engine/dp';` x y scale flip t mouth swim rot(dive) uid ghost. Scale DpHumpback jaisa. Sonar: DpSoundWave kind="click" nose par.
+- [x] DpSubmersible: `import { DpSubmersible, DpBeam, DpLamp, SUB_POINTS } from '../../engine/dp';` x y scale flip t rot; frame(false = sirf titanium ball) foam(0..1) battery(0..1) crew(sphere size) cutaway(andar 1 insaan) lights(0..1) beam(length). (0,0)=sphere centre.
+- [x] DpTrieste: `import { DpTrieste, TRIESTE_POINTS } from '../../engine/dp';` x y scale flip t drop(ballast 0..1) crack(window 0..1) cut(tank mein gasoline) lights ghost.
+- [x] DpDeepsea: `import { DpDeepsea } from '../../engine/dp';` kind="challenger"(hara vertical)|"limiting"; silhouette leak(0..1 hydraulic) lights x y scale t.
 <!-- kit3 -->
 
 ## dp-bigfin parts status
