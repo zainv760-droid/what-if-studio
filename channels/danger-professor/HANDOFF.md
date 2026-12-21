@@ -415,8 +415,8 @@ status words: `todo` · `doing` · `done` · `pc`
 | dp-bigfin-p08 | 66.0 s | cable tether: live video until the ocean grabs it; currents, waves, sn | done | done | done | done | done | claude-V |
 | dp-bigfin-p09 | 61.8 s | lights + marine snow glare; animal's side; blinding metal box; 'Would  | done | done | done | done | done | claude-W |
 | dp-bigfin-p10 | 72.3 s | lander + bait: scavengers come, hanging-thread animals don't; our best | done | done | done | done | done | claude-W |
-| dp-bigfin-p11 | 67.9 s | Nov 2007 Shell rig Gulf of Mexico ~2.5 km; clip looks fake; up to 6-7  | todo | todo | todo | todo | todo | claude-X |
-| dp-bigfin-p12 | 78.3 s | notice the word MAY; unknowns (breeding, lifespan, speed, adult size); | todo | todo | todo | todo | todo | claude-X |
+| dp-bigfin-p11 | 67.9 s | Nov 2007 Shell rig Gulf of Mexico ~2.5 km; clip looks fake; up to 6-7  | doing | doing | todo | todo | todo | claude-X |
+| dp-bigfin-p12 | 78.3 s | notice the word MAY; unknowns (breeding, lifespan, speed, adult size); | doing | doing | todo | todo | todo | claude-X |
 | dp-bigfin-p13 | 57.0 s | probably not 11000 m; pressure bends proteins; TMAO scaffolding; fish  | todo | todo | todo | todo | todo | claude-Y |
 | dp-bigfin-p14 | 66.4 s | worst place to search; everything aims at the bottom; sub passes bigfi | todo | todo | todo | todo | todo | claude-Y |
 | dp-bigfin-p15 | 63.9 s | mapping easy, watching hard; stay vs visit; unknowns are close (a few  | todo | todo | todo | todo | todo | claude-Z |
