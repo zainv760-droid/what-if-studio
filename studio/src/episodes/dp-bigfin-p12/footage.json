@@ -1,0 +1,26 @@
+[
+ {
+  "id": "S02",
+  "kind": "video",
+  "want": "Black deep water with faint particles",
+  "search": "dark underwater particles"
+ },
+ {
+  "id": "S04",
+  "kind": "video",
+  "want": "Marine specimen jars in a museum collection (stand-in)",
+  "search": "specimen jars museum collection"
+ },
+ {
+  "id": "S07",
+  "kind": "video",
+  "want": "Deep-sea ROV camera view in black water (stand-in)",
+  "search": "deep sea ROV camera dark"
+ },
+ {
+  "id": "S12",
+  "kind": "video",
+  "want": "Research ship deck at night, crew working (stand-in)",
+  "search": "research vessel deck night"
+ }
+]

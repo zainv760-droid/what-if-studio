@@ -6,12 +6,166 @@
  "script": [
   {
    "beat": "part 11",
-   "text": "In November 2007, an underwater camera attached to a Shell oil drilling site in the Gulf of Mexico, roughly two and a half kilometers down, filmed one drifting slowly past the equipment in eerie silence. The clip spread everywhere online because it didn\u2019t even look real. People stared at the elbows, the hanging threads, and the stillness, trying to convince themselves it wasn\u2019t computer graphics. Between the body and those trailing threads, the largest observed individuals are estimated at up to six or seven meters long. And the wildest part? Even earlier sightings, going all the way back to 1988, when a French submersible filmed one deep off northern Brazil, show the exact same haunting posture. Why would an animal be shaped like that? The leading idea is energy. Food this deep is scarce, and chasing it burns calories you might never get back. So instead of racing through the dark, the bigfin may hang almost motionless, spreading its microscopic sticky threads like a living net and waiting for tiny shrimp or plankton to bump into them."
+   "text": "In November 2007, an underwater camera attached to a Shell oil drilling site in the Gulf of Mexico, roughly two and a half kilometers down, filmed one drifting slowly past the equipment in eerie silence. The clip spread everywhere online because it didn’t even look real. People stared at the elbows, the hanging threads, and the stillness, trying to convince themselves it wasn’t computer graphics. Between the body and those trailing threads, the largest observed individuals are estimated at up to six or seven meters long. And the wildest part? Even earlier sightings, going all the way back to 1988, when a French submersible filmed one deep off northern Brazil, show the exact same haunting posture. Why would an animal be shaped like that? The leading idea is energy. Food this deep is scarce, and chasing it burns calories you might never get back. So instead of racing through the dark, the bigfin may hang almost motionless, spreading its microscopic sticky threads like a living net and waiting for tiny shrimp or plankton to bump into them."
   }
  ],
  "voice": {
   "note": "user-supplied voiceover, split by split_long.py, aligned offline"
  },
  "title": [],
- "tail": 0.0
+ "tail": 0.0,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "set": "",
+   "note": "offshore oil drilling rig at sea (stand-in, asli Shell rig nahi)"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "set": "",
+   "note": "camera on a cable sinks past rig pipes into black water"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "set": "",
+   "note": "camera window view: bigfin drifts slowly past equipment (drawing)"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "set": "",
+   "note": "dark room, someone watching a video on a phone (stand-in)"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "set": "",
+   "note": "STILL BIGFIN; chips on body; wireframe flicker on \"computer graphics\""
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "set": "",
+   "note": "full-length bigfin with a measuring bracket"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "set": "",
+   "note": "text card"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "set": "",
+   "note": "old research ship, black-and-white archive look (stand-in)"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "set": "",
+   "note": "submersible light finds a bigfin; splits into 1988 and 2007, same pose"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "",
+   "note": "text card"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "set": "",
+   "note": "battery icon glowing in the dark"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "",
+   "note": "sparse marine snow in black water (stand-in)"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "",
+   "note": "dart squid chases one tiny prey, energy bar drains, prey gets away"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "",
+   "note": "STILL BIGFIN hanging in black water"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "set": "",
+   "note": "camera down on the threads; shrimp and plankton drift in and stick"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S01",
+   "at": "s:0.363"
+  },
+  {
+   "shot": "S02",
+   "at": "s:6.633"
+  },
+  {
+   "shot": "S03",
+   "at": "s:9.053"
+  },
+  {
+   "shot": "S04",
+   "at": "s:14.003"
+  },
+  {
+   "shot": "S05",
+   "at": "s:17.433"
+  },
+  {
+   "shot": "S06",
+   "at": "s:25.293"
+  },
+  {
+   "shot": "S07",
+   "at": "s:32.963"
+  },
+  {
+   "shot": "S08",
+   "at": "s:34.413"
+  },
+  {
+   "shot": "S09",
+   "at": "s:38.023"
+  },
+  {
+   "shot": "S10",
+   "at": "s:45.013"
+  },
+  {
+   "shot": "S11",
+   "at": "s:47.583"
+  },
+  {
+   "shot": "S12",
+   "at": "s:50.163"
+  },
+  {
+   "shot": "S13",
+   "at": "s:52.123"
+  },
+  {
+   "shot": "S14",
+   "at": "s:55.463"
+  },
+  {
+   "shot": "S15",
+   "at": "s:60.583"
+  }
+ ]
 }

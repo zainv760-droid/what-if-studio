@@ -1,0 +1,267 @@
+{
+ "slug": "dp-bigfin-p11",
+ "title": "",
+ "fps": 30,
+ "total": 2019,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 199,
+   "t0": 0,
+   "t1": 199,
+   "line": "In November 2007, an underwater camera attached to a Shell oil drilling site in the Gulf of Mexico,"
+  },
+  {
+   "shot": "S02",
+   "a": 199,
+   "b": 272,
+   "t0": 0,
+   "t1": 73,
+   "line": "roughly two and a half kilometers down,"
+  },
+  {
+   "shot": "S03",
+   "a": 272,
+   "b": 420,
+   "t0": 0,
+   "t1": 148,
+   "line": "filmed one drifting slowly past the equipment in eerie silence."
+  },
+  {
+   "shot": "S04",
+   "a": 420,
+   "b": 523,
+   "t0": 0,
+   "t1": 103,
+   "line": "The clip spread everywhere online because it didn’t even look real."
+  },
+  {
+   "shot": "S05",
+   "a": 523,
+   "b": 759,
+   "t0": 0,
+   "t1": 236,
+   "line": "People stared at the elbows, the hanging threads, and the stillness, trying to convince themselves it wasn’t computer graphics."
+  },
+  {
+   "shot": "S06",
+   "a": 759,
+   "b": 989,
+   "t0": 0,
+   "t1": 230,
+   "line": "Between the body and those trailing threads, the largest observed individuals are estimated at up to six or seven meters long."
+  },
+  {
+   "shot": "S07",
+   "a": 989,
+   "b": 1032,
+   "t0": 0,
+   "t1": 43,
+   "line": "And the wildest part?"
+  },
+  {
+   "shot": "S08",
+   "a": 1032,
+   "b": 1141,
+   "t0": 0,
+   "t1": 109,
+   "line": "Even earlier sightings, going all the way back to 1988,"
+  },
+  {
+   "shot": "S09",
+   "a": 1141,
+   "b": 1350,
+   "t0": 0,
+   "t1": 209,
+   "line": "when a French submersible filmed one deep off northern Brazil, show the exact same haunting posture."
+  },
+  {
+   "shot": "S10",
+   "a": 1350,
+   "b": 1427,
+   "t0": 0,
+   "t1": 77,
+   "line": "Why would an animal be shaped like that?"
+  },
+  {
+   "shot": "S11",
+   "a": 1427,
+   "b": 1505,
+   "t0": 0,
+   "t1": 78,
+   "line": "The leading idea is energy."
+  },
+  {
+   "shot": "S12",
+   "a": 1505,
+   "b": 1564,
+   "t0": 0,
+   "t1": 59,
+   "line": "Food this deep is scarce,"
+  },
+  {
+   "shot": "S13",
+   "a": 1564,
+   "b": 1664,
+   "t0": 0,
+   "t1": 100,
+   "line": "and chasing it burns calories you might never get back."
+  },
+  {
+   "shot": "S14",
+   "a": 1664,
+   "b": 1817,
+   "t0": 0,
+   "t1": 153,
+   "line": "So instead of racing through the dark, the bigfin may hang almost motionless,"
+  },
+  {
+   "shot": "S15",
+   "a": 1817,
+   "b": 2019,
+   "t0": 0,
+   "t1": 202,
+   "line": "spreading its microscopic sticky threads like a living net and waiting for tiny shrimp or plankton to bump into them."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 99,
+   "len": 199,
+   "first": 0,
+   "line": "In November 2007, an underwater camera attached to a Shell oil drilling site in the Gulf of Mexico,",
+   "note": "offshore oil drilling rig at sea (stand-in, asli Shell rig nahi)"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 36,
+   "len": 73,
+   "first": 199,
+   "line": "roughly two and a half kilometers down,",
+   "note": "camera on a cable sinks past rig pipes into black water"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 74,
+   "len": 148,
+   "first": 272,
+   "line": "filmed one drifting slowly past the equipment in eerie silence.",
+   "note": "camera window view: bigfin drifts slowly past equipment (drawing)"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 51,
+   "len": 103,
+   "first": 420,
+   "line": "The clip spread everywhere online because it didn’t even look real.",
+   "note": "dark room, someone watching a video on a phone (stand-in)"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 118,
+   "len": 236,
+   "first": 523,
+   "line": "People stared at the elbows, the hanging threads, and the stillness, trying to convince themselves it wasn’t computer graphics.",
+   "note": "STILL BIGFIN; chips on body; wireframe flicker on \"computer graphics\""
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 115,
+   "len": 230,
+   "first": 759,
+   "line": "Between the body and those trailing threads, the largest observed individuals are estimated at up to six or seven meters long.",
+   "note": "full-length bigfin with a measuring bracket"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 21,
+   "len": 43,
+   "first": 989,
+   "line": "And the wildest part?",
+   "note": "text card"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 54,
+   "len": 109,
+   "first": 1032,
+   "line": "Even earlier sightings, going all the way back to 1988,",
+   "note": "old research ship, black-and-white archive look (stand-in)"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 104,
+   "len": 209,
+   "first": 1141,
+   "line": "when a French submersible filmed one deep off northern Brazil, show the exact same haunting posture.",
+   "note": "submersible light finds a bigfin; splits into 1988 and 2007, same pose"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 38,
+   "len": 77,
+   "first": 1350,
+   "line": "Why would an animal be shaped like that?",
+   "note": "text card"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 39,
+   "len": 78,
+   "first": 1427,
+   "line": "The leading idea is energy.",
+   "note": "battery icon glowing in the dark"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 29,
+   "len": 59,
+   "first": 1505,
+   "line": "Food this deep is scarce,",
+   "note": "sparse marine snow in black water (stand-in)"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 50,
+   "len": 100,
+   "first": 1564,
+   "line": "and chasing it burns calories you might never get back.",
+   "note": "dart squid chases one tiny prey, energy bar drains, prey gets away"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 76,
+   "len": 153,
+   "first": 1664,
+   "line": "So instead of racing through the dark, the bigfin may hang almost motionless,",
+   "note": "STILL BIGFIN hanging in black water"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 101,
+   "len": 202,
+   "first": 1817,
+   "line": "spreading its microscopic sticky threads like a living net and waiting for tiny shrimp or plankton to bump into them.",
+   "note": "camera down on the threads; shrimp and plankton drift in and stick"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

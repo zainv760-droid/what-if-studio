@@ -1,0 +1,267 @@
+{
+ "slug": "dp-bigfin-p12",
+ "title": "",
+ "fps": 30,
+ "total": 2338,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 76,
+   "t0": 0,
+   "t1": 76,
+   "line": "Notice the word may."
+  },
+  {
+   "shot": "S02",
+   "a": 76,
+   "b": 151,
+   "t0": 0,
+   "t1": 75,
+   "line": "We haven’t watched enough of its life to be sure."
+  },
+  {
+   "shot": "S03",
+   "a": 151,
+   "b": 410,
+   "t0": 0,
+   "t1": 259,
+   "line": "We don’t know how it breeds, how long it lives, how fast it swims when startled, or how big a full adult actually gets."
+  },
+  {
+   "shot": "S04",
+   "a": 410,
+   "b": 556,
+   "t0": 0,
+   "t1": 146,
+   "line": "The few physical specimens scientists have ever recovered are mostly young juveniles,"
+  },
+  {
+   "shot": "S05",
+   "a": 556,
+   "b": 699,
+   "t0": 0,
+   "t1": 143,
+   "line": "and delicate ones, damaged by the violent journey back up to surface pressure."
+  },
+  {
+   "shot": "S06",
+   "a": 699,
+   "b": 881,
+   "t0": 0,
+   "t1": 182,
+   "line": "This animal has only been caught on camera a handful of times, scattered across the world’s oceans."
+  },
+  {
+   "shot": "S07",
+   "a": 881,
+   "b": 1053,
+   "t0": 0,
+   "t1": 172,
+   "line": "Every clip is just a few stolen minutes from a life we know almost nothing about."
+  },
+  {
+   "shot": "S08",
+   "a": 1053,
+   "b": 1131,
+   "t0": 0,
+   "t1": 78,
+   "line": "Now for the part most videos leave out."
+  },
+  {
+   "shot": "S09",
+   "a": 1131,
+   "b": 1265,
+   "t0": 0,
+   "t1": 134,
+   "line": "Nobody has confirmed a squid at the very bottom of the Mariana Trench."
+  },
+  {
+   "shot": "S10",
+   "a": 1265,
+   "b": 1428,
+   "t0": 0,
+   "t1": 163,
+   "line": "That world- record sighting we mentioned at the start, filmed at six thousand two hundred and twelve meters down,"
+  },
+  {
+   "shot": "S11",
+   "a": 1428,
+   "b": 1629,
+   "t0": 0,
+   "t1": 201,
+   "line": "didn’t even happen in the Mariana Trench. It happened in December 2021, in the Philippine Trench."
+  },
+  {
+   "shot": "S12",
+   "a": 1629,
+   "b": 1715,
+   "t0": 0,
+   "t1": 86,
+   "line": "And the crew wasn’t there hunting for deep- sea monsters."
+  },
+  {
+   "shot": "S13",
+   "a": 1715,
+   "b": 1907,
+   "t0": 0,
+   "t1": 192,
+   "line": "Explorers were searching the seabed for the sunken wreckage of a World War Two destroyer, the USS Johnston."
+  },
+  {
+   "shot": "S14",
+   "a": 1907,
+   "b": 2134,
+   "t0": 0,
+   "t1": 227,
+   "line": "While reviewing the footage from just above the floor, something pale and ghostly floated briefly through the edge of the lights."
+  },
+  {
+   "shot": "S15",
+   "a": 2134,
+   "b": 2338,
+   "t0": 0,
+   "t1": 204,
+   "line": "A young bigfin squid, cruising roughly a kilometer and a half deeper than any squid had ever been seen before."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "size": "wide",
+   "key": 38,
+   "len": 76,
+   "first": 0,
+   "line": "Notice the word may.",
+   "note": "text card"
+  },
+  {
+   "id": "S02",
+   "size": "wide",
+   "key": 37,
+   "len": 75,
+   "first": 76,
+   "line": "We haven’t watched enough of its life to be sure.",
+   "note": "black water with a few particles (stand-in)"
+  },
+  {
+   "id": "S03",
+   "size": "wide",
+   "key": 129,
+   "len": 259,
+   "first": 151,
+   "line": "We don’t know how it breeds, how long it lives, how fast it swims when startled, or how big a full adult actually gets.",
+   "note": "dim bigfin in the middle, four unknowns appear around it with ?"
+  },
+  {
+   "id": "S04",
+   "size": "wide",
+   "key": 73,
+   "len": 146,
+   "first": 410,
+   "line": "The few physical specimens scientists have ever recovered are mostly young juveniles,",
+   "note": "specimen jars in a marine collection (stand-in)"
+  },
+  {
+   "id": "S05",
+   "size": "wide",
+   "key": 71,
+   "len": 143,
+   "first": 556,
+   "line": "and delicate ones, damaged by the violent journey back up to surface pressure.",
+   "note": "small delicate juvenile is carried up toward the surface; threads break off (no gore)"
+  },
+  {
+   "id": "S06",
+   "size": "wide",
+   "key": 91,
+   "len": 182,
+   "first": 699,
+   "line": "This animal has only been caught on camera a handful of times, scattered across the world’s oceans.",
+   "note": "plain world map, a few camera dots blink far apart"
+  },
+  {
+   "id": "S07",
+   "size": "wide",
+   "key": 86,
+   "len": 172,
+   "first": 881,
+   "line": "Every clip is just a few stolen minutes from a life we know almost nothing about.",
+   "note": "deep-sea camera view, empty black water (stand-in)"
+  },
+  {
+   "id": "S08",
+   "size": "wide",
+   "key": 39,
+   "len": 78,
+   "first": 1053,
+   "line": "Now for the part most videos leave out.",
+   "note": "text card"
+  },
+  {
+   "id": "S09",
+   "size": "wide",
+   "key": 67,
+   "len": 134,
+   "first": 1131,
+   "line": "Nobody has confirmed a squid at the very bottom of the Mariana Trench.",
+   "note": "Mariana Trench cross-section; empty dashed ? at the very bottom"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 81,
+   "len": 163,
+   "first": 1265,
+   "line": "That world- record sighting we mentioned at the start, filmed at six thousand two hundred and twelve meters down,",
+   "note": "depth line drops to the record mark"
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 100,
+   "len": 201,
+   "first": 1428,
+   "line": "didn’t even happen in the Mariana Trench. It happened in December 2021, in the Philippine Trench.",
+   "note": "schematic western Pacific map: highlight leaves Mariana, lands on Philippine Trench"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 43,
+   "len": 86,
+   "first": 1629,
+   "line": "And the crew wasn’t there hunting for deep- sea monsters.",
+   "note": "research ship deck at night (stand-in)"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 96,
+   "len": 192,
+   "first": 1715,
+   "line": "Explorers were searching the seabed for the sunken wreckage of a World War Two destroyer, the USS Johnston.",
+   "note": "search light sweeps the seabed over a sunken warship silhouette"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 113,
+   "len": 227,
+   "first": 1907,
+   "line": "While reviewing the footage from just above the floor, something pale and ghostly floated briefly through the edge of the lights.",
+   "note": "review frame: just above the floor, a pale shape crosses the edge of the light"
+  },
+  {
+   "id": "S15",
+   "size": "wide",
+   "key": 102,
+   "len": 204,
+   "first": 2134,
+   "line": "A young bigfin squid, cruising roughly a kilometer and a half deeper than any squid had ever been seen before.",
+   "note": "young bigfin beside a depth bracket below the earlier squid limit"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}
