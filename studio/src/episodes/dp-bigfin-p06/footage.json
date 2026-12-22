@@ -1,0 +1,26 @@
+[
+ {
+  "id": "S05",
+  "kind": "video",
+  "want": "Cloud of mud stirred up on a deep seafloor",
+  "search": "deep seafloor sediment cloud"
+ },
+ {
+  "id": "S08",
+  "kind": "video",
+  "want": "Research ship on the open ocean (stand-in)",
+  "search": "research vessel open ocean"
+ },
+ {
+  "id": "S14",
+  "kind": "video",
+  "want": "Submersible launched from a ship (stand-in)",
+  "search": "submersible launch ship crane"
+ },
+ {
+  "id": "S17",
+  "kind": "video",
+  "want": "Submersible coming back aboard at sea (stand-in)",
+  "search": "submersible recovery ship deck"
+ }
+]

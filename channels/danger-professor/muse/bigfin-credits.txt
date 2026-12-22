@@ -1,0 +1,75 @@
+# dp-bigfin footage credits (part | shot | author | site | link)
+
+p01 | S09 | Luis Quintero | Pexels | https://www.pexels.com/video/3695383/
+p01 | S12 | NOAA Ocean Exploration | NOAA | https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2201-gallery-media-loading-rovs/
+p01 | S15 | Lia Kim / NOAA Ocean Exploration | NOAA | https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-okeanos-beyond-the-blue-ex2403-gallery-media-ctd-recovery/
+p01 | S17 | Sergei Starostin | Pexels | https://www.pexels.com/video/40200261/
+p01 | S21 | Exploration of Deepwater Habitats off Puerto Rico and the U.S. Virgin Islands for Biotechnology Potential / NOAA Ocean Exploration | NOAA | https://oceanexplorer.noaa.gov/multimedia/explorations-24pr-usvi-biotech-features-perfect-dive-media-rov-deployment/
+p02 | S02 | JUN HO LEE | Pexels | https://www.pexels.com/video/34279634/
+p02 | S08 | NOAA Ocean Exploration, Deep Connections 2019 | NOAA | https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1905-dailyupdates-aug31-media-squid-cafe/
+p02 | S12 | Ryutaro Tsukata | Pexels | https://www.pexels.com/video/5471911/
+p02 | S14 | NOAA Ocean Exploration, 2021 ROV Shakedown | NOAA | https://archive.oceanexplorer.noaa.gov/video_playlist/ex2103-ctenophore.html
+p03 | S01 | Chen EdisoN | Pexels | https://www.pexels.com/video/36780079/
+p03 | S03 | ArtHouse Studio | Pexels | https://www.pexels.com/video/4520420/
+p03 | S10 | NOAA | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Marine_snow.webm
+p03 | S13 | NOAA Ocean Exploration, Voyage to the Ridge 2022 | NOAA | https://archive.oceanexplorer.noaa.gov/video_playlist/ex2205-hole-story.html
+p03 | S20 | Luis Quintero | Pexels | https://www.pexels.com/video/3695383/
+p04 | S07 | Ocean Observatories Initiative | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:RCA_Jason_Launch_with_Undervator_1.webm
+p04 | S14 | NOAA Ocean Exploration | archive.org (NOAA public domain) | https://archive.org/details/noaa-oe-video-explorations-24pr-usvi-biotech-features-perfect-dive-media-rov-deployment
+p04 | S17 | NOAA Ocean Exploration | archive.org (NOAA public domain) | https://archive.org/details/noaa-oe-video-explorations-24pr-usvi-biotech-features-perfect-dive-media-rov-deployment
+p04 | S22 | Ocean Observatories Initiative | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:RCA_Jason_Launch_with_Undervator_1.webm
+p05 | S09 | Luis Quintero | Pexels | https://www.pexels.com/video/a-flying-dust-at-the-air-3695383/
+p05 | S12 | NOAA Ocean Exploration | archive.org (NOAA public domain) | https://archive.org/details/noaa-oe-video-explorations-24pr-usvi-biotech-features-perfect-dive-media-rov-deployment
+p05 | S13 | Ronald Hayward | Pexels | https://www.pexels.com/video/a-blue-fishing-vessel-2758017/
+p05 | S17 | NOAA | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Marine_snow.webm
+p05 | S19 | utopia 36 | Pexels | https://www.pexels.com/video/control-panel-of-btr-in-ukraine-12194405/
+p06 | S05 | NOAA | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Marine_snow.webm
+p06 | S08 | Glenn Langhorst | Pexels | https://www.pexels.com/video/ship-sailing-on-sea-11395713/
+p06 | S14 | NOAA Ocean Exploration | archive.org (NOAA public domain) | https://archive.org/details/noaa-oe-video-explorations-24pr-usvi-biotech-features-perfect-dive-media-rov-deployment
+p06 | S17 | Ocean Observatories Initiative | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:RCA_Junction_Box_deployment_via_Jason_1.webm
+p07 | S01 | NOAA Office of Ocean Exploration and Research | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Bathynomus_giganteus_as_seen_by_remotely_operated_vehicle_(ROV)_Deep_Discoverer_at_a_depth_of_816_meters_at_South_Reed,_Gulf_of_Mexico,_2017-11-30.webm
+p07 | S09 | U.S. Navy (Naval Photographic Center) | archive.org | https://archive.org/details/NPC-3641b
+p07 | S12 | NOAA Ocean Exploration | archive.org | https://archive.org/details/noaa-oe-video-explorations-24pr-usvi-biotech-features-perfect-dive-media-rov-deployment
+p07 | S17 | NOAA Ocean Exploration | archive.org | https://archive.org/details/noaa-oe-video-explorations-24pr-usvi-biotech-features-perfect-dive-media-rov-deployment
+p07 | S21 | Julien Aldeguer | Pexels | https://www.pexels.com/video/slow-motion-film-voiture-nuit-3933533/
+p08 | S02 | NOAA | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Marine_snow.webm
+p08 | S05 | Tanita Lupa | Pexels | https://www.pexels.com/video/large-ship-navigating-choppy-waters-in-overcast-sky-39803595/
+p08 | S12 | NOAA Ocean Exploration | archive.org | https://archive.org/details/noaa-oe-video-okeanos-explorations-express-ex2308-media-auv-ops-auv-ops
+p09 | S03 | Kindel Media | Pexels | https://www.pexels.com/video/underwater-camera-used-in-a-swimming-pool-7293898/
+p09 | S04 | Luis Quintero | Pexels | https://www.pexels.com/video/a-flying-dust-at-the-air-3695383/
+p09 | S08 | Rafael Fernanz | Pexels | https://www.pexels.com/video/car-on-road-in-foggy-day-13707149/
+p09 | S11 | NOAA Office of Ocean Exploration and Research | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:First_footage_of_Duobrachium_Sparksae.webm
+p09 | S15 | prilfish | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Reef_squid_(Sepioteuthis).webm
+p10 | S04 | NOAA Ocean Exploration | NOAA | https://archive.oceanexplorer.noaa.gov/video_playlist/invert_buffet.html
+p10 | S05 | Ocean Observatories Initiative | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Global_Irminger_CTD_recovery.webm
+p10 | S07 | National Oceanic and Atmospheric Administration | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Okeanos_Explorer_PR_and_USVI_Dive_8-_Psychedelic_Medusa-NOAA-1280x720.webm
+p10 | S10 | Atsme | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Caribbean_Reef_Squid_Encounter.webm
+p11 | S01 | Dio Hasbi Saniskoro | Pexels | https://www.pexels.com/video/dramatic-offshore-oil-rig-at-sunset-34294261/
+p11 | S04 | ArtHouse Studio | Pexels | https://www.pexels.com/video/a-man-scrolling-on-his-phone-8212368/
+p11 | S08 | Glenn Langhorst | Pexels | https://www.pexels.com/video/ship-sailing-on-sea-11395713/
+p11 | S12 | Luis Quintero | Pexels | https://www.pexels.com/video/a-flying-dust-at-the-air-3695383/
+p12 | S02 | NOAA | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Marine_snow.webm
+p12 | S07 | National Oceanic and Atmospheric Administration | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Okeanos_Explorer_PR_and_USVI_Dive_8-_Psychedelic_Medusa-NOAA-1280x720.webm
+p12 | S12 | K | Pexels | https://www.pexels.com/video/people-working-at-night-in-port-12903923/
+p01 | S11 | Tuxyso (licensed still photo, slow push-in; Museum für Naturkunde Berlin wet collection) | Wikimedia Commons CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Nasssammlung-Naturkundemuseum-Berlin-2023.jpg
+p12 | S04 | Tuxyso (licensed still photo, slow push-in, different crop; Museum für Naturkunde Berlin wet collection) | Wikimedia Commons CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Nasssammlung-Naturkundemuseum-Berlin-2023.jpg
+p13 | S01 | Luis Quintero | Pexels License | https://www.pexels.com/video/a-flying-dust-at-the-air-3695383/ (reuse: gemini-mariana stock marine-snow-particles-pexels.mp4, offset 12s)
+p13 | S03 | NOAA Office of Ocean Exploration and Research | Public domain (Wikimedia Commons) | https://commons.wikimedia.org/wiki/File:Bathynomus_giganteus_as_seen_by_remotely_operated_vehicle_(ROV)_Deep_Discoverer_at_a_depth_of_816_meters_at_South_Reed,_Gulf_of_Mexico,_2017-11-30.webm (reuse via dp-bigfin-p07/S01.mp4)
+p13 | S05 | NOAA Ocean Exploration, 2025 Beyond the Blue | Public domain (NOAA) | https://oceanexplorer.noaa.gov/multimedia/kamohoalii-guides-d2/ (ROV Deep Discoverer in dark water, offset 4s)
+p13 | S07 | NOAA Office of Ocean Exploration and Research | Public domain (Wikimedia Commons) | https://commons.wikimedia.org/wiki/File:First_footage_of_Duobrachium_Sparksae.webm (reuse via dp-bigfin-p09/S11.mp4)
+p13 | S10 | NOAA Ocean Exploration, Seascape Alaska 5 | Public domain (NOAA) | https://archive.oceanexplorer.noaa.gov/multimedia/video-shorts/ex2306-snailfish-vday2024.html (snailfish Liparidae; bottom hearts border cropped out)
+p13 | S13 | NOAA | Public domain (Wikimedia Commons) | https://commons.wikimedia.org/wiki/File:Marine_snow.webm (reuse: gemini-mariana stock marine-snow-noaa.mp4, offset 3s, letterbox cropped)
+p14 | S03 | NOAA Ocean Exploration | Public domain (archive.org, NOAA) | https://archive.org/details/noaa-oe-video-explorations-24pr-usvi-biotech-features-perfect-dive-media-rov-deployment (reuse via dp-bigfin-p07/S17.mp4, ROV slipping below surface)
+p14 | S07 | Luis Quintero | Pexels License | https://www.pexels.com/video/a-flying-dust-at-the-air-3695383/ (reuse: marine-snow-particles-pexels.mp4, reversed for upward particle/descent feel)
+p14 | S13 | Glenn Langhorst | Pexels License | https://www.pexels.com/video/ship-sailing-on-sea-11395713/
+p14 | S14 | U.S. Navy (Petty Officer 1st Class) | Public domain (Wikimedia Commons) | https://commons.wikimedia.org/wiki/File:U_S_Navy_Continues_search_for_MH370_With_Bluefin_21_Artimis_AUV_(329254).webm (Bluefin-21 AUV thruster/propeller close-up on deck)
+p14 | S17 | Ocean Observatories Initiative | Public domain (Wikimedia Commons) | https://commons.wikimedia.org/wiki/File:Global_Irminger_CTD_recovery.webm (reuse via dp-bigfin-p10/S05.mp4, CTD rosette on deck)
+p14 | S19 | Tanita Lupa | Pexels License | https://www.pexels.com/video/large-ship-navigating-choppy-waters-in-overcast-sky-39803595/ (reuse via dp-bigfin-p08/S05.mp4)
+p15 | S03 | NOAA Ocean Exploration, 2025 Beyond the Blue | Public domain (NOAA) | https://oceanexplorer.noaa.gov/multimedia/kamohoalii-guides-d2/ (ROV Deep Discoverer beside seafloor, offset 42s)
+p15 | S08 | ESO | CC BY 4.0 (Wikimedia Commons) | https://commons.wikimedia.org/wiki/File:Following_the_Milky_Way_over_ALMA.webm
+p15 | S11 | Editor (YouTube) | CC BY 3.0 (Wikimedia Commons) | https://commons.wikimedia.org/wiki/File:Cars_driving_at_night.webm (night highway traffic, city lights)
+p15 | S12 | NOAA Ocean Exploration | Public domain (archive.org, NOAA) | https://archive.org/details/noaa-oe-video-explorations-24pr-usvi-biotech-features-perfect-dive-media-rov-deployment (reuse via dp-bigfin-p07/S17.mp4 offset 1.5s, ROV descending)
+p15 | S13 | NOAA | Public domain (Wikimedia Commons) | https://commons.wikimedia.org/wiki/File:Marine_snow.webm (reuse: marine-snow-noaa.mp4 offset 10s, seafloor silt/marine snow, letterbox cropped)
+p15 | S16 | Ocean Observatories Initiative | Public domain (Wikimedia Commons) | https://commons.wikimedia.org/wiki/File:RCA_Jason_Launch_with_Undervator_1.webm (reuse via dp-bigfin-p04/S22.mp4, ROV Jason lifted aboard)
+p15 | S18 | Luis Quintero | Pexels License | https://www.pexels.com/video/a-flying-dust-at-the-air-3695383/ (reuse: marine-snow-particles-pexels.mp4, offset 5s)
+p15 | S22 | NOAA Ocean Exploration, 2025 Beyond the Blue | Public domain (NOAA) | https://oceanexplorer.noaa.gov/multimedia/kamohoalii-guides-d2/ (ROV lights over seabed, offset 8s)

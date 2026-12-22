@@ -1,0 +1,26 @@
+[
+ {
+  "id": "S04",
+  "kind": "video",
+  "want": "Amphipods and fish swarming bait on the deep seafloor",
+  "search": "amphipods swarm bait deep sea"
+ },
+ {
+  "id": "S05",
+  "kind": "video",
+  "want": "Instrument frame being lowered from a research ship (stand-in)",
+  "search": "deep sea lander deployment ship"
+ },
+ {
+  "id": "S07",
+  "kind": "video",
+  "want": "Deep-sea ROV or camera system working in dark water (stand-in)",
+  "search": "ROV camera deep sea lights"
+ },
+ {
+  "id": "S10",
+  "kind": "video",
+  "want": "Ordinary squid swimming, side view",
+  "search": "squid swimming underwater side"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "S01",
+  "kind": "video",
+  "want": "Deep seafloor seen from a submersible or ROV (stand-in)",
+  "search": "ROV deep seafloor view"
+ },
+ {
+  "id": "S09",
+  "kind": "video",
+  "want": "Cramped dark submersible cockpit interior (stand-in)",
+  "search": "submersible cockpit interior"
+ },
+ {
+  "id": "S12",
+  "kind": "video",
+  "want": "ROV (underwater robot) on a ship deck (stand-in)",
+  "search": "ROV on ship deck"
+ },
+ {
+  "id": "S17",
+  "kind": "video",
+  "want": "ROV or underwater drone slipping below the surface (stand-in)",
+  "search": "underwater drone submerging"
+ },
+ {
+  "id": "S21",
+  "kind": "video",
+  "want": "Car driving down a narrow mountain road at night (stand-in)",
+  "search": "mountain road night driving"
+ }
+]

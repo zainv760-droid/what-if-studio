@@ -450,5 +450,12 @@
   }
  ],
  "fx": [],
- "audio": {}
+ "audio": {
+  "voice": "dp-bigfin-p15/voice.wav",
+  "sfx": "dp-bigfin-p15/sfx.wav",
+  "music": "dp-bigfin-p15/music.wav",
+  "voiceVol": 1,
+  "sfxVol": 0.8,
+  "musicVol": 0.9
+ }
 }
